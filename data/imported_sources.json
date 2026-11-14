@@ -1,0 +1,43 @@
+{
+  "export_date": "2026-11-14",
+  "source_repository": "git@github.com:MiaMish/elements-dh.git",
+  "checkout_head_at_export": "d623eb85121437732f285f0ed30dc1c5fbeb61c5",
+  "sources": [
+    {
+      "local_path": "data/metadata/cluster_items.csv",
+      "original_path": "ocrflow/store/items_metadata/cluster_items.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "d746611bd0ffad8c66e56728ad1f8def88163612208866652afe85c564863dbe"
+    },
+    {
+      "local_path": "data/metadata/clusters.csv",
+      "original_path": "ocrflow/store/items_metadata/clusters.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "a11c483a796b6da35944afdb92e46591b1b4b7ee0a11dd3824e669bdbb8d5aee"
+    },
+    {
+      "local_path": "data/metadata/items_print.csv",
+      "original_path": "ocrflow/store/items_metadata/items_print.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "390a074c215ba8ced05993977cfd2eaf479b3259553a8dcd9e9a68f1b1802499"
+    },
+    {
+      "local_path": "data/metadata/metadata_elements_print.csv",
+      "original_path": "ocrflow/store/items_metadata/metadata_elements_print.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "189fef2278d5ceb71260201beb372ffa4046448c69907d171e066a612d9f5fef"
+    },
+    {
+      "local_path": "data/metadata/title_page.csv",
+      "original_path": "ocrflow/store/items_metadata/title_page.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "2f0ed7396024c745c903764a2b68956337a3ce5cc7f4875f4c56ce5482ae4e7f"
+    },
+    {
+      "local_path": "data/raw/subject_classifications_reviewed_overlap.csv",
+      "original_path": "research_analysis/edition_classification/data/edition_subject_classifications_reviewed.csv",
+      "source_commit": "85e2936a67c984956770b8217aff53ae1b02e78f",
+      "sha256": "5fdaac12c06441eef899e9b4cc1eda27ac8a9e5b28b62dfedf6138cf6d0c2c60"
+    }
+  ]
+}

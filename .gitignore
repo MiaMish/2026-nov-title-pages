@@ -1,0 +1,11 @@
+.idea/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+# Optional reading packets are rebuilt from the canonical report.
+results/report/print_packet.md
+results/report/print_packet.html
