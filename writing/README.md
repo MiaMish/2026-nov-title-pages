@@ -12,13 +12,15 @@ The author confirmed on 14 November 2026 that this is the title communicated to 
 
 ## Editable LaTeX version of the October draft
 
+For active revision, use the [LWW working manuscript](lww-working/README.md), prepared on 19 November 2026 at the author's request to begin aligning with the supplied style guide. Its [main.tex](lww-working/main.tex) uses full/short footnote references and basic LWW formatting. Bibliographic completion and final submission requirements are documented alongside it. The October conversion below remains the historical version.
+
 The conversion is in [`october-2025-latex/`](october-2025-latex/README.md): [`main.tex`](october-2025-latex/main.tex), [`references.bib`](october-2025-latex/references.bib), and the original embedded figure in `images/`. It preserves all 71 footnotes, the manuscript text, the feature-definition table, and the original bibliography. Citations use natbib `\citet` and `\citep`. This is a conversion of the October draft, not a revision using the later findings.
 
 ## Supplied publisher style guide
 
 The organizers' supplied [LWW style guide ADMP (1).docx](sources/submission-guidelines/LWW%20style%20guide%20ADMP%20%281%29.docx) is retained unchanged, with its checksum in the source manifest. It identifies itself as Brill's *Library of the Written Word* guide for authors and volume editors.
 
-The guide is submission reference material, not a request to contact anyone, submit the manuscript, or change this conversion. In particular, it specifies full-reference/short-reference footnotes rather than author–date citations. The author's explicit request for `\citet`/`\citep` takes precedence for the working LaTeX version. A later submission pass should reconcile the required reference style, British spelling, heading conventions, figure delivery, and USTC references for early printed books.
+The guide specifies full-reference/short-reference footnotes rather than author–date citations. The October conversion preserves the earlier request for `\citet`/`\citep`; the separate LWW working manuscript now begins the requested style alignment. Its README records remaining bibliography, language, figure and USTC work. The supplied guide remains unchanged. No submission or contact with the editors is authorised by its contents.
 
 ## Preserved writing sources
 

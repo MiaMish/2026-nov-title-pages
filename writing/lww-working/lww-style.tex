@@ -1,0 +1,77 @@
+% LWW full-reference/short-reference baseline, based on the supplied guide.
+\DeclareNameAlias{default}{given-family}
+\DeclareNameAlias{sortname}{family-given}
+\DeclareDelimFormat{nametitledelim}{\addcomma\space}
+\DeclareDelimFormat{multinamedelim}{\addcomma\space}
+\DeclareDelimFormat{finalnamedelim}{\addspace and\space}
+\renewcommand*{\newunitpunct}{\addcomma\space}
+\renewcommand*{\bibfont}{\fontsize{12}{15}\selectfont}
+\setlength{\bibitemsep}{0pt}
+\setlength{\bibhang}{0pt}
+\DeclareFieldFormat[article,incollection]{title}{`#1'}
+\DeclareFieldFormat[article,incollection]{citetitle}{`#1'}
+\DeclareFieldFormat[article,incollection]{labeltitle}{`#1'}
+\DeclareFieldFormat[book,collection]{title}{\mkbibemph{#1}}
+\DeclareFieldFormat[book,collection]{citetitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{journaltitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{booktitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{volume}{#1}
+\DeclareFieldFormat{pages}{\mkpageprefix[bookpagination]{#1}}
+\newbibmacro*{lww:creator}{%
+  \ifnameundef{author}
+    {\printnames{editor}\setunit{\addspace}\printtext[parens]{\usebibmacro{editorstrg}}\clearname{editor}}
+    {\printnames{author}}}
+\newbibmacro*{lww:imprint}{%
+  \printtext[parens]{%
+    \printlist{location}%
+    \setunit*{\addcolon\space}%
+    \printlist{publisher}%
+    \setunit*{\addcomma\space}%
+    \printdate}}
+\DeclareBibliographyDriver{book}{%
+  \usebibmacro{bibindex}\usebibmacro{begentry}%
+  \usebibmacro{lww:creator}%
+  \setunit{\addcomma\space}\printfield{title}%
+  \setunit{\addspace}\usebibmacro{lww:imprint}%
+  \newunit\printfield{pages}%
+  \usebibmacro{finentry}}
+\DeclareBibliographyAlias{collection}{book}
+\DeclareBibliographyDriver{article}{%
+  \usebibmacro{bibindex}\usebibmacro{begentry}%
+  \usebibmacro{lww:creator}%
+  \setunit{\addcomma\space}\printfield{title}%
+  \newunit\printfield{journaltitle}%
+  \newunit\printfield{volume}%
+  \setunit{\addspace}\printtext[parens]{\printdate}%
+  \newunit\printfield{pages}%
+  \usebibmacro{finentry}}
+\DeclareBibliographyDriver{incollection}{%
+  \usebibmacro{bibindex}\usebibmacro{begentry}%
+  \usebibmacro{lww:creator}%
+  \setunit{\addcomma\space}\printfield{title}%
+  \newunit\printtext{in}\setunit{\addspace}%
+  \printnames[given-family]{editor}%
+  \setunit{\addspace}\printtext[parens]{\usebibmacro{editorstrg}}%
+  \setunit{\addcomma\space}\printfield{booktitle}%
+  \setunit{\addspace}\usebibmacro{lww:imprint}%
+  \newunit\printfield{pages}%
+  \usebibmacro{finentry}}
+% Missing metadata remains missing; the year is a temporary disambiguator.
+\DeclareBibliographyDriver{misc}{%
+  \usebibmacro{bibindex}\usebibmacro{begentry}%
+  \usebibmacro{lww:creator}%
+  \newunit\printfield{title}%
+  \newunit\printdate%
+  \usebibmacro{finentry}}
+\renewbibmacro*{cite:short}{%
+  \printnames{labelname}%
+  \setunit{\addcomma\space}%
+  \iffieldundef{labeltitle}
+    {\printdate}
+    {\printtext[bibhyperlink]{\printfield[citetitle]{labeltitle}}}}
+\DeclareNameFormat{lww-family}{%
+  \nameparts{#1}%
+  \usebibmacro{name:family}{\namepartfamily}{\namepartgiven}{\namepartprefix}{\namepartsuffix}%
+  \usebibmacro{name:andothers}}
+\AtEveryCitekey{\DeclareNameAlias{labelname}{lww-family}}
+\AtBeginBibliography{\DeclareNameAlias{default}{family-given}}

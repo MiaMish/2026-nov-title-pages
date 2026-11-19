@@ -1,0 +1,62 @@
+# LWW working manuscript
+
+This is the style-alignment working copy prepared on 19 November 2026 for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**. Start subsequent manuscript revisions in `main.tex` here. The historical October conversion remains unchanged in `../october-2025-latex/`.
+
+The authority for this pass is the retained `../sources/submission-guidelines/LWW style guide ADMP (1).docx`, especially “Footnotes”, “Bibliography”, “Bibliographical references”, “Subheadings”, and “Technical details”. This is a chapter-level working adaptation of the October text, not a revision incorporating the June presentation or current report. All original corpus figures and bibliographic discrepancies remain for later review.
+
+## Citation system
+
+Use **full reference on first citation, short reference thereafter, in footnotes**. The guide expressly excludes author–date citations. Short references comprise surname and shortened title, plus a page locator when needed; the guide does not prescribe ibid. The bibliography uses surname first.
+
+`biblatex` with the `verbose` style tracks first and repeated citations. `lww-style.tex` adapts the book, journal article and edited-volume chapter formats to the supplied examples: full given names as supplied, quoted article/chapter titles, italic book/journal titles, parenthesised publication details, volume and year without journal issue number, and page prefixes. `shorttitle` fields are editorial abbreviations of the supplied titles and can be refined without changing the full titles.
+
+Inside an existing explanatory note, use:
+
+```tex
+\footnote{For discussion, see \cite[23--25]{corry2022}.}
+```
+
+For a new citation-only note at the end of a sentence, use:
+
+```tex
+... the Euclidean tradition.\footcite[23--25]{corry2022}
+```
+
+Do not put `\footcite` inside `\footnote`, since that would nest notes. Use `\citeauthor` if a scholar must be named in the prose and put the bibliographic reference in the sentence-ending note. Historical adapter names and edition dates remain legitimate prose descriptions of the primary sources.
+
+## Applied baseline
+
+- Communicated contribution title; chapter-level manuscript without its own table of contents.
+- 11-point body, 1.5 line spacing, ragged right, paragraph indentation without blank paragraph spacing, page number only at top right.
+- Same Latin Modern typeface for body and 10-point footnotes. Calibri is preferred by the guide, not mandatory. Bibliography is 12 point.
+- One level of unnumbered prose subheadings; numbered section references replaced with descriptive wording. Appendices retain explicit A–C labels because the prose refers to them.
+- Single quotation marks for inline quotations; common American spellings changed in unquoted prose only. This is not a complete language edit.
+- All original citation keys retained, including page locators. The 71 original explanatory notes remain; five notes were added when body citations moved to sentence endings. The figure source is cited in an existing note.
+- The three existing `\todo` messages remain as source comments, so they no longer cause undefined-command errors.
+- Supplied bibliography values retained; accents are encoded in LaTeX for the legacy BibTeX backend. No conflicting dates or missing titles have been silently corrected.
+
+## Still required before submission
+
+1. **Complete bibliography records.** The inherited 117 minimal records include 101 pre-1800 items and 16 later-scholarship or conflicting-year records. See `bibliography-gaps.md` and the October README. An author-and-year fallback remains for records with no title; that is a temporary consequence of missing metadata, not the required final citation style. Fuller records may also lack places, chapter page spans or other details.
+2. **Add USTC identifiers for every cited book published before 1701.** Verify edition matches first; do not infer IDs from adapter and year alone. No identifiers have been invented in this pass.
+3. **Review note prose after conversion.** Some notes originally treated author–date citations as grammatical subjects; those passages need editorial smoothing around full references. Review full/short title choices and precise page locators together with the bibliography.
+4. **Review quotations and language.** Long quotations (the guide says over two lines) need indented blocks without quotation marks. Check quotation punctuation, dashes outside date ranges, number words below one hundred, all British spellings, and the author's existing translation tasks. Quotations and bibliographic titles must preserve source spelling.
+5. **Prepare final figures separately.** The figure is embedded for working review. For final submission, replace it with a placement marker and retain the caption. The caption needs an image credit. Deliver final images as separately numbered JPG/TIFF files, with at least 300 dpi for greyscale/photographs or 600 dpi for line art at actual reproduction size. The retained PNG has not been relabelled as a publication-ready file.
+6. **Confirm volume-level requirements with the editors.** Chapter number and author name, figure numbering such as 4.1, bibliography placement, and the actual Word template belong to the volume workflow. No chapter number or author name has been guessed. The inherited 28 mm margins are provisional because no Word template was supplied. This LaTeX working copy does not establish that final LaTeX delivery has been accepted by the editors.
+
+## Compile
+
+Requires pdfLaTeX, BibTeX, `biblatex`, `logreq`, and the other packages loaded by `main.tex`. The legacy BibTeX backend is deliberate for compatibility with the existing BibTeX workflow. It warns about reduced backend functionality; the database uses ASCII LaTeX accent encodings. Biber can be adopted later if the editor supports it.
+
+From this directory:
+
+```sh
+pdflatex main.tex
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
+```
+
+The local BasicTeX installation lacked `biblatex` and `logreq`. Validation used temporary copies of these packages, including biblatex 3.21 matching TeX Live 2025; no global TeX installation was changed. Install the missing packages in the TeX environment used by your editor to compile this project there.
+
+The generated `preview.pdf` is a reading copy, not a final submission file. Citation-key coverage, footnote count, successful compilation and representative page layouts were checked. Benign underfull-box warnings remain with the ragged-right layout; the legacy-backend and optional-csquotes notices are expected.
