@@ -1,6 +1,7 @@
 % Working bibliography: completed/enriched from supplied Zotero export mia_lit_24.bib on 19 November 2026.
 % Existing citation keys retained. Original Source comments describe the earlier draft; Zotero source comments identify updates.
-% No catalogue metadata or USTC identifiers inferred; ambiguous edition/year matches remain INCOMPLETE.
+% Historical records enriched from the frozen data/metadata snapshot on 20 November 2026.
+% eprinttype=ustc stores verified snapshot USTC IDs; ambiguous edition matches remain INCOMPLETE.
 % INCOMPLETE entries preserve short references missing from the source bibliography.
 % Source: Acerbi, Fabio, and Ramon Masi{\`{a}}. 2022. ``The Greek Mathematical Corpus: A Quantitative Appraisal.'' Histoire & Mesure XXXVII (1): 1. https://doi.org/10.4000/histoiremesure.15779.
 % Zotero source: mia_lit_24.bib / acerbi_greek_2022. Matched to existing citation key acerbi2022.
@@ -964,6 +965,7 @@
 
 % Source: Short citation in source: Fin{\'{e}} 1536
 % Zotero source: mia_lit_24.bib / fine_orontii_1536. Matched to existing citation key fine1536.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1536.
 @book{fine1536,
   author = {Fine, Oronce},
   translator = {Zamberti, Bartolomeo},
@@ -977,28 +979,38 @@
 }
 
 % Source: Short citation in source: Dasypodius 1566
-@misc{dasypodius1566,
-  author = {{Dasypodius}},
+% Frozen metadata: data/metadata/items_print.csv, key Strasbourg_1566. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{dasypodius1566,
   year = {1566},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Dasypodius, Conrad and Herlin, Christian},
+  title = {Analyseis geometricae sex librorum Euclidis},
+  shorttitle = {Analyseis geometricae sex librorum Euclidis},
+  address = {Strasbourg},
+  publisher = {Josias Rihel},
 }
 
 % Source: Short citation in source: Dasypodius 1570a
 @misc{dasypodius1570a,
   author = {{Dasypodius}},
   year = {1570a},
-  annote = {INCOMPLETE: Two 1570 works in the export (dasypodius_eukleidu_1570 and dasypodius_eukleidu_1570-1); the draft suffix a does not establish which one.},
+  annote = {INCOMPLETE: Strasbourg\_1570 (Book I) or Strasbourg\_1570a (propositions); manuscript suffix a is not an established metadata-key mapping.},
 }
 
 % Source: Short citation in source: Dasypodius 1599
-@misc{dasypodius1599,
-  author = {{Dasypodius}},
+% Frozen metadata: data/metadata/items_print.csv, key Strasbourg_1599. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{dasypodius1599,
   year = {1599},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Dasypodius, Conrad},
+  title = {Euclidis elementum primum},
+  shorttitle = {Euclidis elementum primum},
+  address = {Strasbourg},
+  publisher = {Rihelij},
+  annote = {INCOMPLETE: The frozen metadata marks the attribution to Conrad Dasypodius as tentative (question mark).},
 }
 
 % Source: Short citation in source: Dounot 1609
 % Zotero source: mia_lit_24.bib / dounot_emens_1609. Matched to existing citation key dounot1609.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1609.
 @collection{dounot1609,
   editor = {Dounot, Didier},
   year = {1609},
@@ -1006,10 +1018,13 @@
   shorttitle = {Les El{\'e}mens de la g{\'e}om{\'e}trie d'Euclides ,... traduicts et restitu{\'e}s {\`a} leur ancienne br{\'e}vet{\'e}, selon l'ordre de Th{\'e}on, ausquels ont est{\'e} adjoustez les quatorze et quinziesme d'Ipsicles,... le tout par Dounot,...},
   publisher = {J. Le Roy},
   address = {Paris},
+  eprint = {6026094},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Dounot 1610
 % Zotero source: mia_lit_24.bib / dounot_elemens_1610. Matched to existing citation key dounot1610.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1610.
 @collection{dounot1610,
   editor = {Dounot, Didier},
   year = {1610},
@@ -1021,6 +1036,7 @@
 
 % Source: Short citation in source: Dounot 1613
 % Zotero source: mia_lit_24.bib / dounot_elemens_1613. Matched to existing citation key dounot1613.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1613.
 @collection{dounot1613,
   editor = {Dounot, Didier},
   year = {1613},
@@ -1033,6 +1049,7 @@
 
 % Source: Short citation in source: von Pirckenstein 1694
 % Zotero source: mia_lit_24.bib / von_pirckenstein_teutsch-redender_1694. Matched to existing citation key von-pirckenstein1694.
+% Frozen metadata: data/metadata/items_print.csv, key Vienna_1694.
 @book{von-pirckenstein1694,
   author = {von Pirckenstein, Anton Ernst Burckhard},
   year = {1694},
@@ -1045,6 +1062,7 @@
 
 % Source: Short citation in source: von Pirckenstein 1699
 % Zotero source: mia_lit_24.bib / von_pirckenstein_teutsch-redender_1699. Matched to existing citation key von-pirckenstein1699.
+% Frozen metadata: data/metadata/items_print.csv, key Lübeck_and_Frankfurt_1699.
 @book{von-pirckenstein1699,
   author = {von Pirckenstein, Anton Ernst Burckhard},
   year = {1699},
@@ -1054,6 +1072,8 @@
   address = {L{\"u}beck Franckfurt},
   url = {https://books.google.fr/books?id=R81oqh2AV9AC&pg=PP1#v=onepage&q&f=false},
   pagetotal = {380},
+  eprint = {2683395},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Corry 2013
@@ -1221,20 +1241,25 @@
 
 % Source: Short citation in source: De Meynier 1624
 % Zotero source: mia_lit_24.bib / meynier_paradoxes_1624. Matched to existing citation key de-meynier1624.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1624.
 @book{de-meynier1624,
   author = {Meynier, Honorat de},
   year = {1624},
   title = {Paradoxes de Meynier, contre les math{\'e}maticiens qui abusent la jeunesse ensemble les definitions, th{\'e}or{\`e}mes et maximes d'Euclide, archimede, Proclus, Sacrobosco et Aristote. Avec un abr{\'e}g{\'e} des reigles de la G{\'e}om{\'e}trie et des principales maximes et r{\`e}gles des arts de fortifier et assaillir les places},
   shorttitle = {Paradoxes de Meynier, contre les math{\'e}maticiens qui abusent la jeunesse ensemble les definitions, th{\'e}or{\`e}mes et maximes d'Euclide, archimede, Proclus, Sacrobosco et Aristote. Avec un abr{\'e}g{\'e} des reigles de la G{\'e}om{\'e}trie et des principales maximes et r{\`e}gles des arts de fortifier et assaillir les places},
   address = {Paris},
-  annote = {INCOMPLETE: Publisher absent from the supplied Zotero record.},
+  publisher = {Ivlian Iacqvin},
 }
 
 % Source: Short citation in source: De Meynier 1652
-@misc{de-meynier1652,
-  author = {{De Meynier}},
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1652. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{de-meynier1652,
   year = {1652},
-  annote = {INCOMPLETE: Export records meynier_paradoxes_1652 and meynier_paradoxes_1652-1 differ in publisher (T. Jolly / s.n.); edition match unresolved.},
+  author = {Meynier, Honorat de},
+  title = {Paradoxes de Meynier contre les mathematiciens, qui abusent la jeunesse},
+  shorttitle = {Paradoxes de Meynier contre les mathematiciens, qui abusent la jeunesse},
+  address = {Paris},
+  annote = {INCOMPLETE: publisher absent from frozen metadata.},
 }
 
 % Source: Short citation in source: Wardhaugh et al. 2000
@@ -1245,10 +1270,16 @@
 }
 
 % Source: Short citation in source: Dechales 1700
-@misc{dechales1700,
-  author = {{Dechales}},
+% Frozen metadata: items_print.csv, key Oxford_London_1700; exact edition confirmed by images/image1.png.
+% Image imprint supplements the snapshot: Oxford, printed by L. L. for M. Gillyflower and W. Freeman, third edition.
+@book{dechales1700,
+  author = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1700},
-  annote = {INCOMPLETE: Export has London, Paris and Amsterdam editions in 1700; the figure citation alone does not identify the edition.},
+  title = {The Elements of Euclid explain'd, in a new, but most easie method: together with the use of every proposition through all parts of the mathematicks},
+  shorttitle = {The Elements of Euclid explain'd},
+  publisher = {L. L. for M. Gillyflower and W. Freeman},
+  address = {Oxford},
+  edition = {3},
 }
 
 % Source: Short citation in source: Genette and Cramp{\'{e}} 1998
@@ -1260,6 +1291,7 @@
 
 % Source: Short citation in source: Forcadel 1564
 % Zotero source: mia_lit_24.bib / forcadel_six_1564. Matched to existing citation key forcadel1564.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1564.
 @collection{forcadel1564,
   editor = {Forcadel, Pierre},
   year = {1564},
@@ -1272,6 +1304,7 @@
 
 % Source: Short citation in source: Marius 1610
 % Zotero source: mia_lit_24.bib / marius_ersten_1610. Matched to existing citation key marius1610.
+% Frozen metadata: data/metadata/items_print.csv, key Ansbach_1610.
 @book{marius1610,
   author = {Marius, Simon},
   year = {1610},
@@ -1283,21 +1316,32 @@
 }
 
 % Source: Short citation in source: Rudd 1651
-@misc{rudd1651,
-  author = {{Rudd}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1651. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{rudd1651,
   year = {1651},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Rudd, Thomas},
+  title = {Euclides Elements of geometry: the first VI books: in a compendious form contracted and demonstrated. By Captain Thomas Rudd, chiefe engineer to his late Majesty. Whereunto is added, the mathematicall preface of Mr. John Dee.},
+  shorttitle = {Euclides Elements of geometry: the first VI books: in a compendious form contracted and demonstrated. By Captain Thomas Rudd, chiefe engineer to his late Majesty. Whereunto is added, the mathematicall preface of Mr. John Dee.},
+  address = {London},
+  publisher = {Richard Tomlins and Robert Boydell},
+  eprint = {3067003},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Astorinus 1691
-@misc{astorinus1691,
-  author = {{Astorinus}},
+% Frozen metadata: data/metadata/items_print.csv, key Siena_1691. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{astorinus1691,
   year = {1691},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Astorinus, Elias},
+  title = {Elementa Euclidis},
+  shorttitle = {Elementa Euclidis},
+  address = {Siena},
+  publisher = {Bonettos},
 }
 
 % Source: Short citation in source: le Mardel{\'{e}} 1622
 % Zotero source: mia_lit_24.bib / le_mardele_quinze_1622. Matched to existing citation key le-mardele1622.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1622.
 @book{le-mardele1622,
   author = {Le Mardel{\'e}, Pierre},
   year = {1622},
@@ -1310,6 +1354,7 @@
 
 % Source: Short citation in source: le Mardel{\'{e}} 1632
 % Zotero source: mia_lit_24.bib / le_mardele_quinze_1632. Matched to existing citation key le-mardele1632.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1632a.
 @book{le-mardele1632,
   author = {Le Mardel{\'e}, Pierre},
   year = {1632},
@@ -1324,6 +1369,7 @@
 
 % Source: Short citation in source: le Mardel{\'{e}} 1645
 % Zotero source: mia_lit_24.bib / le_mardele_quinze_1645. Matched to existing citation key le-mardele1645.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1645.
 @book{le-mardele1645,
   author = {Le Mardel{\'e}, Pierre},
   year = {1645},
@@ -1337,6 +1383,7 @@
 
 % Source: Short citation in source: le Mardel{\'{e}} 1646
 % Zotero source: mia_lit_24.bib / le_mardele_quinze_1646. Matched to existing citation key le-mardele1646.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1646.
 @book{le-mardele1646,
   author = {Le Mardel{\'e}, Pierre},
   year = {1646},
@@ -1360,10 +1407,14 @@
 }
 
 % Source: Short citation in source: Leeke and Serle 1661
-@misc{leeke-and-serle1661,
-  author = {{Leeke} and {Serle}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1661. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{leeke-and-serle1661,
   year = {1661},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Leeke, John and Serle, George},
+  title = {Euclid's Elements of Geometry in XV. Books},
+  shorttitle = {Euclid's Elements of Geometry in XV. Books},
+  address = {London},
+  publisher = {Richard Tomlins},
 }
 
 % Source: Short citation in source: Febvre and Martin 1997
@@ -1381,14 +1432,19 @@
 }
 
 % Source: Short citation in source: Dechales and Williams 1685
-@misc{dechales-and-williams1685,
-  author = {{Dechales} and {Williams}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1685a. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{dechales-and-williams1685,
   year = {1685},
-  annote = {INCOMPLETE: Export has London and Oxford editions (dechales_elements_1685 and dechales_elements_1685-1) but does not name Williams; translator/edition association requires verification.},
+  author = {Dechales, Claude-Fran{\c c}ois Milliet and Williams, Reeve},
+  title = {The Elements of Euclid},
+  shorttitle = {The Elements of Euclid},
+  address = {London},
+  publisher = {Philip Lea},
 }
 
 % Source: Short citation in source: Dechales 1685
 % Zotero source: mia_lit_24.bib / dechales_elements_1685-1. Matched to existing citation key dechales1685.
+% Frozen metadata: data/metadata/items_print.csv, key Oxford_1685.
 @collection{dechales1685,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1685},
@@ -1399,140 +1455,214 @@
 }
 
 % Source: Short citation in source: Clavius 1574
-@misc{clavius1574,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1574. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1574,
   year = {1574},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Euclidis elementorum libri XV},
+  shorttitle = {Euclidis elementorum libri XV},
+  address = {Rome},
+  publisher = {Vincentium Accoltum},
+  eprint = {828480},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Clavius 1589
-@misc{clavius1589,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1589. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+% Printer supplied by title_page.csv/publisher_in_imprint, key Rome_1589.
+@book{clavius1589,
   year = {1589},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Euclidis elementorum libri XV},
+  shorttitle = {Euclidis elementorum libri XV},
+  address = {Rome},
+  publisher = {Bartholomaeum Grassium},
 }
 
 % Source: Short citation in source: Clavius 1603
-@misc{clavius1603,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1603. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1603,
   year = {1603},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Elementorum libri 15, accessit Liber XVI},
+  shorttitle = {Elementorum libri 15, accessit Liber XVI},
+  address = {Rome},
+  publisher = {Luigi Zannetti},
 }
 
 % Source: Short citation in source: Clavius 1629
-@misc{clavius1629,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1629. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1629,
   year = {1629},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher and Grienberger, Christoph},
+  title = {Euclidis sex primi Elementorum geometricorum libri cum parte undecimi},
+  shorttitle = {Euclidis sex primi Elementorum geometricorum libri cum parte undecimi},
+  address = {Rome},
+  publisher = {Heirs of Bartolomeo Zannetti},
 }
 
 % Source: Short citation in source: Clavius and Grienberger 1629
-@misc{clavius-and-grienberger1629,
-  author = {{Clavius} and {Grienberger}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1629. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius-and-grienberger1629,
   year = {1629},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher and Grienberger, Christoph},
+  title = {Euclidis sex primi Elementorum geometricorum libri cum parte undecimi},
+  shorttitle = {Euclidis sex primi Elementorum geometricorum libri cum parte undecimi},
+  address = {Rome},
+  publisher = {Heirs of Bartolomeo Zannetti},
 }
 
 % Source: Short citation in source: Clavius and Grienberger 1655
-@misc{clavius-and-grienberger1655,
-  author = {{Clavius} and {Grienberger}},
+% Frozen metadata: data/metadata/items_print.csv, key Rome_1655. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius-and-grienberger1655,
   year = {1655},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher and Grienberger, Christoph},
+  title = {Euclidis sex primi elementorum geometricorum libri cum parte vndecimi ex maioribus Clavuii commentarijs in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri Oenohallensis {\`e} Societate Iesu opusculum primum. Accessere Isaaci Monachi In sex eosdem libros scholia},
+  shorttitle = {Euclidis sex primi elementorum geometricorum libri cum parte vndecimi ex maioribus Clavuii commentarijs in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri Oenohallensis {\`e} Societate Iesu opusculum primum. Accessere Isaaci Monachi In sex eosdem libros scholia},
+  address = {Rome},
+  publisher = {Nicolai Angeli Tinassij},
 }
 
 % Source: Short citation in source: Clavius 1591
-@misc{clavius1591,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Cologne_1591. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1591,
   year = {1591},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Euclidis elementorum libri XV; accessit XVI de solidorum regularium cuiuslibet intra quodlibet comparatione},
+  shorttitle = {Euclidis elementorum libri XV},
+  address = {Cologne},
+  publisher = {Giovanni Battista Ciotti},
 }
 
 % Source: Short citation in source: Magnien and Gracile 1607
-@misc{magnien-and-gracile1607,
-  author = {{Magnien} and {Gracile}},
+% Frozen metadata: data/metadata/items_print.csv, key Cologne_1607. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{magnien-and-gracile1607,
   year = {1607},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Magnien, Jean and Gracile, {\'E}tienne},
+  title = {Euclidis Elementorum libri XV},
+  shorttitle = {Euclidis Elementorum libri XV},
+  address = {Cologne},
+  publisher = {Goswinus Cholinus},
 }
 
 % Source: Short citation in source: Magnien and Gracile 1627
-@misc{magnien-and-gracile1627,
-  author = {{Magnien} and {Gracile}},
+% Frozen metadata: data/metadata/items_print.csv, key Cologne_1627. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{magnien-and-gracile1627,
   year = {1627},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Magnien, Jean and Gracile, {\'E}tienne},
+  title = {Euclidis Elementorum libri XV},
+  shorttitle = {Euclidis Elementorum libri XV},
+  address = {Cologne},
+  publisher = {Petrus Cholinus},
 }
 
 % Source: Short citation in source: Clavius 1607
-@misc{clavius1607,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Frankfurt_1607. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1607,
   year = {1607},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Elementorum libri 15, accessit Liber XVI},
+  shorttitle = {Elementorum libri 15, accessit Liber XVI},
+  address = {Frankfurt},
+  publisher = {Nicolai Hoffmanni},
 }
 
 % Source: Short citation in source: Clavius 1654
-@misc{clavius1654,
-  author = {{Clavius}},
+% Frozen metadata: data/metadata/items_print.csv, key Frankfurt_1654. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius1654,
   year = {1654},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher},
+  title = {Euclidis Posteriores Libri IX Accessit liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione, Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati Auctore Christophoro Clavio Bambergensi e Societate Jesu: nunc quarto editi, ac multarum rerum accessione post primam editionem locupletati},
+  shorttitle = {Euclidis Posteriores Libri IX Accessit liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione, Omnes Perspicuis Demonstrationibus, accuratisque scholiis illustrati Auctore Christophoro Clavio Bambergensi e Societate Jesu: nunc quarto editi, ac multarum rerum accessione post primam editionem locupletati},
+  address = {Frankfurt},
+  publisher = {Heirs of Jonas Rose},
+  eprint = {2658335},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Clavius et al. 1636
-@misc{clavius-et-al1636,
-  author = {{Clavius} and others},
+% Frozen metadata: data/metadata/items_print.csv, key Graz_1636. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius-et-al1636,
   year = {1636},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher and Grienberger, Christoph and Durandus, Jacobus Honoratus},
+  title = {Euclidis sex primi elementorum geometricorum libri cum parte undecimi ex majoribus Clavij commentarijs in commodiorem forma contracti},
+  shorttitle = {Euclidis sex primi elementorum geometricorum libri cum parte undecimi ex majoribus Clavij commentarijs in commodiorem forma contracti},
+  address = {Graz},
+  publisher = {Heirs of Ernst Widmanstetter},
 }
 
 % Source: Short citation in source: van Schooten 1662
-@misc{van-schooten1662,
-  author = {{van Schooten}},
+% Frozen metadata: data/metadata/items_print.csv, key Amsterdam_1662. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{van-schooten1662,
   year = {1662},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {van Schooten, Frans},
+  title = {De 15 Boecken der Elementen van Euclidis},
+  shorttitle = {De 15 Boecken der Elementen van Euclidis},
+  address = {Amsterdam},
+  publisher = {Iacob van Leest},
 }
 
 % Source: Short citation in source: Briggs 1620
-@misc{briggs1620,
-  author = {{Briggs}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1620. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{briggs1620,
   year = {1620},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Briggs, Henry},
+  title = {Elementorum Euclidis libri tredecim},
+  shorttitle = {Elementorum Euclidis libri tredecim},
+  address = {London},
+  publisher = {William Jones},
 }
 
 % Source: Short citation in source: Fioravanti 1679
-@misc{fioravanti1679,
-  author = {{Fioravanti}},
+% Frozen metadata: data/metadata/items_print.csv, key Naples_1679. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{fioravanti1679,
   year = {1679},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Fioravanti, Leonardo},
+  title = {Euclidis Elementorum libri sex},
+  shorttitle = {Euclidis Elementorum libri sex},
+  address = {Naples},
+  publisher = {Cosmi Fioravanti},
 }
 
 % Source: Short citation in source: Commandino and Spacciuoli 1575
-@misc{commandino-and-spacciuoli1575,
-  author = {{Commandino} and {Spacciuoli}},
+% Frozen metadata: data/metadata/items_print.csv, key Urbino_1575. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{commandino-and-spacciuoli1575,
   year = {1575},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Commandino, Federico and Spacciuoli, Valerio},
+  title = {De gli elementi d'Euclide libri quindici con gli scolii antichi},
+  shorttitle = {De gli elementi d'Euclide libri quindici con gli scolii antichi},
+  address = {Urbino},
+  publisher = {Domenico Frisolino},
 }
 
 % Source: Short citation in source: Commandino 1572
-@misc{commandino1572,
-  author = {{Commandino}},
+% Frozen metadata: data/metadata/items_print.csv, key Pesaro_1572. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{commandino1572,
   year = {1572},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Commandino, Federico},
+  title = {Euclidis elementorum libri XV una cum scholiis antiquis},
+  shorttitle = {Euclidis elementorum libri XV una cum scholiis antiquis},
+  address = {Pesaro},
+  publisher = {Camillo Franceschini},
 }
 
 % Source: Short citation in source: Commandino and Spacciuoli 1619a
 @misc{commandino-and-spacciuoli1619a,
   author = {{Commandino} and {Spacciuoli}},
   year = {1619a},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  annote = {INCOMPLETE: Pesaro\_1619 (Latin) or Pesaro\_1619a (Italian); manuscript suffix a is not an established metadata-key mapping.},
 }
 
 % Source: Short citation in source: Commandino and Spacciuoli 1619b
 @misc{commandino-and-spacciuoli1619b,
   author = {{Commandino} and {Spacciuoli}},
   year = {1619b},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  annote = {INCOMPLETE: Pesaro\_1619 (Latin) or Pesaro\_1619a (Italian); manuscript suffix b is not an established metadata-key mapping.},
 }
 
 % Source: Short citation in source: Scheubel 1550
 % Zotero source: mia_lit_24.bib / scheubel_euclidis_1550. Matched to existing citation key scheubel1550.
+% Frozen metadata: data/metadata/items_print.csv, key Basel_1550.
 @book{scheubel1550,
   author = {Scheubel, Johann},
   year = {1550},
@@ -1546,6 +1676,7 @@
 
 % Source: Short citation in source: Scheubel 1555
 % Zotero source: mia_lit_24.bib / scheubel_sibend_1555. Matched to existing citation key scheubel1555.
+% Frozen metadata: data/metadata/items_print.csv, key Augsburg_1555.
 @book{scheubel1555,
   author = {Scheubel, Johann},
   year = {1555},
@@ -1561,11 +1692,12 @@
 @misc{forcadel1565,
   author = {{Forcadel}},
   year = {1565},
-  annote = {INCOMPLETE: Export contains both Les neuf premiers livres (forcadel_neuf_1565) and Les septieme, huictieme et neufieme livres (forcadel_septieme_1565); the short citation does not distinguish them.},
+  annote = {INCOMPLETE: Snapshot rows Paris\_1565 and Paris\_1565a both describe Books VII--IX, while the Zotero export also supplies Les neuf premiers livres. Intended work/issue remains unverified.},
 }
 
 % Source: Short citation in source: Forcadel 1566
 % Zotero source: mia_lit_24.bib / forcadel_six_1566. Matched to existing citation key forcadel1566.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1566a.
 @collection{forcadel1566,
   editor = {Forcadel, Pierre},
   year = {1566},
@@ -1580,119 +1712,186 @@
 @misc{dasypodius1564a,
   author = {{Dasypodius}},
   year = {1564a},
-  annote = {INCOMPLETE: Export contains Book I (dasypodius_eukleidou_1564) and Book II (seminara_eukleidou_1564); the draft citation/suffix does not establish the intended record.},
+  annote = {INCOMPLETE: Strasbourg\_1564 (Book I), Strasbourg\_1564a (Book II), or Strasbourg\_1564b (remaining propositions); manuscript key does not establish the intended item.},
 }
 
 % Source: Short citation in source: Dasypodius 1564b
 @misc{dasypodius1564b,
   author = {{Dasypodius}},
   year = {1564b},
-  annote = {INCOMPLETE: Export contains Book I (dasypodius_eukleidou_1564) and Book II (seminara_eukleidou_1564); the draft citation/suffix does not establish the intended record.},
+  annote = {INCOMPLETE: Strasbourg\_1564 (Book I), Strasbourg\_1564a (Book II), or Strasbourg\_1564b (remaining propositions); manuscript key does not establish the intended item.},
 }
 
 % Source: Short citation in source: Dasypodius 1564c
 @misc{dasypodius1564c,
   author = {{Dasypodius}},
   year = {1564c},
-  annote = {INCOMPLETE: Export contains Book I (dasypodius_eukleidou_1564) and Book II (seminara_eukleidou_1564); the draft citation/suffix does not establish the intended record.},
+  annote = {INCOMPLETE: Strasbourg\_1564 (Book I), Strasbourg\_1564a (Book II), or Strasbourg\_1564b (remaining propositions); manuscript key does not establish the intended item.},
 }
 
 % Source: Short citation in source: Rhode 1609
-@misc{rhode1609,
-  author = {{Rhode}},
+% Frozen metadata: data/metadata/items_print.csv, key Wittenberg_1609. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{rhode1609,
   year = {1609},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Rhode, Ambrosius},
+  title = {Euclidis elementorum libri XIII},
+  shorttitle = {Euclidis elementorum libri XIII},
+  address = {Wittenberg},
+  publisher = {Paul Helwig},
 }
 
 % Source: Short citation in source: Rhode 1634
-@misc{rhode1634,
-  author = {{Rhode}},
+% Frozen metadata: data/metadata/items_print.csv, key Wittenberg_1634. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{rhode1634,
   year = {1634},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Rhode, Ambrosius},
+  title = {Euclidis elementorum libri XIII},
+  shorttitle = {Euclidis elementorum libri XIII},
+  address = {Wittenberg},
+  publisher = {Heirs of Paul Helwig},
 }
 
 % Source: Short citation in source: Rhode 1661
-@misc{rhode1661,
-  author = {{Rhode}},
+% Frozen metadata: data/metadata/items_print.csv, key Wittenberg_1661. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{rhode1661,
   year = {1661},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Rhode, Ambrosius},
+  title = {Euclidis Elementorum Libri XIII., Succinctis \& perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior \& Emendatior},
+  shorttitle = {Euclidis Elementorum Libri XIII., Succinctis \& perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior \& Emendatior},
+  address = {Wittenberg},
+  publisher = {Jobi Wilh. Fincelij},
+  eprint = {2589624},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: van Schooten 1617
-@misc{van-schooten1617,
-  author = {{van Schooten}},
+% Frozen metadata: data/metadata/items_print.csv, key Leiden_1617. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{van-schooten1617,
   year = {1617},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {van Schooten, Frans},
+  title = {De propositien vande XV. boucken der Elementen Euclidis},
+  shorttitle = {De propositien vande XV. boucken der Elementen Euclidis},
+  address = {Leiden},
+  publisher = {Govert Basson},
 }
 
 % Source: Short citation in source: Barrow 1655
-@misc{barrow1655,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key Cambridge_1655. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1655,
   year = {1655},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclidis Elementorum Libri XV breviter demonstrati},
+  shorttitle = {Euclidis Elementorum Libri XV breviter demonstrati},
+  address = {Cambridge},
+  publisher = {Guilielmi Nealand},
+  eprint = {3067707},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Barrow 1659
-@misc{barrow1659,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1659. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+% Printer supplied by title_page.csv/publisher_in_imprint, key London_1659.
+@book{barrow1659,
   year = {1659},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclidis Elementorum libri xv. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc.},
+  shorttitle = {Euclidis Elementorum libri xv. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc.},
+  address = {London},
+  eprint = {3073895},
+  eprinttype = {ustc},
+  publisher = {R. Daniel and Guil. Nealand},
 }
 
 % Source: Short citation in source: Barrow 1660
-@misc{barrow1660,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1660. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1660,
   year = {1660},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclide's Elements: The whole fifteen books compendiously demonstrated},
+  shorttitle = {Euclide's Elements: The whole fifteen books compendiously demonstrated},
+  address = {London},
+  publisher = {William Nealand},
 }
 
 % Source: Short citation in source: Barrow 1676
-@misc{barrow1676,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key Osnabrück_1676. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1676,
   year = {1676},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Elementorum Euclidis libri XV},
+  shorttitle = {Elementorum Euclidis libri XV},
+  address = {Osnabr{\"u}ck},
+  publisher = {Schw{\"a}nderum},
 }
 
 % Source: Short citation in source: Barrow 1678
-@misc{barrow1678,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1678. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1678,
   year = {1678},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {EUCLIDIS ELEMENTORUM Libri XV. breviter demonstrati},
+  shorttitle = {EUCLIDIS ELEMENTORUM Libri XV. breviter demonstrati},
+  address = {London},
+  publisher = {J. Redmayne},
 }
 
 % Source: Short citation in source: Barrow 1685
-@misc{barrow1685,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1685. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1685,
   year = {1685},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclidis Elementorum libri XV breviter demonstrati},
+  shorttitle = {Euclidis Elementorum libri XV breviter demonstrati},
+  address = {London},
+  publisher = {Charles Mearne},
 }
 
 % Source: Short citation in source: Barrow 1686
-@misc{barrow1686,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1686. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1686,
   year = {1686},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclid's Elements. The whole fifteen books compendiously demonstrated by Mr. Isaac Barrow, Fellow of Trinity Colledge in Cambridge. And translated out of the Latin.},
+  shorttitle = {Euclid's Elements. The whole fifteen books compendiously demonstrated by Mr. Isaac Barrow, Fellow of Trinity Colledge in Cambridge. And translated out of the Latin.},
+  address = {London},
+  publisher = {Christopher Hussey and E. P.},
+  eprint = {3107650},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Barrow 1687
-@misc{barrow1687,
-  author = {{Barrow}},
+% Frozen metadata: data/metadata/items_print.csv, key London_1687. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{barrow1687,
   year = {1687},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Barrow, Isaac},
+  title = {Euclidis Elementorum libri XV. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.},
+  shorttitle = {Euclidis Elementorum libri XV. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.},
+  address = {London},
+  publisher = {Abel Swalle},
+  eprint = {3113673},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: de Medrano 1688
-@misc{de-medrano1688,
-  author = {{de Medrano}},
+% Frozen metadata: data/metadata/items_print.csv, key Brussels_1688. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{de-medrano1688,
   year = {1688},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Fern{\'a}ndez de Medrano, Sebasti{\'a}n},
+  title = {Los seis primeros libros, onze, y doze de los Elementos de Euclides Megarense},
+  shorttitle = {Los seis primeros libros, onze, y doze de los Elementos de Euclides Megarense},
+  address = {Brussels},
+  publisher = {Lamberto Marchant},
 }
 
 % Source: Short citation in source: Dasypodius and Herlin 1566
-@misc{dasypodius-and-herlin1566,
-  author = {{Dasypodius} and {Herlin}},
+% Frozen metadata: data/metadata/items_print.csv, key Strasbourg_1566. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{dasypodius-and-herlin1566,
   year = {1566},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Dasypodius, Conrad and Herlin, Christian},
+  title = {Analyseis geometricae sex librorum Euclidis},
+  shorttitle = {Analyseis geometricae sex librorum Euclidis},
+  address = {Strasbourg},
+  publisher = {Josias Rihel},
 }
 
 % Source: Short citation in source: O'Malley et al. 2006
@@ -1710,80 +1909,126 @@
 }
 
 % Source: Short citation in source: Lanz 1617
-@misc{lanz1617,
-  author = {{Lanz}},
+% Frozen metadata: data/metadata/items_print.csv, key Ingolstadt_1617. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{lanz1617,
   year = {1617},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Lanz, Johann},
+  title = {Euclidis elementorum geometricorum libri sex priores},
+  shorttitle = {Euclidis elementorum geometricorum libri sex priores},
+  address = {Ingolstadt},
+  publisher = {Angermayer},
 }
 
 % Source: Short citation in source: Lanz 1629
-@misc{lanz1629,
-  author = {{Lanz}},
+% Frozen metadata: data/metadata/items_print.csv, key Bologna_1629. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{lanz1629,
   year = {1629},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Lanz, Johann},
+  title = {Euclidis elementorum geometricorum libri sex priores},
+  shorttitle = {Euclidis elementorum geometricorum libri sex priores},
+  address = {Bologna},
+  publisher = {Heirs of Giovanni Rossi},
 }
 
 % Source: Short citation in source: Clavius, Grienberger and Durandus 1636
-@misc{clavius-grienberger-and-durandus1636,
-  author = {{Clavius, Grienberger} and {Durandus}},
+% Frozen metadata: data/metadata/items_print.csv, key Graz_1636. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{clavius-grienberger-and-durandus1636,
   year = {1636},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Clavius, Christopher and Grienberger, Christoph and Durandus, Jacobus Honoratus},
+  title = {Euclidis sex primi elementorum geometricorum libri cum parte undecimi ex majoribus Clavij commentarijs in commodiorem forma contracti},
+  shorttitle = {Euclidis sex primi elementorum geometricorum libri cum parte undecimi ex majoribus Clavij commentarijs in commodiorem forma contracti},
+  address = {Graz},
+  publisher = {Heirs of Ernst Widmanstetter},
 }
 
 % Source: Short citation in source: Richard 1645
-@misc{richard1645,
-  author = {{Richard}},
+% Frozen metadata: data/metadata/items_print.csv, key Antwerp_1645. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{richard1645,
   year = {1645},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Richard, Claude},
+  title = {Euclidis elementorum geometricorum libros tredecim Isidorum et Hypsiclem \& recentiores de corporibus regularibus, \& Procli propositiones geometricas},
+  shorttitle = {Euclidis elementorum geometricorum libros tredecim Isidorum et Hypsiclem \& recentiores de corporibus regularibus, \& Procli propositiones geometricas},
+  address = {Antwerp},
+  publisher = {J{\'e}r{\^o}me Verdussi},
+  eprint = {1004036},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Malapert de Mons 1620
-@misc{malapert-de-mons1620,
-  author = {{Malapert de Mons}},
+% Frozen metadata: data/metadata/items_print.csv, key Douai_1620. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{malapert-de-mons1620,
   year = {1620},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {{Malapert de Mons}, Charles},
+  title = {Euclidis Elementorum libri sex priores},
+  shorttitle = {Euclidis Elementorum libri sex priores},
+  address = {Douai},
+  publisher = {Belleri},
 }
 
 % Source: Short citation in source: Malapert de Mons 1625
-@misc{malapert-de-mons1625,
-  author = {{Malapert de Mons}},
+% Frozen metadata: data/metadata/items_print.csv, key Douai_1625. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+% Printer supplied by title_page.csv/publisher_in_imprint, key Douai_1625.
+@book{malapert-de-mons1625,
   year = {1625},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {{Malapert de Mons}, Charles},
+  title = {Elementorum libri sex priores},
+  shorttitle = {Elementorum libri sex priores},
+  address = {Douai},
+  publisher = {Baltazaris Belleri},
 }
 
 % Source: Short citation in source: Malapert de Mons 1633
-@misc{malapert-de-mons1633,
-  author = {{Malapert de Mons}},
+% Frozen metadata: data/metadata/items_print.csv, key Douai_1633. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{malapert-de-mons1633,
   year = {1633},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {{Malapert de Mons}, Charles},
+  title = {Elementorum libri sex priores},
+  shorttitle = {Elementorum libri sex priores},
+  address = {Douai},
+  publisher = {Balthazar Bellerus},
 }
 
 % Source: Short citation in source: Tacquet 1654
-@misc{tacquet1654,
-  author = {{Tacquet}},
+% Frozen metadata: data/metadata/items_print.csv, key Antwerp_1654. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{tacquet1654,
   year = {1654},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Tacquet, Andr{\'e}},
+  title = {Elementa geometriae planae et solidae},
+  shorttitle = {Elementa geometriae planae et solidae},
+  address = {Antwerp},
+  publisher = {Jacob Meursius},
 }
 
 % Source: Short citation in source: Tacquet 1665
-@misc{tacquet1665,
-  author = {{Tacquet}},
+% Frozen metadata: data/metadata/items_print.csv, key Antwerp_1665. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{tacquet1665,
   year = {1665},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Tacquet, Andr{\'e}},
+  annote = {INCOMPLETE: Neither a short title nor a title-page record is available for Antwerp 1665 in the frozen metadata. Title still requires verification.},
+  address = {Antwerp},
+  publisher = {Jacob Meursius},
 }
 
 % Source: Short citation in source: Tacquet 1672
-@misc{tacquet1672,
-  author = {{Tacquet}},
+% Frozen metadata: data/metadata/items_print.csv, key Antwerp_1672. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{tacquet1672,
   year = {1672},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Tacquet, Andr{\'e}},
+  title = {ELEMENTA GEOMETRI{\AE} PLAN{\AE} AC SOLID{\AE}.},
+  shorttitle = {ELEMENTA GEOMETRI{\AE} PLAN{\AE} AC SOLID{\AE}.},
+  address = {Antwerp},
+  publisher = {Jacob Meursius},
 }
 
 % Source: Short citation in source: Tacquet 1683
-@misc{tacquet1683,
-  author = {{Tacquet}},
+% Frozen metadata: data/metadata/items_print.csv, key Amsterdam_1683. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{tacquet1683,
   year = {1683},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Tacquet, Andr{\'e}},
+  title = {ELEMENTA GEOMETRI{\AE} PLAN{\AE} AC SOLID{\AE}.},
+  shorttitle = {ELEMENTA GEOMETRI{\AE} PLAN{\AE} AC SOLID{\AE}.},
+  address = {Amsterdam},
+  publisher = {Henricum Wetstenium},
 }
 
 % Source: Short citation in source: Bourdin 1643
@@ -1801,6 +2046,7 @@
 
 % Source: Short citation in source: Fournier 1654a
 % Zotero source: mia_lit_24.bib / fournier_elements_1654. Matched to existing citation key fournier1654a.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1654a.
 @book{fournier1654a,
   author = {Fournier, Georges},
   year = {1654},
@@ -1813,6 +2059,7 @@
 
 % Source: Short citation in source: Dechales 1660
 % Zotero source: mia_lit_24.bib / dechales_evclidis_1660. Matched to existing citation key dechales1660.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1660.
 @collection{dechales1660,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1660},
@@ -1824,6 +2071,7 @@
 
 % Source: Short citation in source: Dechales 1672
 % Zotero source: mia_lit_24.bib / dechales_hvict_1672. Matched to existing citation key dechales1672.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1672.
 @collection{dechales1672,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1672},
@@ -1835,6 +2083,7 @@
 
 % Source: Short citation in source: Dechales 1674
 % Zotero source: mia_lit_24.bib / dechales_r_1674. Matched to existing citation key dechales1674.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1674.
 @collection{dechales1674,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1674},
@@ -1846,6 +2095,7 @@
 
 % Source: Short citation in source: Dechales 1675
 % Zotero source: mia_lit_24.bib / dechales_elementorum_1675. Matched to existing citation key dechales1675.
+% Frozen metadata: data/metadata/items_print.csv, key Lyon_1675.
 @collection{dechales1675,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1675},
@@ -1857,6 +2107,7 @@
 
 % Source: Short citation in source: Dechales 1677
 % Zotero source: mia_lit_24.bib / dechales_elemens_1677. Matched to existing citation key dechales1677.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1677a.
 @collection{dechales1677,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1677},
@@ -1869,6 +2120,7 @@
 
 % Source: Short citation in source: Dechales 1682
 % Zotero source: mia_lit_24.bib / dechales_elemens_1682. Matched to existing citation key dechales1682.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1682.
 @collection{dechales1682,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1682},
@@ -1876,10 +2128,13 @@
   shorttitle = {Les elemens d'Euclide expliquez d'une maniere nouvelle \& tr{\`e}s-facile. Avec l'usage de chaque proposition pour toutes les parties des mathematiques},
   publisher = {Estienne Michallet},
   address = {Paris},
+  eprint = {6088268},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Dechales 1683a
 % Zotero source: mia_lit_24.bib / dechales_elemens_1683. Matched to existing citation key dechales1683a.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1683.
 @collection{dechales1683a,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1683},
@@ -1895,18 +2150,19 @@
 @misc{dechales1690a,
   author = {{Dechales}},
   year = {1690a},
-  annote = {INCOMPLETE: Export has Paris and Lausanne Elements editions and a Lyon Cursus in 1690; draft suffix a is not mapped to a specific record.},
+  annote = {INCOMPLETE: Paris\_1690 (Elements) or Lyon\_1690 (Cursus); manuscript suffix a is unmapped. Lausanne\_1690 is not in the frozen snapshot.},
 }
 
 % Source: Short citation in source: Dechales 1690b
 @misc{dechales1690b,
   author = {{Dechales}},
   year = {1690b},
-  annote = {INCOMPLETE: Export has Paris and Lausanne Elements editions and a Lyon Cursus in 1690; draft suffix b is not mapped to a specific record.},
+  annote = {INCOMPLETE: Paris\_1690 (Elements) or Lyon\_1690 (Cursus); manuscript suffix b is unmapped. Lausanne\_1690 is not in the frozen snapshot.},
 }
 
 % Source: Short citation in source: Dechales 1696
 % Zotero source: mia_lit_24.bib / dechales_elements_1696. Matched to existing citation key dechales1696.
+% Frozen metadata: data/metadata/items_print.csv, key London_1696.
 @collection{dechales1696,
   editor = {Dechales, Claude-Fran{\c c}ois Milliet},
   year = {1696},
@@ -1915,69 +2171,91 @@
   publisher = {{Printed for M. Gillyflower at the Spread Eagle in Westminster-Hall, and W. Freeman at the Bible over against the Middle Temple Gate}},
   address = {London},
   edition = {The second edition},
+  eprint = {3130905},
+  eprinttype = {ustc},
 }
 
 % Source: Short citation in source: Dechales 1700a
 @misc{dechales1700a,
   author = {{Dechales}},
   year = {1700a},
-  annote = {INCOMPLETE: Export has London, Paris and Amsterdam editions in 1700; draft suffix a is not mapped to a specific record.},
+  annote = {INCOMPLETE: Oxford\_London\_1700, Amsterdam\_1700, or bib-54 (Paris); manuscript suffix a is unmapped.},
 }
 
 % Source: Short citation in source: Dechales 1700b
 @misc{dechales1700b,
   author = {{Dechales}},
   year = {1700b},
-  annote = {INCOMPLETE: Export has London, Paris and Amsterdam editions in 1700; draft suffix b is not mapped to a specific record.},
+  annote = {INCOMPLETE: Oxford\_London\_1700, Amsterdam\_1700, or bib-54 (Paris); manuscript suffix b is unmapped.},
 }
 
 % Source: Short citation in source: Zamberti 1505
-@misc{zamberti1505,
-  author = {{Zamberti}},
+% Frozen metadata: data/metadata/items_print.csv, key Venice_1505. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{zamberti1505,
   year = {1505},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Zamberti, Bartolomeo},
+  title = {Euclidis megarensis philosophi platonici mathematicarum disciplinarum Ianitoris},
+  shorttitle = {Euclidis megarensis philosophi platonici mathematicarum disciplinarum Ianitoris},
+  address = {Venice},
+  publisher = {Giovanni Tacuino},
 }
 
 % Source: Short citation in source: de Foix and de Candalle 1566
-@misc{de-foix-and-de-candalle1566,
-  author = {{de Foix} and {de Candalle}},
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1566. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{de-foix-and-de-candalle1566,
   year = {1566},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {de Foix-Candale, Fran{\c c}ois},
+  title = {Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV},
+  shorttitle = {Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV},
+  address = {Paris},
+  publisher = {Johann Royer},
 }
 
 % Source: Short citation in source: de Foix and de Candalle 1578
-@misc{de-foix-and-de-candalle1578,
-  author = {{de Foix} and {de Candalle}},
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1578. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{de-foix-and-de-candalle1578,
   year = {1578},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {de Foix-Candale, Fran{\c c}ois},
+  title = {Elementa libris XV. ad Germanam geometriae intelligentiam {\`e} diversis lapsibus temporis iniuria contractis restituta},
+  shorttitle = {Elementa libris XV. ad Germanam geometriae intelligentiam {\`e} diversis lapsibus temporis iniuria contractis restituta},
+  address = {Paris},
+  publisher = {Jean di Tournes},
 }
 
 % Source: Short citation in source: de Foix and de Candalle 1602a
 @misc{de-foix-and-de-candalle1602a,
   author = {{de Foix} and {de Candalle}},
   year = {1602a},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  annote = {INCOMPLETE: Cologne\_1602 or Paris\_1602; manuscript suffix a is unmapped. Metadata identifies one adapter, Francois de Foix-Candale, rather than two coauthors.},
 }
 
 % Source: Short citation in source: de Foix and de Candalle 1602b
 @misc{de-foix-and-de-candalle1602b,
   author = {{de Foix} and {de Candalle}},
   year = {1602b},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  annote = {INCOMPLETE: Cologne\_1602 or Paris\_1602; manuscript suffix b is unmapped. Metadata identifies one adapter, Francois de Foix-Candale, rather than two coauthors.},
 }
 
 % Source: Short citation in source: Zamberti 1510
-@misc{zamberti1510,
-  author = {{Zamberti}},
+% Frozen metadata: data/metadata/items_print.csv, key Venice_1510. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{zamberti1510,
   year = {1510},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Zamberti, Bartolomeo},
+  title = {Euclidis megarensis philosophi platonici mathematicarum disciplinarum janitoris},
+  shorttitle = {Euclidis megarensis philosophi platonici mathematicarum disciplinarum janitoris},
+  address = {Venice},
+  publisher = {Giovanni Tacuino},
 }
 
 % Source: Short citation in source: Pacioli 1509
-@misc{pacioli1509,
-  author = {{Pacioli}},
+% Frozen metadata: data/metadata/items_print.csv, key Venice_1509. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{pacioli1509,
   year = {1509},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Pacioli, Luca},
+  title = {Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controversia principis opera},
+  shorttitle = {Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controversia principis opera},
+  address = {Venice},
+  publisher = {Paganino},
 }
 
 % Source: Short citation in source: Cifoletti 2019
@@ -1997,6 +2275,7 @@
 
 % Source: Short citation in source: H{\'{e}}rigone 1639
 % Zotero source: mia_lit_24.bib / herigone_six_1639. Matched to existing citation key herigone1639.
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1639.
 @collection{herigone1639,
   editor = {H{\'e}rigone, Pierre},
   year = {1639},
@@ -2012,19 +2291,23 @@
 @misc{dasypodius1564,
   author = {{Dasypodius}},
   year = {1564},
-  annote = {INCOMPLETE: Export contains Book I (dasypodius_eukleidou_1564) and Book II (seminara_eukleidou_1564); the draft citation/suffix does not establish the intended record.},
+  annote = {INCOMPLETE: Strasbourg\_1564 (Book I), Strasbourg\_1564a (Book II), or Strasbourg\_1564b (remaining propositions); manuscript key does not establish the intended item.},
 }
 
 % Source: Short citation in source: Ozanam 1693
-@misc{ozanam1693,
-  author = {{Ozanam}},
+% Frozen metadata: data/metadata/items_print.csv, key Paris_1693. Identifying title from short_title or title_page.csv/base_content; not a full title-page transcription.
+@book{ozanam1693,
   year = {1693},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  author = {Ozanam, Jacques},
+  title = {Cours de mathematique},
+  shorttitle = {Cours de mathematique},
+  address = {Paris},
+  publisher = {Jean Jombert},
 }
 
 % Source: Short citation in source: Ozanam 1697
 @misc{ozanam1697,
   author = {{Ozanam}},
   year = {1697},
-  annote = {INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification.},
+  annote = {INCOMPLETE: Amsterdam\_1697 (George Gallet) or Paris\_1697 (Jean Jombert); manuscript does not establish the printing place.},
 }

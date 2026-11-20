@@ -17,6 +17,16 @@
 \DeclareFieldFormat{booktitle}{\mkbibemph{#1}}
 \DeclareFieldFormat{volume}{#1}
 \DeclareFieldFormat{pages}{\mkpageprefix[bookpagination]{#1}}
+% The guide requires USTC references for books published before 1701.
+% Use biblatex's supported eprint fields with a catalogue-specific label.
+\DeclareFieldFormat{eprint:ustc}{%
+  \ifhyperref
+    {\href{https://www.ustc.ac.uk/editions/\thefield{eprint}}{USTC\addspace #1}}
+    {USTC\addspace #1}}
+\newbibmacro*{lww:catalogue}{%
+  \iffieldequalstr{eprinttype}{ustc}
+    {\newunit\usebibmacro{eprint}}
+    {}}
 \newbibmacro*{lww:creator}{%
   \ifnameundef{author}
     {\printnames{editor}\setunit{\addspace}\printtext[parens]{\usebibmacro{editorstrg}}\clearname{editor}}
@@ -24,16 +34,20 @@
 \newbibmacro*{lww:imprint}{%
   \printtext[parens]{%
     \printlist{location}%
-    \setunit*{\addcolon\space}%
-    \printlist{publisher}%
-    \setunit*{\addcomma\space}%
+    \iflistundef{publisher}
+      {\setunit*{\addcomma\space}}
+      {\setunit*{\addcolon\space}%
+       \printlist{publisher}%
+       \setunit*{\addcomma\space}}%
     \printdate}}
 \DeclareBibliographyDriver{book}{%
   \usebibmacro{bibindex}\usebibmacro{begentry}%
   \usebibmacro{lww:creator}%
   \setunit{\addcomma\space}\printfield{title}%
+  \newunit\printfield{edition}%
   \setunit{\addspace}\usebibmacro{lww:imprint}%
   \newunit\printfield{pages}%
+  \usebibmacro{lww:catalogue}%
   \usebibmacro{finentry}}
 \DeclareBibliographyAlias{collection}{book}
 \DeclareBibliographyDriver{article}{%
