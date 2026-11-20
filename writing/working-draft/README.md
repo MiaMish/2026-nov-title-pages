@@ -46,15 +46,16 @@ Do not put `\footcite` inside `\footnote`, since that would nest notes. Use `\ci
 
 ## Editorial todos
 
-`todos.tex` adapts the todo system from the Clavius project. Notes are numbered in source order, shown inline in colour, and repeated in the **List of todos** after the appendices. The list groups priorities in this order: `MUST`, `HIGH`, `MED`, `LOW`, `CLEANUPS`, `UNCATEGORIZED`; source order is preserved within each group.
+`todos.tex` adapts the todo system from the Clavius project. Notes are numbered in source order, shown inline in colour, and repeated in the **List of todos** after the appendices. The list groups priorities in this order: `MUST`, `HIGH`, `MED`, `LOW`, `FN`, `CLEANUPS`, `UNCATEGORIZED`; source order is preserved within each group.
 
 ```tex
 \todo{Check this claim}                 % Uncategorized (existing notes)
 \todo[HIGH]{Verify the title-page quote}
+\todo[FN]{Check this footnote}
 \todo[CLEANUPS]{Polish this sentence}
 ```
 
-Numeric aliases are `0=MUST`, `1=HIGH`, `2=MED`, `3=LOW`. Notes can contain paragraph breaks and can be used inside footnotes. Existing note text is retained without assigning priorities. Remove a completed `\todo` from the source to remove it from both places; numbering updates on compilation. These editorial annotations and the final `\listoftodos` call should be removed for submission.
+Numeric aliases are `0=MUST`, `1=HIGH`, `2=MED`, `3=LOW`. Notes can contain paragraph breaks and can be used inside footnotes. Footnote review comments use the purple `FN` category; other existing notes remain uncategorized. Note text is retained. Remove a completed `\todo` from the source to remove it from both places; numbering updates on compilation. These editorial annotations and the final `\listoftodos` call should be removed for submission.
 
 ## Compile
 

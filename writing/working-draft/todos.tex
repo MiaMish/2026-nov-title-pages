@@ -9,12 +9,13 @@
 \definecolor{todoHIGH}{HTML}{B45309}
 \definecolor{todoMED}{HTML}{8A6D00}
 \definecolor{todoLOW}{HTML}{1565C0}
+\definecolor{todoFN}{HTML}{7B1FA2}
 \definecolor{todoCLEANUPS}{HTML}{616161}
 \definecolor{todoUNCATEGORIZED}{HTML}{444444}
 \newcounter{todo}
 \ExplSyntaxOn
 \clist_const:Nn \c_todo_priorities_clist
-  { MUST,HIGH,MED,LOW,CLEANUPS,UNCATEGORIZED }
+  { MUST,HIGH,MED,LOW,FN,CLEANUPS,UNCATEGORIZED }
 \clist_map_inline:Nn \c_todo_priorities_clist
   { \seq_new:c { g_todo_#1_seq } }
 \NewDocumentCommand{\todo}{ O{UNCATEGORIZED} +m }
@@ -48,7 +49,7 @@
   }
   {
     \PackageError{todos}{Unknown~todo~priority~'#1'}
-      {Use~MUST,~HIGH,~MED,~LOW,~CLEANUPS~or~0--3;~omit~for~uncategorized.}
+      {Use~MUST,~HIGH,~MED,~LOW,~FN,~CLEANUPS~or~0--3;~omit~for~uncategorized.}
   }
 }
 \newcommand{\listoftodos}{%
