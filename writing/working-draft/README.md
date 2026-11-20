@@ -2,7 +2,7 @@
 
 This is the style-alignment working copy prepared on 19 November 2026 for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**. Start subsequent manuscript revisions in `main.tex` here. The historical October conversion remains unchanged in `../october-2025-latex/`.
 
-The authority for this pass is the retained `../sources/submission-guidelines/LWW style guide ADMP (1).docx`, especially “Footnotes”, “Bibliography”, “Bibliographical references”, “Subheadings”, and “Technical details”. This is a chapter-level working adaptation of the October text, not a revision incorporating the June presentation or current report. All original corpus figures and bibliographic discrepancies remain for later review.
+The authority for this pass is the retained `../sources/submission-guidelines/LWW style guide ADMP (1).docx`, especially “Footnotes”, “Bibliography”, “Bibliographical references”, “Subheadings”, and “Technical details”. This is a chapter-level working adaptation of the October text, not a revision incorporating the June presentation or current report. All original corpus figures remain for later review. Bibliographic amendments and remaining discrepancies are documented in `bibliography-gaps.md`.
 
 ## Citation system
 
@@ -34,11 +34,11 @@ Do not put `\footcite` inside `\footnote`, since that would nest notes. Use `\ci
 - Single quotation marks for inline quotations; common American spellings changed in unquoted prose only. This is not a complete language edit.
 - All original citation keys retained, including page locators. The 71 original explanatory notes remain; five notes were added when body citations moved to sentence endings. The figure source is cited in an existing note.
 - Editorial `\todo` notes appear inline and are collected in a priority-ordered list at the end of the draft; see below.
-- Supplied bibliography values retained; accents are encoded in LaTeX for the legacy BibTeX backend. No conflicting dates or missing titles have been silently corrected.
+- Supplied bibliography values retained; accents are encoded in LaTeX for the legacy BibTeX backend. Subsequent author corrections and verified bibliographic amendments are recorded in `bibliography-gaps.md` and entry-level source comments.
 
 ## Still required before submission
 
-1. **Review remaining bibliography gaps.** The Zotero pass and 20 November frozen-metadata pass retain all 178 keys. The metadata pass matched 83 historical keys and enriched 56 formerly titleless entries (55 now have identifying titles). See `bibliography-gaps.md` for remaining ambiguities, missing printers and tentative attributions. Identifying metadata titles are not full diplomatic transcriptions. The historical October bibliography remains unchanged.
+1. **Review remaining bibliography gaps.** The Zotero pass and 20 November frozen-metadata pass retain all 178 keys. The metadata pass matched 83 historical keys and enriched 56 formerly titleless entries (55 now have identifying titles). The author-correction/online follow-up updated 31 further records and leaves 11 explicitly incomplete entries. Corrected years retain the existing citation keys; duplicate aliases are documented. See `bibliography-gaps.md` for verification sources, remaining ambiguities and missing printers. Identifying metadata titles are not full diplomatic transcriptions. The historical October bibliography remains unchanged.
 2. **Finish USTC coverage for books before 1701.** Thirteen IDs available in the matched frozen records are stored in `eprint` with `eprinttype = {ustc}`. `lww-style.tex` prints these in the bibliography and full first citations. Blank/dash snapshot values require further catalogue research; ambiguous records must first be identified. The guide specifies inclusion, while the local “USTC number” label and hyperlink are an implementation choice.
 3. **Review note prose after conversion.** Some notes originally treated author–date citations as grammatical subjects; those passages need editorial smoothing around full references. Review full/short title choices and precise page locators together with the bibliography.
 4. **Review quotations and language.** Long quotations (the guide says over two lines) need indented blocks without quotation marks. Check quotation punctuation, dashes outside date ranges, number words below one hundred, all British spellings, and the author's existing translation tasks. Quotations and bibliographic titles must preserve source spelling.

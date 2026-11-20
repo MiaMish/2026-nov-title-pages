@@ -69,9 +69,12 @@
   \usebibmacro{lww:creator}%
   \setunit{\addcomma\space}\printfield{title}%
   \newunit\printtext{in}\setunit{\addspace}%
-  \printnames[given-family]{editor}%
-  \setunit{\addspace}\printtext[parens]{\usebibmacro{editorstrg}}%
-  \setunit{\addcomma\space}\printfield{booktitle}%
+  \ifnameundef{editor}
+    {}
+    {\printnames[given-family]{editor}%
+     \setunit{\addspace}\printtext[parens]{\usebibmacro{editorstrg}}%
+     \setunit{\addcomma\space}}%
+  \printfield{booktitle}%
   \setunit{\addspace}\usebibmacro{lww:imprint}%
   \newunit\printfield{pages}%
   \usebibmacro{finentry}}
