@@ -5,9 +5,14 @@
 \DeclareDelimFormat{multinamedelim}{\addcomma\space}
 \DeclareDelimFormat{finalnamedelim}{\addspace and\space}
 \renewcommand*{\newunitpunct}{\addcomma\space}
-\renewcommand*{\bibfont}{\fontsize{12}{15}\selectfont}
-\setlength{\bibitemsep}{0pt}
-\setlength{\bibhang}{0pt}
+% Reading-copy layout requested by the author: keep the guide's 12pt type,
+% with single-spaced entries, a small inter-entry gap and hanging indents.
+% The supplied LWW guide asks for minimal formatting in the submission Word
+% template; these PDF layout choices are not additional publisher mandates.
+\renewcommand*{\bibfont}{\setstretch{1}\fontsize{12}{15}\selectfont}
+\setlength{\bibitemsep}{6pt plus 1pt minus 1pt}
+\setlength{\bibparsep}{0pt}
+\setlength{\bibhang}{1.27cm}
 \DeclareFieldFormat[article,incollection]{title}{`#1'}
 \DeclareFieldFormat[article,incollection]{citetitle}{`#1'}
 \DeclareFieldFormat[article,incollection]{labeltitle}{`#1'}
