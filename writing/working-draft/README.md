@@ -32,7 +32,7 @@ Do not put `\footcite` inside `\footnote`, since that would nest notes. Use `\ci
 - One level of unnumbered prose subheadings; numbered section references replaced with descriptive wording. Appendices retain explicit A–C labels because the prose refers to them.
 - Single quotation marks for inline quotations; common American spellings changed in unquoted prose only. This is not a complete language edit.
 - All original citation keys retained, including page locators. The 71 original explanatory notes remain; five notes were added when body citations moved to sentence endings. The figure source is cited in an existing note.
-- The three existing `\todo` messages remain as source comments, so they no longer cause undefined-command errors.
+- Editorial `\todo` notes appear inline and are collected in a priority-ordered list at the end of the draft; see below.
 - Supplied bibliography values retained; accents are encoded in LaTeX for the legacy BibTeX backend. No conflicting dates or missing titles have been silently corrected.
 
 ## Still required before submission
@@ -43,6 +43,18 @@ Do not put `\footcite` inside `\footnote`, since that would nest notes. Use `\ci
 4. **Review quotations and language.** Long quotations (the guide says over two lines) need indented blocks without quotation marks. Check quotation punctuation, dashes outside date ranges, number words below one hundred, all British spellings, and the author's existing translation tasks. Quotations and bibliographic titles must preserve source spelling.
 5. **Prepare final figures separately.** The figure is embedded for working review. For final submission, replace it with a placement marker and retain the caption. The caption needs an image credit. Deliver final images as separately numbered JPG/TIFF files, with at least 300 dpi for greyscale/photographs or 600 dpi for line art at actual reproduction size. The retained PNG has not been relabelled as a publication-ready file.
 6. **Confirm volume-level requirements with the editors.** Chapter number and author name, figure numbering such as 4.1, bibliography placement, and the actual Word template belong to the volume workflow. No chapter number or author name has been guessed. The inherited 28 mm margins are provisional because no Word template was supplied. This LaTeX working copy does not establish that final LaTeX delivery has been accepted by the editors.
+
+## Editorial todos
+
+`todos.tex` adapts the todo system from the Clavius project. Notes are numbered in source order, shown inline in colour, and repeated in the **List of todos** after the appendices. The list groups priorities in this order: `MUST`, `HIGH`, `MED`, `LOW`, `CLEANUPS`, `UNCATEGORIZED`; source order is preserved within each group.
+
+```tex
+\todo{Check this claim}                 % Uncategorized (existing notes)
+\todo[HIGH]{Verify the title-page quote}
+\todo[CLEANUPS]{Polish this sentence}
+```
+
+Numeric aliases are `0=MUST`, `1=HIGH`, `2=MED`, `3=LOW`. Notes can contain paragraph breaks and can be used inside footnotes. Existing note text is retained without assigning priorities. Remove a completed `\todo` from the source to remove it from both places; numbering updates on compilation. These editorial annotations and the final `\listoftodos` call should be removed for submission.
 
 ## Compile
 
