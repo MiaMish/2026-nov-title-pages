@@ -1,0 +1,41 @@
+# Changelog
+
+## 0.4.0 — 21 November 2026
+
+- Recorded the author-supplied Venice 1491 image, its Boston Public Library witness, Public Domain Mark and source catalogue date qualification.
+- Recovered seven missing title transcriptions by visual reading; added three copy-specific permitted images with institutional attribution.
+- Distinguished printed, handwritten-substitute, absent and unverified title-page status; excluded the Dresden heading from title-page analysis by author decision.
+- Screened the local image inventory and excluded three confirmed incorrect image associations, retaining their original provenance.
+- Split joined historical extractions and exported only literal, uniquely aligned transcription spans with exact offsets; omitted unmatched or ambiguous extractions from the segment table.
+- Restricted lexical evidence links to actual triggering spans and left records without title text unassessed for title-page semantics.
+- Preserved all 30,856 historical source decisions for independent replay; historical counts are not release constraints.
+
+## 0.3.0 — 21 November 2026
+
+- Applied CC BY 4.0 to research data, documentation and classifications, and MIT to scripts, matching the author's dotted-lines dataset. Third-party rights remain separate.
+- Recovered the 78 historical eight-way assignments from pre-cleanup Git history, preserving their provisional heuristic status and source algorithm.
+- Recovered exact lexical predicates from the June research chat and verified all 30,856 retained decisions checked.
+- Added 4,410 rule-trigger evidence links; identified 39 disagreements across 21 items between historical representative-level evidence and current own-item feature values.
+- Reconciled Clavius citation-key duplicates and preserved the Commandino case mappings as provenance without adding rejected bibliography-key columns to item data.
+
+## 0.2.0 — 21 November 2026
+
+- Restricted the package to 1482–1705, removing 25 out-of-period or undated items and their exclusively related records, source copies and media; 845 items remain.
+- Applied author-selected single-year dates 1680, 1611 and 1491 to the three slash-dated items, preserving their source dates in notes.
+- Normalized Firenze to Florence and Louvain to Leuven, retaining original place labels on item relationships.
+- Imported explicit related-item metadata and Euclid in Print corpus provenance from `elements-dh`.
+- Assigned 222 documented catalogue inclusion reasons and added the catalogue reference to the README.
+- Populated 98 in-package related-item links from explicit fields and unambiguous two-member reprint clusters.
+- Applied author decisions: Borelli 1679 remains Elements with unknown book coverage; the two Stevin *La castrametation* items are other mathematical books; Carducci 1637 is Spanish.
+- Recomputed analysis memberships: 260 Elements and 552 other comparison representatives; 291 Elements-geography items.
+
+## 0.1.0 — 21 November 2026
+
+Initial incomplete development package.
+
+- Established the historical-evidence and researcher-interpretation layers, linked by neutral item identifiers.
+- Exported the union of the 812-item comparison, 286-item unrestricted Elements representative, and 292-item period-restricted print-geography populations.
+- Imported final feature values and selected semantic decisions from retained research matrices without asserting a new human review.
+- Added separately sourced title/imprint transcriptions and copy-specific image-rights records.
+- Included only matching local images with recorded redistribution permission.
+- Added machine-readable schemas, provenance snapshots, validation and paper-number reproduction scripts.
