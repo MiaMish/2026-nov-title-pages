@@ -1,0 +1,30 @@
+{
+  "date_decisions": {
+    "London_1680–81": {"year": 1680, "source_date": "1680/1681", "note": "Source date 1680/1681; dated to 1680 for this dataset by author instruction."},
+    "Mainz_1611_1612": {"year": 1611, "source_date": "1611/1612", "note": "Source date 1611/1612; dated to 1611 for this dataset by author instruction."},
+    "bib-248": {"year": 1491, "source_date": "1491/1492", "note": "Source date 1491/1492; dated to 1491 for this dataset by author instruction."}
+  },
+  "place_aliases": {"Firenze": "Florence", "Louvain": "Leuven"},
+  "item_decisions": {
+    "Rome_1679": {
+      "bibliographic_category": "Elements",
+      "elements_books": "",
+      "note": "Retained as Elements by author decision; book coverage is unknown and is not inherited from Pisa_1658."
+    },
+    "RH6KEE": {
+      "bibliographic_category": "other mathematical book",
+      "elements_books": "",
+      "note": "Classified as other mathematical book by author decision: Stevin's La castrametation; former representative-level Elements membership is not retained."
+    },
+    "1QQS64": {
+      "bibliographic_category": "other mathematical book",
+      "elements_books": "",
+      "note": "Classified as other mathematical book by author decision: Stevin's La castrametation. Excluded from the Elements geography analysis; retained as a related-item witness for RH6KEE."
+    },
+    "Alcala_1637": {
+      "languages": ["Spanish"],
+      "note": "Bibliographic language corrected to Spanish by author decision; the source metadata recorded Dutch, Latin."
+    }
+  },
+  "decision_source": "Author instructions in the dataset-preparation research chat, 21 November 2026."
+}

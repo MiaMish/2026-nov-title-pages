@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 21 November 2026
+
+- Recorded a source-comparison outcome for every item, with inspected local-image hashes and explicit limits on visual agreement and physical-copy provenance.
+- Applied 20 documented transcription corrections; removed translated/editorial additions and ownership inscriptions mistaken for printed text, and restricted two multivolume imports to inspected titles.
+- Withheld 37 unresolved source conflicts and 16 missing/placeholder texts from distributed transcriptions, segmentation and title-page semantic classification; original imports remain in the frozen snapshot.
+- Retained Venice_1482 bibliographically and excluded its opening heading from title-page analysis by author decision.
+- Documented the numbered-image filename mismatch without transferring copy-specific permissions; included only inspected matching media with recorded permission.
+- Added source-review validation and CSV-derived evidence-coverage counts; left semantic classifications explicitly unverified.
+
 ## 0.4.0 — 21 November 2026
 
 - Recorded the author-supplied Venice 1491 image, its Boston Public Library witness, Public Domain Mark and source catalogue date qualification.

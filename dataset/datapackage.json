@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "framing-communities-of-learning-title-pages",
   "title": "Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education — Companion Dataset",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Layered companion research dataset restricted to 1482–1705, with documented author curation and separately identified primary-evidence imports.",
   "licenses": [
     {
@@ -26,34 +26,9 @@
       "hash": "sha256:d2f37482a2e1ab81d5094b2ba4952d9ba950a4e2ec91030d422bb786eb70b3c7"
     },
     {
-      "path": "sources/images/8DP4C1.jpg",
-      "bytes": 88308,
-      "hash": "sha256:a9a76becb3258fbc77e1db9b1a21a4ae1aeabbaa1f5852c981b4522d44ff9ee2"
-    },
-    {
       "path": "sources/images/9D1KT8.png",
       "bytes": 405559,
       "hash": "sha256:2b120f4bce356d003b9098f0576f715582b90b55a79024f82f5692ad9f62893b"
-    },
-    {
-      "path": "sources/images/Amsterdam_1634.jpg",
-      "bytes": 0,
-      "hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "sources/images/Ansbach_1610.jpg",
-      "bytes": 53225,
-      "hash": "sha256:b08eb4c6ef259fd93e03d98b4b7466e03ab083861c184a290ecaba1f772719cb"
-    },
-    {
-      "path": "sources/images/Arnhem_1605a.jpg",
-      "bytes": 110069,
-      "hash": "sha256:b97df70e92e6fb15bf18f231cb5898be02d6b4bf0c631c35a30b193bdb08045f"
-    },
-    {
-      "path": "sources/images/Augsburg_1555.jpg",
-      "bytes": 57919,
-      "hash": "sha256:226271f9aeb5571c1e58db9cd72b1489068d268f5d38aa20743a3c20af4bbe53"
     },
     {
       "path": "sources/images/Basel_1550.jpg",
@@ -61,29 +36,14 @@
       "hash": "sha256:beab5128493e263320a120552755e8df1913c9b47ba268488bd3904d11595854"
     },
     {
-      "path": "sources/images/Basel_1562.jpg",
-      "bytes": 0,
-      "hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
       "path": "sources/images/Brussels_1689.jpg",
       "bytes": 161339,
       "hash": "sha256:474db9357a1f4480ba30ce1057095383e1bf8c4b75e3cda3380f0154da3b9fc8"
     },
     {
-      "path": "sources/images/Cologne_1556.jpg",
-      "bytes": 47311,
-      "hash": "sha256:a2ee4bc540c9f1ad73920b2659897c3d3abb869adc3a65fdbe2c39166c15befc"
-    },
-    {
       "path": "sources/images/Cologne_1564.jpg",
-      "bytes": 53213,
-      "hash": "sha256:7e25dec38f1ecc5f0852bc191c94c7702641a654d6ee01bd0c3a26de1015ff3d"
-    },
-    {
-      "path": "sources/images/Cologne_1591.jpg",
-      "bytes": 90870,
-      "hash": "sha256:7cbe8e38c4b72806df7118050d2163030591117dc0f4818588ec602aeb8d16c9"
+      "bytes": 54730,
+      "hash": "sha256:06699fa81e3b0c213fe985756a4b50c7b1ecb1fa39267a7c14cd1a67aa069db2"
     },
     {
       "path": "sources/images/D40ZCO.jpg",
@@ -101,34 +61,9 @@
       "hash": "sha256:b2d11881c7e7d7d053fd7797147a40d00c8423a9413e239bde43e19a4038e21c"
     },
     {
-      "path": "sources/images/Leiden_1691.jpg",
-      "bytes": 86426,
-      "hash": "sha256:02b54e2f0d322838816a5873931595710f14deb363a79deefbd7cc72984abb72"
-    },
-    {
-      "path": "sources/images/Leipzig_1577.jpg",
-      "bytes": 57409,
-      "hash": "sha256:ce3057c20b0662b19aa0283dd2aee17340b31442b155805126fbbe79031a4a8d"
-    },
-    {
-      "path": "sources/images/London_1620.jpg",
-      "bytes": 113637,
-      "hash": "sha256:596c96b61b9a5be3a3f990d993f96379bed4976ab1f524723c85e97a17c46f4c"
-    },
-    {
       "path": "sources/images/London_1678.jpg",
       "bytes": 133806,
       "hash": "sha256:b87666ec9bf89944a26fa8ee55b9b06c94cb9ee6726e98f210fa7d653b6796c4"
-    },
-    {
-      "path": "sources/images/Lyon_1557.jpg",
-      "bytes": 64501,
-      "hash": "sha256:4b764c5028de70c4e3eebc4490760bd3e39b72b891d2799644f5ac4823df28ea"
-    },
-    {
-      "path": "sources/images/Lyon_1603.jpg",
-      "bytes": 106888,
-      "hash": "sha256:92a180e3b0cbdedac5dc00b91430961d8a95ac4a74f16baa16df567296ad60ef"
     },
     {
       "path": "sources/images/MM0YD0.jpg",
@@ -136,24 +71,9 @@
       "hash": "sha256:2c353c60f98e534e34ee481026cf02826c44447f97622d2c59a4ad521ab0fa3e"
     },
     {
-      "path": "sources/images/Nuremberg_1625.jpg",
-      "bytes": 152005,
-      "hash": "sha256:dad10e76459844eed1798eec475823d156b16e219b1ec06366494e1404a4585f"
-    },
-    {
-      "path": "sources/images/Oxford_1701.png",
-      "bytes": 1206801,
-      "hash": "sha256:d67369171a5c53ea2ba6884185e61601389c4b09f1a08f126f3bdf87a4a81229"
-    },
-    {
       "path": "sources/images/Paris_1536.jpeg",
       "bytes": 585284,
       "hash": "sha256:d15d9ae8798a421b53e30af5dbd0bbe6d2e3f4a70aba891f956fbc9d8d27806a"
-    },
-    {
-      "path": "sources/images/Paris_1544.jpg",
-      "bytes": 142176,
-      "hash": "sha256:5ea10d5fe21fef71e7d45e84393764e821ac0340d30e48977748ad3b385a7ad7"
     },
     {
       "path": "sources/images/Paris_1573.png",
@@ -177,8 +97,8 @@
     },
     {
       "path": "sources/images/Pesaro_1572.jpg",
-      "bytes": 131111,
-      "hash": "sha256:be94ecee11a620d211ff2606cceb125a3ca31f97d9cf8d1a3b76784d96ad15aa"
+      "bytes": 198227,
+      "hash": "sha256:f2caec6dce250e8bd8f54926037c6623437416f9551bdcd3bb6450d1124316e7"
     },
     {
       "path": "sources/images/Rome_1545a.jpg",
@@ -186,19 +106,9 @@
       "hash": "sha256:2da590658ea682e83f9fda7a6f6285e205fb4c88649d565b228b935a83e90bfd"
     },
     {
-      "path": "sources/images/Rome_1574.jpg",
-      "bytes": 102679,
-      "hash": "sha256:334b5a552903fd1e73ec98e9295e5ea7105dbcbabd54c253eb639611b643fc7b"
-    },
-    {
       "path": "sources/images/Rome_1680.jpg",
-      "bytes": 86323,
-      "hash": "sha256:53518fcb50eff4c13663a04016f429c97b005699aacc47470fa81453a335c6cc"
-    },
-    {
-      "path": "sources/images/Seville_1576.jpg",
-      "bytes": 91859,
-      "hash": "sha256:be93b7d4fe0311a5f4cdd6eb44a143d8695763f8166242e5d01a93893192a9bf"
+      "bytes": 122639,
+      "hash": "sha256:39bcf986806f78e8b6a765636403085946636a560cd550c22f141a1b76fc6c49"
     },
     {
       "path": "sources/images/Strasbourg_1564.jpg",
@@ -206,19 +116,9 @@
       "hash": "sha256:ee40c77c93f4b40cc30c1fa0c88c2dabb5dfa03d915d3a51e9486609c22071f6"
     },
     {
-      "path": "sources/images/Strasbourg_1564b.jpg",
-      "bytes": 50274,
-      "hash": "sha256:c9bcaa4438ee4f7b4f27709d09ae30543aaf9429d987237548a0d50689df1eb2"
-    },
-    {
-      "path": "sources/images/Strasbourg_1566.jpg",
-      "bytes": 131923,
-      "hash": "sha256:42b37f1a37835aa998b02b67cb226605d23ebdda11da15055a3cd1789b986fb5"
-    },
-    {
       "path": "sources/images/Strasbourg_1570.jpg",
-      "bytes": 54711,
-      "hash": "sha256:e183acd354097f8d6edfa0a8704fbf8385d585a2fd075acea022178aac129d81"
+      "bytes": 89155,
+      "hash": "sha256:362cb58e39f0df75ae173d50dd89b35e811839d4fc639cd8b6e7f91621c9a467"
     },
     {
       "path": "sources/images/T4DFPF.png",
@@ -226,19 +126,9 @@
       "hash": "sha256:8b3146de07c4e2279fca1faf1b20d27739146cd115665528820645e713da382b"
     },
     {
-      "path": "sources/images/TTORPR.jpg",
-      "bytes": 59400,
-      "hash": "sha256:aa23c37c945c4c6eeff13cb0f3b53069d24cc67d7705dc578b1cc5ac2cfc7ee7"
-    },
-    {
       "path": "sources/images/Turin_1671.png",
       "bytes": 1684091,
       "hash": "sha256:163f4ae25f03e83a76284e5af768ea14395908a33a0e2fc26a0ad21a4fa9e5db"
-    },
-    {
-      "path": "sources/images/Uppsala_1642.png",
-      "bytes": 816110,
-      "hash": "sha256:10c34938556f1a036a8ac3a8f74f19c795e250f16f73990b6f5c9ae76400be6b"
     },
     {
       "path": "sources/images/Urbino_1575.jpg",
@@ -246,29 +136,14 @@
       "hash": "sha256:dc874a85e673cbd14b99588e00d2eef436b25a5f1884e437a4a7930d038a5a94"
     },
     {
-      "path": "sources/images/Venice_1482.jpg",
-      "bytes": 116179,
-      "hash": "sha256:c99b3228fc06726af6b4559e36e2da1f24ce6e90f3aceed3789bca21ae124c09"
-    },
-    {
       "path": "sources/images/Venice_1491.png",
       "bytes": 1511287,
       "hash": "sha256:c7c95e8bc651f65d1a561981cdb69fb633cde5bf8cf441436cc3167d21a7b82d"
     },
     {
-      "path": "sources/images/Venice_1509.jpg",
-      "bytes": 173472,
-      "hash": "sha256:f3f7ab3d66570000b7757826b075ce644f77ed5c4bfaecb6e8836f10cd35e43b"
-    },
-    {
       "path": "sources/images/Venice_1569.jpg",
       "bytes": 102716,
       "hash": "sha256:9a062f17d6b39874996c727086fb29e4f4483e6369a0dbf94c28e9c75415cda8"
-    },
-    {
-      "path": "sources/images/Wittenberg_1564.jpg",
-      "bytes": 57110,
-      "hash": "sha256:3536062cdfdf9bff2652d1e31275823015602ad1ebb067b7bb5ffd6a22f7329b"
     },
     {
       "path": "sources/transcriptions/0CKY65.txt",
@@ -284,16 +159,6 @@
       "path": "sources/transcriptions/10AUQ5.txt",
       "bytes": 45,
       "hash": "sha256:44faa34c8f80888bcb50abee9f0722d1d5f28dfacc10c9c4311142815bcc0d40"
-    },
-    {
-      "path": "sources/transcriptions/144JC3.txt",
-      "bytes": 380,
-      "hash": "sha256:51f58a9c331fea63c4e6d9c9b054c96d2fb7bcbd71feb92f084565161db349a4"
-    },
-    {
-      "path": "sources/transcriptions/1496.txt",
-      "bytes": 2,
-      "hash": "sha256:ce773b87709a04bbcb0ead74fea94b1f20fa4a4d185fc06a24a9bc703dd99613"
     },
     {
       "path": "sources/transcriptions/1QQS64.txt",
@@ -386,11 +251,6 @@
       "hash": "sha256:77eb74b8ec291df73caea80bd56bc8fb73ab26eb3832d272d429583312f8dc51"
     },
     {
-      "path": "sources/transcriptions/8DP4C1.txt",
-      "bytes": 134,
-      "hash": "sha256:1848cf53990106753a7e682e8d00c28b2bd2534110b800217607bc554ae3f33b"
-    },
-    {
       "path": "sources/transcriptions/93LJS8.txt",
       "bytes": 270,
       "hash": "sha256:1b521aa38866f3be1368581427b6905e6f236683dd5aeb59b92428acf28b6098"
@@ -414,11 +274,6 @@
       "path": "sources/transcriptions/9TXK4F.txt",
       "bytes": 248,
       "hash": "sha256:a7b848e8c9a3fd132bee9ba85683fb3accc6199b441bc5bd916fecb45c1be216"
-    },
-    {
-      "path": "sources/transcriptions/ABSZLW.txt",
-      "bytes": 439,
-      "hash": "sha256:d992f3ec5a17ce7b177ce28c6e0eaacf9627116f7518e0aee9eda8745261cb81"
     },
     {
       "path": "sources/transcriptions/AVXGNJ.txt",
@@ -454,11 +309,6 @@
       "path": "sources/transcriptions/Amsterdam_1634.txt",
       "bytes": 644,
       "hash": "sha256:dd3f5c740427695430dfa00a6f8a5df8c2e33f1a2a31d8d7f7e38aded199ae15"
-    },
-    {
-      "path": "sources/transcriptions/Amsterdam_1652.txt",
-      "bytes": 150,
-      "hash": "sha256:e9b93f200bb2591af7387138a609bc7892d46d9b3826b3b5be90847304735d98"
     },
     {
       "path": "sources/transcriptions/Amsterdam_1660.txt",
@@ -596,11 +446,6 @@
       "hash": "sha256:f4ee7cc135a060bcab6557fdecf5fa528829cfd606bcfc75a34c98944e27f000"
     },
     {
-      "path": "sources/transcriptions/Bamberg_1677.txt",
-      "bytes": 742,
-      "hash": "sha256:262cb5bc6d3d2d09ddc4aa61937f8c87fbf8f7142b28a2998cdbb28deb9cd2fa"
-    },
-    {
       "path": "sources/transcriptions/Barcelona_1698.txt",
       "bytes": 69,
       "hash": "sha256:52cee78c90e60d1f0eb2fc7477bbbec06eb74c9b8e3b6309604a4dbaaa01b2f0"
@@ -672,8 +517,8 @@
     },
     {
       "path": "sources/transcriptions/Bologna_1620.txt",
-      "bytes": 400,
-      "hash": "sha256:b880beeb36a844b3007b19baed44579fb1c4c5647fb1f06ccad41630e65448d2"
+      "bytes": 388,
+      "hash": "sha256:78e52abb33c8b2fff238e326b709167255c1eb1a3d2e5165d08cbcce6f02db8b"
     },
     {
       "path": "sources/transcriptions/Bologna_1629.txt",
@@ -756,11 +601,6 @@
       "hash": "sha256:f12d8ba335bc044a1e701cb65954afe152eb3125e26068f773aaaf02bb31e882"
     },
     {
-      "path": "sources/transcriptions/Cambridge_1665.txt",
-      "bytes": 418,
-      "hash": "sha256:7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303"
-    },
-    {
       "path": "sources/transcriptions/Cambridge_1703.txt",
       "bytes": 510,
       "hash": "sha256:dd4dfeb070178d088ff8af11981bf24be3582edc47215420d32e176a24d027ad"
@@ -809,11 +649,6 @@
       "path": "sources/transcriptions/Cologne_1607a.txt",
       "bytes": 825,
       "hash": "sha256:ad83fd5c304845f706d2bf341bbb21e23e579df37e574dc110bf0336cfd0b958"
-    },
-    {
-      "path": "sources/transcriptions/Cologne_1612.txt",
-      "bytes": 221,
-      "hash": "sha256:66b65db087d5590525ce88cfafd38b0e46d666c591e45665591bcada3c968363"
     },
     {
       "path": "sources/transcriptions/Cologne_1627.txt",
@@ -916,19 +751,9 @@
       "hash": "sha256:6a1dd3d7bd9fb27d1256649ddf1167e37b5ce8bc970cc19ba562b2dcd8b56535"
     },
     {
-      "path": "sources/transcriptions/Frankfurt_1506.txt",
-      "bytes": 2,
-      "hash": "sha256:ce773b87709a04bbcb0ead74fea94b1f20fa4a4d185fc06a24a9bc703dd99613"
-    },
-    {
       "path": "sources/transcriptions/Frankfurt_1607.txt",
       "bytes": 880,
       "hash": "sha256:8038fc16057b50a431259961f179bdae02eba07c176e8acbe205d8831b725a59"
-    },
-    {
-      "path": "sources/transcriptions/Frankfurt_1654.txt",
-      "bytes": 816,
-      "hash": "sha256:68074e1d62b58f804a30662032f736dac4ef94f273cb95a9a096f4cf204f6f8b"
     },
     {
       "path": "sources/transcriptions/Frankfurt_1674.txt",
@@ -937,8 +762,8 @@
     },
     {
       "path": "sources/transcriptions/G2T7OK.txt",
-      "bytes": 160,
-      "hash": "sha256:2c780a88df2b867ce2f7cebd8340fca8fa453c7583275f0fd339a7e15d84d35f"
+      "bytes": 78,
+      "hash": "sha256:db661a7531fa0f642df0c3156b0a297de7af9a4fa0fc90b712028458605df365"
     },
     {
       "path": "sources/transcriptions/G5IUDY.txt",
@@ -949,16 +774,6 @@
       "path": "sources/transcriptions/GD0NV0.txt",
       "bytes": 457,
       "hash": "sha256:b4c1d00a333609143d497b96ed74550897230776c41bad7f7260b924300bf230"
-    },
-    {
-      "path": "sources/transcriptions/GDC2CP.txt",
-      "bytes": 506,
-      "hash": "sha256:f2d842b1da5252aa060d264570ed8c139e1d3330d72854752b7fbd65c82e272d"
-    },
-    {
-      "path": "sources/transcriptions/GDIHEX.txt",
-      "bytes": 230,
-      "hash": "sha256:365115da4938c2afafcd96684b0b7a1bf36eea75edbfb82eef23faf8fd3ae11b"
     },
     {
       "path": "sources/transcriptions/GGD02E.txt",
@@ -1037,8 +852,8 @@
     },
     {
       "path": "sources/transcriptions/IC4Y79.txt",
-      "bytes": 1568,
-      "hash": "sha256:c1897aea2790a78e7b8508b41b9db35563259762b76d50b41e9bcccd7af3740d"
+      "bytes": 1491,
+      "hash": "sha256:639f047597cbc4043beaa1d0e93b33cdccf4eb919fa00fafb9e19b4f662b3f52"
     },
     {
       "path": "sources/transcriptions/Ingolstadt_1617.txt",
@@ -1306,19 +1121,9 @@
       "hash": "sha256:b1850ed771967a7e825e9273ee90b586d22405fc0c48cbea0323ffcc2f6745db"
     },
     {
-      "path": "sources/transcriptions/Lyon_1674.txt",
-      "bytes": 454,
-      "hash": "sha256:9ed44860cc006707a5fda7d496e52316b92440ba4bba6ccaf2840f24ee24203b"
-    },
-    {
       "path": "sources/transcriptions/Lyon_1675.txt",
       "bytes": 312,
       "hash": "sha256:c5e44a417defbeb635adaf8e05a57e0e310fb8ee92dbff1bd4a99a376b32809f"
-    },
-    {
-      "path": "sources/transcriptions/Lyon_1690.txt",
-      "bytes": 557,
-      "hash": "sha256:857e67d5c50f4ddb8b98ce066b2df25762622327cb8fccc9c7a6156dc4361051"
     },
     {
       "path": "sources/transcriptions/Lübeck_and_Frankfurt_1699.txt",
@@ -1357,8 +1162,8 @@
     },
     {
       "path": "sources/transcriptions/Mainz_1611_1612.txt",
-      "bytes": 901,
-      "hash": "sha256:64504942cd81db792e88275b32f0bd4bf8a6d6ec87c6ca908c7b5bf2513e6353"
+      "bytes": 369,
+      "hash": "sha256:9a35a20d17f3e5efb4f7033501a97158f6e8fdec8e2213095976819d1bcb75a9"
     },
     {
       "path": "sources/transcriptions/Messina_1558.txt",
@@ -1556,11 +1361,6 @@
       "hash": "sha256:e5dcc91450bdcb52beabc0dd81407be37c04a8b648443acb21c132efafae3852"
     },
     {
-      "path": "sources/transcriptions/MorisS-21-6.txt",
-      "bytes": 328,
-      "hash": "sha256:667ea9e40e9e33f38ef562ae59aa93306dde97b565f29b76d2cf94d6a1495bf4"
-    },
-    {
       "path": "sources/transcriptions/MorisS-21-7.txt",
       "bytes": 403,
       "hash": "sha256:2edfac96ef8a4b7ef877ffd76521472017fd65e8bdbd6f8cda69a5105d2c545e"
@@ -1569,11 +1369,6 @@
       "path": "sources/transcriptions/MorisS-21-8.txt",
       "bytes": 495,
       "hash": "sha256:21f4872369274860129d06f3baf5be6c8ad9e61d6f3df0dd177178c2bedc8cd0"
-    },
-    {
-      "path": "sources/transcriptions/MorisS-21-9.txt",
-      "bytes": 551,
-      "hash": "sha256:ea2d35a4169d5bb7959675fd399886ecb630a417445b2b62360d152cb4aaa0bc"
     },
     {
       "path": "sources/transcriptions/MorisS-22-2.txt",
@@ -1641,11 +1436,6 @@
       "hash": "sha256:166ddba71524d1c264eba9bee09f35acfdec156095171d834825cf7859131d74"
     },
     {
-      "path": "sources/transcriptions/MorisS-25-8.txt",
-      "bytes": 324,
-      "hash": "sha256:b7d6ae2b6f589f0738829a423c1a591b9ca95bbe011faee688cbbb7d8e0f8cdc"
-    },
-    {
       "path": "sources/transcriptions/MorisS-26-1.txt",
       "bytes": 610,
       "hash": "sha256:59b2bd524774bbd57fa86e1ccf2a1bbffcaa6b71c95f7154aa43eeb70fbda575"
@@ -1704,11 +1494,6 @@
       "path": "sources/transcriptions/MorisS-4-1.txt",
       "bytes": 325,
       "hash": "sha256:b4fde5c7df662c88851d1530498bafa9865c4f794fa19f2c04e77042f7bda823"
-    },
-    {
-      "path": "sources/transcriptions/MorisS-4-2.txt",
-      "bytes": 348,
-      "hash": "sha256:b4fe5d74010c2d1c71e27d25f7db9e7b60593e78427421c008f1526e22096f43"
     },
     {
       "path": "sources/transcriptions/MorisS-4-3.txt",
@@ -1876,11 +1661,6 @@
       "hash": "sha256:e96e81c67ff1d58fb529f6fcb4a47912585424bb393200d6353d2804dbffbd6e"
     },
     {
-      "path": "sources/transcriptions/Paris_1500.txt",
-      "bytes": 279,
-      "hash": "sha256:c2ce9e3d6fbe054c78abcd39345b0c7084e42c50a6c58bfad5b245295d21c7bd"
-    },
-    {
       "path": "sources/transcriptions/Paris_1507.txt",
       "bytes": 276,
       "hash": "sha256:9665a34c07f4fd969714ec1ad9f6bf7b9f4fb4c29388b5c0c2fe6e44f747ee03"
@@ -2004,11 +1784,6 @@
       "path": "sources/transcriptions/Paris_1565.txt",
       "bytes": 361,
       "hash": "sha256:6596c156ee63f4f5b747aae72727e59268a9a879f5762c41dd1d4d11d6bb2e34"
-    },
-    {
-      "path": "sources/transcriptions/Paris_1565a.txt",
-      "bytes": 450,
-      "hash": "sha256:a312e095fa26d6e49f23f35affb8d634cd7c93720448e05499253abbc7e80404"
     },
     {
       "path": "sources/transcriptions/Paris_1566.txt",
@@ -2341,11 +2116,6 @@
       "hash": "sha256:30242efa5a90bf1899b0e94304038d939b19a1853ed9a3b39c22a7fb9d71f07c"
     },
     {
-      "path": "sources/transcriptions/Rome_1593.txt",
-      "bytes": 573,
-      "hash": "sha256:3bd8eb505c8896e40277fcd56335435f95ab9d79f8175a9cb2aee3f7aa3e07f8"
-    },
-    {
       "path": "sources/transcriptions/Rome_1594.txt",
       "bytes": 294,
       "hash": "sha256:2d20fcfe3a9ec871bcea30b77e35dcefd5ba4fb34f47df8129660a0b26e3b7f0"
@@ -2527,8 +2297,8 @@
     },
     {
       "path": "sources/transcriptions/TDJC06.txt",
-      "bytes": 839,
-      "hash": "sha256:3f6195edfbf6199c3105e8645017891b6c2a95cc0fd814cfdc51200f10d0ee2f"
+      "bytes": 383,
+      "hash": "sha256:3732911a6722b2cb888095f064b9077c2008880c2ae7269ed7e36993673cd1be"
     },
     {
       "path": "sources/transcriptions/TJONV6.txt",
@@ -2616,11 +2386,6 @@
       "hash": "sha256:86567531c6fcbc35704f2cfa474d1438ae335219639c85e8b2052c9442aa0c3e"
     },
     {
-      "path": "sources/transcriptions/Venice_1482.txt",
-      "bytes": 350,
-      "hash": "sha256:c3af5de0be65c8451be3a4e302566988692441d3cbabc07225c86e9c6a28a708"
-    },
-    {
       "path": "sources/transcriptions/Venice_1491.txt",
       "bytes": 39,
       "hash": "sha256:3b66ae59ca1f712a535b3324a34f1e4c5ec4a9bc6c0900f13486353d3b644536"
@@ -2682,8 +2447,8 @@
     },
     {
       "path": "sources/transcriptions/Venice_1603.txt",
-      "bytes": 747,
-      "hash": "sha256:2d33ab8325bff08fadf03569bf162ae96f5ac7d376b2571e4dda950d804094fa"
+      "bytes": 565,
+      "hash": "sha256:3b5f89dfa02ec1199ec05193c3a9215ca8f5dc1ec58a9aaa41a7654cd5b1b742"
     },
     {
       "path": "sources/transcriptions/Venice_1641.txt",
@@ -2694,11 +2459,6 @@
       "path": "sources/transcriptions/Venice_1647.txt",
       "bytes": 64,
       "hash": "sha256:4464d300882861640247e908cafa4f33792512e5f4c4e0d33178026daf53a113"
-    },
-    {
-      "path": "sources/transcriptions/Vicenza_1491.txt",
-      "bytes": 2,
-      "hash": "sha256:ce773b87709a04bbcb0ead74fea94b1f20fa4a4d185fc06a24a9bc703dd99613"
     },
     {
       "path": "sources/transcriptions/Vienna_1694.txt",
@@ -2763,7 +2523,7 @@
     {
       "path": "sources/transcriptions/XAFNOE.txt",
       "bytes": 497,
-      "hash": "sha256:ab79e8ce0e22972ed7aea73bd95364b0e6a02056c7b41d3f0c12f7df66b73978"
+      "hash": "sha256:e5d298d06d170d47a7b2c3bc94b2478c88660d086908200054d34804ac0cb9bf"
     },
     {
       "path": "sources/transcriptions/XCQGKZ.txt",
@@ -2851,19 +2611,9 @@
       "hash": "sha256:e43087e65fb8794c69a22b645e21d2c6b68cfc891eaa0658548110c6faeec3ff"
     },
     {
-      "path": "sources/transcriptions/ZQIHYL.txt",
-      "bytes": 73,
-      "hash": "sha256:3aba66c049262204b466d4093a3f152e0e47e8e1fabcc5ec5b39689b1959c708"
-    },
-    {
       "path": "sources/transcriptions/ZYVGSH.txt",
       "bytes": 166,
       "hash": "sha256:2427050a40139b82bf67cb0321192a487e0393c764b8be51864e1db4fad42688"
-    },
-    {
-      "path": "sources/transcriptions/bib-1.txt",
-      "bytes": 163,
-      "hash": "sha256:d644ad7e36987e783c31a889a5b23900a80c5d3d0040450bafa3871e46656b49"
     },
     {
       "path": "sources/transcriptions/bib-10.txt",
@@ -2879,11 +2629,6 @@
       "path": "sources/transcriptions/bib-101.txt",
       "bytes": 251,
       "hash": "sha256:694fc9f150fe8345bc01e48ca4d2684ddc7464df84a09e13cd0ccc6a65ffd7f5"
-    },
-    {
-      "path": "sources/transcriptions/bib-102.txt",
-      "bytes": 294,
-      "hash": "sha256:4c984be98ca4356836db9dd44660dfbb34838352d5465e02ad3022301ec272c7"
     },
     {
       "path": "sources/transcriptions/bib-103.txt",
@@ -2956,11 +2701,6 @@
       "hash": "sha256:f4921577578fac1e3e2806ef9b2e6e5c908214a647646b9d1fc43c44d3a0f004"
     },
     {
-      "path": "sources/transcriptions/bib-119.txt",
-      "bytes": 558,
-      "hash": "sha256:574ba0e00e3b2797d876640c3e689ee327fc7535e3ecb184fad81ee34d1c0b1a"
-    },
-    {
       "path": "sources/transcriptions/bib-12.txt",
       "bytes": 162,
       "hash": "sha256:c88c2203a0800991b2fea15991b2482084556a7491e4a31c90351f3c8476589c"
@@ -2988,7 +2728,7 @@
     {
       "path": "sources/transcriptions/bib-124.txt",
       "bytes": 697,
-      "hash": "sha256:8a17e791407689b2809289ddf9a30572a396e35785c64fad9bd971b0943d48fd"
+      "hash": "sha256:8e8c1caf2705b6bf74b4f90b1ae21150e1683f496535864ea29e71e0373d5745"
     },
     {
       "path": "sources/transcriptions/bib-125.txt",
@@ -3014,11 +2754,6 @@
       "path": "sources/transcriptions/bib-129.txt",
       "bytes": 144,
       "hash": "sha256:121bf0739b885d9b64e9da71696fd44c449962a6849212d24846016c487b6222"
-    },
-    {
-      "path": "sources/transcriptions/bib-13.txt",
-      "bytes": 372,
-      "hash": "sha256:074aca98093af7d8fd7b78c8e75bfc4fc338d5a3f01c5f9840ba5b3a7dbcb699"
     },
     {
       "path": "sources/transcriptions/bib-130.txt",
@@ -3261,11 +2996,6 @@
       "hash": "sha256:19b58d0cf6b6c0fb95a4e7a37e6f50d97fed29329921888f19257ce781ecd113"
     },
     {
-      "path": "sources/transcriptions/bib-179.txt",
-      "bytes": 643,
-      "hash": "sha256:d42adbfff239c0d8f3902eaafdce6e1c83a85087a6e445ec0cf743b3e5e8d50d"
-    },
-    {
       "path": "sources/transcriptions/bib-18.txt",
       "bytes": 391,
       "hash": "sha256:2bf120492b27ec38e63e610a00929877baa93d0364bbb5636a4b1b9eadbc04bd"
@@ -3337,8 +3067,8 @@
     },
     {
       "path": "sources/transcriptions/bib-193.txt",
-      "bytes": 364,
-      "hash": "sha256:aed0af734c70e2575b78a63e67f4803ebbc9a3dc52f8f14e8c10620a3425be7f"
+      "bytes": 346,
+      "hash": "sha256:a32579aa332c43f8982d43bc9526c13be531113d77f402475ebdd27ac350775b"
     },
     {
       "path": "sources/transcriptions/bib-194.txt",
@@ -3354,11 +3084,6 @@
       "path": "sources/transcriptions/bib-197.txt",
       "bytes": 1149,
       "hash": "sha256:262df7c6015d7f61b24fcb3efee4a06deb9d338f5d37b5f5dc577f10083b9a17"
-    },
-    {
-      "path": "sources/transcriptions/bib-198.txt",
-      "bytes": 805,
-      "hash": "sha256:888b0967833b88b345b085d71b2e789195185f9d1baf3b5fb45aa0cac4baeb84"
     },
     {
       "path": "sources/transcriptions/bib-199.txt",
@@ -3427,8 +3152,8 @@
     },
     {
       "path": "sources/transcriptions/bib-212.txt",
-      "bytes": 332,
-      "hash": "sha256:a9b0bd65bd94ac56fe7ed5ba1a3c2cfde030bb48d3c2aad51a5530277dc52ac6"
+      "bytes": 290,
+      "hash": "sha256:88436de77af17fa96db01d6705db7bbc122e7e847ac3e613637fba4f854bb31c"
     },
     {
       "path": "sources/transcriptions/bib-213.txt",
@@ -3492,8 +3217,8 @@
     },
     {
       "path": "sources/transcriptions/bib-224.txt",
-      "bytes": 729,
-      "hash": "sha256:04072c2085718b872c497a487c7958304947faa9db478d33abb0d50489daaed1"
+      "bytes": 343,
+      "hash": "sha256:f2329dd342e77bc6102a1c0a71b8b2a6b3882cb460c9236f23d3ad7a0ad0207f"
     },
     {
       "path": "sources/transcriptions/bib-225.txt",
@@ -3571,14 +3296,9 @@
       "hash": "sha256:a5d53f65e207a55e001e18ca84271665bc6cae0c6bdfec70ad64428bc38d7835"
     },
     {
-      "path": "sources/transcriptions/bib-247.txt",
-      "bytes": 860,
-      "hash": "sha256:95c1035fdb5586f50c823c2302c4a79ebd2cf8998b3b39717ebd6f2dd97ee5eb"
-    },
-    {
       "path": "sources/transcriptions/bib-248.txt",
-      "bytes": 12,
-      "hash": "sha256:5a03ed9e30bd4fa71fade2f379e88cf1b6978d5db22f4d4e41fe4873e5ed3583"
+      "bytes": 35,
+      "hash": "sha256:7be4d02e830a193cd434300f46cfdd276b519921d89803890f10afd734a7df1c"
     },
     {
       "path": "sources/transcriptions/bib-25.txt",
@@ -3599,11 +3319,6 @@
       "path": "sources/transcriptions/bib-252.txt",
       "bytes": 81,
       "hash": "sha256:7c47e9f79b490588fa05c741f5a8590f6e5197710c449a1d03d03a4d4f246841"
-    },
-    {
-      "path": "sources/transcriptions/bib-253.txt",
-      "bytes": 612,
-      "hash": "sha256:d6aa94ec07be46e745883572c786186bbad4b422fe99e976feb1e395c21b28af"
     },
     {
       "path": "sources/transcriptions/bib-254.txt",
@@ -3686,11 +3401,6 @@
       "hash": "sha256:48adee95c62bc065837688cb73487e403b3607c9c0756076a1b5737eaef833d3"
     },
     {
-      "path": "sources/transcriptions/bib-269.txt",
-      "bytes": 212,
-      "hash": "sha256:576beb7932b5f7c111509981fc1e1a842e1eab0d9814d99cb6e807f920667d3b"
-    },
-    {
       "path": "sources/transcriptions/bib-27.txt",
       "bytes": 218,
       "hash": "sha256:157b847bca01d6f5fcf28e3914a3565cd4d3e5a71adf89ed3985a384390f58f7"
@@ -3709,11 +3419,6 @@
       "path": "sources/transcriptions/bib-272.txt",
       "bytes": 221,
       "hash": "sha256:e8928b4e6b2bd2febe5c61cefedb65bf841dd8a8692224321a1d33272256740d"
-    },
-    {
-      "path": "sources/transcriptions/bib-273.txt",
-      "bytes": 961,
-      "hash": "sha256:c308dfb07125ce72048fcc47cb6672fc5553d3a159dd682326fbc1af8043bc51"
     },
     {
       "path": "sources/transcriptions/bib-274.txt",
@@ -3792,8 +3497,8 @@
     },
     {
       "path": "sources/transcriptions/bib-31.txt",
-      "bytes": 442,
-      "hash": "sha256:8e5b4cb152a7319b8263e274c7a1706b71838e9fd1fe2f3f8ed52a08ee32cc4b"
+      "bytes": 427,
+      "hash": "sha256:04e6850203afacd4523d24c820b66520572619e230338860d64041ffa5b8e06d"
     },
     {
       "path": "sources/transcriptions/bib-32.txt",
@@ -3884,11 +3589,6 @@
       "path": "sources/transcriptions/bib-5.txt",
       "bytes": 687,
       "hash": "sha256:3fc068ebea48b63c0a12fe104fb7f4c0abf9d7174ac6015b6d48a955d4131a33"
-    },
-    {
-      "path": "sources/transcriptions/bib-50.txt",
-      "bytes": 570,
-      "hash": "sha256:e509e63aa873f9ea702c2c2a63f52852a6af518022eb75d9ece8255e2da47847"
     },
     {
       "path": "sources/transcriptions/bib-51.txt",
@@ -4141,11 +3841,6 @@
       "hash": "sha256:1c723895eccf8226b385d0fe9f53c8d563ca9c7f1843b1993b9e9772e4293bc1"
     },
     {
-      "path": "sources/transcriptions/bib-99.txt",
-      "bytes": 777,
-      "hash": "sha256:680e14677bc56fc45fbf14878e8ac21da363182b7debadb40357014a305bcbee"
-    },
-    {
       "path": "sources/transcriptions/ustc-10.txt",
       "bytes": 820,
       "hash": "sha256:b013f653bab1b289124e5aa308aba4f77440f8914858a8480faa4d81b74c4cfa"
@@ -4169,11 +3864,6 @@
       "path": "sources/transcriptions/ustc-14.txt",
       "bytes": 675,
       "hash": "sha256:d51cf3dc75efd92722b15085b5872ca9038c69a7e7e18735287ae0d961b1eb6b"
-    },
-    {
-      "path": "sources/transcriptions/ustc-15.txt",
-      "bytes": 716,
-      "hash": "sha256:0a0e18108e98d489be45e4edbd2f61a2e4e3a3c694c3229051701c996f8cbedc"
     },
     {
       "path": "sources/transcriptions/ustc-16.txt",
@@ -4211,11 +3901,6 @@
       "hash": "sha256:4f8d0477c5ab29496f89d7646a6d43f2feb8f6ed447ec8cbb8d21247939d39b5"
     },
     {
-      "path": "sources/transcriptions/ustc-23.txt",
-      "bytes": 479,
-      "hash": "sha256:7b1e34503ca20df16bde7d5a9d85e028499ad838c50b2b5c3cf499abc49092d6"
-    },
-    {
       "path": "sources/transcriptions/ustc-24.txt",
       "bytes": 302,
       "hash": "sha256:391e35ee8f2e963a81fbc199915dfe15c574db1ef65eea5b7341844634710f5f"
@@ -4224,11 +3909,6 @@
       "path": "sources/transcriptions/ustc-25.txt",
       "bytes": 435,
       "hash": "sha256:021066aeaf9ce17334f0131deb812071d257770c58098d437eb8f2639499609e"
-    },
-    {
-      "path": "sources/transcriptions/ustc-26.txt",
-      "bytes": 943,
-      "hash": "sha256:f79d6da1af372056e80139c8c47c94450851b29d60fed48889fbec85f2bb9760"
     },
     {
       "path": "sources/transcriptions/ustc-27.txt",
@@ -4242,8 +3922,8 @@
     },
     {
       "path": "sources/transcriptions/ustc-29.txt",
-      "bytes": 399,
-      "hash": "sha256:09706f7e26e70f2f834ff03c5c11d0c400afe13956f4c86e74fa3674421d1888"
+      "bytes": 315,
+      "hash": "sha256:2371fa97636fe3f897b6161778d94ad0f51fa93c377519aafab97db74b6d0acb"
     },
     {
       "path": "sources/transcriptions/ustc-3.txt",
@@ -4257,8 +3937,8 @@
     },
     {
       "path": "sources/transcriptions/ustc-32.txt",
-      "bytes": 554,
-      "hash": "sha256:2d4cc5f775984f6c4e5098e07a4b2c550dd3bce2ece21299760c8c637c79bc8a"
+      "bytes": 545,
+      "hash": "sha256:fa800f4e5f5e2a74aa73371301a1da620bb8687afce9ddb2a03423d970892889"
     },
     {
       "path": "sources/transcriptions/ustc-33.txt",
@@ -4312,13 +3992,13 @@
     },
     {
       "path": "sources/transcriptions/ustc-44.txt",
-      "bytes": 288,
-      "hash": "sha256:bbd9ec201c825a16fafc5030f0ba37ac47ebc128ed4225c8916059c8ce0f08b8"
+      "bytes": 257,
+      "hash": "sha256:927046c465c21a8fe68d2f372e7ab00fd0dfcea1c8b3405131df8f620d5c532d"
     },
     {
       "path": "sources/transcriptions/ustc-45.txt",
-      "bytes": 293,
-      "hash": "sha256:193f4b45b5d63226d508fa2ee511ceeb374a44944879b3245e79960bfcb53b97"
+      "bytes": 286,
+      "hash": "sha256:dc334d5342065017b5f8b51b7f1b02fb13422c9b66b1c874ff736dfe4634ead1"
     },
     {
       "path": "sources/transcriptions/ustc-46.txt",
@@ -4327,8 +4007,8 @@
     },
     {
       "path": "sources/transcriptions/ustc-47.txt",
-      "bytes": 500,
-      "hash": "sha256:e6d47885bd3dae63a32925634d56b4ebfe2a790b5b6420870869be555ce1c6e2"
+      "bytes": 477,
+      "hash": "sha256:ff6b5d5806d3d5dd72590f9f35a0d55fc3ea97ee249f08c2f34349eeaf4adef6"
     },
     {
       "path": "sources/transcriptions/ustc-48.txt",
@@ -4337,8 +4017,8 @@
     },
     {
       "path": "sources/transcriptions/ustc-49.txt",
-      "bytes": 407,
-      "hash": "sha256:3b2021682b1ea1febec09076acb60f27200f911e91935dad45de344b438f0b15"
+      "bytes": 388,
+      "hash": "sha256:1c8e5506046ce65781ae3e25d99ef13989dbfcb33f7eec8dae3de7b23fb65eff"
     },
     {
       "path": "sources/transcriptions/ustc-5.txt",
@@ -4347,8 +4027,8 @@
     },
     {
       "path": "sources/transcriptions/ustc-50.txt",
-      "bytes": 210,
-      "hash": "sha256:d3b587eff424b319db5268232d794bdc5e6013e39026978358aaf04598633586"
+      "bytes": 191,
+      "hash": "sha256:75b0df1ccf46aa6858e36b3cbdb97394bf40a7cee2558216d79b5a48cb2df769"
     },
     {
       "path": "sources/transcriptions/ustc-52.txt",
@@ -4411,11 +4091,6 @@
       "hash": "sha256:f4a7eab8c900e507c5faf3342a14732a160a95ebb0e8907b39ea5a2f5f4bd844"
     },
     {
-      "path": "sources/transcriptions/ustc-8.txt",
-      "bytes": 713,
-      "hash": "sha256:f97fec7b116b697745b08bb3c0ba922749568c1a86db44d984a45b1488e5ec94"
-    },
-    {
       "path": "sources/transcriptions/ustc-9.txt",
       "bytes": 644,
       "hash": "sha256:e41a79fed03dcd7f30eb3668d3f00a2aec3e0eaa1793986aa3dc78a4e82d291c"
@@ -4458,7 +4133,7 @@
     {
       "path": "scripts/inputs/recovered/replay_audit.json",
       "bytes": 6696,
-      "hash": "sha256:b3c72ac65a2aba6f09dde3205c4d74ef765045cbb2b7c724150e0b831d63dc6e"
+      "hash": "sha256:d5617c3fd3abd5672f9890bcd38561e215aa2aae48806b93e148ddac56816b74"
     },
     {
       "path": "scripts/inputs/recovered/representative_features.json",
@@ -4477,13 +4152,18 @@
     },
     {
       "path": "scripts/inputs/segmentation_audit.json",
-      "bytes": 1525142,
-      "hash": "sha256:d822d23ae61218b1043863f7b6065c8a1816013b99aaf500b2338690e07fb1de"
+      "bytes": 1527780,
+      "hash": "sha256:5715f024a3acba87cd05fe7c7b92cdaebe7400dbca23179ae7400b5b172b3f5b"
+    },
+    {
+      "path": "scripts/inputs/source_comparison.json",
+      "bytes": 369249,
+      "hash": "sha256:db92541380bace4c8140d3eda54d107fad3d335d26dc17df635578e02c5e64bd"
     },
     {
       "path": "scripts/inputs/source_evidence.json",
-      "bytes": 12335,
-      "hash": "sha256:5916e71fbc6930099d43ca656c0df60b4ca4dd1ac02a0563f19694378fce8391"
+      "bytes": 12600,
+      "hash": "sha256:e6c6f9420ab3eb60cbedf090f93eb10674618dd7277bba0f7ec8d8327d8840ce"
     },
     {
       "path": "scripts/inputs/source_screen.json",
@@ -4619,8 +4299,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "One title-page record per item; selected image and transcription access.",
-      "bytes": 438245,
-      "hash": "sha256:b42868e4df216d2444367847583e4af8744f806f2a9893ee323ddd1cb092488e",
+      "bytes": 795068,
+      "hash": "sha256:8da787037bedd7d8b9c1d0834b01e32efaba92348aada6559aa66cf87ba199b7",
       "x-row-count": 845,
       "x-status": "incomplete",
       "schema": {
@@ -4643,6 +4323,21 @@
                 "handwritten_substitute",
                 "absent",
                 "unverified"
+              ]
+            }
+          },
+          {
+            "name": "source_comparison_status",
+            "type": "string",
+            "description": "matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json.",
+            "constraints": {
+              "enum": [
+                "matched",
+                "corrected",
+                "conflicting",
+                "no_local_image",
+                "missing_transcription",
+                "absent"
               ]
             }
           },
@@ -4781,8 +4476,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "All retained source-copy references and their individual image rights.",
-      "bytes": 356132,
-      "hash": "sha256:85b1b02263e016417d53dc45b8eacb5579efaa3e417c70942e353ed5cf0df781",
+      "bytes": 376861,
+      "hash": "sha256:53d6bdbac29aa47ed56bc02257360eb1c2e958a070b407dc0c0e5494dc2bc9bf",
       "x-row-count": 1236,
       "x-status": "incomplete",
       "schema": {
@@ -4891,9 +4586,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 2583100,
-      "hash": "sha256:e796465926849624b2bbd6b54cfee86cd489377271ba99b59f1b8a9977ad0733",
-      "x-row-count": 9036,
+      "bytes": 2464520,
+      "hash": "sha256:32c78c64a5c08de8bbaeec1cec4286eb0cdf57aeb7c0d2964b0c1b0e42af5a54",
+      "x-row-count": 8619,
       "x-status": "incomplete",
       "schema": {
         "fields": [
@@ -4997,9 +4692,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Item-level interpretations and explicit analysis memberships.",
-      "bytes": 5405206,
-      "hash": "sha256:95a449e7136de13a056f3d3a7c07ad07403b581d75e4ac2777fd3330b4d57f92",
-      "x-row-count": 34715,
+      "bytes": 5165142,
+      "hash": "sha256:6c28fec7af21768296fbd25c8c842fdb835f759da117895bf7e36e6bb7edfa4b",
+      "x-row-count": 33153,
       "x-status": "incomplete",
       "schema": {
         "fields": [
@@ -5093,9 +4788,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Annotation-to-segment links identifying reproducible recovered-rule lexical triggers; not newly reviewed semantic interpretations.",
-      "bytes": 193041,
-      "hash": "sha256:91380e5d110cfd940738930c44045ebbf2fb1db7b46cb06d3d0c2d6fdc8184a3",
-      "x-row-count": 4196,
+      "bytes": 184209,
+      "hash": "sha256:3329d643283fe1c5261268ec4d221ef0285610e1a7a7e0d4f0bc1403368f3255",
+      "x-row-count": 4004,
       "x-status": "incomplete",
       "schema": {
         "fields": [

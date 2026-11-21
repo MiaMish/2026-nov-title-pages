@@ -2,7 +2,7 @@
 
 Companion dataset for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**.
 
-**Status: incomplete. Version 0.4.0, prepared 21 November 2026.** This development package has not been deposited in Zenodo. Data, documentation and research classifications use CC BY 4.0; scripts use MIT. Third-party image and transcription rights remain separate; see `LICENSE.md`.
+**Status: incomplete. Version 0.5.0, prepared 21 November 2026.** This development package has not been deposited in Zenodo. Data, documentation and research classifications use CC BY 4.0; scripts use MIT. Third-party image and transcription rights remain separate; see `LICENSE.md`.
 
 ## Scope
 
@@ -41,15 +41,30 @@ That reason is assigned to 222 items explicitly tagged `origin_eip_csv` in the i
 
 `data/` contains 14 CSV resources. `datapackage.json` supplies field schemas, primary and foreign keys, row counts, checksums, asset checksums and completion status. `CODEBOOK.md` defines every column and the counting rules. `classification_scheme.csv` defines the categories. Some resources have headers only because no verified records have yet been established for them; this is distinct from a negative research finding.
 
-Each item has one title-page record. `title_page_sources.csv` preserves multiple source-copy references, access links and rights statements without treating them as additional items. Only a matching image with recorded redistribution permission is included. Image files keep their original format and are copied without modification. The existence of a file does not establish researcher examination. Copy-specific visual readings and author decisions are recorded in `scripts/inputs/source_evidence.json`; most imported transcriptions remain unverified against a particular copy. `title_page_status` distinguishes established printed pages, the author-approved handwritten substitute, an absent title page, and unverified cases.
+Each item has one title-page record. `title_page_sources.csv` preserves multiple source-copy references, access links and rights statements without treating them as additional items. Only a matching image with recorded redistribution permission is included. Image files keep their original format and are copied without modification. The existence of a file does not establish researcher examination. Copy-specific visual readings and author decisions are recorded in `scripts/inputs/source_evidence.json`; source-comparison outcomes are recorded separately from physical-copy provenance. Visual agreement does not reconstruct the original copy used for an imported transcription. `title_page_status` distinguishes established printed pages, the author-approved handwritten substitute, an absent title page, and unverified cases.
 
 ## Title-page evidence assessment
 
 Seven missing title transcriptions were recovered by visual reading: `Venice_1491`, `4ZSED7`, `MM0YD0`, `Venice_1647`, `2BRI1Z`, `bib-90` and `WNYVAP`. Their methods and source qualifications are explicit. Newly supplied public-domain images are credited to Boston Public Library, Universitätsbibliothek Heidelberg and ETH-Bibliothek Zürich. The Boston mathematical section is catalogued as 1492; its undated title leaf is retained under the author's 1491 item date, with the discrepancy documented.
 
-`s.l_1650` has no title page and remains bibliographic only. The author has approved the handwritten title of `bib-174` for equivalent analysis, but its wording has not yet been verified from the handwriting. Fifteen records currently have no title transcription, including these two cases. No title-page semantic annotations or segments are exported for records without title text; absence of those records means unassessed, not a negative finding. Historical assignments remain recoverable in the input snapshot. Newly recovered text does not automatically validate or revise the historical marker decisions.
+`s.l_1650` has no title page; the available `Venice_1482` leaf is the opening of Book I rather than a separate title page. Both remain bibliographic records and are excluded from title-page analysis by author decision. The author has approved the handwritten title of `bib-174` for equivalent analysis, but its wording remains unavailable.
 
-The local-image inventory was screened using OCR word coverage for 766 items; 62 had text but no matching local image, and 17 had neither. `scripts/inputs/source_screen.json` records that initial screen before the new recoveries. Scores support triage only. Visual inspection identified and excluded three incorrect image associations: a later Grandi title page under `GDC2CP`, a dedication leaf under `Cambridge_1665`, and a Mydorge page under `ustc-5`. Source-copy identity remains unverified unless explicitly recorded otherwise.
+All 845 items now have an explicit `source_comparison_status`:
+
+| Outcome | Items | Meaning |
+|---|---:|---|
+| matched | 710 | Visual title/work and available-imprint agreement |
+| corrected | 20 | Documented source-based corrections to imported text |
+| conflicting | 37 | Unresolved work, printing, volume, page or text mismatch |
+| no_local_image | 60 | Imported text retained as explicitly unverified |
+| missing_transcription | 16 | No usable text, including two question-mark placeholders |
+| absent | 2 | Bibliographic-only records described above |
+
+This is an identity and substantive-text comparison, not exhaustive diplomatic proofreading or proof of the original physical-copy provenance. The item-specific audit, image filenames and SHA-256 hashes, corrections and limitations are in `scripts/inputs/source_comparison.json`. Seven previously recovered visual readings retain their more detailed witness records in `source_evidence.json`. The initial OCR screen in `source_screen.json` is provenance for triage, not validation.
+
+The package distributes 790 usable transcriptions and 25 matching images with recorded redistribution permission. Conflicting, missing-text and absent-title-page records have no distributed transcription, segments or title-page semantic classifications. Original imports remain in the frozen snapshot, so exclusions are reviewable. The 60 texts without a usable local image remain unverified; retaining them does not assert that their source-copy identity is established. Correcting a transcription does not validate the historical classifications attached to its surviving passages.
+
+The review detected a systematic mismatch between numbered `ustc-` item keys and local image filenames. Visually supported associations are documented, but a reassignment does not transfer another source row’s permissions. Images without a confirmed matching copy/rights association are not bundled. Multivolume transcriptions corrected in this pass are restricted to the inspected general or specified volume title; unseen additional volume titles are not combined with it. Missing or withheld text does not establish that a historical title page never existed.
 
 Historical extraction strings joined by ` | ` are split. Only uniquely located literal transcription spans are published as segments, with exact character offsets. Ambiguous and unmatched extractions are retained as provenance in `scripts/inputs/segmentation_audit.json`; they are not treated as continuous text or supporting passages. Category assignments remain unverified interpretations. Illustration coding excludes printer's devices, small ornaments, basic frames and bleed-through; scenes, portraits and mathematical diagrams qualify. Values remain unknown except for individually examined pages.
 

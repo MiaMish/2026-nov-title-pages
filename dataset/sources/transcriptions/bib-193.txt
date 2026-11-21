@@ -3,7 +3,6 @@ VULGAR,
 DECIMAL,
 INSTRUMENTAL,
 ALGEBRAICAL.
-John Barnardiston
 
 In Four Parts.
 

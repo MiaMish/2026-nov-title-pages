@@ -1,6 +1,6 @@
 # Codebook
 
-Status: incomplete development version 0.4.0.
+Status: incomplete development version 0.5.0.
 
 ## Layers and keys
 
@@ -20,7 +20,9 @@ The recovered eight-way assignments reproduce the 78-item historical heuristic. 
 
 ## Transcriptions and segments
 
-Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded, except that the author has explicitly accepted the handwritten title of bib-174 as a substitute; its text remains unavailable pending verification. s.l_1650 has no title page and is excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.
+Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded, except that the author has explicitly accepted the handwritten title of bib-174 as a substitute; its text remains unavailable pending verification. s.l_1650 has no title page; Venice_1482 has an opening heading rather than a separate title page. Both remain bibliographic records and are excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.
+
+All 845 items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. Corrected marks documented changes to imported text. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.
 
 A segment is a literal span of the distributed transcription, carrying an imported category assignment. Joined historical extractions are split at ` | `, then aligned conservatively after normalization of case, whitespace, compatibility ligatures/long s and line-wrap hyphenation. The original source substring and exact Unicode code-point offsets are exported. Ambiguous or unmatched extractions are omitted from segments and recorded in scripts/inputs/segmentation_audit.json; original values remain in the input snapshot. No reading order is inferred from feature columns. This verifies textual location, not semantic categorization or source-copy identity. Items without title text receive no title-page semantic annotations. The 26 Appendix A categories and three additional extraction categories are defined separately from their observed assignments. Empty categories do not imply assessed absence.
 
@@ -70,6 +72,7 @@ Primary key: `item_id`.
 |---|---|
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `title_page_status` | printed or handwritten_substitute where established by source inspection/author decision; absent for an established missing title page; unverified otherwise. Unavailable text does not establish absence. |
+| `source_comparison_status` | matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json. |
 | `holding_institution` | Explicitly recorded holding institution; not inferred from a website domain. |
 | `shelfmark` | Shelfmark/copy description as retained by the source metadata. |
 | `source_url` | Source-copy access link as recorded; not a blanket catalogue provenance claim. |

@@ -1,6 +1,3 @@
-[General title page]: CHRISTOPHORI CLAVII BAMBERGENSIS E Societate IESV OPERA MATHEMATICA V. Tomis distributa. Ab auctore nunc denuo correcta, et plurimis locis aucta. Ad Reverendiss. et Illustriss. Principem ac Dominum, D. JOANNEM GODEFRIDVM EPISCOpum Bambergensem &c.
-[Additional title page for vol. 1]: CHRISTOPHORI CLAVII BAMBER-GENSIS E SOCIETATE IESV, OPERVM MATHEMATICORVM
-TOMVS PRIMVS. Complectens Commentaria In Euclidis Ele-menta Geometrica, In Sphærica Theodosij, Sinuum, Tangentium & Secantium rationem & Canones: Tractationem triangulorum, tum rectilineorum, tum sphæricorum.
+CHRISTOPHORI CLAVII BAMBERGENSIS E Societate IESV OPERA MATHEMATICA V. Tomis distributa. Ab auctore nunc denuo correcta, et plurimis locis aucta. Ad Reverendiss. et Illustriss. Principem ac Dominum, D. JOANNEM GODEFRIDVM EPISCOpum Bambergensem &c.
 
-[General title page] MOGVNTIAE Sumptibus Antonij Hierat Excudebat Reinhardus Eltz Cum gratia et privilegio Sac. Cæs. Maiest. Anno M. DCXII.
-[Additional title page for vol. 1] MOGVNTIÆ, Sumptibus ANTONII HIERAT, excudebat REINHARDVS ELTZ. Cum Gratia & priuilegio Sacræ Cæsareæ Maiestatis. ANNO M. DC. XI.
+MOGVNTIAE Sumptibus Antonij Hierat Excudebat Reinhardus Eltz Cum gratia et privilegio Sac. Cæs. Maiest. Anno M. DCXII.
