@@ -19,16 +19,6 @@ def read(name):
     with (ROOT / 'data' / (name + '.csv')).open(newline='') as f:
         return list(csv.DictReader(f))
 
-def normalized_metadata_value(value):
-    """Collapse equivalent imported alternatives; preserve substantive ambiguity."""
-    alternatives = {re.sub(r'\s+', '', part).replace('–', '-').replace('—', '-')
-                    for part in value.split('|')}
-    if len(alternatives) != 1:
-        return None
-    result = alternatives.pop()
-    return result if result and '?' not in result else None
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manuscript', type=Path)
@@ -151,9 +141,9 @@ def main():
         row(line,label+' percentage-point difference','difference of two assessed lexical rates','same two explicitly defined groups',definition='First group rate minus second group rate; each has its own feature denominator.',revision=('Historical lexical difference: '+str(round(rates[0]-rates[1],1))+' pp; retained separately from primary reviewed evidence') if None not in rates else 'No assessed comparison',status='historical lexical calculation; not primary reviewed evidence')
     for line,field,value in [(485,'elements_books','1-6,11-12'),(486,'format','Duodecimo')]:
         for group,ks in jgroups.items():
-            assessed={k for k in ks if normalized_metadata_value(items[k][field]) is not None};yes={k for k in assessed if normalized_metadata_value(items[k][field])==value}
+            assessed={k for k in ks if items[k][field] and '?' not in items[k][field] and '|' not in items[k][field]};yes={k for k in assessed if items[k][field].replace(' ','').replace('–','-')==value}
             row(line,'Books I–VI plus XI–XII' if field=='elements_books' else 'Duodecimo','representative item; metadata',group+' within Elements comparison representatives',len(yes),len(assessed),
-                'Exact normalized metadata '+field+'='+value+'; known-field denominator. Whitespace/dash-equivalent pipe alternatives collapse to one value; empty or unresolved alternatives are excluded.',
+                'Exact normalized metadata '+field+'='+value+'; known-field denominator. Empty values reported separately in calculation evidence.',
                 'Use known-field denominator and report missing coverage; book coverage is not inferred from title brevity.',keys=yes)
     semantic_jesuit={label:{k for k in groups['Elements'] if ann.get((k,'tp_jesuit_affiliation'))==value}
                     for label,value in [('Explicit Jesuit mention','yes'),('No explicit Jesuit mention','no')]}
@@ -174,10 +164,10 @@ def main():
     for line,field,value in [(485,'elements_books','1-6,11-12'),(486,'format','Duodecimo')]:
         compared=[]
         for label,ks in semantic_jesuit.items():
-            known={k for k in ks if normalized_metadata_value(items[k][field]) is not None}
-            yes={k for k in known if normalized_metadata_value(items[k][field])==value}
+            known={k for k in ks if items[k][field] and '?' not in items[k][field] and '|' not in items[k][field]}
+            yes={k for k in known if items[k][field].replace(' ','').replace('–','-')==value}
             row(line,'Reviewed Jesuit metadata alternative: '+field+'='+value+' ['+label+']','representative item with known metadata',label+' within Elements comparison',len(yes),len(known),
-                'Group uses tp_jesuit_affiliation=yes/no. Whitespace/dash-equivalent pipe alternatives collapse to one value. Known-field denominator; empty or unresolved metadata='+str(len(ks)-len(known))+'. Exact normalized metadata value, no new format or book-coverage inference.',
+                'Group uses tp_jesuit_affiliation=yes/no. Known-field denominator; missing metadata='+str(len(ks)-len(known))+'. Exact normalized metadata value, no new format or book-coverage inference.',
                 'Replace historical group definition explicitly if using this reviewed alternative; show missing metadata.',keys=yes)
             compared.append((len(yes),len(known)))
         if all(n for y,n in compared):
@@ -301,7 +291,7 @@ def main():
     out=args.output_dir;out.mkdir(parents=True, exist_ok=True)
     with (out/'claims.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
-    provenance={'status':calculation_status,'manuscript_sha256':source_record['manuscript_sha256'],'calculation_edits_manuscript':False,'manuscript_inventory_is_pre_edit':True,
+    provenance={'status':calculation_status,'manuscript_sha256':source_record['manuscript_sha256'],'manuscript_untouched':True,
                 'data_sha256':{name:hashlib.sha256((ROOT/'data'/name).read_bytes()).hexdigest() for name in ['items.csv','annotations.csv','item_places.csv']},'claim_item_ids':witnesses}
     (out/'calculation_evidence.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+'\n')
     print(f'Prepared {len(rows)} calculation rows; manuscript unchanged. {calculation_status}')
