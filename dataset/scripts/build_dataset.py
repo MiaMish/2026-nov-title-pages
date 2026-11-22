@@ -79,6 +79,53 @@ CLAIMS = {
 }
 
 
+def orient_suspected_reprints(items, policy):
+    """Orient retained candidate pairs by date, without inferring new genealogy."""
+    by_id = {row['item_id']:row for row in items}
+    pairs = {}
+    for row in items:
+        if row['suspected_reprint_of']:
+            pair = tuple(sorted((row['item_id'],row['suspected_reprint_of'])))
+            pairs.setdefault(pair, []).append([row['item_id'],row['suspected_reprint_of']])
+        row['suspected_reprint_of'] = ''
+    suppressed = {tuple(sorted(entry['item_ids'])):entry['reason'] for entry in policy['suppressed_pairs']}
+    exceptions = {tuple(sorted((entry['item_id'],entry['earlier_item_id']))):entry for entry in policy.get('same_year_exceptions',[])}
+    targets, decisions = {}, []
+    for pair, original in sorted(pairs.items()):
+        x,y = pair
+        record = {'item_ids':list(pair),'original_directions':sorted(original)}
+        if pair in suppressed:
+            record.update(outcome='withheld', reason=suppressed[pair])
+        elif by_id[x]['year_start']==by_id[y]['year_start']:
+            if pair in exceptions:
+                entry=exceptions[pair];later,earlier=entry['item_id'],entry['earlier_item_id']
+                targets.setdefault(later,set()).add(earlier)
+                record.update(outcome='author_confirmed_same_year_exception',item_id=later,earlier_item_id=earlier)
+            else:
+                scores={key:sum(bool(by_id[key][field]) for field in policy['same_year_completeness_fields']) for key in pair}
+                preferred=min(pair,key=lambda key:(-scores[key],key))
+                other=y if preferred==x else x
+                targets.setdefault(other,set()).add(preferred)
+                record.update(outcome='same_year_metadata_convention',item_id=other,earlier_item_id=preferred,
+                              completeness_scores=scores,meaning='Direction chosen by metadata completeness, then item ID; no within-year chronology inferred.')
+        else:
+            later,earlier = (x,y) if int(by_id[x]['year_start'])>int(by_id[y]['year_start']) else (y,x)
+            targets.setdefault(later,set()).add(earlier)
+            record.update(outcome='oriented_later_to_earlier',item_id=later,earlier_item_id=earlier)
+        decisions.append(record)
+        if record['outcome'].startswith('withheld'):
+            for key in pair:
+                by_id[key]['notes'] += ' Retained relationship '+x+' / '+y+' not exported as suspected_reprint_of: '+record['reason']
+    for key, candidates in sorted(targets.items()):
+        if len(candidates)!=1:
+            raise ValueError('Multiple suspected predecessor candidates need a source decision: '+key)
+        target=next(iter(candidates));by_id[key]['suspected_reprint_of']=target
+        by_id[key]['notes'] += ' Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy.'
+    return {'policy_reference':'scripts/inputs/reprint_relationship_policy_2026-11-22.json',
+            'original_directed_links':sum(len(v) for v in pairs.values()),'candidate_pairs':len(pairs),
+            'exported_links':len(targets),'decisions':decisions}
+
+
 def build(args):
     snapshot = json.loads((ROOT / INPUT).read_text())
     release_path = ROOT / "scripts/inputs/release_freeze.json"
@@ -105,9 +152,6 @@ def build(args):
     representative_features = json.loads((ROOT / recovered_path / "representative_features.json").read_text())
     previous_assets = json.loads((ROOT / "datapackage.json").read_text()).get("x-assets", []) if (ROOT / "datapackage.json").exists() else []
     tables = {name: [] for name in TABLES}
-    for entry in merges:
-        tables["item_aliases"].append(dict(alias_id=entry["alias_id"], item_id=entry["item_id"],
-            source_reference="scripts/inputs/item_merges.json", notes=entry["reason"] + " " + entry["decision_source"]))
     scheme = tables["classification_scheme"]
     category_ids = set()
 
@@ -248,7 +292,7 @@ def build(args):
                                     year_end=dates[-1] if dates else "", ustc_id=decision.get("ustc_id", ustc_verification.get(key, {}).get("ustc_id", clean(row["ustc_id"]))),
                                     bibliographic_category=decision.get("bibliographic_category", "Elements" if is_elements else "other mathematical book"),
                                     format=metadata_correction.get("format", format_map.get(row["format"], "")), languages=", ".join(languages),
-                                    elements_books=coverage, reprint_of=related if related in active_keys else "", notes=notes))
+                                    elements_books=coverage, suspected_reprint_of=related if related in active_keys else "", notes=notes))
         for scope, members in snapshot["scope"].items():
             member = key in members or any(alias in members for alias in merged_aliases)
             if scope == "elements_representatives_1482_1705":
@@ -568,8 +612,9 @@ def build(args):
             raise ValueError("Person/inclusion review text changed: " + key)
         text = text_path.read_text()
         reference = "scripts/inputs/item_reviews.json#/items/" + key
-        annotation(key, "research_inclusion_rationale", reviewed["inclusion_rationale"], "source_reading", reference, "reviewed")
-        tables["annotations"][-1]["notes"] = (reviewed["inclusion_scope"] + " " + reviewed.get("bibliographic_category_review", "")).strip()
+        if reviewed.get("inclusion_rationale"):
+            annotation(key, "research_inclusion_rationale", reviewed["inclusion_rationale"], "source_reading", reference, "reviewed")
+            tables["annotations"][-1]["notes"] = (reviewed["inclusion_scope"] + " " + reviewed.get("bibliographic_category_review", "")).strip()
         for index, role in enumerate(reviewed["roles"]):
             start, end = role["start_offset"], role["end_offset"]
             if text[start:end] != role["role_as_recorded"]:
@@ -599,6 +644,12 @@ def build(args):
             path = (ROOT / relative).resolve()
             if path.is_relative_to(ROOT / "sources") and path.is_file():
                 path.unlink()
+    # Retired release resources: alias mappings remain in item_merges.json; optional enrichment was not undertaken.
+    for retired in ["item_aliases", "person_links", "regions", "place_regions"]:
+        (ROOT / "data" / (retired + ".csv")).unlink(missing_ok=True)
+    relationship_policy = json.loads((ROOT/'scripts/inputs/reprint_relationship_policy_2026-11-22.json').read_text())
+    relationship_audit = orient_suspected_reprints(tables['items'],relationship_policy)
+    (ROOT/'scripts/inputs/reprint_relationship_resolution.json').write_text(json.dumps(relationship_audit,ensure_ascii=False,indent=2)+'\n')
     for name, fields in TABLES.items():
         rows = sorted(tables[name], key=lambda r: tuple(str(r.get(k, "")) for k in PRIMARY[name]))
         with (ROOT / "data" / (name + ".csv")).open("w", encoding="utf-8", newline="") as handle:
@@ -647,8 +698,8 @@ def build(args):
                             for cid in ["in_comparison_1482_1705", "in_elements_representatives_1482_1705", "in_geography_1482_1705"]}
     codebook = ["# Codebook", "", "Version: " + version + ". Status: " + release_status + ".", "",
                 "## Layers and keys", "",
-                "Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, relationships and historical regions. `bibliographic_category` is an interpretation stored with the item metadata for convenience.", "",
-                "`item_aliases.csv` resolves author-approved duplicate identifiers to canonical items without adding to any denominator. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.", "",
+                "Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, and relationships. `bibliographic_category` is an interpretation stored with the item metadata for convenience.", "",
+                "`scripts/inputs/item_merges.json` preserves former-to-canonical identifiers and the author-approved duplicate decisions; these are correction provenance, not additional item records. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.", "",
                 "## Missing values and evidence", "",
                 "Empty CSV cells are missing. Explicit yes/no/unknown decisions are distinct from a missing annotation. Retained false markers describe the retained classification, not demonstrated historical absence. `retained_unverified` does not claim a new human review. `unreviewed` marks imported person relationships awaiting disambiguation. Historical annotation evidence links identify reproducible lexical triggers under the recovered rules. New tp_ annotations instead contain documented source readings under the author-approved scheme, with literal wording links where aligned; image-only readings remain explicit in their source record. Philological and symbolic methods are active under approved-2; category-specific assessed denominators and uncertainty are required, and unreviewed methods remain unassessed. Source-based contributor roles and inclusion rationales have their own methods and references. No cross-item or merely nearby segment is used as evidence.", "",
                 "## Recovered historical rules", "",
@@ -659,7 +710,7 @@ def build(args):
                 "All retained items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. author_verified_text instead means complete EiP text verified by the author without local image inspection; these readings retain a text digest and an explicitly null image digest. The author confirmed the three Chinese headings are complete and selected volume1 for two multi-volume imports. Corrected marks documented changes to imported text. A remote witness may establish verification without a bundled image: its exact image URL, leaf identifier, hash, edition comparison and copy-specific rights are retained in the comparison record. Internet Archive scan leaf numbers refer to exact JP2 members, not an assumed equivalence with page-labelled JPEG downloads. Bounded searches of the initial 60 no-local-image records are in `scripts/inputs/source_search.json`; five witnesses were initially accepted. Later author verification of complete EiP texts is recorded separately in eip_author_text_verification_2026-11-22.json; current source outcomes distinguish it from image inspection. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.", "",
                 "A segment is a literal span of the distributed transcription, carrying an imported category assignment. Joined historical extractions are split at ` | `, then aligned conservatively after normalization of case, whitespace, compatibility ligatures/long s and line-wrap hyphenation. The original source substring and exact Unicode code-point offsets are exported. Ambiguous or unmatched extractions are omitted from segments and recorded in scripts/inputs/segmentation_audit.json; original values remain in the input snapshot. No reading order is inferred from feature columns. This verifies textual location, not semantic categorization or source-copy identity. Items without title text receive no title-page semantic annotations. The 26 Appendix A categories and three additional extraction categories are defined separately from their observed assignments. Empty categories do not imply assessed absence.", "",
                 "## Reproduction and counting", "",
-                f"The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain {counts['items']} items, with {release_scope_counts['in_comparison_1482_1705']} comparison representatives, {release_scope_counts['in_elements_representatives_1482_1705']} Elements representatives and {release_scope_counts['in_geography_1482_1705']} Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_aliases.csv resolves duplicate identifiers without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.", "",
+                f"The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain {counts['items']} items, with {release_scope_counts['in_comparison_1482_1705']} comparison representatives, {release_scope_counts['in_elements_representatives_1482_1705']} Elements representatives and {release_scope_counts['in_geography_1482_1705']} Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_merges.json resolves original duplicate identifiers during rebuilding without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.", "",
                 "Date filtering and quarter-century assignment use year_start. By author instruction, London_1680–81 is dated to 1680, Mainz_1611_1612 to 1611, and bib-248 to 1491; year_end equals year_start for these items, and their source dates are preserved in notes. Language capitalization is normalized and comma-separated languages are counted individually; multilingual items can contribute to several denominators. Firenze is normalized to Florence and Louvain to Leuven, with original labels preserved in item_places.place_as_recorded. Profiles group the complete literal author/editor string; they are not automatically individual-person counts or established textual lineages.", "",
                 "`reprint_of` imports the explicit related-item field from elements-dh's selected-studies metadata export. Where that field has no entry, an explicit two-member reprint cluster with both members included supplies an unambiguous related-item link; its cluster ID is recorded in notes. Larger or conflicting clusters do not generate arbitrary targets. Reciprocal and forward-date links record related items, not a demonstrated chronological genealogy. Only in-package targets are foreign-keyed; references to outside targets are preserved in item notes and the source snapshot. Representative mapping remains a separate analytical mapping. Classifications are exported only for their own representative items; no semantic flags are silently propagated to other title pages.", "",
                 "The reason included in 'Euclid in print' catalog is assigned from explicit origin_eip_csv membership in the imported corpus metadata. Absence of that provenance tag does not establish that an item is absent from the catalogue. Other inclusion rationales remain unassigned until documented. See the catalogue reference in README.md.", "",

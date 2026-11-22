@@ -75,17 +75,31 @@ def main():
     for row in data["items"]:
         require(not row["year_start"] or int(row["year_start"]) <= int(row["year_end"]), "Invalid year range: " + row["item_id"])
         require(row["year_start"] and 1482 <= int(row["year_start"]) <= int(row["year_end"]) <= 1705, "Item outside finalized date scope: " + row["item_id"])
-        require(not row["reprint_of"] or row["reprint_of"] != row["item_id"], "Self-reprint relationship")
+        require(not row["suspected_reprint_of"] or row["suspected_reprint_of"] != row["item_id"], "Self-reprint relationship")
     merges = json.loads((ROOT / "scripts/inputs/item_merges.json").read_text())
     expected_populations = merges["expected_populations"]
     require(len(data["items"]) == expected_populations["items"], "Curated item population changed")
-    aliases = {r["alias_id"]: r["item_id"] for r in data["item_aliases"]}
-    require(aliases == {r["alias_id"]: r["item_id"] for r in merges["merges"]}, "Alias table differs from author merge decisions")
+    aliases = {r["alias_id"]: r["item_id"] for r in merges["merges"]}
+    require(len(aliases) == len(merges["merges"]), "Duplicate source identifiers in merge provenance")
+    require(set(aliases.values()) <= indexes["items"]["item_id"], "Merge provenance points outside retained items")
     require(not set(aliases) & indexes["items"]["item_id"], "Merged alias still counted as an item")
     require(indexes["persons"]["person_id"] == indexes["item_persons"]["person_id"], "Unused person records remain")
     require(indexes["places"]["place_id"] == indexes["item_places"]["place_id"], "Unused place records remain")
     require(not ({"Firenze", "Louvain"} & indexes["places"]["preferred_name"]), "Unnormalized place identities remain")
     items = {r["item_id"]: r for r in data["items"]}
+    for key,row in items.items():
+        target=row['suspected_reprint_of']
+        if target:
+            require(int(row['year_start'])>=int(items[target]['year_start']), 'Suspected reprint points to a later date: '+key)
+    relation_policy=json.loads((ROOT/'scripts/inputs/reprint_relationship_policy_2026-11-22.json').read_text())
+    relation_audit=json.loads((ROOT/'scripts/inputs/reprint_relationship_resolution.json').read_text())
+    expected_relations={x['item_id']:x['earlier_item_id'] for x in relation_audit['decisions'] if 'earlier_item_id' in x}
+    require({k:r['suspected_reprint_of'] for k,r in items.items() if r['suspected_reprint_of']}==expected_relations, 'Exported suspected relationships differ from resolution audit')
+    for decision in relation_audit['decisions']:
+        if decision['outcome']=='same_year_metadata_convention':
+            pair=decision['item_ids'];scores={k:sum(bool(items[k][f]) for f in relation_policy['same_year_completeness_fields']) for k in pair}
+            require(scores==decision['completeness_scores'], 'Same-year metadata score changed')
+            require(decision['earlier_item_id']==min(pair,key=lambda k:(-scores[k],k)), 'Same-year tie-break changed')
     curation = json.loads((ROOT / "scripts/inputs/curation.json").read_text())
     for key, decision in curation["date_decisions"].items():
         require(items[key]["year_start"] == items[key]["year_end"] == str(decision["year"]), "Curated date not applied: " + key)

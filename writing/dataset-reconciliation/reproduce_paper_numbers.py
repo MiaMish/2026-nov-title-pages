@@ -63,7 +63,7 @@ def main():
             result[label]["jesuit_comparison"] = {label: {"items": len(group), "features": {c: rate(group, c) for c in MEDIATION + ["claim_utility_practice_application", "claim_visual_material_aids", "claim_ancient_authority_restoration"]}, "formats": dict(Counter(items[k]["format"] or "unknown" for k in group))} for label, group in [("marked", jesuit), ("other", other)]}
             result[label]["jesuit_by_language"] = {language: rate([k for k in keys if language in [v.strip() for v in items[k]["languages"].split(",")]], "jesuit_marked") for language in languages}
     result["scope_counts"] = {category: sum(yes(k, "in_" + category) for k in items) for category in ["comparison_1482_1705", "elements_representatives_1482_1705", "geography_1482_1705"]}
-    result["metadata_reprint_links"] = sum(bool(row["reprint_of"]) for row in items.values())
+    result["suspected_reprint_links"] = sum(bool(row["suspected_reprint_of"]) for row in items.values())
     title_pages = read("title_pages")
     result["source_evidence"] = {
         "comparison_outcomes": dict(sorted(Counter(row["source_comparison_status"] for row in title_pages).items())),

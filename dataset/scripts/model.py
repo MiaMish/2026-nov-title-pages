@@ -1,8 +1,7 @@
 """Schemas for the companion dataset. Python standard library only."""
 
 TABLES = {
-    "items": "item_id short_title year_start year_end ustc_id bibliographic_category format languages elements_books reprint_of notes",
-    "item_aliases": "alias_id item_id source_reference notes",
+    "items": "item_id short_title year_start year_end ustc_id bibliographic_category format languages elements_books suspected_reprint_of notes",
     "title_pages": "item_id title_page_status source_comparison_status holding_institution shelfmark source_url facsimile_url image_path transcription_path transcription_source transcription_method image_examined has_illustration image_rights_statement image_rights_url image_redistribution_status rights_basis rights_checked_date transcription_rights_statement notes",
     "title_page_sources": "source_id item_id source_url facsimile_url shelfmark volume source_image_filename image_rights_statement image_rights_url image_redistribution_status rights_basis rights_checked_date notes",
     "segments": "segment_id item_id segment_order category_id text start_offset end_offset review_status source_reference notes",
@@ -10,46 +9,38 @@ TABLES = {
     "annotation_evidence": "annotation_id segment_id",
     "classification_scheme": "category_id category_group label definition applies_to value_type allowed_values decision_rule",
     "persons": "person_id preferred_name identification_note",
-    "person_links": "person_id link_type url",
     "item_persons": "item_id person_id relationship_type name_as_recorded role_as_recorded adapter_profile_id adapter_profile_label evidence_segment_id source_reference review_status notes",
     "places": "place_id preferred_name identification_note",
     "item_places": "item_id place_id relationship_type place_as_recorded source_reference notes",
-    "regions": "region_id region_name region_scheme definition source_reference",
-    "place_regions": "place_id region_id notes",
 }
 TABLES = {name: columns.split() for name, columns in TABLES.items()}
 
 PRIMARY = {
-    "item_aliases": ["alias_id"],
     "items": ["item_id"], "title_pages": ["item_id"],
     "title_page_sources": ["source_id"], "segments": ["segment_id"],
     "annotations": ["annotation_id"], "classification_scheme": ["category_id"],
-    "persons": ["person_id"], "places": ["place_id"], "regions": ["region_id"],
+    "persons": ["person_id"], "places": ["place_id"],
     "annotation_evidence": ["annotation_id", "segment_id"],
-    "person_links": ["person_id", "link_type", "url"],
     "item_persons": ["item_id", "person_id", "relationship_type"],
     "item_places": ["item_id", "place_id", "relationship_type"],
-    "place_regions": ["place_id", "region_id"],
 }
 
 FOREIGN = {}
 for table, columns in TABLES.items():
     links = []
     for field, resource, key in [
-        ("item_id", "items", "item_id"), ("reprint_of", "items", "item_id"),
+        ("item_id", "items", "item_id"), ("suspected_reprint_of", "items", "item_id"),
         ("category_id", "classification_scheme", "category_id"),
         ("person_id", "persons", "person_id"), ("place_id", "places", "place_id"),
-        ("region_id", "regions", "region_id"),
         ("annotation_id", "annotations", "annotation_id"),
         ("segment_id", "segments", "segment_id"),
         ("evidence_segment_id", "segments", "segment_id"),
     ]:
-        if field in columns and not (table == resource and field != "reprint_of"):
+        if field in columns and not (table == resource and field != "suspected_reprint_of"):
             links.append({"fields": [field], "reference": {"resource": resource, "fields": [key]}})
     FOREIGN[table] = links
 
 DESCRIPTIONS = {
-    "item_aliases": "Former item identifiers merged by a documented author decision; resolve to retained canonical items.",
     "items": "Included bibliographic items; item is a neutral research unit.",
     "title_pages": "One title-page record per item; selected image and transcription access.",
     "title_page_sources": "All retained source-copy references and their individual image rights.",
@@ -58,16 +49,12 @@ DESCRIPTIONS = {
     "annotation_evidence": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
     "classification_scheme": "Segmentation, semantic, historical and analysis-membership definitions.",
     "persons": "Literal bibliographic name identities; authority disambiguation is incomplete.",
-    "person_links": "External person authority and reference links.",
     "item_persons": "Bibliographic person relationships and literal adapter-profile groupings.",
     "places": "Distinct printing-place labels from frozen metadata.",
     "item_places": "Printing places attributed to items in frozen metadata.",
-    "regions": "Defined geographical analysis regions and grouping schemes.",
-    "place_regions": "Many-to-many place-to-region assignments.",
 }
 
 FIELD_NOTES = {
-    "alias_id": "Historical item identifier retained as an alias after a documented duplicate merge; not an additional item.",
     "source_comparison_status": "matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; author_verified_text: EiP text verified by the author without a local image inspection; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json.",
     "title_page_status": "printed or handwritten_substitute where established by source inspection/author decision; absent for an established missing title page; unverified otherwise. Unavailable text does not establish absence.",
     "item_id": "Stable item key, preserved verbatim from the research inputs.",
@@ -79,7 +66,7 @@ FIELD_NOTES = {
     "format": "Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 16=Sextodecimo, 18=Octodecimo.",
     "languages": "Comma-separated normalized bibliographic language names; not title-page language-transfer claims.",
     "elements_books": "Book coverage as retained in frozen Elements metadata, without silently revising it.",
-    "reprint_of": "Related included item ID from the explicit source reprint_of field, or an unambiguous two-member reprint cluster documented in notes; reciprocal and forward-date links do not imply chronological direction. Blank does not establish independence.",
+    "suspected_reprint_of": "Suspected reprint/predecessor candidate from retained source links or explicit two-member clusters. Later year points to earlier year; equal-year direction uses known author confirmation, otherwise metadata completeness and a stable ID tie-break. Same-year direction does not establish chronology; no verified textual genealogy is claimed. See reprint_relationship_policy_2026-11-22.json and the resolution audit. Blank does not establish independence.",
     "notes": "Source qualifications or factual processing notes; no editorial task placeholders.",
     "holding_institution": "Explicitly recorded holding institution; not inferred from a website domain.",
     "shelfmark": "Shelfmark/copy description as retained by the source metadata.",
@@ -113,7 +100,7 @@ FIELD_NOTES = {
     "method": "How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review.",
     "category_group": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership.",
     "label": "Human-readable category name.",
-    "definition": "Meaning and scope of the category or region.",
+    "definition": "Meaning and scope of the category.",
     "applies_to": "segment for segmentation categories; item for annotations.",
     "value_type": "text, boolean, or enum; booleans use yes/no/unknown.",
     "allowed_values": "JSON array of permitted values, or [] for unrestricted text.",
@@ -121,8 +108,6 @@ FIELD_NOTES = {
     "person_id": "Stable identifier derived from a literal normalized bibliographic name.",
     "preferred_name": "Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied.",
     "identification_note": "Identification basis and limits, where necessary.",
-    "link_type": "Named authority or reference service, such as VIAF or Wikipedia.",
-    "url": "External authority/reference URL.",
     "relationship_type": "adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations.",
     "name_as_recorded": "Name token retained from the bibliographic author/editor field.",
     "role_as_recorded": "Explicit historical role wording, only when supported; not inferred from a metadata association.",
@@ -131,9 +116,6 @@ FIELD_NOTES = {
     "evidence_segment_id": "Explicit supporting segment, when established; no heuristic evidence attribution.",
     "place_id": "Stable identifier for a distinct retained printing-place label.",
     "place_as_recorded": "Printing-place token retained from frozen item metadata.",
-    "region_id": "Region identifier defined in regions.csv.",
-    "region_name": "Human-readable region name.",
-    "region_scheme": "Named geographical grouping framework; analyses must select one scheme.",
 }
 
 ENUMS = {

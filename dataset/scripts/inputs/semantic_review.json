@@ -3194,13 +3194,15 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal personal service, without explicit named institution; institutional boundary uncertain.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Ingenieur du Tres-chrestien ROY",
             "locator": "Printed wording directly inspected on title leaf; image-only when not uniquely aligned in current transcription.",
             "alignment_status": "unmatched"
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Paris_1605"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -4090,15 +4092,17 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal professional appointment; educational/institutional credential boundary remains uncertain.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "der stadt Leyden Lantmeter ende Wijnroeyer",
             "locator": "Exact current transcription span checked against inspected title leaf.",
             "alignment_status": "aligned",
             "start_offset": 450,
             "end_offset": 492
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Leiden_1607"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -4318,15 +4322,17 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal engineer appointment; same boundary retained as Dou’s municipal office, without inferred university affiliation.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "der Loblichen Statt Zürich bestelten Ingenieur",
             "locator": "Exact current transcription span checked against inspected title leaf.",
             "alignment_status": "aligned",
             "start_offset": 338,
             "end_offset": 384
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/bib-30"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -4533,12 +4539,14 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "The inventor is a guard of a named duke; the title does not name a separate institutional body. Keep uncertainty rather than equating personal service with an academy credential.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "l'vn des Gardes de Monseigneur le Duc de Longueuille",
             "locator": "Identified title leaf; employment wording."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/ustc-27"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -5125,14 +5133,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal lecturer is an official credential, but no teaching institution is named; distinguish from institutional audience.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Lecteur du\nRoy ez Mathe-\nmatiques.",
             "start_offset": 86,
             "end_offset": 120,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/0NKS71"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -5725,14 +5735,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal engineer credential belongs to the inventor; institutional affiliation beyond royal service is unspecified.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "ALEAVME, Ingenieur\ndu ROY.",
             "start_offset": 383,
             "end_offset": 409,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/22INUJ"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -7187,14 +7199,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal lecturer credential does not name a teaching institution; institutional scope uncertain.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "LECTEVR DV\nROY EZ MATHEMATIQVES.",
             "start_offset": 50,
             "end_offset": 82,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/5J1UUA"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -9656,14 +9670,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal household engineer credential without a separately named institutional body.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Ingenieur du Serennissime Prince de\nGalles",
             "start_offset": 76,
             "end_offset": 118,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/9TXK4F"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -10281,14 +10297,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal personal service; named institution is not explicit.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Mathematico de su Magestad",
             "start_offset": 248,
             "end_offset": 274,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Alcala_1637"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -10511,14 +10529,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal office rather than named educational institution; credential boundary retained.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "der stadt Leyden Landtmeter ende Wijnroeyer",
             "start_offset": 455,
             "end_offset": 498,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1616"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -10954,14 +10974,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal appointment, without named educational institution.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "der stadt Leyden Landtmeter ende Wijnroeyer",
             "start_offset": 455,
             "end_offset": 498,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1626"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -12426,14 +12448,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Sworn surveyor and teacher, without named institution.",
+          "value": "no",
+          "rationale": "Sworn surveyor and teacher are advertised professions; no named employing body or explicit institutional appointment is stated. Preserve the occupational role separately, without inferring affiliation.",
           "evidence": {
             "wording": "Geswooren Landmeeter en Leermeester",
             "start_offset": 339,
             "end_offset": 374,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "professional descriptor only",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1695"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -13073,13 +13097,15 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal professional office; named educational institution absent.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Landt-meter ende Wijn-roeyer der Stadt LEYDEN",
             "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
             "alignment_status": "unmatched"
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1700b"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -13291,13 +13317,15 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal professional office; named educational institution absent.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Landt-meter ende Wijn-roeyer der Stadt LEYDEN",
             "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
             "alignment_status": "unmatched"
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1701"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -13708,14 +13736,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Lectureship located in Leiden; institution is not named.",
+          "value": "yes",
+          "rationale": "Author includes explicit academic office; institution unnamed as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Lector in de MATHESIS tot LEYDEN",
             "start_offset": 110,
             "end_offset": 142,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "academic office; institution unnamed",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Amsterdam_1702"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -13929,14 +13959,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Princely appointment; named institution boundary uncertain.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Fürstlichen Brandenb: bestalten Mathematicum",
             "start_offset": 717,
             "end_offset": 761,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Ansbach_1610"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -18809,14 +18841,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal surveying appointment, but named institution is not explicit.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Arpenteur juré ordinaire de sa Majesté",
             "start_offset": 635,
             "end_offset": 673,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Beaulieu-1"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -25087,14 +25121,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal readership appointment; institution not named.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Lecteur du Roy",
             "start_offset": 71,
             "end_offset": 85,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/E4JQEB"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -26522,14 +26558,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Personal princely appointment; named institution not explicit.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Cosmografo del Seren. Gran Duca di Toscana",
             "start_offset": 199,
             "end_offset": 241,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Florence_1573"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -30023,14 +30061,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Imperial personal appointment; institutional boundary uncertain.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "A S. C. Mᵗⁱˢ. S. Mathematico",
             "start_offset": 249,
             "end_offset": 277,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/I9PE2Y"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -30682,24 +30722,35 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Abbreviated possible order affiliation; no named teaching institution.",
+          "value": "yes",
+          "rationale": "Author includes explicit religious-order affiliation as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "ANDREAS ARZET S. I.",
             "start_offset": 214,
             "end_offset": 233,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "religious-order affiliation",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Innsbruck_1634"
         },
         "jesuit_affiliation": {
-          "value": "uncertain",
-          "rationale": "Likely Society of Jesus abbreviation, but full order wording is absent; do not infer from manuscript library ownership.",
+          "value": "yes",
+          "rationale": "Author confirms printed S.I. is explicit Society of Jesus affiliation; manuscript library ownership is excluded.",
           "evidence": {
             "wording": "ANDREAS ARZET S. I.",
             "start_offset": 214,
             "end_offset": 233,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "mention_roles": [
+            {
+              "person_identification": "Andreas Arzet",
+              "affiliation_wording": "S. I.",
+              "role": "named contributor who accommodated the demonstrations",
+              "scope": "Printed author/contributor attribution; no external person authority identification inferred."
+            }
+          ],
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Innsbruck_1634"
         },
         "other_religious_credential": {
           "value": "no",
@@ -32459,14 +32510,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Personal royal office; institution not named.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Lecteur du Roy",
             "start_offset": 190,
             "end_offset": 204,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/LQNZBJ"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -32870,14 +32923,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Pena’s royal personal office; named institution absent.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Regium Mathematicum",
             "start_offset": 61,
             "end_offset": 80,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Leiden_1599"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -33089,14 +33144,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Municipal office; named educational institution absent.",
+          "value": "yes",
+          "rationale": "Author includes explicit civic appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "der stadt Leyden Lantmeter",
             "start_offset": 399,
             "end_offset": 425,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "civic appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Leiden_1606"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -33297,14 +33354,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Professorship located in Leiden, without explicit institution name.",
+          "value": "yes",
+          "rationale": "Author includes explicit academic office; institution unnamed as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Professor Matheseos tot\nLeyden",
             "start_offset": 151,
             "end_offset": 181,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "academic office; institution unnamed",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/Leiden_1617"
         },
         "jesuit_affiliation": {
           "value": "no",
@@ -34958,14 +35017,16 @@
           }
         },
         "institutional_credential": {
-          "value": "uncertain",
-          "rationale": "Royal personal appointment; named institution absent.",
+          "value": "yes",
+          "rationale": "Author includes explicit court or sovereign appointment as an institutional credential. Printed wording concerns a contributor’s appointment/affiliation, not an intended institutional audience.",
           "evidence": {
             "wording": "Chiefe Engineer to his late Majesty",
             "start_offset": 126,
             "end_offset": 161,
             "locator": "Exact item transcription span checked against the identified title leaf."
-          }
+          },
+          "subtype": "court or sovereign appointment",
+          "author_decision_reference": "scripts/inputs/credential_scope_review_2026-11-22.json#/items/London_1651"
         },
         "jesuit_affiliation": {
           "value": "no",

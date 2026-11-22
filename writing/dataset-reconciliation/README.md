@@ -15,3 +15,11 @@ python3 writing/dataset-reconciliation/reproduce_paper_numbers.py > writing/data
 ```
 
 Both scripts read the single current `dataset/` folder. The reconciliation uses its saved manuscript inventory by default and never edits manuscript files. These files are for revising the paper and are not included in the dataset deposit.
+
+## Remaining research and paper work
+
+The eligible 23-category pass and first-release model are complete. Apply the proposed numerical and definition changes to the manuscript when authorized; interpret the comparisons using their assessed denominators and source coverage.
+
+The current release intentionally omits regional grouping and external person-authority links. Broader format completion, further image recovery and verified reprint genealogy remain optional future research. The 52 suspected relationships are candidates, not a reconstructed lineage. Remaining category-specific uncertainties are reported separately from missing-source coverage; a targeted review can be considered where a retained paper argument depends on them.
+
+The 21 duplicate merges and other source corrections can later be reconciled with elements-dh through the preserved provenance. No upstream metadata has been changed by this release work.

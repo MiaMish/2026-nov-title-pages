@@ -4187,8 +4187,8 @@
     },
     {
       "path": "scripts/inputs/approved_classification_scheme.json",
-      "bytes": 16684,
-      "hash": "sha256:a822d966a97b8e2f6f05708df37c3afbeb78e2527b6f883dcbb1c35cb1b5175a"
+      "bytes": 17157,
+      "hash": "sha256:b773c5e42c6f99a214f7dc33ace787ed25a0e0d3ffc722ac352e8495d86113cd"
     },
     {
       "path": "scripts/inputs/boulenger_merge_2026-11-22.json",
@@ -4214,6 +4214,11 @@
       "path": "scripts/inputs/catalogue_metadata_snapshot.json",
       "bytes": 2145895,
       "hash": "sha256:4a65dbb11658b370c8a9ae82b5dc37e615ef9a3979862d4a6161c3f17aad1a36"
+    },
+    {
+      "path": "scripts/inputs/credential_scope_review_2026-11-22.json",
+      "bytes": 21800,
+      "hash": "sha256:1a4b24286b2cbf0bfc19d0203b78d40c86e2ac84940c590fdc67d4b7e3fa2f18"
     },
     {
       "path": "scripts/inputs/curation.json",
@@ -4257,8 +4262,8 @@
     },
     {
       "path": "scripts/inputs/item_reviews.json",
-      "bytes": 30991,
-      "hash": "sha256:fb73f1ea1d2bcce5da4fb669a79479db86ea40cf067cceb32000e1d4094209c2"
+      "bytes": 31807,
+      "hash": "sha256:fcb96483e643cf975c1a5db82458e9bf8a25b12a5b6f9b8d32d70f59b0b49489"
     },
     {
       "path": "scripts/inputs/metadata_corrections.json",
@@ -4347,13 +4352,23 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 1447,
-      "hash": "sha256:5eb69fbae5c1d8b77ff7fcd809b24766c466a5ac7a12819fca8c1a28023eb833"
+      "bytes": 1858,
+      "hash": "sha256:3c4ad9becc80df1c8bdab52ba6155e64eee1e39b3eeac65b44efca9801637353"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
       "bytes": 41305,
       "hash": "sha256:4a6c863037bdc23caaffbcc9804916737f460579cb535fbb53c8b9ada0ed6ee8"
+    },
+    {
+      "path": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
+      "bytes": 1226,
+      "hash": "sha256:f299bf6fd7cd57ddf0b0bb03a973304714b76b2954cab8872d9a3e8ce78f32e9"
+    },
+    {
+      "path": "scripts/inputs/reprint_relationship_resolution.json",
+      "bytes": 20460,
+      "hash": "sha256:97daea6febe21faec3996a83c6750c7f44999e56226373ca2e01260aef8118f1"
     },
     {
       "path": "scripts/inputs/research_assistant_completion_2026-11-22.json",
@@ -4382,8 +4397,8 @@
     },
     {
       "path": "scripts/inputs/semantic_review.json",
-      "bytes": 9730808,
-      "hash": "sha256:1c32ff7aebf591c9950b9622742f10d11d75949aa111c812bd624d31dc584c36"
+      "bytes": 9738453,
+      "hash": "sha256:9ec42238e8dcd2fce2cbe1cba4927e7f65ced6a9157f6aeeb5b3091e592464dd"
     },
     {
       "path": "scripts/inputs/semantic_witness_alignment_2026-11-22.json",
@@ -4455,8 +4470,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Included bibliographic items; item is a neutral research unit.",
-      "bytes": 164654,
-      "hash": "sha256:fd12db2e2e72c113520e6f5d48854fd056de755fb33e80ae3dd9e4c45fbcb13e",
+      "bytes": 171745,
+      "hash": "sha256:3b383c98478d2bc4007240b2af5e5931c533dea521ee7327bef3c36fe4a2c7e0",
       "x-row-count": 822,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -4528,9 +4543,9 @@
             "description": "Book coverage as retained in frozen Elements metadata, without silently revising it."
           },
           {
-            "name": "reprint_of",
+            "name": "suspected_reprint_of",
             "type": "string",
-            "description": "Related included item ID from the explicit source reprint_of field, or an unambiguous two-member reprint cluster documented in notes; reciprocal and forward-date links do not imply chronological direction. Blank does not establish independence."
+            "description": "Suspected reprint/predecessor candidate from retained source links or explicit two-member clusters. Later year points to earlier year; equal-year direction uses known author confirmation, otherwise metadata completeness and a stable ID tie-break. Same-year direction does not establish chronology; no verified textual genealogy is claimed. See reprint_relationship_policy_2026-11-22.json and the resolution audit. Blank does not establish independence."
           },
           {
             "name": "notes",
@@ -4547,65 +4562,7 @@
         "foreignKeys": [
           {
             "fields": [
-              "reprint_of"
-            ],
-            "reference": {
-              "resource": "items",
-              "fields": [
-                "item_id"
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "name": "item_aliases",
-      "path": "data/item_aliases.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "encoding": "utf-8",
-      "description": "Former item identifiers merged by a documented author decision; resolve to retained canonical items.",
-      "bytes": 7095,
-      "hash": "sha256:909ffb3702a879e0a47d1047cb2bf6d5c3406b950aa37a86e994748643072292",
-      "x-row-count": 21,
-      "x-status": "frozen_for_author_review",
-      "schema": {
-        "fields": [
-          {
-            "name": "alias_id",
-            "type": "string",
-            "description": "Historical item identifier retained as an alias after a documented duplicate merge; not an additional item.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "item_id",
-            "type": "string",
-            "description": "Stable item key, preserved verbatim from the research inputs."
-          },
-          {
-            "name": "source_reference",
-            "type": "string",
-            "description": "Package-relative source snapshot reference, with a JSON Pointer after # where applicable."
-          },
-          {
-            "name": "notes",
-            "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
-          }
-        ],
-        "missingValues": [
-          ""
-        ],
-        "primaryKey": [
-          "alias_id"
-        ],
-        "foreignKeys": [
-          {
-            "fields": [
-              "item_id"
+              "suspected_reprint_of"
             ],
             "reference": {
               "resource": "items",
@@ -4912,9 +4869,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3430709,
-      "hash": "sha256:e56f292d0c9f40957e5d08e881e1d56c252f997b7a77f360037596c890ea7beb",
-      "x-row-count": 12055,
+      "bytes": 3437710,
+      "hash": "sha256:4dbe721fefd9ac280ee79654417ad79e1f806b99bdb6588b6ab7a717898ef465",
+      "x-row-count": 12078,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5018,8 +4975,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11579174,
-      "hash": "sha256:1873c4ed2fa6d1d74d5de6c26f1319731baf39e8fd50c57917b0e3d817eb56b1",
+      "bytes": 11582025,
+      "hash": "sha256:5e75cb29b944369ae0e8832f03393e526dabcb3c3edeaa00a93732dd9976c956",
       "x-row-count": 51464,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5114,9 +5071,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 339689,
-      "hash": "sha256:622ccc6a9a4f3bfd8b2682039f4ce2cf46667fe9136a240d52a10c813197bcc6",
-      "x-row-count": 7384,
+      "bytes": 340701,
+      "hash": "sha256:785394f565b63084433dfeb3ebc49c61564aa0c66e94cfc20685d47e6c40d8fb",
+      "x-row-count": 7406,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5177,8 +5134,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical and analysis-membership definitions.",
-      "bytes": 63158,
-      "hash": "sha256:e40f9390086c297e554679d560bd15f3a186c71068465c1868313ff395639c34",
+      "bytes": 63629,
+      "hash": "sha256:d270ac7627d320e163eef69736508a24eaf04b7130ababb933f73b6f134a3a61",
       "x-row-count": 108,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5204,7 +5161,7 @@
           {
             "name": "definition",
             "type": "string",
-            "description": "Meaning and scope of the category or region."
+            "description": "Meaning and scope of the category."
           },
           {
             "name": "applies_to",
@@ -5291,75 +5248,14 @@
       }
     },
     {
-      "name": "person_links",
-      "path": "data/person_links.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "encoding": "utf-8",
-      "description": "External person authority and reference links.",
-      "bytes": 24,
-      "hash": "sha256:ab9bf6d4f5987ced4dd6efec056538d89180410774679c7dce36c9a83ebec41e",
-      "x-row-count": 0,
-      "x-status": "frozen_for_author_review",
-      "schema": {
-        "fields": [
-          {
-            "name": "person_id",
-            "type": "string",
-            "description": "Stable identifier derived from a literal normalized bibliographic name.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "link_type",
-            "type": "string",
-            "description": "Named authority or reference service, such as VIAF or Wikipedia.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "url",
-            "type": "string",
-            "description": "External authority/reference URL.",
-            "constraints": {
-              "required": true
-            }
-          }
-        ],
-        "missingValues": [
-          ""
-        ],
-        "primaryKey": [
-          "person_id",
-          "link_type",
-          "url"
-        ],
-        "foreignKeys": [
-          {
-            "fields": [
-              "person_id"
-            ],
-            "reference": {
-              "resource": "persons",
-              "fields": [
-                "person_id"
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
       "name": "item_persons",
       "path": "data/item_persons.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bibliographic person relationships and literal adapter-profile groupings.",
-      "bytes": 226871,
-      "hash": "sha256:e9458b306e38171e7893ea6b45bf3ad6735f190da1b6b98e7d8a5f7d0c1788fc",
+      "bytes": 227124,
+      "hash": "sha256:d109da1c9dcb359bf67435ea0b0ac576e7a1ff714ee2edf1b0dbccf4be178ed0",
       "x-row-count": 897,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5603,125 +5499,6 @@
               "resource": "places",
               "fields": [
                 "place_id"
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "name": "regions",
-      "path": "data/regions.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "encoding": "utf-8",
-      "description": "Defined geographical analysis regions and grouping schemes.",
-      "bytes": 64,
-      "hash": "sha256:ef9d89e73c6599e59385e96f03f7d8b0744a2d321be320bb380755c82974f431",
-      "x-row-count": 0,
-      "x-status": "frozen_for_author_review",
-      "schema": {
-        "fields": [
-          {
-            "name": "region_id",
-            "type": "string",
-            "description": "Region identifier defined in regions.csv.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "region_name",
-            "type": "string",
-            "description": "Human-readable region name."
-          },
-          {
-            "name": "region_scheme",
-            "type": "string",
-            "description": "Named geographical grouping framework; analyses must select one scheme."
-          },
-          {
-            "name": "definition",
-            "type": "string",
-            "description": "Meaning and scope of the category or region."
-          },
-          {
-            "name": "source_reference",
-            "type": "string",
-            "description": "Package-relative source snapshot reference, with a JSON Pointer after # where applicable."
-          }
-        ],
-        "missingValues": [
-          ""
-        ],
-        "primaryKey": [
-          "region_id"
-        ],
-        "foreignKeys": []
-      }
-    },
-    {
-      "name": "place_regions",
-      "path": "data/place_regions.csv",
-      "profile": "tabular-data-resource",
-      "format": "csv",
-      "encoding": "utf-8",
-      "description": "Many-to-many place-to-region assignments.",
-      "bytes": 25,
-      "hash": "sha256:de4808ffef78f65b221100af16227e7fe3154d84e4aa332e0a77571b7f5e12bc",
-      "x-row-count": 0,
-      "x-status": "frozen_for_author_review",
-      "schema": {
-        "fields": [
-          {
-            "name": "place_id",
-            "type": "string",
-            "description": "Stable identifier for a distinct retained printing-place label.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "region_id",
-            "type": "string",
-            "description": "Region identifier defined in regions.csv.",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "notes",
-            "type": "string",
-            "description": "Source qualifications or factual processing notes; no editorial task placeholders."
-          }
-        ],
-        "missingValues": [
-          ""
-        ],
-        "primaryKey": [
-          "place_id",
-          "region_id"
-        ],
-        "foreignKeys": [
-          {
-            "fields": [
-              "place_id"
-            ],
-            "reference": {
-              "resource": "places",
-              "fields": [
-                "place_id"
-              ]
-            }
-          },
-          {
-            "fields": [
-              "region_id"
-            ],
-            "reference": {
-              "resource": "regions",
-              "fields": [
-                "region_id"
               ]
             }
           }

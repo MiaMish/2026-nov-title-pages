@@ -1,4 +1,4 @@
-item_id,short_title,year_start,year_end,ustc_id,bibliographic_category,format,languages,elements_books,reprint_of,notes
+item_id,short_title,year_start,year_end,ustc_id,bibliographic_category,format,languages,elements_books,suspected_reprint_of,notes
 0CKY65,L'arithmetique,1557,1557,45029,other mathematical book,Quarto,French,,,
 0NKS71,La description d'un aneau horaire,1568,1568,30252,other mathematical book,Octavo,French,,,
 10AUQ5,De artificiali perspectiva. Viator: Secundo,1509,1509,,other mathematical book,,"Latin, French",,,
@@ -6,7 +6,7 @@ item_id,short_title,year_start,year_end,ustc_id,bibliographic_category,format,la
 Publisher spelling corrected by assistant commit 675d6cd from Willem Jansz Blaeu to Guillaume Jansson Blaeuw. The printed leaf reads Guillaume Iansson Blaeuw. Publisher metadata is retained in this note and the committed-row audit because items.csv has no publisher column. Source: scripts/inputs/upstream_assistant_commit_675d6cd.json#/item_outcomes/136K7I."
 144JC3,"Della nuova geometria di Franc. Patrici libri XV. Ne' quali con mirabile ordine, e con dimostrazioni a maraviglia più facili, e più forti delle usate si vede che le matematiche per via regia, e più piana che da gli antichi fatto non si è, si possonotrattare",1586,1586,847045,other mathematical book,Quarto,Italian,,,
 1496,Arithmetica decem libris demonstrata,1496,1496,,other mathematical book,,Latin,,,In hoc opere contenta Arithmetica decem libris demonstrata ; Musica libris demonstrata quattuor ; Epitome i[n] libros arithmeticos diui Seuerini Boetij ; Rithmimachie ludus q[ui] [et] pugna nu[m]ero[rum] appellat[ur]
-1QQS64,La castrametation,1618,1618,1029447,other mathematical book,Folio,French,,RH6KEE,Classified as other mathematical book by author decision: Stevin's La castrametation. Excluded from the Elements geography analysis; retained as a related-item witness for RH6KEE.
+1QQS64,La castrametation,1618,1618,1029447,other mathematical book,Folio,French,,,Classified as other mathematical book by author decision: Stevin's La castrametation. Excluded from the Elements geography analysis; retained as a related-item witness for RH6KEE.
 22INUJ,"La Perspective spéculative et pratique de l'invention du feu sieur Aleaume, mise au jour",1643,1643,6036870,other mathematical book,Quarto,French,,,
 2BRI1Z,A tracte containing the artes of curious paintinge carvinge buildinge,1598,1598,513708,other mathematical book,Folio,English,,,
 2I9HSY,Livre de perspective,1560,1560,23189,other mathematical book,Folio,French,,,
@@ -33,19 +33,19 @@ it appeared in Dutch, German, French, and Latin separately and as part of
 Marolois’s Opera mathematical Œuvres mathematiques which appeared from
 1614 onwards. There is some language confusion in several of the editions
 their title page being in one language and the main text in another."
-8DP4C1,I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica,1613,1613,,Elements,,Italian,1-6,Bologna_1620,"No digital scan found for 1613, only 1620. So I [Max] saw no possiblity to complete the entries."
+8DP4C1,I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica,1613,1613,,Elements,,Italian,1-6,,"No digital scan found for 1613, only 1620. So I [Max] saw no possiblity to complete the entries."
 93LJS8,"Lo Inganno de gl'occhi, prospettiva pratica. Trattato in acconcio della pittura",1625,1625,4008330,other mathematical book,,Italian,,,
 93PZQ5,De artificiali perspectiva. Viator,1505,1505,110627,other mathematical book,Folio,"Latin, French",,,
 99CARP,"P. R. Joannis Francisci Niceronis, Thaumaturgus opticus, seu Admiranda optices, per radium directum: catoptrices, per reflexum dioptrices, per refractum in diaphanis pars prima de iis quae spectant ad visionem directam",1646,1646,6038734,other mathematical book,Folio,Latin,,, Merged duplicate identifier(s): MorisS-24-3; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
-9D1KT8,"Pratica d'arithmetica, e geometrica",1682,1682,4030567,other mathematical book,Quarto,Italian,,bib-94,"Author confirms 9D1KT8 is a reprint of bib-94 and they are not duplicates, 22 November 2026. This explicit author relationship supersedes the inferred two-member-cluster target bib-93; same-year relationship is not assigned a finer chronology."
+9D1KT8,"Pratica d'arithmetica, e geometrica",1682,1682,4030567,other mathematical book,Quarto,Italian,,bib-94,"Author confirms 9D1KT8 is a reprint of bib-94 and they are not duplicates, 22 November 2026. This explicit author relationship supersedes the inferred two-member-cluster target bib-93; same-year relationship is not assigned a finer chronology. Retained relationship 9D1KT8 / bib-93 not exported as suspected_reprint_of: Superseded inferred cluster edge conflicts with author-corrected Forestani relationship9D1KT8→bib-94; do not reintroduce it by reversing. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 9TXK4F,"La Perspective, Avec La Raison des ombres et miroirs , Par Salomon De Caus Ingenieur du Serenißime Prince de Galles, Dedie a son Altesse",1612,1612,2016045,other mathematical book,Folio,French,,,
 AVXGNJ,"Ingenieurs Schul, ... Teil , Durch: Johann Faulhabern Ingenieurn und Burgern zu Ulm, [et]c. Teil: 4: Von Fortificatione Practica Offensiva Et Defensiva",1633,1633,2135157,other mathematical book,Quarto,German,,,
 AWKSO4,"La perspective practique necessaire a tous peintres, graveurs, sculpteurs, architectes, orfeures, brodeurs, tapissiers, et autres se servans du dessein",1642,1642,6039379,other mathematical book,Quarto,French,,,
 Alcala_1637,Elementos geometricos de Euclides philosopho megarense,1637,1637,,Elements,Quarto,Spanish,1-6,,"Bibliographic language corrected to Spanish by author decision; the source metadata recorded Dutch, Latin. Assistant commit 675d6cd confirms Spanish and normalizes the same six-book range to 1-6; see scripts/inputs/upstream_assistant_commit_675d6cd.json.
 Short title supplied by the assistant’s specified commit (catalogue-provided identifying heading). Spanish was already author-corrected locally; book coverage 1-6 is substantively unchanged. Source: scripts/inputs/upstream_assistant_commit_675d6cd.json#/item_outcomes/Alcala_1637"
-Amsterdam_1616,De ses eerste Boucken Euclidis,1616,1616,,Elements,Octavo,Dutch,1–6,Amsterdam_1626,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1616"
+Amsterdam_1616,De ses eerste Boucken Euclidis,1616,1616,,Elements,Octavo,Dutch,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1616"
 Amsterdam_1618,Die sechs ersten Bücher Euclidis,1618,1618,,Elements,Quarto,German,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1618"
-Amsterdam_1626,De ses eerste Boecken Euclidis,1626,1626,,Elements,Octavo,Dutch,1–6,Amsterdam_1616,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1626"
+Amsterdam_1626,De ses eerste Boecken Euclidis,1626,1626,,Elements,Octavo,Dutch,1–6,Amsterdam_1616,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1626 Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Amsterdam_1634,"Die sechs ersten Bücher Euclidis, Deß Hochgelährten weitberümbten, Griechischen Philosophi und Mathematici: Von den Anfängen und fundamenten der Geometriae : Dabey dann mancherley auß diesen Büchern gezogene Nutzbarkeiten angefüget seind: sampt den Specie",1634,1634,2022211,Elements,Octavo,"German, Latin",1-6,,
 Amsterdam_1652,"Antiquæ musicæ auctores septem, volumen I",1652,1652,,Elements,Quarto,Latin,,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Amsterdam_1652
 Amsterdam_1660,Euklides ses eerste Boekken,1660,1660,,Elements,Quarto,Dutch,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Amsterdam_1660"
@@ -78,29 +78,29 @@ BKH4JK,Operum mathematicorum Johannes Wallisi,1656,1656,3071409,other mathematic
 Bamberg_1677,Cursus mathematicus,1677,1677,,Elements,Folio,Latin,1–6,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Bamberg_1677
 Barcelona_1698,[Libro primero- sexto) de los elementos geometricos,1698,1698,5056679,other mathematical book,,Spanish,,,
 Basel_1533,ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ. Euclidis Elementa.,1533,1533,,Elements,Folio,"Greek, Latin",1-15,,
-Basel_1537,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1537,1537,,Elements,Folio,Latin,1-15,Basel_1546,
-Basel_1546,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1546,1546,,Elements,Folio,Latin,1-15,Basel_1558,
+Basel_1537,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1537,1537,,Elements,Folio,Latin,1-15,,
+Basel_1546,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1546,1546,,Elements,Folio,Latin,1-15,Basel_1537," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Basel_1546a,"Boethi opera, quae extant, omnia",1546,1546,,Elements,Folio,Latin,,," Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json. Author confirms imported Dutch is an error; Latin only.
 Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Basel_1546a"
 Basel_1546b,Euclidis Elementorum geometricorum libri XV,1546,1546,,other mathematical book,,Latin,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Basel_1546b"
 Basel_1550,Euclidis Megarensis philosophi et mathematici excellentissimi sex libri priores de geometricis principiis,1550,1550,654850,Elements,Folio,Latin,1-6,,"Author's name also written ""Johann Scheybl""."
-Basel_1558,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1558,1558,654852,Elements,Folio,Latin,1-15,Basel_1546,
+Basel_1558,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1558,1558,654852,Elements,Folio,Latin,1-15,Basel_1546," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Basel_1562,"Die sechs ersten Bücher Euclidis, vom Anfang oder Grund der Geometrie",1562,1562,,Elements,Folio,German,1-6,,
 Basel_1570,Boethi opera omnia,1570,1570,,Elements,Folio,Latin,,," Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json. Author confirms imported Dutch is an error; Latin only.
 Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Basel_1570"
 Beaulieu-1,"La geometrie françoise, ou la pratique aisée",1676,1676,,other mathematical book,,French,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Beaulieu-1"
-Beijing_1607,,1607,1607,,Elements,,Chinese,1–6,Beijing_1611,https://www.google.com/books/edition/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC/EtcM0QEACAAJ
-Beijing_1611,,1611,1611,,Elements,,Chinese,1–6,Beijing_1607,
+Beijing_1607,,1607,1607,,Elements,,Chinese,1–6,,https://www.google.com/books/edition/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC/EtcM0QEACAAJ
+Beijing_1611,,1611,1611,,Elements,,Chinese,1–6,Beijing_1607," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Beijing_1629,,1629,1629,,Elements,,Chinese,1–6,,
-Bologna_1620,I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica,1620,1620,,other mathematical book,,Italian,,8DP4C1,
-Bologna_1629,Euclidis elementorum geometricorum libri sex priores,1629,1629,4000588,Elements,Octavo,Latin,1-6,Ingolstadt_1617,
+Bologna_1620,I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica,1620,1620,,other mathematical book,,Italian,,8DP4C1," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Bologna_1629,Euclidis elementorum geometricorum libri sex priores,1629,1629,4000588,Elements,Octavo,Latin,1-6,Ingolstadt_1617," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Bologna_1629a,Speculum Euclidianum,1629,1629,,other mathematical book,,Latin,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1629a"
-Bologna_1651,De gli Elementi di Euclide li primi sei libri,1651,1651,,Elements,Octavo,Italian,1–6,Bologna_1686,"italiana without dot
+Bologna_1651,De gli Elementi di Euclide li primi sei libri,1651,1651,,Elements,Octavo,Italian,1–6,,"italiana without dot
 Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1651"
 Bologna_1651a,De gli Elementi di Euclide li primi sei Libri,1651,1651,,Elements,Octavo,Italian,1-6,,italiana without dot
 Bologna_1663,Euclide rinnovato ovvero gli antichi elementi della geometria,1663,1663,,other mathematical book,,Italian,,,
 Bologna_1684,Sex priora Euclidis geometrica elementa,1684,1684,,Elements,Octavo,Latin,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1684"
-Bologna_1686,De gli Elementi di Euclide li primi sei libri,1686,1686,,Elements,Octavo,Italian,1–6,Bologna_1651,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1686"
+Bologna_1686,De gli Elementi di Euclide li primi sei libri,1686,1686,,Elements,Octavo,Italian,1–6,Bologna_1651,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1686 Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Bologna_1693,"Planorum, ac solidorum Euclidis elementa",1693,1693,,other mathematical book,,Latin,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Bologna_1693"
 Brussels_1688,"Los seis primeros libros, onze, y doze de los Elementos de Euclides",1688,1688,1536597,Elements,Octavo,Spanish,"1–6, 11–12",,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Brussels_1688"
 Brussels_1689,"Elementos geometricos de Euclides, los seis primeros libros de los planos; y los onzeno, y dozeno de los solidos: con algunos selectos theoremas de Archimedes. Traducidos, y explicados por el P. Jacobo Kresa de la Compañia de Jesus, cathedratico de mathem",1689,1689,1554692,Elements,Quarto,Spanish,"1-6, 11-12",,
@@ -113,15 +113,15 @@ Cambridge_1657,Euclidis Data succincte demonstrata,1657,1657,,Elements,,Latin,,,
 Cambridge_1665,"Euclidis sex primi Elementorum geometricorum libri, commodiùs demonstrati. A.P. Georg. Fournier è societate Jesu. Accesserunt elementa astronomica, ubi Theodosii Tripolitæ sphæricorum libri tres, & universa triangulorum resolutio demonstrantur per Johannem Baptistam Duhamel, Mathesews Professorem.",1665,1665,3083853,Elements,Duodecimo,Latin,1–6,,"digital copy exist, but doesn;t contain title page..."
 Cambridge_1703,,1703,1703,,Elements,Octavo,Latin,"1–6, 11-12",,
 Cologne_1556,Euclidis Megarensis mathematici clarissimi elementorum geometricorum liber primus,1556,1556,,Elements,Octavo,Latin,1-15,,
-Cologne_1564,"Euclidis elementorum libri XV, Graece et Latine",1564,1564,,Elements,Octavo,Latin,,Paris_1557,
-Cologne_1580,Euclidis elementorum libri XV,1580,1580,,Elements,Octavo,Latin,1–15 (enunciations),Cologne_1587,
-Cologne_1587,Euclidis Elementorum libri XV,1587,1587,,Elements,Octavo,Latin,1–15 (enunciations),Cologne_1580,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1587"
+Cologne_1564,"Euclidis elementorum libri XV, Graece et Latine",1564,1564,,Elements,Octavo,Latin,,Paris_1557," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Cologne_1580,Euclidis elementorum libri XV,1580,1580,,Elements,Octavo,Latin,1–15 (enunciations),,
+Cologne_1587,Euclidis Elementorum libri XV,1587,1587,,Elements,Octavo,Latin,1–15 (enunciations),Cologne_1580,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1587 Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Cologne_1591,Euclidis elementorum libri XV; accessit XVI de solidorum regularium cuiuslibet intra quodlibet comparatione,1591,1591,654843,Elements,Quarto,Latin,1-16,,"In letter n. 72 in Clavius' correspondence, Jacob Curtz complains that the Cologne edition of Clavius’s Euclides was printed ""infeliciter et plenus omnino mendis excusus est, id me ut primum vidi ex animo male habuit"" (unhappily and full of all manner of errors, when I first saw it, it truly pained me), and recommends using Sartorius in Ingolstadt or the Wechel heirs in Frankfurt for future work in Germany [Source: Clavius, C. 1992. Corrispondenza. Baldini, U. and Napolitani, P.D., Eds. Università di Pisa, Dipartimento di matematica, Pisa., https://echo.mpiwg-berlin.mpg.de/content/mpiwglib/clavius/pdf/clavius_1992_bd_2_1.pdf p. 178]"
-Cologne_1600,Euclidis Elementorum Libri XV,1600,1600,,Elements,Octavo,Latin,,Cologne_1612,
-Cologne_1602,"Euclidis Elementa, libris XV",1602,1602,2000272,Elements,Folio,Latin,1–18,Paris_1602,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1602"
+Cologne_1600,Euclidis Elementorum Libri XV,1600,1600,,Elements,Octavo,Latin,,,
+Cologne_1602,"Euclidis Elementa, libris XV",1602,1602,2000272,Elements,Folio,Latin,1–18,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1602"
 Cologne_1607,Euclidis Elementorum libri XV,1607,1607,2133553,Elements,Octavo,Latin,1–16 (enunciations),,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1607"
 Cologne_1607a,Bibliotheca selecta de ratione studiorum,1607,1607,,Elements,Folio,Latin,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1607a"
-Cologne_1612,,1612,1612,,Elements,Octavo,Latin,1–15,Cologne_1600,
+Cologne_1612,,1612,1612,,Elements,Octavo,Latin,1–15,Cologne_1600," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Cologne_1627,Euclidis Elementorum libri XV,1627,1627,2020353,Elements,Octavo,Latin,1–16,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Cologne_1627"
 D40ZCO,"Heinrici Hofmanni Professoris Mathematici in der Universitet Jehna Teutscher Euclides, Das ist seiner Geometriæ Erster Theil/ Von derselben Elementen",1628,1628,,other mathematical book,Quarto,German,,," Merged duplicate identifier(s): Jena_1628; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
  Author confirms mathematical book, not Elements, 22 November 2026. Title-leaf Euclid-name/relation readings remain independent. Decision: scripts/inputs/release_decisions_2026-11-22.json."
@@ -129,8 +129,8 @@ DA54XK,"Abbreviations des plus difficiles Operations de Perspective Pratique. So
 DDUZGF,De institutione arithmetica,1488,1488,743530,other mathematical book,Quarto,Latin,,,
 DMOHT7,"Seconde partie de la Perspective pratique qui donne une grande facilité à trouver les apparences de tous les corps solides, tant reguliers qu'irreguliers, penchez, renversez, inclinez, et declinez comme l'on voudra soit qu'ils posent sur terre, ou qu'ils",1647,1647,6039378,other mathematical book,Quarto,French,,,
 Douai_1620,Euclidis Elementorum libri sex priores,1620,1620,1117810,Elements,Octavo,Latin,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Douai_1620"
-Douai_1625,Euclidis Elementorum libri sex priores,1625,1625,1118280,Elements,Duodecimo,Latin,1–6,Douai_1633,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Douai_1625"
-Douai_1633,Euclidis Elementorum libri sex priores,1633,1633,1118719,Elements,Duodecimo,Latin,1–6,Douai_1625,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Douai_1633"
+Douai_1625,Euclidis Elementorum libri sex priores,1625,1625,1118280,Elements,Duodecimo,Latin,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Douai_1625"
+Douai_1633,Euclidis Elementorum libri sex priores,1633,1633,1118719,Elements,Duodecimo,Latin,1–6,Douai_1625,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Douai_1633 Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 E4JQEB,L'arithmetique demonstree,1570,1570,23247,other mathematical book,Quarto,French,,,
 E7J0Y4,Le second livre de l'arithmetique,1556,1556,23228,other mathematical book,Quarto,French,,,
 E8K2CK,Geometriæ speciosæ elementa,1659,1659,,other mathematical book,,Latin,,,"I used https://old.maa.org/press/periodicals/convergence/mathematical-treasures-mengolis-elements-of-geometry for the title page, since the facsimile I found doesn't have a title page."
@@ -155,9 +155,9 @@ GDC2CP,"Archimedis opera quae extant, novis demonstrationibus commentariisque il
 GDIHEX,"Pratica di fabricar scene, e machine ne' teatri. Ristampata di novo coll'aggiunta del secondo libro",1638,1638,4009428,other mathematical book,,Italian,,,
 GGD02E,La pratica di prospettiua del cavalier Lorenzo Sirigatti al serenissimo Ferdinando Medici granduca di Toscana,1596,1596,856542,other mathematical book,Folio,Italian,,,
 GY5QLD,Euclidis Megarensis Mathematici Clarissimi Elementorum geometricorum Lib. XV,1537,1537,,Elements,Quarto,Latin,1-15,,
-Geneva_1610,In Euclidis Elementa geometrica demonstrationum libri sex,1610,1610,,Elements,Quarto,Latin,1-6,Lyon_1557,
-Geneva_1611,Les six premiers livres des Eléments géométriques,1611,1611,6702902,Elements,Quarto,French,1–6,Geneva_1628,
-Geneva_1628,Les six premiers livres des éléments géométriques d’Euclide,1628,1628,,Elements,Octavo,French,1–6,Geneva_1611,
+Geneva_1610,In Euclidis Elementa geometrica demonstrationum libri sex,1610,1610,,Elements,Quarto,Latin,1-6,Lyon_1557," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Geneva_1611,Les six premiers livres des Eléments géométriques,1611,1611,6702902,Elements,Quarto,French,1–6,,
+Geneva_1628,Les six premiers livres des éléments géométriques d’Euclide,1628,1628,,Elements,Octavo,French,1–6,Geneva_1611," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Graz_1636,Euclidis sex primi elementorum geometricorum libri cum parte undecimi ex majoribus Clavij commentarijs in commodiorem forma contracti,1636,1636,2113792,Elements,Duodecimo,Latin,1-6,,
 HFRLRC,Onderwijsinge in de perspective conste,1622,1622,1011178,other mathematical book,Folio,Dutch,,,"Author-selected USTC 1011178; live record retrieved 22 November 2026. Catalogue imprint: Den Haag, [Henricus I Hondius], Rotterdam, sold by Jan van III Waesberge, 1622; format 2°; pagination ff. [50]. Author clarified replacement rather than removal. Catalogue place field says Rotterdam; title-page publication place is ’s Graven-Haghe (The Hague), with Rotterdam bookseller availability recorded separately in imprint.
 Use 1622 throughout current item dating by author instruction, 22 November 2026; former date 1623 retained in provenance."
@@ -172,7 +172,7 @@ Hardy-5,"Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, 
 Hardy-6,"Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne",1641,1641,6030807,other mathematical book,Quarto,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6030807"
 I9PE2Y,Astronomia Nova,1609,1609,2119229,other mathematical book,Folio,Latin,,,
 IC4Y79,De expetendis et fugiendis rerum opus,1501,1501,861868,Elements,Folio,Latin,,,
-Ingolstadt_1617,Euclidis elementorum geometricorum libri sex priores,1617,1617,2133554,Elements,Octavo,Latin,1-6,Bologna_1629,
+Ingolstadt_1617,Euclidis elementorum geometricorum libri sex priores,1617,1617,2133554,Elements,Octavo,Latin,1-6,,
 Innsbruck_1634,Clavis mathematica,1634,1634,,other mathematical book,,Latin,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Innsbruck_1634"
 JT4H92,"The first booke of architecture, made by Sebastian Serly, entreating of geometrie. Translated out of Italian into Dutch, and out of Dutch into English.",1611,1611,3004814,other mathematical book,Folio,English,,,
 JTZKPV,"Pictoribus, fabris erariis ac lignariis quatuor his suarum institutionum geometricarum libris, lineas, superficies et solida corpora tractavit",1532,1532,181404,Elements,Folio,Latin,,,
@@ -193,8 +193,8 @@ Leiden_1606,De ses eerste boucken Euclidis,1606,1606,,Elements,Quarto,Dutch,1-6,
 Leiden_1607,De ses eerste Boucken Euclidis,1607,1607,,Elements,Quarto,Dutch,1–6,,Previously empty short title supplied from the inspected Leiden 1607 primary title. Source: scripts/inputs/source_comparison.json#/items/Leiden_1607/witness
 Leiden_1615,,1615,1615,,other mathematical book,,Latin,,,
 Leiden_1617,,1617,1617,1028043,Elements,Duodecimo,Dutch,1–15 (enunciations),,
-Leiden_1691,Euclidis Elementorum Sex Libri Priores Demonstrati,1691,1691,,Elements,Quarto,Latin,1-6,Leiden_1692,
-Leiden_1692,,1692,1692,,Elements,Quarto,Latin,1-6 | 1–6,Leiden_1691,
+Leiden_1691,Euclidis Elementorum Sex Libri Priores Demonstrati,1691,1691,,Elements,Quarto,Latin,1-6,,
+Leiden_1692,,1692,1692,,Elements,Quarto,Latin,1-6 | 1–6,Leiden_1691," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Leiden_and_Amsterdam_1673,,1673,1673,,Elements,Sexto,Latin,1–6,,
 Leipzig_1549,"Euclidis elementorum geometricorum libri sex, conversi in Latinum sermonem",1549,1549,654436,Elements,Octavo,Latin,1-6,,
 Leipzig_1577,EUCLIDIS ELEMENTORUM GEOMETRICORUM LIBRI SEX conuersi in latinum sermonem à Ioach,1577,1577,,Elements,Octavo,Latin,,,
@@ -206,20 +206,20 @@ London_1654,,1654,1654,,Elements,Duodecimo,Latin,1–6,,
 London_1659,"Euclidis Elementorum libri xv. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc.",1659,1659,3073895,Elements,Octavo,Latin,1–15,,
 London_1660,,1660,1660,3078383,Elements,Octavo,English,1–15,,
 London_1661,,1661,1661,3080063,Elements,Folio,English,1–16,,
-London_1678,EUCLIDIS ELEMENTORUM Libri XV. breviter demonstrati,1678,1678,3096677,Elements,Octavo,Latin,1–15,London_1685,
+London_1678,EUCLIDIS ELEMENTORUM Libri XV. breviter demonstrati,1678,1678,3096677,Elements,Octavo,Latin,1–15,,
 London_1678a,Euclidis Elementa Geometrica Novo Ordine ac Methodo fere demonstrata,1678,1678,,other mathematical book,,Latin,,,Source metadata records a related reprint item outside this dataset: London_1666.
 London_1680–81,"A new systeme of the mathematicks: containing I. Arithmetick, as well natural and decimal, as in species, or the principles of Algebra. II. Practical geometry, together with the first six books of Euclid's Elements, as also the eleventh and twelfth, symbolically demonstrated. III. Trigonometry plain and spherical. IV. Cosmography, or a description of the heavens. V. Navigation, or sailing by a plain or Mercator's chart; as also by the arch of a great circle,",1680,1680,3102825,Elements,Quarto,English,"1–6, 11–12",,"In ustc the author is Moore, Jonas
 Source date 1680/1681; dated to 1680 for this dataset by author instruction."
-London_1685,,1685,1685,3110616,Elements,Octavo,Latin,1-15 | 1–15,London_1678,
+London_1685,,1685,1685,3110616,Elements,Octavo,Latin,1-15 | 1–15,London_1678," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 London_1685a,,1685,1685,3111755,Elements,Duodecimo,English,"1–6, 11–12",,
 London_1686,"Euclid's Elements. The whole fifteen books compendiously demonstrated by Mr. Isaac Barrow, Fellow of Trinity Colledge in Cambridge. And translated out of the Latin.",1686,1686,3107650,Elements,Duodecimo,English,1–15,,
-London_1687,"Euclidis Elementorum libri XV. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.",1687,1687,3113673,Elements,Octavo,Latin,1–15,London_1678,
+London_1687,"Euclidis Elementorum libri XV. breviter demonstrati, opera Is. Barrow, Cantabrigiensis, Coll. Trin. Soc. Et prioribus mendis typographicis nunc demum purgati.",1687,1687,3113673,Elements,Octavo,Latin,1–15,London_1678," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 London_1695,"Geometry epitomiz'd: being a compendious collection of the most useful propositions in the first, third, fourth, fifth and sixth books of Euclid. Together with their uses, in several practical parts of the mathematicks. Also, Euclid's second book and doctrine of proportion alegebraically demonstrated. With some of the most useful problems required in practise. By William Alingham.",1695,1695,3128413,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/3128413"
 London_1696,"The elements of Euclid explain'd, in a new, but most easie method: together with the use of every proposition through all parts of the mathematicks. Written in French, by that excellent mathematician, F. Claud. Francis Milliet de Chales, of the Society of Jesus. Now made English, and a multitude of errors corrected, which had escap'd in the original.",1696,1696,3130905,Elements,Octavo,English,"1–6, 11–12",,
 London_1700,"An epitome of geometry, being a compendious collection of the first, third, fifth, sixth, eleventh and twelfth books of Euclid; with their application to several of the most useful parts of the mathematicks. Also, Euclid's second book and doctrine of proportion, algebraically demonstrated. To which is subjoin'd, a treatise of measuring superficies and solids; vulgarly decimally and practically, with the customs used by artificers in measuring their several",1700,1700,3132716,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/3132716"
 London_1703,,1703,1703,,Elements,Duodecimo,English,"1–6, 11–12",,
 London_1705,,1705,1705,,Elements,Duodecimo,English,1-15,,
-Lyon_1557,In Euclidis Elementa geometrica demonstrationum libri sex,1557,1557,,Elements,Folio,Latin,1-6,Geneva_1610,
+Lyon_1557,In Euclidis Elementa geometrica demonstrationum libri sex,1557,1557,,Elements,Folio,Latin,1-6,,
 Lyon_1603,In geometriam Euclidis prioribus sex Elementorum libris comprehensam Demonstratio linealis Numeralis,1603,1603,,Elements,Quarto,Latin,1-6,,"Christophorus Guyotius was the Typographer.
 Printing place corrected from Lyon to Leiden from the individually inspected title imprint LVGDVNI BATAVORVM (22 November 2026). Stable key and frozen input retained. This affects printing-place statistics, not corpus membership. Source: scripts/inputs/semantic_review.json#/items/Lyon_1603. Own-image digest is recorded in source_comparison.json and semantic_review.json."
 Lyon_1645,,1645,1645,6905250,Elements,Octavo,French,1–15,,
@@ -230,7 +230,7 @@ Lyon_1672,Huict Livres des Elements d’Euclide rendus plus faciles,1672,1672,61
 Lyon_1674,"Cursus seu mundus mathematicus, tomus primus",1674,1674,,Elements,Quarto,Latin,"1–6, 11–12",,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Lyon_1674
 Lyon_1675,,1675,1675,6078994,Elements,Sexto,Latin,"1–6, 11–12",,
 Lyon_1690,"Cursus seu mundus mathematicus, tomus primus",1690,1690,6153070,Elements,Quarto,Latin,1–14,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Lyon_1690
-Lübeck_and_Frankfurt_1699,"Teutsch-Redender Euclides, oder Acht Bücher Von Denen Anfängen der Mess=Kunst: Auff eine neue und gantz leichte Art, zu Nutzen, allen Generalen, Ingeniern, Natur- und Warheit-Kündigern, Bau-Meistern, Künstlern und Handwerckern in Teutscher Sprach eingerichtet und bewiesen",1699,1699,2683395,Elements,Quarto,German,"1–6, 11–12",Vienna_1694,
+Lübeck_and_Frankfurt_1699,"Teutsch-Redender Euclides, oder Acht Bücher Von Denen Anfängen der Mess=Kunst: Auff eine neue und gantz leichte Art, zu Nutzen, allen Generalen, Ingeniern, Natur- und Warheit-Kündigern, Bau-Meistern, Künstlern und Handwerckern in Teutscher Sprach eingerichtet und bewiesen",1699,1699,2683395,Elements,Quarto,German,"1–6, 11–12",Vienna_1694," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 MIZPJ8,"Perspectiva. Corporum regulariuM. Das ist ein fleyssige fürweysung wie die fünff regulirten cörper, darvon Plato inn Timaeo unnd Euclides inn sein elementis schreibt",1568,1568,683519,other mathematical book,Folio,German,,,
 MM0YD0,"La Pratique du trait à preuves, pour la coupe des pierres en l'architecture",1643,1643,6036492,other mathematical book,Octavo,French,,,
 MMJVXG,L'arithmique de Simon Stevin de Bruges,1625,1625,,other mathematical book,,French,,, Merged duplicate identifier(s): bib-269; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
@@ -338,98 +338,98 @@ Oxford_London_1700,,1700,1700,,Elements,Octavo,English,"1–6, 11–12",,
 P3JCQH,Euclides logisticus sive De ratione Euclidea,1652,1652,1550191,other mathematical book,Duodecimo,Latin,,,
 Padua_1694,,1694,1694,,Elements,Octavo,Latin,"1–6, 11–12",,
 Paris_1500,Textus de sphera Johannis de Sacro Bosco,1500,1500,,Elements,Folio,Latin,,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Paris_1500
-Paris_1507,,1507,1507,,Elements,Folio,Latin,,Paris_1511,
-Paris_1511,,1511,1511,,Elements,Folio,Latin,,Paris_1507,
+Paris_1507,,1507,1507,,Elements,Folio,Latin,,,
+Paris_1511,,1511,1511,,Elements,Folio,Latin,,Paris_1507," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1516,Euclidis Megarensis geometricorum elementorum libri XV,1516,1516,,Elements,Folio,Latin,1-15,,
-Paris_1516a,,1516,1516,,Elements,Folio,Latin,,Paris_1507,
+Paris_1516a,,1516,1516,,Elements,Folio,Latin,,Paris_1507," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1521,"Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Parisiensis Academiae illustratus, cum compositione annuli astronomici et geometria",1521,1521,145470,Elements,Folio,Latin,,,
-Paris_1527,,1527,1527,,Elements,Folio,Latin,,Paris_1531,
-Paris_1531,,1531,1531,,Elements,Folio,Latin,,Paris_1527,
+Paris_1527,,1527,1527,,Elements,Folio,Latin,,,
+Paris_1531,,1531,1531,,Elements,Folio,Latin,,Paris_1527," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1532,Protomathesis,1532,1532,,other mathematical book,,Latin,,,
-Paris_1534,,1534,1534,,Elements,Folio,Latin,,Paris_1527,
+Paris_1534,,1534,1534,,Elements,Folio,Latin,,Paris_1527," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1534a,,1534,1534,,other mathematical book,,Latin,,,
 Paris_1536,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1536,1536,182158,Elements,Folio,"Latin, Greek",1-6,,
 Paris_1538,,1538,1538,,Elements,Folio,Latin,,,
-Paris_1544,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1544,1544,,Elements,Folio,Latin,1-6,Paris_1551,
+Paris_1544,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1544,1544,,Elements,Folio,Latin,1-6,,
 Paris_1545,Elementa mathematica,1545,1545,200620,Elements,Octavo,Latin,1-15,,
-Paris_1549,Euclides,1549,1549,,Elements,Octavo,Latin,,Paris_1558a,
-Paris_1551,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1551,1551,,Elements,Quarto,Latin,1-6,Paris_1544,
+Paris_1549,Euclides,1549,1549,,Elements,Octavo,Latin,,,
+Paris_1551,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1551,1551,,Elements,Quarto,Latin,1-6,Paris_1544," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1551a,Euclidis elementorum liber decimus,1551,1551,,Elements,Quarto,Latin,10,,
 Paris_1552,,1552,1552,,Elements,Quarto,Latin,10,,
-Paris_1557,"Euclidis Elementorum libri XV, Graecè et Latinè",1557,1557,,Elements,Octavo,Latin,1-15,Cologne_1564,
+Paris_1557,"Euclidis Elementorum libri XV, Graecè et Latinè",1557,1557,,Elements,Octavo,Latin,1-15,,
 Paris_1557a,,1557,1557,,Elements,Quarto,Latin,,,
 Paris_1557b,,1557,1557,,Elements,Quarto,"Greek, Latin",,,
 Paris_1558,,1558,1558,,Elements,Octavo,Latin,1–15 (enunciations),,
-Paris_1558a,Euclides,1558,1558,,Elements,Quarto,Latin,,Paris_1549,
+Paris_1558a,Euclides,1558,1558,,Elements,Quarto,Latin,,Paris_1549," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1564,"Les six premiers livres des Éléments d’Euclide, traduits et commentés",1564,1564,23241,Elements,Quarto,French,1-6,,
-Paris_1565,"Les septième, huitième et neuvième livres des Éléments d’Euclide",1565,1565,30234,Elements,Quarto,French,7-9,Paris_1565a,
+Paris_1565,"Les septième, huitième et neuvième livres des Éléments d’Euclide",1565,1565,30234,Elements,Quarto,French,7-9,, Retained relationship Paris_1565 / Paris_1565a not exported as suspected_reprint_of: Author confirms different works: Forcadel EuclidVII–IX and Archimedes equilibrium; remove imported unrelated-work link.
 Paris_1565a,Le premier livre d’Archimede des choses egallement pesantes,1565,1565,,other mathematical book,Quarto,French,,," Merged duplicate identifier(s): YQDZSW; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
 Selected page identifies Archimedes, Le premier livre des choses egallement pesantes, translated/commented by Forcadel, Paris, Charles Perier, 1565; supersedes unrelated Elements short title and hydrostatics transcription. Removed from Elements-only geography. Source: scripts/inputs/research_assistant_findings.json#/items/Paris_1565a.
-Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Paris_1565a"
+Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Paris_1565a Retained relationship Paris_1565 / Paris_1565a not exported as suspected_reprint_of: Author confirms different works: Forcadel EuclidVII–IX and Archimedes equilibrium; remove imported unrelated-work link."
 Paris_1566,Euclidis Megarensis mathematici clarissimi elementa geometrica libri XV,1566,1566,158119,Elements,Folio,Latin,1-16,,"scans show two different editions, although seems like same text"
 Paris_1566a,Les six premiers livres des Éléments d’Euclide,1566,1566,59412,Elements,Octavo,French,,,
 Paris_1566b,Le livre de la musique,1566,1566,30241,Elements,Octavo,French,,,
-Paris_1573,,1573,1573,,Elements,Octavo,Latin,1–15 (enunciations),Paris_1598,
+Paris_1573,,1573,1573,,Elements,Octavo,Latin,1–15 (enunciations),,
 Paris_1578,Elementa libris XV. ad Germanam geometriae intelligentiam è diversis lapsibus temporis iniuria contractis restituta,1578,1578,141560,Elements,Folio,Latin,1-18,,
-Paris_1598,,1598,1598,,Elements,Octavo,Latin,1–15 (enunciations),Paris_1573,
+Paris_1598,,1598,1598,,Elements,Octavo,Latin,1–15 (enunciations),Paris_1573," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1598a,Les six premiers livres des Éléments d’Euclide,1598,1598,,Elements,Octavo,French,1-6,,
-Paris_1602,,1602,1602,,Elements,Folio,Latin,1–18,Cologne_1602,
+Paris_1602,,1602,1602,,Elements,Folio,Latin,1–18,Cologne_1602," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1604,,1604,1604,,Elements,Quarto,Latin,,,
 Paris_1605,Les nevf premiers livres des elemens,1605,1605,,Elements,Octavo,French,1-9,,
 Paris_1609,"Les Elémens de la géométrie d'Euclides, traduicts et restitués à leur ancienne bréveté, selon l'ordre de Théon, ausquels ont esté adjoustez les quatorze et quinziesme d'Ipsicles, le tout par Dounot,",1609,1609,6026094,Elements,Quarto,French,1–15,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6026094"
-Paris_1610,Les éléments de la géométrie d’Euclide Mégarien,1610,1610,6017315,Elements,Quarto,French,1-15,Paris_1613,
+Paris_1610,Les éléments de la géométrie d’Euclide Mégarien,1610,1610,6017315,Elements,Quarto,French,1-15,,
 Paris_1612,Euclidis elementorum decimum,1612,1612,,Elements,Folio,Latin,10,,
-Paris_1613,Les éléments de la géométrie d’Euclide Mégarien,1613,1613,6010567,Elements,Quarto,French,1-15,Paris_1610,
-Paris_1615,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1615,1615,,Elements,Octavo,French,1-15,Paris_1621,
-Paris_1621,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1621,1621,,Elements,Octavo,French,1-15,Paris_1631,
+Paris_1613,Les éléments de la géométrie d’Euclide Mégarien,1613,1613,6010567,Elements,Quarto,French,1-15,Paris_1610," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Paris_1615,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1615,1615,,Elements,Octavo,French,1-15,,
+Paris_1621,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1621,1621,,Elements,Octavo,French,1-15,Paris_1615," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1622,,1622,1622,6002412,Elements,Octavo,"French, Latin",1–15,,
 Paris_1623,,1623,1623,,Elements,Octavo,French,1–15,,
-Paris_1624,,1624,1624,6002545,Elements,Octavo,French,"7-9, 1-3, 6, 13-14",Paris_1626,
+Paris_1624,,1624,1624,6002545,Elements,Octavo,French,"7-9, 1-3, 6, 13-14",,
 Paris_1625,,1625,1625,,Elements,Quarto,"Greek, Latin",,,
-Paris_1626,,1626,1626,,other mathematical book,Quarto,French,,,
+Paris_1626,,1626,1626,,other mathematical book,Quarto,French,,Paris_1624," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1626a,,1626,1626,,Elements,Octavo,Latin,1–18,,
 Paris_1626b,,1626,1626,,Elements,Sexto,Latin,,,"Paris 1626a in EiP; no copies according to EiP
  Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json."
 Paris_1629,,1629,1629,,Elements,Quarto,French,1–9,,
 Paris_1630,"Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion",1630,1630,6003127,Elements,Octavo,French,1–6,,
-Paris_1631,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1631,1631,,Elements,Octavo,French,1-15,Paris_1621,
+Paris_1631,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1631,1631,,Elements,Octavo,French,1-15,Paris_1621," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1632,Les quinze livres des éléments géométriques d'Euclide,1632,1632,,Elements,Quarto,French,1-15,,
 Paris_1632a,,1632,1632,6032167,Elements,Octavo,French,1–15,,
-Paris_1634,Cursus mathematicus,1634,1634,,Elements,Octavo,"French, Latin",1-15,Paris_1644b,"[ME]: Bilingual edition: Either ""cursus mathematicus"" or ""cours mathematique""."
-Paris_1639,"Les Six premiers livres des Éléments d'Euclide, démonstrez par notes d'une méthode très briève et intelligible,... par Pierre Hérigone,...",1639,1639,6029224,Elements,Octavo,French,1–6,Paris_1644,
+Paris_1634,Cursus mathematicus,1634,1634,,Elements,Octavo,"French, Latin",1-15,,"[ME]: Bilingual edition: Either ""cursus mathematicus"" or ""cours mathematique""."
+Paris_1639,"Les Six premiers livres des Éléments d'Euclide, démonstrez par notes d'une méthode très briève et intelligible,... par Pierre Hérigone,...",1639,1639,6029224,Elements,Octavo,French,1–6,,
 Paris_1640,,1640,1640,6034194,Elements,Quarto,French,"10, ?",,
 Paris_1643,,1643,1643,6036795,Elements,Duodecimo,French,?,,
-Paris_1643b,,1643,1643,,Elements,Octavo,Latin,1–6,Paris_1644a,
-Paris_1644,Euclides: Les six premiers livres des Éléments d'Euclide,1644,1644,,Elements,Octavo,French,1–6,Paris_1639,
-Paris_1644a,,1644,1644,,Elements,Octavo,Latin,1–6,Paris_1643b,
-Paris_1644b,"Cursus mathematicus noua, breui, et clara methodo demonstratus",1644,1644,,Elements,Octavo,"French, Latin",1-15,Paris_1634,
+Paris_1643b,,1643,1643,,Elements,Octavo,Latin,1–6,,
+Paris_1644,Euclides: Les six premiers livres des Éléments d'Euclide,1644,1644,,Elements,Octavo,French,1–6,Paris_1639," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Paris_1644a,,1644,1644,,Elements,Octavo,Latin,1–6,Paris_1643b," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Paris_1644b,"Cursus mathematicus noua, breui, et clara methodo demonstratus",1644,1644,,Elements,Octavo,"French, Latin",1-15,Paris_1634," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1644c,,1644,1644,,Elements,Quarto,Latin,1–18 (enunciations),," Merged duplicate identifier(s): MorisS-21-10; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
 Author expressly retains merged Mersenne Universae geometriae Synopsis as Elements adaptation, 22 November 2026; alias MorisS-21-10 and source histories retained."
-Paris_1652,,1652,1652,6090759,Elements,Duodecimo,French,?,Paris_1624,
+Paris_1652,,1652,1652,6090759,Elements,Duodecimo,French,?,Paris_1624," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1654,Euclidis elementorum geometricorum libri,1654,1654,,Elements,Octavo,Latin,1–6,,
 Paris_1654a,Les Elements d’Euclide,1654,1654,,Elements,Octavo,French,1-6,,
 Paris_1661,"Le cours de mathématique, contenant en cent figures une idée générale de toutes les parties de cette science",1661,1661,6164257,other mathematical book,,French,,,
 Paris_1667,Nouveaux Élémens de géométrie,1667,1667,,Elements,Quarto,French,1-15,,Source metadata records a related reprint item outside this dataset: D2WC9V.
 Paris_1675,"Elemens des mathematiques, ou principes generaux de toutes les sciences qui ont les grandeurs pour objet",1675,1675,,Elements,Quarto,French,1-5,,
 Paris_1677a,,1677,1677,6134758,Elements,Duodecimo,French,"1–6, 11–12",,
-Paris_1682,Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles,1682,1682,6088268,Elements,Duodecimo,French,"1–6, 11–12",Paris_1683,
+Paris_1682,Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles,1682,1682,6088268,Elements,Duodecimo,French,"1–6, 11–12",,
 Paris_1682a,"Les six premiers Livres des Elemens d’Euclide, in Ouvres posthumes",1682,1682,,Elements,Quarto,French,1-6,,"According to the Esprit des livres DB (http://el.enc.sorbonne.fr/cataloguevente/manuscrit530.php), this book was part of Étienne François Geoffroy's (1672-1731) catalogue de vente (the actual sale was conducted at 1731)."
-Paris_1683,,1683,1683,6124211,Elements,Duodecimo,French,"1–6, 11–12",Paris_1682,
+Paris_1683,,1683,1683,6124211,Elements,Duodecimo,French,"1–6, 11–12",Paris_1682," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1685,Les elemens de geometrie,1685,1685,,Elements,Octavo,French,1-5,,
 Paris_1689,"Nouveaux elemens des mathematiques, ou principes generaux de toutes les sciences qui ont les grandeurs pour objet",1689,1689,,other mathematical book,,French,,,
 Paris_1690,,1690,1690,6130081,Elements,Duodecimo,French,"1–6, 11–12",,
 Paris_1693,Cours de mathematique,1693,1693,6102823,Elements,Octavo,French,"1–6, 11–12",,"Ozanam's ""The Elemens"" is part of the ""Cours de mathematique"", which is a compendium of mathematical treatises forming parts of a course."
 Paris_1695,"Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône",1695,1695,6101501,other mathematical book,Duodecimo,French,,,https://catalogue.bnf.fr/ark:/12148/cb30730879p
 Paris_1697,,1697,1697,6165625,Elements,Octavo,"French, Latin","1–6, 11–12",,
-Pesaro_1572,Euclidis elementorum libri XV una cum scholiis antiquis,1572,1572,828478,Elements,Folio,Latin,1-15,Pesaro_1619,
-Pesaro_1619,,1619,1619,4026539,Elements,Folio,Latin,1–15,Pesaro_1572,
-Pesaro_1619a,De gli elementi d’Euclide libri quindici con gli scolii antichi,1619,1619,4024834,Elements,Folio,Italian,1-15,Urbino_1575,
-Pisa_1658,"Euclides restitutus, sive prisca geometriae elementa",1658,1658,,Elements,Quarto,Latin,1-9,Rome_1679,
+Pesaro_1572,Euclidis elementorum libri XV una cum scholiis antiquis,1572,1572,828478,Elements,Folio,Latin,1-15,,
+Pesaro_1619,,1619,1619,4026539,Elements,Folio,Latin,1–15,Pesaro_1572," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Pesaro_1619a,De gli elementi d’Euclide libri quindici con gli scolii antichi,1619,1619,4024834,Elements,Folio,Italian,1-15,Urbino_1575," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Pisa_1658,"Euclides restitutus, sive prisca geometriae elementa",1658,1658,,Elements,Quarto,Latin,1-9,,
 Q4F538,Perspectiva hierinnen auffs kürtzte beschrieben mit exempeln eroeffnet und an tag gegeben wird ein newer besonder kurtzer doch gerechter unnd sehr leichter weg wie allerley ding in die perspectyf gebracht werden mag dergleichen weg bißhero noch nit bekant gewesen,1571,1571,683514,other mathematical book,Folio,German,,,
 QR4DDA,Examen des oeuvres du Sieur Desargues,1644,1644,6041026,other mathematical book,Quarto,French,,,
 QWCWLH,"Il primo libro [-secondo] d'architettura, di Sabastiano Serlio, bolognese. Le premier liure d'architecture de Sebastian Serlio, bolognois, mis en langue francoyse, par Iehan Martin",1545,1545,856046,other mathematical book,Quarto,"French, Italian",,,
 RH6KEE,La castrametation,1618,1618,1028284,other mathematical book,Folio,French,,1QQS64,"Classified as other mathematical book by author decision: Stevin's La castrametation; former representative-level Elements membership is not retained.
-Related-item link from explicit two-member reprint cluster BJ5A61; no chronological direction implied."
+Related-item link from explicit two-member reprint cluster BJ5A61; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Rome_1545,ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ιε. Euclidis Elementorum libri XV,1545,1545,,Elements,Octavo,Greek,,,
 Rome_1545a,ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ιε. Euclidis Elementorum libri XV,1545,1545,,Elements,Octavo,Latin,1-15,,
 Rome_1574,Euclidis elementorum libri XV,1574,1574,828480,Elements,Octavo,Latin,1-16,,
@@ -440,13 +440,13 @@ Identifying short title reconciled with the selected title page by author-suppli
 Rome_1594,Euclidis elementorum geometricorum libri tredecim ex traditione doctissimi Nasiridini Tusini,1594,1594,,Elements,Folio,"Arabic, Latin",1-13,,
 Rome_1603,"Elementorum libri 15, accessit Liber XVI",1603,1603,4036646,Elements,Octavo,Latin,1–16,,
 Rome_1609,,1609,1609,,Elements,Quarto,Latin,,,
-Rome_1629,,1629,1629,4002025,Elements,Duodecimo,Latin,1–6,Rome_1655,
-Rome_1655,Euclidis sex primi elementorum geometricorum libri cum parte vndecimi ex maioribus Clavuii commentarijs in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri Oenohallensis è Societate Iesu opusculum primum. Accessere Isaaci Monachi In sex eosdem libros scholia,1655,1655,1716296,Elements,Duodecimo,Latin,1–6,Rome_1629,
-Rome_1679,"Euclides restitutus, sive prisca geometriae elementa",1679,1679,,Elements,,Latin,,Pisa_1658,Retained as Elements by author decision; book coverage is unknown and is not inherited from Pisa_1658.
+Rome_1629,,1629,1629,4002025,Elements,Duodecimo,Latin,1–6,,
+Rome_1655,Euclidis sex primi elementorum geometricorum libri cum parte vndecimi ex maioribus Clavuii commentarijs in commodiorem formam contracti. Rerumque mathematicarum Christophori Grienbergeri Oenohallensis è Societate Iesu opusculum primum. Accessere Isaaci Monachi In sex eosdem libros scholia,1655,1655,1716296,Elements,Duodecimo,Latin,1–6,Rome_1629," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Rome_1679,"Euclides restitutus, sive prisca geometriae elementa",1679,1679,,Elements,,Latin,,Pisa_1658,"Retained as Elements by author decision; book coverage is unknown and is not inherited from Pisa_1658. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Rome_1680,"Euclide Restituto, overo gli antichi elementi geometrici ristaurati e facilitati",1680,1680,1750133,Elements,Folio,Italian,1-15,,
 Rome_1695,,1695,1695,,Elements,Duodecimo,Latin,1-13,,
 Rotterdam_1632,,1632,1632,,Elements,Octavo,Dutch,1–6,,
-Rotterdam_1647,,1647,1647,,Elements,Octavo,Dutch,1–6,Utrecht_1647,
+Rotterdam_1647,,1647,1647,,Elements,Octavo,Dutch,1–6,,
 Rotterdam_1661,,1661,1661,,Elements,Octavo,Dutch,1–6,,
 Rotterdam_1681,,1681,1681,,Elements,Octavo,Dutch,1–6,,
 Rouen_1649,"Les quinze livres des éléments, , traduicts de latin en françois par D. Henrion",1649,1649,6811239,Elements,Octavo,French,1–15,,
@@ -485,8 +485,8 @@ UEIZFO,Arithmetique entiere et abregee,1565,1565,19644,other mathematical book,Q
 UQI2BV,"Elementa Geometrica : In Usum Geometriae Studiosorum ex variis Authoribus collecta , Per M. Eberhardum Welperum, Philo-Geometram : Cum Figuris [et] Schematismis, in 32. tabulis aeneis diligenter elaboratis, ob oculos positis",1620,1620,2031601,other mathematical book,Quarto,Latin,,,
 UX662Y,"Optica, das ist Gründtliche doch Kurtze Anzeigung Wie nothwendig die Löbliche Kunst der Geometriae seye inn der Perspectiv : Sambt einem Nutzlichen Extract dreyerley Sorten und Wege darauff die Perspectiva zuverstehen und zugebrauchen ; Neben rühmlicher e",1616,1616,2004215,other mathematical book,Folio,German,,,
 Uppsala_1642,In geometriam Euclidis demonstrationum libri sex,1642,1642,,Elements,,Latin,1-6,,
-Urbino_1575,De gli elementi d’Euclide libri quindici con gli scolii antichi,1575,1575,828481,Elements,Folio,Italian,1-15,Pesaro_1619a,
-Utrecht_1647,,1647,1647,,Elements,Octavo,Dutch,1–6,Rotterdam_1647,
+Urbino_1575,De gli elementi d’Euclide libri quindici con gli scolii antichi,1575,1575,828481,Elements,Folio,Italian,1-15,,
+Utrecht_1647,,1647,1647,,Elements,Octavo,Dutch,1–6,Rotterdam_1647," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 V3JZK3,"Unnderweissung der proportzion unnd stellung der possen, liegent unnd stehend ab gestolen wie man das vor augen sicht in dem puchlein fur die jungenu geselenn unnd jungen zu unntherrichtung die zu der kunst lieb thragenn und in denn truck gepracht.1538.",1538,1538,701822,other mathematical book,Quarto,German,,,
 VQDBOK,Examen du liure des Recreations mathematiques:,1639,1639,6814183,other mathematical book,Octavo,French,,,"Author-selected USTC 6814183; live record retrieved 22 November 2026. Catalogue imprint: Rouen, chez Charles Osmont, 1639; format 8°; pagination pp. [16] 280, 106, 12, 39 [1].
 Use 1639 throughout current item dating by author instruction, 22 November 2026; former date 1638 retained in provenance."
@@ -503,27 +503,27 @@ The EiP title is: ""
 ""
  Author confirms mathematical book, not Elements, 22 November 2026. Title-leaf Euclid-name/relation readings remain independent. Decision: scripts/inputs/release_decisions_2026-11-22.json."
 Venice_1498a,,1498,1498,,Elements,Folio,Latin,14,, Merged duplicate identifier(s): Venice_1498; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
-Venice_1505,Euclidis megarensis philosophi platonici mathematicarum disciplinarum Ianitoris,1505,1505,828471,Elements,Folio,Latin,1-15,Venice_1510,
+Venice_1505,Euclidis megarensis philosophi platonici mathematicarum disciplinarum Ianitoris,1505,1505,828471,Elements,Folio,Latin,1-15,,
 Venice_1509,Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controversia principis opera,1509,1509,828472,Elements,Folio,Latin,1-15,,
-Venice_1510,Euclidis megarensis philosophi platonici mathematicarum disciplinarum janitoris,1510,1510,828470,Elements,Folio,Latin,1-15,Venice_1505,
-Venice_1543,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1543,1543,,Elements,Folio,Italian,1-15,Venice_1565,"""Secondo le due Tradottioni"" - meaning, Campanus and Zamberti."
-Venice_1565,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1565,1565,,Elements,Octavo,Latin,1-15,Venice_1569,
-Venice_1569,"Euclide megarense acutissimo philosopho, solo introduttore delle scientie mathematice",1569,1569,,Elements,Octavo,Latin,1-15,Venice_1565,
+Venice_1510,Euclidis megarensis philosophi platonici mathematicarum disciplinarum janitoris,1510,1510,828470,Elements,Folio,Latin,1-15,Venice_1505," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Venice_1543,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1543,1543,,Elements,Folio,Italian,1-15,,"""Secondo le due Tradottioni"" - meaning, Campanus and Zamberti."
+Venice_1565,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1565,1565,,Elements,Octavo,Latin,1-15,Venice_1543," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Venice_1569,"Euclide megarense acutissimo philosopho, solo introduttore delle scientie mathematice",1569,1569,,Elements,Octavo,Latin,1-15,Venice_1565," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Venice_1575,Opuscula mathematica,1575,1575,,Elements,Quarto,Latin,13-15,,
-Venice_1585,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1585,1585,,Elements,Quarto,Latin,1-15,Venice_1565,
-Venice_1586,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1586,1586,,Elements,Quarto,Latin,1-15,Venice_1565,
+Venice_1585,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1585,1585,,Elements,Quarto,Latin,1-15,Venice_1565," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Venice_1586,"Euclide Megarense philosopho, solo introduttore delle scientie mathematice",1586,1586,,Elements,Quarto,Latin,1-15,Venice_1565," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Venice_1603,,1603,1603,,Elements,Folio,Latin,,,
 Venice_1641,,1641,1641,,Elements,Duodecimo,Latin,1–6,,
 Venice_1647,,1647,1647,,Elements,Octavo,Latin,1–6,,
 Vicenza_1491,,1491,1491,,Elements,Folio,Latin,1–15,,"We don't have the title page, and from the wording of the title we do have, I suspect there is no title page� The EiP title is: Preclarissimus liber elementorum Euclidis perspicacissimi: in artem Geometrie incipit quamfœlicissime:"
-Vienna_1694,Teutsch-Redender Euclides,1694,1694,2672940,Elements,Quarto,German,"1–6, 11–12",Lübeck_and_Frankfurt_1699,Author's name: PIRCKENSTEIN (or BIRCKENSTEIN).
+Vienna_1694,Teutsch-Redender Euclides,1694,1694,2672940,Elements,Quarto,German,"1–6, 11–12",,Author's name: PIRCKENSTEIN (or BIRCKENSTEIN).
 WHEESV,Perspectiuae libri sex,1600,1600,826168,other mathematical book,Folio,Latin,,,
 WNYVAP,"Tables des sinus, tangentes, & secantes",1629,1629,1030928,other mathematical book,Duodecimo,French,,,
 WOQG2Q,Fortification ou architecture militaire,1627,1627,1549284,other mathematical book,,French,,,
 WWE4ON,Arithmeticae theoria et praxis,1656,1656,1550212,Elements,Octavo,Latin,,,
 Wittenberg_1564,Arithmetices Euclideae,1564,1564,,Elements,Octavo,"Greek, Latin",7,,
-Wittenberg_1609,Euclidis elementorum libri XIII,1609,1609,2093245,Elements,Octavo,Latin,1-13,Wittenberg_1634,
-Wittenberg_1634,Euclidis elementorum libri XIII,1634,1634,2022190,Elements,Octavo,Latin,1-13,Wittenberg_1609,
+Wittenberg_1609,Euclidis elementorum libri XIII,1609,1609,2093245,Elements,Octavo,Latin,1-13,,
+Wittenberg_1634,Euclidis elementorum libri XIII,1634,1634,2022190,Elements,Octavo,Latin,1-13,Wittenberg_1609," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Wittenberg_1661,"Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior & Emendatior",1661,1661,2589624,Elements,Octavo,Latin,1–13,,
 Würzburg_1661,"Cursus mathematicus, sive Absoluta omnium mathematicarum disciplinarum encyclopaedia",1661,1661,,Elements,Folio,Latin,1-6,,
 X2T7PY,Fabrica et usus instrumenti ad horologiorum descriptionem,1586,1586,,other mathematical book,,Latin,,,"In letter n. 35 from 1587 in Clavius correspondence Francesco Barozzi relays Clavius's complaint that the printers of his Horologiis had ""lasciato fuori le righe intiere, et aggiontone di quelle, che non andavano"" (left out entire lines and added ones that didn't belong) [Source: Clavius, C. 1992. Corrispondenza. Baldini, U. and Napolitani, P.D., Eds. Università di Pisa, Dipartimento di matematica, Pisa., https://echo.mpiwg-berlin.mpg.de/content/mpiwglib/clavius/pdf/clavius_1992_bd_2_1.pdf p. 95]"
@@ -560,7 +560,7 @@ bib-106,,1621,1621,,other mathematical book,,Latin,,,
 bib-107,"Systema compendiosum totius mathematices, hoc est geometriæ, opticæ, astronomiæ, et geographiæ publicis prælectionibus anno 1605. in celeberrimo Gymnasio Dantiscano propositum. A Bartholomæo Keckermanno S.S. Theolog. licentiato & Philosophiæ professore In fine accessit brevis Commentatio nautica, ab eodem autore ibidem proposita anno 1603. Adjecto indice capitum singulorum librorum. Demum, ut liber evaderet integer cursus mathematicus, accessit his",1661,1661,3080360,other mathematical book,,Latin,,,
 bib-108,"Systema Compendiosum Totius Mathematices, hoc est, Geometriae, Opticae, Astronomiae Et Geographiae , Publicis praelectionibus, anno 1605. in celeberrimo Gymnasio Dantiscano propositum A Bartholomaeo Keckermanno SS. Theologiae Licentiato, [et] Philosophiae",1617,1617,2136260,other mathematical book,,Latin,,,
 bib-110,,1692,1692,,other mathematical book,,French,,,
-bib-111,,1682,1682,,other mathematical book,,French,,bib-214,Related-item link from explicit two-member reprint cluster 2B1DCE; no chronological direction implied.
+bib-111,,1682,1682,,other mathematical book,,French,,,Related-item link from explicit two-member reprint cluster 2B1DCE; no chronological direction implied.
 bib-112,,1669,1669,,other mathematical book,,French,,,
 bib-113,,1690,1690,,other mathematical book,,French,,,
 bib-114,,1669,1669,,other mathematical book,,English,,,
@@ -608,7 +608,7 @@ bib-149,,1606,1606,,other mathematical book,,"Italian, Latin",,,
 bib-15,L' Arithmetique de Jacques Peletier du Mans,1554,1554,,other mathematical book,,French,,,
 bib-150,The theorike and practike of moderne warres discoursed in dialogue wise,1598,1598,513584,other mathematical book,,English,,,
 bib-151,,1567,1567,,other mathematical book,,Italian,,,
-bib-152,,1583,1583,,other mathematical book,,Italian,,bib-39,Related-item link from explicit two-member reprint cluster 2C8C5A; no chronological direction implied.
+bib-152,,1583,1583,,other mathematical book,,Italian,,bib-39,"Related-item link from explicit two-member reprint cluster 2C8C5A; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 bib-153,"An arithmeticall militare treatise, named Stratioticos compendiously teaching the science of numbers, as well in fractions as integers, and so much of the rules and aequations algebraicall and arte of numbers cossicall, as are requisite for the profession of a soldiour.",1579,1579,508740,other mathematical book,,English,,,
 bib-154,,1590,1590,,other mathematical book,,English,,,
 bib-155,,1503,1503,,other mathematical book,,Latin,,,
@@ -668,7 +668,7 @@ bib-197,,1702,1702,,other mathematical book,,English,,,
 bib-198,"Mr. Wingate's Arithmetick, containing a plain and familiar method, for attaining the knowledge and practice of common arithmetick. The sixth edition. First composed by Edmund Wingate late of Grayes-Inne Esquire. Afterwards upon Mr. Wingate's request, enlarged in his life time: also since his decease carefully revised, and much improved, as will appear by this preface and table of contents. By John Kersey, teacher of the mathematicks, at the sign of the Globe",1673,1673,3091676,other mathematical book,,English,,,"Year corrected to 1673 as directed. Existing USTC 3091676 retained after live verification: London, Roycroft for Stephens, sold by Williams, 1673, sixth edition. The original 1671 date was inconsistent with this identifier. Source: scripts/inputs/research_assistant_findings.json#/items/bib-198.
 Item date corrected from 1671 to 1673 following assistant finding supplied by author, 21 November 2026; selected title-page imprint controls. Original snapshot retained."
 bib-199,,1672,1672,,other mathematical book,,English,,,
-bib-2,,1547,1547,,other mathematical book,,French,,ustc-44,Related-item link from explicit two-member reprint cluster 434B97; no chronological direction implied.
+bib-2,,1547,1547,,other mathematical book,,French,,,Related-item link from explicit two-member reprint cluster 434B97; no chronological direction implied.
 bib-20,Geometria prattica tratta dagl’Elementi d’Euclide et altri auttori da Giovanni Pomodoro venetiano mathematico eccellentissimo descritta et dichiarata da Giovanni Scala mathematico,1599,1599,,other mathematical book,,Italian,,,
 bib-202,Pacht-tafelen. Waer door alle on-ervarene inde reken-konste konnen calculeren de pacht,1649,1649,1011051,other mathematical book,,Dutch,,,
 bib-203,,1690,1690,,other mathematical book,,Dutch,,,
@@ -683,7 +683,7 @@ bib-211,,1547,1547,,other mathematical book,,Dutch,,,
 bib-212,,1603,1603,,other mathematical book,,Dutch,,,
 bib-213,Een nieu constich boeck inde geometrie ende astronomiæ,1608,1608,1035104,other mathematical book,Folio,Dutch,,,"the initials S.D.V.B. almost certainly belong to a Dutch mathematical amateur or instrument-maker active around 1590–1605, probably Symon Dircksz van Balen (or a closely related name) — but this remains hypothetical, not confirmed by contemporary documentation.
  Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/1035104"
-bib-214,,1691,1691,,other mathematical book,,French,,bib-111,Related-item link from explicit two-member reprint cluster 2B1DCE; no chronological direction implied.
+bib-214,,1691,1691,,other mathematical book,,French,,bib-111,"Related-item link from explicit two-member reprint cluster 2B1DCE; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 bib-215,,1653,1653,,other mathematical book,,English,,,
 bib-216,,1694,1694,,other mathematical book,,English,,,"John Hawkins; Title: The English School-Master Compleated, Containing Rules for Spelling, Reading and Writing To which is Added an Appendix Containing the Principles of Arithmetic, Etc."
 bib-217,,1496,1496,,other mathematical book,,Latin,,,
@@ -694,12 +694,12 @@ bib-220,,1613,1613,,other mathematical book,,English,,,
 bib-221,"Arithmeticall questions, tovching the buying or exchange of annuities; taking of leases for fines, or yearly rent; purchase of fee-simples; dealing for present or future possessions; and other bargains and accounts, wherein allowance for disbursing or forbearance of mony i intended: briefly resolved, by meanes of certain breviats. Calculated by R.W. of London, practitioner in the art of numbers. The second edition. To which are added sundry sorts of breviats after the rate of 8 per cent. per ann. By Thomas Fisher.",1634,1634,3017439,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/3017439"
 bib-222,"An introduction for to lerne to recken with the pen or with the counters, accordyng to the trewe cast of algorisme, in hole numbers or in broken",1546,1546,503714,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/503714"
 bib-223,,1572,1572,,other mathematical book,,German,,,
-bib-224,Ain neu geordnet rechenbüchlein,1520,1520,608078,other mathematical book,,German,,bib-225,Related-item link from explicit two-member reprint cluster 290552; no chronological direction implied.
-bib-225,Ain neu geordnet rechenbuechlein mitt den zyffern: den angenden schulern zu nutz,1518,1518,608077,other mathematical book,,German,,bib-224,Related-item link from explicit two-member reprint cluster 290552; no chronological direction implied.
+bib-224,Ain neu geordnet rechenbüchlein,1520,1520,608078,other mathematical book,,German,,bib-225,"Related-item link from explicit two-member reprint cluster 290552; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+bib-225,Ain neu geordnet rechenbuechlein mitt den zyffern: den angenden schulern zu nutz,1518,1518,608077,other mathematical book,,German,,,Related-item link from explicit two-member reprint cluster 290552; no chronological direction implied.
 bib-226,"A help to calculation. Or Two tables: the one of decimal numbers, and the other of their logarithmes, for the ready converting of sexagenary tables into decimal, and the contrary. And for the finding of the part proportional in all sexagenary tables. As also tables of declination, right and oblique ascensions, ascensional difference, and other tables of the primum mobile, for the speedy and exact erecting of a figure: in all which the use of the former tables",1657,1657,3137342,other mathematical book,,English,,,
 bib-227,,1700,1700,,other mathematical book,,French,,bib-228,"Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
-Related-item link from explicit two-member reprint cluster 2C26FC; no chronological direction implied."
-bib-228,"Pratique curieuse, ou les Oracles des sibylles sur chaque question proposée",1698,1698,6110162,other mathematical book,,French,,bib-227,"Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
+Related-item link from explicit two-member reprint cluster 2C26FC; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+bib-228,"Pratique curieuse, ou les Oracles des sibylles sur chaque question proposée",1698,1698,6110162,other mathematical book,,French,,,"Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
 Related-item link from explicit two-member reprint cluster 2C26FC; no chronological direction implied."
 bib-229,"Pratique curieuse, ou les oracles des Sibylles, sur chaque question proposée",1694,1694,6165535,other mathematical book,,French,,,Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
 bib-23,,1556,1556,,other mathematical book,,Italian,,,
@@ -774,7 +774,7 @@ bib-35,"Diversarum speculationum mathematicarum, & physicarum liber, quarum seri
 bib-36,Della consolatione de la filosofia,1551,1551,815091,nonmathematical historical witness,,Italian,,," Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
 bib-37,,1639,1639,,other mathematical book,,French,,,
 bib-38,,1673,1673,,other mathematical book,,German,,,
-bib-39,Della fortificatione delle città,1564,1564,,other mathematical book,,Italian,,bib-152,Related-item link from explicit two-member reprint cluster 2C8C5A; no chronological direction implied.
+bib-39,Della fortificatione delle città,1564,1564,,other mathematical book,,Italian,,,Related-item link from explicit two-member reprint cluster 2C8C5A; no chronological direction implied.
 bib-40,,1596,1596,,other mathematical book,,German,,,
 bib-41,,1558,1558,,other mathematical book,,Latin,,,
 bib-42,De superficierum divisionibus liber Machometo Bagdedino ascriptus,1570,1570,,other mathematical book,,Latin,,,
@@ -827,7 +827,7 @@ bib-9,,1544,1544,,other mathematical book,,Latin,,,
 bib-90,,1585,1585,,other mathematical book,,French,,, Merged duplicate identifier(s): bib-5; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
 bib-91,"Libro di arithmetica & geometria speculativa & praticale, composto per maestro Francesco Feliciano da Lazesio veronese intitulato Scala grimaldelli, novamente stampato",1563,1563,828977,other mathematical book,Quarto,Italian,,,
 bib-92,,1692,1692,,other mathematical book,,Italian,,,
-bib-93,,1603,1603,,other mathematical book,,Italian,,9D1KT8,Related-item link from explicit two-member reprint cluster 2A86F0; no chronological direction implied.
+bib-93,,1603,1603,,other mathematical book,,Italian,,,Related-item link from explicit two-member reprint cluster 2A86F0; no chronological direction implied. Retained relationship 9D1KT8 / bib-93 not exported as suspected_reprint_of: Superseded inferred cluster edge conflicts with author-corrected Forestani relationship9D1KT8→bib-94; do not reintroduce it by reversing.
 bib-94,,1682,1682,,other mathematical book,,Italian,,,
 bib-95,,1668,1668,,other mathematical book,,Latin,,,
 bib-96,,1675,1675,,other mathematical book,,Latin,,,
@@ -875,7 +875,7 @@ ustc-4,"Livre d'arithmétique et géométrie, avec l'art d'arpenter et mesurer t
 ustc-40,"Récréation mathématique, composée de plusieurs problèmes plaisans et facétieux en faict d'arithmetique, geometrie, mechanique, optique & autres parties de ces belles sciences. Quatriesme edition, augmentée de plusieurs beaux problemes, & de quelques notte",1627,1627,6023406,other mathematical book,Octavo,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6023406"
 ustc-41,Examen du livre des récréations mathématiques et de ses problèmes en géométrie méchanique optique & catoptrique où sont aussi discutées et restablies plusieurs expériences physiques y proposées par Claude Mydorge,1630,1630,6032540,other mathematical book,Octavo,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6032540"
 ustc-42,,1660,1660,,other mathematical book,,French,,,
-ustc-44,,1555,1555,,other mathematical book,,French,,bib-2,Related-item link from explicit two-member reprint cluster 434B97; no chronological direction implied.
+ustc-44,,1555,1555,,other mathematical book,,French,,bib-2,"Related-item link from explicit two-member reprint cluster 434B97; no chronological direction implied. Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 ustc-45,"Questions théologiques, physiques, morales et mathématiques composées par L. P. M.",1634,1634,6028340,other mathematical book,Octavo,French,,," Merged duplicate identifier(s): ustc-5; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
  Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6028340"
 ustc-46,"La vraye et parfaicte instruction, de la nouvelle arithmetique aux jettons, appellée le grand ject. Divisez en trois livres",1638,1638,6040009,other mathematical book,Octavo,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6040009"

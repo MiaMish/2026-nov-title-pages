@@ -20,10 +20,13 @@
   "input_sha256": {
     "curation.json": "af70e6df14aec4d2f48f95f4df7da675a813d7fe3b2452862ed1a280ffc9f96b",
     "item_merges.json": "1f4e3949e5adc9be02656d819b44e81ac5ec2767261fe16d6c09b5acda85ea97",
-    "semantic_review.json": "1c32ff7aebf591c9950b9622742f10d11d75949aa111c812bd624d31dc584c36",
-    "approved_classification_scheme.json": "a822d966a97b8e2f6f05708df37c3afbeb78e2527b6f883dcbb1c35cb1b5175a",
+    "semantic_review.json": "9ec42238e8dcd2fce2cbe1cba4927e7f65ced6a9157f6aeeb5b3091e592464dd",
+    "approved_classification_scheme.json": "b773c5e42c6f99a214f7dc33ace787ed25a0e0d3ffc722ac352e8495d86113cd",
     "source_comparison.json": "27364c714266a2449bf42f7b77cd916482736454095f8f06b906731af5eb67e9"
   },
   "manuscript_source_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
-  "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications."
+  "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications.",
+  "credential_scope_reference": "scripts/inputs/credential_scope_review_2026-11-22.json",
+  "relationship_policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
+  "model_scope": "11 populated research tables; duplicate corrections remain JSON provenance. No person authority-link or regional scaffolding. Suspected reprint direction follows author-approved year/completeness policy."
 }

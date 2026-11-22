@@ -466,6 +466,21 @@
       "inclusion_rationale": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf.",
       "inclusion_scope": "Author-selected bibliographic inclusion, separate from leaf classifications.",
       "bibliographic_category_review": "Retain other mathematical book by explicit author decision."
+    },
+    "Amsterdam_1695": {
+      "transcription_sha256": "48a16c8618d241f5b943c30010edbbe164ff1c8d3b0e5023ad9b221ff8ffc095",
+      "witness_reference": "scripts/inputs/source_comparison.json#/items/Amsterdam_1695",
+      "roles": [
+        {
+          "preferred_name": "Claas Janszen Vooght",
+          "relationship_type": "adapter",
+          "role_as_recorded": "Geswooren Landmeeter en Leermeester",
+          "start_offset": 339,
+          "end_offset": 374,
+          "interpretation": "Explicit advertised occupation: sworn surveyor and teacher; no employing institution inferred. Author clarification in credential_scope_review_2026-11-22.json.",
+          "identity_scope": "Own title attribution matches the retained literal metadata name; no cross-person authority disambiguation."
+        }
+      ]
     }
   }
 }

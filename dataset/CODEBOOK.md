@@ -4,9 +4,9 @@ Version: v1.0.0. Status: frozen_for_author_review.
 
 ## Layers and keys
 
-Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, relationships and historical regions. `bibliographic_category` is an interpretation stored with the item metadata for convenience.
+Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, and relationships. `bibliographic_category` is an interpretation stored with the item metadata for convenience.
 
-`item_aliases.csv` resolves author-approved duplicate identifiers to canonical items without adding to any denominator. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.
+`scripts/inputs/item_merges.json` preserves former-to-canonical identifiers and the author-approved duplicate decisions; these are correction provenance, not additional item records. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.
 
 ## Missing values and evidence
 
@@ -28,7 +28,7 @@ A segment is a literal span of the distributed transcription, carrying an import
 
 ## Reproduction and counting
 
-The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain 822 items, with 777 comparison representatives, 256 Elements representatives and 285 Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_aliases.csv resolves duplicate identifiers without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.
+The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain 822 items, with 777 comparison representatives, 256 Elements representatives and 285 Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_merges.json resolves original duplicate identifiers during rebuilding without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.
 
 Date filtering and quarter-century assignment use year_start. By author instruction, London_1680–81 is dated to 1680, Mainz_1611_1612 to 1611, and bib-248 to 1491; year_end equals year_start for these items, and their source dates are preserved in notes. Language capitalization is normalized and comma-separated languages are counted individually; multilingual items can contribute to several denominators. Firenze is normalized to Florence and Louvain to Leuven, with original labels preserved in item_places.place_as_recorded. Profiles group the complete literal author/editor string; they are not automatically individual-person counts or established textual lineages.
 
@@ -59,20 +59,7 @@ Primary key: `item_id`.
 | `format` | Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 16=Sextodecimo, 18=Octodecimo. |
 | `languages` | Comma-separated normalized bibliographic language names; not title-page language-transfer claims. |
 | `elements_books` | Book coverage as retained in frozen Elements metadata, without silently revising it. |
-| `reprint_of` | Related included item ID from the explicit source reprint_of field, or an unambiguous two-member reprint cluster documented in notes; reciprocal and forward-date links do not imply chronological direction. Blank does not establish independence. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
-
-### item_aliases.csv
-
-Former item identifiers merged by a documented author decision; resolve to retained canonical items.
-
-Primary key: `alias_id`.
-
-| Column | Definition |
-|---|---|
-| `alias_id` | Historical item identifier retained as an alias after a documented duplicate merge; not an additional item. |
-| `item_id` | Stable item key, preserved verbatim from the research inputs. |
-| `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
+| `suspected_reprint_of` | Suspected reprint/predecessor candidate from retained source links or explicit two-member clusters. Later year points to earlier year; equal-year direction uses known author confirmation, otherwise metadata completeness and a stable ID tie-break. Same-year direction does not establish chronology; no verified textual genealogy is claimed. See reprint_relationship_policy_2026-11-22.json and the resolution audit. Blank does not establish independence. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### title_pages.csv
@@ -184,7 +171,7 @@ Primary key: `category_id`.
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership. |
 | `label` | Human-readable category name. |
-| `definition` | Meaning and scope of the category or region. |
+| `definition` | Meaning and scope of the category. |
 | `applies_to` | segment for segmentation categories; item for annotations. |
 | `value_type` | text, boolean, or enum; booleans use yes/no/unknown. |
 | `allowed_values` | JSON array of permitted values, or [] for unrestricted text. |
@@ -201,18 +188,6 @@ Primary key: `person_id`.
 | `person_id` | Stable identifier derived from a literal normalized bibliographic name. |
 | `preferred_name` | Retained bibliographic person name or normalized printing-place name; author-approved Florence and Leuven aliases are applied. |
 | `identification_note` | Identification basis and limits, where necessary. |
-
-### person_links.csv
-
-External person authority and reference links.
-
-Primary key: `person_id`, `link_type`, `url`.
-
-| Column | Definition |
-|---|---|
-| `person_id` | Stable identifier derived from a literal normalized bibliographic name. |
-| `link_type` | Named authority or reference service, such as VIAF or Wikipedia. |
-| `url` | External authority/reference URL. |
 
 ### item_persons.csv
 
@@ -259,31 +234,5 @@ Primary key: `item_id`, `place_id`, `relationship_type`.
 | `relationship_type` | adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations. |
 | `place_as_recorded` | Printing-place token retained from frozen item metadata. |
 | `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
-| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
-
-### regions.csv
-
-Defined geographical analysis regions and grouping schemes.
-
-Primary key: `region_id`.
-
-| Column | Definition |
-|---|---|
-| `region_id` | Region identifier defined in regions.csv. |
-| `region_name` | Human-readable region name. |
-| `region_scheme` | Named geographical grouping framework; analyses must select one scheme. |
-| `definition` | Meaning and scope of the category or region. |
-| `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
-
-### place_regions.csv
-
-Many-to-many place-to-region assignments.
-
-Primary key: `place_id`, `region_id`.
-
-| Column | Definition |
-|---|---|
-| `place_id` | Stable identifier for a distinct retained printing-place label. |
-| `region_id` | Region identifier defined in regions.csv. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 

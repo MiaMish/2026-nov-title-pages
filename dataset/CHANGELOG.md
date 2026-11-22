@@ -1,5 +1,13 @@
 # Changelog
 
+## Model and credential review — 22 November 2026
+
+- Removed unused `regions`, `place_regions` and `person_links` table scaffolding; those optional enrichments are outside this release’s research scope.
+- Removed the redundant `item_aliases.csv` resource. All 21 duplicate mappings, original source-copy histories and membership reconciliation remain in `scripts/inputs/item_merges.json` and the correction audits.
+- Applied author decisions to 26 flagged institutional credentials: explicit court/civic and academic offices count; a sworn surveyor/teacher description alone does not. Recorded Vooght’s occupation separately and accepted Arzet’s printed Society of Jesus abbreviation. Prior decisions and prior freeze hashes are preserved.
+- Replaced `reprint_of` with `suspected_reprint_of`: 52 directed candidates, later-to-earlier by year, with four equal-year cases using the author-approved convention or confirmed direction. Removed one unrelated-work pair and a superseded Forestani inference; original links remain in provenance.
+- Refreshed the affected paper calculations and frozen-input hashes without changing corpus memberships, source scope or manuscript files.
+
 ## Layout cleanup — 22 November 2026
 
 - Consolidated the current deposit files in `dataset/`; removed the separate `releases/` working tree.

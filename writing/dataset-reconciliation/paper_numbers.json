@@ -467,7 +467,7 @@
     "elements_representatives_1482_1705": 256,
     "geography_1482_1705": 285
   },
-  "metadata_reprint_links": 95,
+  "suspected_reprint_links": 52,
   "source_evidence": {
     "comparison_outcomes": {
       "absent": 5,
@@ -614,14 +614,12 @@
         "yes": 19
       },
       "institutional_credential": {
-        "no": 462,
-        "uncertain": 26,
-        "yes": 290
+        "no": 463,
+        "yes": 315
       },
       "jesuit_affiliation": {
         "no": 688,
-        "uncertain": 1,
-        "yes": 89
+        "yes": 90
       },
       "other_religious_credential": {
         "no": 722,
@@ -742,15 +740,15 @@
         "unassessed_in_retained_corpus": 44
       },
       "institutional_credential": {
-        "yes": 290,
-        "assessed_yes_or_no": 752,
-        "uncertain": 26,
+        "yes": 315,
+        "assessed_yes_or_no": 778,
+        "uncertain": 0,
         "unassessed_in_retained_corpus": 44
       },
       "jesuit_affiliation": {
-        "yes": 89,
-        "assessed_yes_or_no": 777,
-        "uncertain": 1,
+        "yes": 90,
+        "assessed_yes_or_no": 778,
+        "uncertain": 0,
         "unassessed_in_retained_corpus": 44
       },
       "other_religious_credential": {
@@ -911,12 +909,12 @@
         "percent": 5.7
       },
       "institutional_credential": {
-        "count": 112,
-        "denominator": 230,
-        "unknown_or_unassessed": 26,
-        "uncertain": 15,
+        "count": 126,
+        "denominator": 245,
+        "unknown_or_unassessed": 11,
+        "uncertain": 0,
         "unassessed_or_missing": 11,
-        "percent": 48.7
+        "percent": 51.4
       },
       "jesuit_affiliation": {
         "count": 51,
@@ -1089,20 +1087,20 @@
         "percent": 0.8
       },
       "institutional_credential": {
-        "count": 164,
-        "denominator": 478,
-        "unknown_or_unassessed": 43,
-        "uncertain": 11,
+        "count": 175,
+        "denominator": 489,
+        "unknown_or_unassessed": 32,
+        "uncertain": 0,
         "unassessed_or_missing": 32,
-        "percent": 34.3
+        "percent": 35.8
       },
       "jesuit_affiliation": {
-        "count": 33,
-        "denominator": 488,
-        "unknown_or_unassessed": 33,
-        "uncertain": 1,
+        "count": 34,
+        "denominator": 489,
+        "unknown_or_unassessed": 32,
+        "uncertain": 0,
         "unassessed_or_missing": 32,
-        "percent": 6.8
+        "percent": 7.0
       },
       "other_religious_credential": {
         "count": 36,
@@ -1452,12 +1450,12 @@
           "percent": 7.2
         },
         "institutional_credential": {
-          "count": 61,
-          "denominator": 179,
-          "unknown_or_unassessed": 15,
-          "uncertain": 15,
+          "count": 75,
+          "denominator": 194,
+          "unknown_or_unassessed": 0,
+          "uncertain": 0,
           "unassessed_or_missing": 0,
-          "percent": 34.1
+          "percent": 38.7
         },
         "jesuit_affiliation": {
           "count": 0,

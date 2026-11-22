@@ -269,7 +269,8 @@
         "uncertain",
         "unassessed"
       ],
-      "provisional": false
+      "provisional": false,
+      "clarifications": "Author includes explicit royal, princely, imperial and municipal appointments; court/civic office is institutional even without a named teaching institution. Professorship/lectureship stated with a city qualifies, with institution unnamed recorded. Occupational descriptions alone do not establish institutional affiliation. Explicit Society of Jesus abbreviation qualifies when author-confirmed. Source: credential_scope_review_2026-11-22.json."
     },
     {
       "category_id": "jesuit_affiliation",

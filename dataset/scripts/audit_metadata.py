@@ -36,8 +36,8 @@ def main():
     candidates = [dict(author_year_city=list(key), item_ids=members, status='candidate_only; distinct works/printings possible')
                   for key, members in sorted(buckets.items()) if len(members) > 1]
     keys = {r['item_id']: r for r in items}
-    relationships = [dict(item_id=r['item_id'], related_item_id=r['reprint_of'], issue='later target or reciprocal link; no chronological genealogy asserted')
-                     for r in items if r['reprint_of'] and (keys[r['reprint_of']]['year_start'] > r['year_start'] or keys[r['reprint_of']]['reprint_of'] == r['item_id'])]
+    relationships = [dict(item_id=r['item_id'], related_item_id=r['suspected_reprint_of'], issue='suspected relationship violates date/direction rule')
+                     for r in items if r['suspected_reprint_of'] and (keys[r['suspected_reprint_of']]['year_start'] > r['year_start'] or keys[r['suspected_reprint_of']]['suspected_reprint_of'] == r['item_id'])]
     titled = lambda k: bool(keys[k]['short_title'] or tps[k]['transcription_path'])
     comparisons = json.loads((ROOT / 'scripts/inputs/source_comparison.json').read_text())['items']
     image_groups = defaultdict(list)
@@ -61,14 +61,13 @@ def main():
             'evidence': 'Both Scarburgh, Oxford Theater 1705; full title and inspected Wellcome witness agree. F2WVY3 local image and Oxford scan leaf 7 show matching handwritten number 86895.',
             'source_reference': 'scripts/inputs/source_comparison.json#/items/Oxford_1705/witness',
             'membership': {k: [a['category_id'] for a in annotations if a['item_id'] == k and a['category_id'].startswith('in_') and a['value'] == 'yes'] for k in ['F2WVY3', 'Oxford_1705']},
-            'decision': 'Author approved merge into Oxford_1705 on 21 November 2026; F2WVY3 retained in item_aliases.csv. Historical inputs unchanged; geography denominator reduced by one.'},
+            'decision': 'Author approved merge into Oxford_1705 on 21 November 2026; F2WVY3 retained in scripts/inputs/item_merges.json. Historical inputs unchanged; geography denominator reduced by one.'},
         'same_image_year_place_candidates': [{'item_ids': members, 'image_sha256': group[0], 'status': 'needs bibliographic identity review; image reuse alone does not establish duplicate records'} for group, members in image_groups.items() if len(members) > 1],
         'relationship_direction_flags': relationships,
         'people': {'literal_person_records': len(rows('persons')), 'associations': len(people), 'review_status': dict(Counter(r['review_status'] for r in people)),
                    'qualified_name_labels': sorted({r['name_as_recorded'] for r in people if '?' in r['name_as_recorded']}),
                    'policy': 'Do not infer same-person identity or a lineage from splitting joint names or repeating a metadata label. Unreviewed adapter-profile strings remain explicitly provisional.'},
         'places': {'literal_place_records': len(rows('places')), 'associations': len(places),
-                   'regions': len(rows('regions')), 'regional_assignments': len(rows('place_regions')),
                    'policy': 'No regional classifications are currently published; no inferred modern or historical region scheme added.'},
     }
     destination = ROOT / 'validation/metadata_audit.json'
