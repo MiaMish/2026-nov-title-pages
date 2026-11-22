@@ -1,0 +1,686 @@
+{
+  "date": "2026-11-21",
+  "method": "One general web query per initial no_local_image item, in four-query batches. Returned titles/URLs are discovery leads, not inspected witnesses; a batch result may concern only some queried items. Search snippets are not comparison evidence.",
+  "batches": [
+    {
+      "queries": [
+        "Barcelona_1698",
+        "Beijing_1607",
+        "Beijing_1611",
+        "Beijing_1629"
+      ],
+      "results": [
+        "Bodleian Library MS.Chin.d.10, Jihe Yuanben (https://www.davidboeno.org/GROEUVRE/I1p/edition/yuanIV16.html)",
+        "File:NLC892-411999025241-85279 幾何原本 第1冊.pdf - Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3ANLC892-411999025241-85279_%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC_%E7%AC%AC1%E5%86%8A.pdf)",
+        "中国自然知识 | Source Library (https://kloss.sourcelibrary.org/zh/collections/chinese-natural-knowledge)",
+        "BIBLID 0254-4466(2002)20:2 pp. 57-80 (https://ccs.ncl.edu.tw/Chinese_studies_20_2/057_080.pdf)",
+        "明代算學書志　　　　　　　　　　　　　　　　　139 (https://upload.wikimedia.org/wikipedia/commons/f/fa/NTUL-9900006941F01_%E4%B8%AD%E7%AE%97%E5%8F%B2%E8%AB%96%E5%8F%A2_%3D_Gesammelte_abhandlungen_uber_die_geschichte_der_chinesischen_mathematik_v.1.pdf)",
+        "Beijing 1629 (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "0001.pdf (https://upload.wikimedia.org/wikipedia/commons/6/6e/NLC511-023031404043803-47180_%E9%AB%98%E4%B8%AD%E5%B9%B3%E9%9D%A2%E5%B9%BE%E4%BD%95.pdf)",
+        "<ADB6ADB1C25EA8FAA6DB2D3134302D3130302D352E706466> (https://isbn.ncl.edu.tw/NEW_ISBNNet/C00_index.php?KeepThis=true&Pfile=1974&TB_iframe=true&height=650&width=900)",
+        "幾何原本 Jihe Yuanben, Beijing. 1607. Translation of Euclid’s Elements by Matteo Ricci & Xu Guangqi. (https://www.davidboeno.org/GROEUVRE/I1p/edition/yuanVI.html)",
+        "長井忠三郎と『三角法挙要』 (数学史の研究) (https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1739-06.pdf)",
+        "幾何原本 6巻 (https://ci.nii.ac.jp/ncid/BB05592338)",
+        "睡神二世：徐光启、利玛窦与《几何原本》（四） - 百家观点 - 文明天地 传承文化 - Powered by Discuz! (https://www.wwmmcn.cn/forum.php?mobile=no&mod=viewthread&tid=1337)",
+        "幾何原本 (https://www.y-history.net/appendix/wh0801-103_1.html)",
+        "幾何原本六卷首六卷 （意大利）利瑪竇口譯 （明）徐光啟筆受_幾何原本六卷首六卷pdf 明萬曆三十五年（1607）刻本 南開大學圖書館_几何原本六卷首六卷 (https://www.guoxuedashi.com/shumu/711871ae.html)",
+        "數理乾坤：故宮古籍中的數學 (II)｜國立故宮博物院（台北） · Taipei Art Anthology (https://anthology-art.org/zh-hant/exhibitions/manual-npm-math-ii-2027)",
+        "幾何原本-- 聞分館君 (https://ask.bunkankun.org/KR3/KR3f/KR3f0047)",
+        "徐光啟著譯作品補遺以美國國會圖書館所藏《幾何原本》(明萬曆三十九年再校本)及李朝朝鮮黃胤錫 (1719—1791)《頤齋亂稿》所載《徐光啟崇禎戊辰曆元用星晷法》為中心 (https://hub.hku.hk/handle/10722/141554)",
+        "Ricci, Xu Guangqi, and the Chinese vocabulary of Euclid (https://www.prototemplate.com/motion/jihe-yuanben)",
+        "徐光启 (https://zh.wikipedia.org/wiki/%E5%BE%90%E5%85%89%E5%90%AF)",
+        "Euclid's Elements (https://en.wikipedia.org/wiki/Euclid%27s_Elements)",
+        "Chinese-coined neologisms for Western concepts (https://en.wikipedia.org/wiki/Chinese-coined_neologisms_for_Western_concepts)",
+        "几何原本 (https://zh.wikipedia.org/wiki/%E5%87%A0%E4%BD%95%E5%8E%9F%E6%9C%AC)",
+        "華製新漢語 (https://zh.wikipedia.org/wiki/%E8%8F%AF%E8%A3%BD%E6%96%B0%E6%BC%A2%E8%AA%9E)",
+        "Liste der Schriften von Matteo Ricci (https://de.wikipedia.org/wiki/Liste_der_Schriften_von_Matteo_Ricci)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Brussels_1701",
+          "q": "Sebastián Fernández de Medrano 1701 LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE, DE LOS ELEMENTOS GEOMETRICOS DEL FAMOSO PHILOSOPHO\nEUCLIDES  digitized"
+        },
+        {
+          "key": "FA6MQ0",
+          "q": "Robert Recorde 1551 The Pathway to Knowledg, containing the First Principles of Geometrie digitized"
+        },
+        {
+          "key": "Florence_1690",
+          "q": "Vincenzio Viviani 1690 Elementi piani, e solidi agl'illustrissimi sig. dell'Accademia de' nobili digitized"
+        },
+        {
+          "key": "Hardy-4",
+          "q": "Claude Hardy 1643 La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacque digitized"
+        }
+      ],
+      "results": [
+        "The pathway to knowledg : containing the first principles of geometrie, as they may moste aptly be applied vnto practise, bothe for vse of instrumentes geometricall and astronomicall and also for proiection of plattes in euerye kinde, and therfore much necessary for all sortes of men (https://loc.getarchive.net/media/the-pathway-to-knowledg-containing-the-first-principles-of-geometrie-as-they-ba0d6d)",
+        "U N I V E R S I D A D  D E  O V I E D O (https://digibuo.uniovi.es/dspace/bitstream/handle/10651/19079/0410709.pdf?isAllowed=y&sequence=1)",
+        "vende all’Insegna di San Luigi Con licenza de’ Super. Duodecimo. *Elements* 1–6, 11–12. Vincenzio Viviani ed. The two volumes have uniform half-title pages designating them ‘ELEMENTI D’EVCLIDE PARTE PRIMA’ and ‘…PARTE SECONDA’. Volume 1 contains a dedication to the members of the Accademia de’Nobili (signed by Iacopo Carliere and dated 25 October 1690) and a commendatory ‘digressione’ by Viviani, a preface on the excellence and utility of geometry, and *Elements* 1–5. Volume 2 contains a dedication to Leopoldo de’Medici, Viviani’s ‘Scienza Universale Delle Proporzioni’ (based on *Elements* 5), and *Elements* 6, 11 and 12. The translation appears to be new; for books 11 and 12 it is the first new version in Italian since **Urbino 1575**. (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "The Path-Way to Knowledg, Containing the First Principles of Geometrie by Record (https://www.gutenberg.org/ebooks/33093)",
+        "Existencias: Los seis primeros libros, onze, y doze, de los elementos geometricos del famoso philosopho Euclides megarense / amplificado de nuevas demonstraciones, por le [sic] Sargento General de Batalla Don Sebastian Fernandez de Medrano. :: Library Catalog (https://www.adabi.org.mx/vufind/Record/1056508)",
+        "Los seis primeros libros, y el undecimo, y duodecimo de los elementos de Euclides - Wikisource (https://es.wikisource.org/wiki/Los_seis_primeros_libros%2C_y_el_undecimo%2C_y_duodecimo_de_los_elementos_de_Euclides)",
+        "Euclide / Viviani, Vincenzo - Elementi, piani e solidi d'Euclide 1690 | Libri, Autografi e Stampe / Parte I | Finarte, casa d'aste (https://www.finarte.it/asta/libri-autografi-e-stampe-parte-i-roma-2021-03-30/euclide-vincenzo-viviani-elementi-piani-e-solidi-d-euclide-59848)",
+        "XML Helsinki Corpus Browser (https://www.helsinkicorpus.arts.gla.ac.uk/browse.py?format=hc&fs=90&highlight=&params=truectmel_classification_1&pb=true&pln=true&text=record&toc=author)",
+        "The pathway to Knowledg (https://www.gutenberg.org/files/33093/33093-h/33093-h.htm)",
+        "Elementi piani e solidi d'euclide agl' illustrissimi sig. dell' accademia de nobili von Euclid, and Vincenzio Viviani, Galileo Galilei, Evangelista Torricelli (contributors): Very good. Vellum over boards (1690) First edition. | Acadia Art & Rare Books. Est. 1931 (https://www.zvab.com/erstausgabe/Elementi-piani-solidi-deuclide-agl-illustrissimi/32355960009/bd)",
+        "Catalogo degli Accademici - Accademia della Crusca (https://www.accademicidellacrusca.org/scheda?IDN=367)",
+        "Biblioteca Virtual del Ministerio de Defensa (https://bibliotecavirtual.defensa.gob.es/BVMDefensa/en/consulta/registro.do?id=32)",
+        "seisPrimerosLibrosGeometriaEuclides - senadocultural - Web Senado (https://senadocultural.senado.es/seisprimeroslibrosgeometriaeuclides)",
+        "Recorde, Robert | The Pathway to Knowledg …, London, 1551, first edition of Recorde's adaptation of Euclid - Auktionen & Preisarchiv (https://lotsearch.net/lot/recorde-robert-the-pathway-to-knowledg-london-1551-first-edition-66299704)",
+        "of our sauiou (https://upload.wikimedia.org/wikipedia/commons/8/8b/Typographical_antiquities%3B_or_the_history_of_printing_in_England%2C_Scotland_and_Ireland-_containing_memoirs_of_our_ancient_printers_%28IA_TypographicalAntiquitiesOrTheHistory4%29.pdf)",
+        "Robert Recorde, *The pathway to Knowledg* (London: Reynold Wolfe, 1551). (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "8.6. The Early Arithmetics                                                                 19 (https://faculty.etsu.edu/gardnerr/3040/Notes-Eves6/Eves6-8-6.pdf)",
+        "History of Computing (https://www.kulturkaufhaus.de/annot/564C42696D677C7C393738303835373239383632317C7C504446.pdf?sq=3)",
+        "Elementos de Euclides (https://es.wikipedia.org/wiki/Elementos_de_Euclides)",
+        "Robert Recorde (https://en.wikipedia.org/wiki/Robert_Recorde)",
+        "Claude Hardy (https://fr.wikipedia.org/wiki/Claude_Hardy)",
+        "Robert Recorde (https://de.wikipedia.org/wiki/Robert_Recorde)",
+        "Robert Recorde (https://fr.wikipedia.org/wiki/Robert_Recorde)",
+        "Robert Recorde (https://es.wikipedia.org/wiki/Robert_Recorde)",
+        "La búsqueda durante más de 2.000 años de las geometrías imposibles (https://elpais.com/ciencia/cafe-y-teoremas/2026-02-16/la-busqueda-durante-mas-de-2000-anos-de-las-geometrias-imposibles.html)",
+        "Euclides, el padre de la geometría (https://cadenaser.com/castillayleon/2025/09/10/euclides-el-padre-de-la-geometria-ser-avila/)",
+        "Así floreció en Toledo la ciencia más antigua del mundo, hace 1.000 años (https://elpais.com/ciencia/vacio-cosmico/2025-05-15/asi-florecio-en-toledo-la-ciencia-mas-antigua-del-mundo-hace-1000-anos.html)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Hardy-5",
+          "q": "Claude Hardy 1644 Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis ving digitized"
+        },
+        {
+          "key": "Hardy-6",
+          "q": "Claude Hardy 1641 Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre digitized"
+        },
+        {
+          "key": "Kiel_Hamburg_and_Leipzig_1697",
+          "q": "Samuel Reyher 1697 Samuel Reyhers, Icti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutsch digitized"
+        },
+        {
+          "key": "Lausanne_1683",
+          "q": "Claude-François Milliet Dechales 1683 Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechale digitized"
+        }
+      ],
+      "results": [
+        "22. EUCLIDE | CHALES, Claude François MILLiet de (ou DECHALES). (https://ilab.org/assets/catalogues/Science-en-progr%C3%A8s-BD.pdf)",
+        "Les elemens d'Euclide, expliquez d'une maniere nouvelle & tres-facile. Avec l'usage de chaque proposition pour toutes les parties des mathematiques. Par le p. Claude François Millet Dechalles, .. by Claude-François Milliet de Chales - Books on Google Play (https://play.google.com/store/books/details/Claude_Fran%C3%A7ois_Milliet_de_Chales_Les_elemens_d_Eu?id=ZKjExrwYzw8C)",
+        "ArchivioCaprioli.xlsm (https://www.civiltabresciana.it/archivi/Fondo_Caprioli.pdf)",
+        "Les eléments d’Euclide expliquez d’une manière nouvelle et très facile, avec l’usage de chaque proposition pour toutes les parties des mathematiques – Biblioteca Judeţeană „Gh. Asachi” Iaşi (https://bjiasi.ro/carte-veche-si-rara/les-elements-deuclide-expliquez-dune-maniere-nouvelle-et-tres-facile-avec-lusage-de-chaque-proposition-pour-toutes-les-parties-des-mathematiques/)",
+        "1 (https://patrimoniocultural.defensa.gob.es/sites/default/files/2017-02/Bolet%C3%ADn%20ROA%202011_01.pdf)",
+        "Anonyme_ , éditeur, Six erreurs des pages 87. 118. 124. 128. 132 & 134. du livre intitulé La Perspective practique necessaire à tous peintres, sculpteurs, graveurs, architectes, orphevres, brodeurs, tapissiers, et autres se servans du dessein., pamphlet (1642) (https://agorha.inha.fr/ark%3A/54721/e2740d8f-62f9-48ae-8d51-fd85c116964d?database=14)",
+        "Université Claude llkrmud JLyon Il (https://www.enssib.fr/bibliotheque-numerique/documents/62026-ouvrages-des-xvie-et-xviie-siecles.pdf)",
+        "Les elemens d'Euclide du r.p. Dechalles ... et de m. Ozanam ... démontrés d'une manière nouvelle & facile, & augmentés d'un grand nombre de propositions & d'usages, & d'un traité complet des rapports (https://www.hist-math.fr/textes/Euclide1753_DeChallesOzanam.pdf)",
+        "pour toutes les parties des Mathematiques. PAR LE P. CLAUDE FRANÇOIS MILLIET DECHALES, de la Compagnie de JESUS. (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "°DE CHALLES, Claude François Millet. Les elemens d'Euclide e - Lot 1285 (https://www.debaecque.fr/lot/185390/35968205-degde-challes-claude-francois-millet-les-elemens-deuclide)",
+        "VD17 Nova - GDZ - Göttinger Digitalisierungszentrum (https://images.p.sub.uni-goettingen.de/collection/vd17-nova?filter%5B0%5D%5Bfacet_creator_personal%5D=Reyher%2C+Samuel)",
+        "Personne | Mercure de France (https://bureaudumercure.org/mercure/person/329160)",
+        "File:Les élémens d'Euclide (IA leslmensdeuc00eucl).pdf - Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3ALes_%C3%A9l%C3%A9mens_d%27Euclide_%28IA_leslmensdeuc00eucl%29.pdf)",
+        "Claude François Milliet Dechales (https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois_Milliet_Dechales)",
+        "Les Élémens d'Euclide (https://forgottenbooks.com/fr/books/LesElemensdEuclide_11268503)",
+        "Catalog - SLUB Dresden (https://katalog.slub-dresden.de/en/?cHash=14552d0662225018fbb22dcfb059d949&tx_find_find%5Bcontroller%5D=Search&tx_find_find%5Bpage%5D=2&tx_find_find%5Bq%5D%5Bauthor%5D%5B0%5D=Reyher%2C+Andreas)",
+        "Les Elemens d'Euclide (https://forgottenbooks.com/en/books/LesElemensdEuclide_11030084)",
+        "ETH-Bibliothek / Claudii Francisci Milliet Dechales Cursus seu Mundus mathematicus (https://www.e-rara.ch/zut/content/titleinfo/2518348)",
+        "ADB:Reyher, Samuel – Wikisource (https://de.wikisource.org/wiki/ADB%3AReyher%2C_Samuel)",
+        "William Hallifax (https://en.wikipedia.org/wiki/William_Hallifax)",
+        "Claude Hardy (https://fr.wikipedia.org/wiki/Claude_Hardy)",
+        "Claude Dechales (https://en.wikipedia.org/wiki/Claude_Dechales)",
+        "Livre I des Éléments d'Euclide (https://fr.wikipedia.org/wiki/Livre_I_des_%C3%89l%C3%A9ments_d%27Euclide)",
+        "Éléments (Euclide) (https://fr.wikipedia.org/wiki/%C3%89l%C3%A9ments_%28Euclide%29)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Leiden_1607",
+          "q": "Jan Pietersz Dou 1607 De ses eerste Boucken EVCLIDIS, Van de beginselen ende fonda-menten der Geometri. VVaer by gevoecht  digitized"
+        },
+        {
+          "key": "Leipzig_1607",
+          "q": "Christoph Meurer 1607 EVCLIDIS OPTICA & CATOPTRICA, Cum Programmate CHRISTOPHORI MEURERI D. Mathematum Professoris. digitized"
+        },
+        {
+          "key": "London_1703",
+          "q": "Claude-François Milliet Dechales, Reeve Williams 1703 THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of e digitized"
+        },
+        {
+          "key": "Lyon_1646",
+          "q": "Pierre Le Mardelé 1646 LES QVINZE LIVRES DES ELEMENTS GEOMETRIQVES D’EVCLIDE MEGARIEN. Traduits de Grec en François, & augm digitized"
+        }
+      ],
+      "results": [
+        "The elements of Euclid: [electronic resource] :: explained and demonstrated in a new and most easy method. With the Uses of each Proposition In all the Parts of the Mathematicks. By Claude Francois Milliet D'Chales, a Jesuite. Done out of French, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of Euclid, by Reeve Williams, Philomath. (https://catalog.folger.edu/record/747300)",
+        "Université Claude llkrmud JLyon Il (https://www.enssib.fr/bibliotheque-numerique/documents/62026-ouvrages-des-xvie-et-xviie-siecles.pdf)",
+        "Cambridge 1703 (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "ETH-Bibliothek / De ses eerste Boucken Euclidis, van de beginselen ende fondamente der Geometri ... (https://www.e-rara.ch/zut/content/titleinfo/3282384)",
+        "Slide 1 (https://sciencemuseum.ugent.be/assets/ppp-history-of-mathematics-part-2---ver.-2.0.pdf)",
+        "Meetkunde Bewijzen met Frans van Schooten: Jan Pietersz Dou: De ses eerste Boecken Euclides (https://www.fransvanschooten.nl/fvs_dou.htm)",
+        "De landmeter Jan Pietersz. Dou en de Hollandse Cirkel (https://ncgeo.nl/wp-content/uploads/2024/06/41Pouls.pdf)",
+        "Les Quinze livres des éléments géométriques d'Euclide,... traduits de grec en françois... par Pierre Mardelé... (https://books.google.fr/books?id=DnG2u-0fb9kC)",
+        "MATHEMATICAL ASSOCIATION BOOKS IN THE SPECIAL COLLECTION 2024 (https://m-a.org.uk/resources/SPECIAL%20COLLECTION%20BOOKSjan2024.pdf)",
+        "The elements of Euclid explain'd. In a new, but most easie method, together with the use of every proposition through all parts of the mathematicks / Written in French, by that exccellent [sic] mathematician F. Claud. Francis Milliet de Chales ... And now carefully done into English. And purg'd from a multitude of errors, which had escap'd in the original. | Wellcome Collection (https://wellcomecollection.org/works/zxjzd2su)",
+        "The elements of Euclid, explained and demonstrated in a new and most easie method [[electronic resource] ] : with the uses of each proposition in all the parts of the mathematicks / / by Claude Francois Milliet D'Chales, a Jesuit ; done out of French, corrected and augmented, and illustrated with nine copper plates, and the effigies of Euclid, by Reeve Williams . (https://catalogo.share-cat.unina.it/sharecat/resource?uri=UNISA996385644103316)",
+        "Reading Euclid at the Edward Worth Library – Edward Worth Library (https://edwardworthlibrary.ie/exhibitions-at-the-worth/smaller-exhibitions/reading-euclid-at-the-edward-worth-library/)",
+        "JAARBOEKJE LEIDEN EN RIJNLAND GESCHIEDENIS EN OUDHEIDKUNDE TEVENS ORGAAN VAN DE VEREENIGING,,OUD-LEIDEN (ZES-EN-TWINTIGSTE - PDF Free Download (https://adoc.pub/jaarboekje-leiden-en-rijnland-geschiedenis-en-oudheidkunde-t751016837a1d2248cb4e04d1f238d87c91315.html)",
+        "# EUCLIDE. LES QUINZE LIVRES DES ELEMENTS... - Lot 77 - De Baecque... (https://www.lot-art.com/auction-lots/EUCLIDE-LES-QUINZE-LIVRES-DES-ELEMENTS-GEOMETRIQUES-dEuclide-Megarien-traduit-de-Grec-en/77-euclide_le-15.9.22-baecque)",
+        "Biographisch woordenboek der Nederlanden. Deel 4, A.J. van der Aa - DBNL (https://www.dbnl.org/onzekinderboeken/tekst/aa__001biog05_01/aa__001biog05_01_0672.php)",
+        "LES QVINZE LIVRES DES ELEMENTS GÉOMETRIQVES D'EVCLIDE, Traduicts en François par D. Henrion (https://www.davidboeno.org/GROEUVRE/I1p/edition/HENRION.HTM)",
+        "Elementaire meetkunde tot 1700 (https://www.jphogendijk.nl/list/17meetk.html)",
+        "Jan Pieterszoon Dou (https://de.wikipedia.org/wiki/Jan_Pieterszoon_Dou)",
+        "Claude François Milliet Dechales (https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois_Milliet_Dechales)",
+        "Pierre Le Mardelé (https://fr.wikipedia.org/wiki/Pierre_Le_Mardel%C3%A9)",
+        "William Hallifax (https://en.wikipedia.org/wiki/William_Hallifax)",
+        "Denis Henrion (https://fr.wikipedia.org/wiki/Denis_Henrion)",
+        "Claude Dechales (https://en.wikipedia.org/wiki/Claude_Dechales)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Lyon_1660",
+          "q": "Claude-François Milliet Dechales 1660 EVCLIDIS ELEMENTORVM Libri octo. Ad faciliorem captum accommodati. AVCTORE P. CLAVDIO FRANCISCO MILL digitized"
+        },
+        {
+          "key": "MorisS-15-2",
+          "q": "Claude Hardy 1638 Réfutation de la manière de trouver un quarré égal au cercle digitized"
+        },
+        {
+          "key": "MorisS-18-3",
+          "q": "Antoine de Lalouvère 1659 PROPOSITIO TRIGESIMA SEXTA.\n\nExcerpta ex quarto libro de Cycloide Antonii Laloveræ nondum\nquidem edi digitized"
+        },
+        {
+          "key": "MorisS-21-4",
+          "q": "Marin Mersenne 1634 Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes v digitized"
+        }
+      ],
+      "results": [
+        "TRAVAUX MATHÉMATIQUES — 41 (https://mbc.cyfrowemazowsze.pl/Content/51644/PDF/51644.pdf)",
+        "Traite des mouvemens, et de la cheute des corps pesans, et de la proportion de leurs differentes vitesses (https://books.google.com/books/about/Traite_des_mouvemens_et_de_la_cheute_des.html?id=ichZAAAAcAAJ)",
+        "No 565. Christiaan Huygens à [Ism. Boulliau]. 16 janvier 1659., Oeuvres complètes. Tome II. Correspondance 1657-1659, Christiaan Huygens - DBNL (https://www.dbnl.org/tekst/huyg003oeuv02_01/huyg003oeuv02_01_0200.php)",
+        "MATHEMATICVS TOMVS PRIMVS COMPLETENS EVCLIDIS LIBROS OCTO, ARITHMETICAM, Theodosij sphaerica, Trigonometriam, Geometriam practicam, Mechanicam, Staticam, Geographiam vniuersalem, Tractatum de Magnete, Architecturam Ciuil em, & Artem tignariam. NVNC PRIMVM IN LVCEM PRODIT. (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "No 583. P. de Carcavy à Christiaan Huygens. 7 février 1659., Oeuvres complètes. Tome II. Correspondance 1657-1659, Christiaan Huygens - DBNL (https://www.dbnl.org/tekst/huyg003oeuv02_01/huyg003oeuv02_01_0218.php)",
+        "21000 (https://upload.wikimedia.org/wikipedia/commons/e/ee/Biographie_Universelle_Ancienne_et_Moderne%3B_ou%2C_Histoire%2C_par_ordre_Alphabetique%2C_de_la_vie_Publique_et_privee_de_tous_les_Hommes_qui_se_sont_fait_Remarquer_par_leurs_Ecrits%2C_leurs_Actions_%28IA_dli.granth.92317%29.pdf)",
+        "Chr. Huygens - O. C. - Bibliografie, L-Z (https://adcs.home.xs4all.nl/Huygens/22a/ouvrages-L.html)",
+        "Université Claude llkrmud JLyon Il (https://www.enssib.fr/bibliotheque-numerique/documents/62026-ouvrages-des-xvie-et-xviie-siecles.pdf)",
+        "Propositiones geometricae sex , quibus ostenditur ex cazraeiana hypothesi circa proportionem qua gravia decidentia accelerantur, non recte inferri a Gassendo motum fore in instanti (https://catalogue.bnf.fr/ark%3A/12148/cb30724007c)",
+        "Claude François Milliet Dechales (https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois_Milliet_Dechales)",
+        "Lalouvère, Antoine De | Encyclopedia.com (https://encyclopedia-loadbalancer-1-1782916326.us-west-2.elb.amazonaws.com/science/dictionaries-thesauruses-pictures-and-press-releases/lalouvere-antoine-de)",
+        "42. **MILLIET DE CHALES, Claude-François** (1621-1678). **Cursus seu Mundus Mathematicus Tomus primus [-tertius]** […] **Nunc primum in lucem prodit.** Lyon, ex officina Anissoniana (Jean & Jacques Anisson), 1674. (https://ilab.org/assets/catalogues/List-February-2025-lr.pdf)",
+        "Claude Hardy (https://fr.wikipedia.org/wiki/Claude_Hardy)",
+        "'Dechales, Claude-François Milliet: R.P. Claudii Francisci Milliet Dechales Camberiensis E&#39; Societate Jesu Cursus Sev Mundus Mathematicus. 2, Complectens Geometriam Practicam, Mechanicam, Staticam, Geographiam, Tractat. de Magnete, Architectonicam civilem, Artem Tignariam, &amp; Tractat. de Lapidum sectione', Bild 1 von 776 | MDZ (https://www.digitale-sammlungen.de/de/view/bsb10496540)",
+        "Claude Hardy (1598 - 1678) - Biography - MacTutor History of Mathematics (https://mathshistory.st-andrews.ac.uk//Biographies/Hardy_Claude/)",
+        "Antoine de Laloubère (https://de.wikipedia.org/wiki/Antoine_de_Laloub%C3%A8re)",
+        "Claude François MILLIET DECHALES • Elementorum Euclidis libri octo • 1675 – Edition-Originale.com | Edition-Originale.com (https://edition-originale.com/fr/oeuvres/livres-anciens-1455-1820-2/sciences-6/milliet-de-chales-elementorum-euclidis-libri-octo-1675-69701)",
+        "L - Lh (https://philological.cal.bham.ac.uk/bibliography/l.html)",
+        "Claude Dechales (https://en.wikipedia.org/wiki/Claude_Dechales)",
+        "Histoire de la roulette - Wikisource (https://fr.wikisource.org/wiki/Histoire_de_la_roulette)",
+        "Lettres de Blaise Pascal et de ses correspondants/XXXI - Wikisource (https://fr.wikisource.org/wiki/Lettres_de_Blaise_Pascal_et_de_ses_correspondants/XXXI)",
+        "Antoine de Lalouvère (https://fr.wikipedia.org/wiki/Antoine_de_Lalouv%C3%A8re)",
+        "Marin Mersenne (https://fr.wikipedia.org/wiki/Marin_Mersenne)",
+        "Des livres scientifiques à explorer : « Chiffre » , « Le Curieux Monde des symboles scientifiques »... (https://www.lemonde.fr/sciences/article/2023/05/12/chiffre-le-curieux-monde-des-symboles-scientifiques-des-livres-scientifiques-a-explorer_6173004_1650684.html)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "MorisS-25-4",
+          "q": "Blaise Pascal 1658 HISTORIA TROCHOIDIS\nsiue Cycloidis, Gallicè, la Roulette.\n\nIn qua narratur quibus gradibus ad intima digitized"
+        },
+        {
+          "key": "MorisS-3-1",
+          "q": "Jacques de Billy 1637 Abrégé des préceptes d'algèbre, par le P. Jacques de Billy digitized"
+        },
+        {
+          "key": "MorisS-7-1",
+          "q": "Jacques Buot 1647 Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigle digitized"
+        },
+        {
+          "key": "MorisS-8-2",
+          "q": "Gérard Desargues 1636 Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans e digitized"
+        }
+      ],
+      "results": [
+        "Exemple de l’une des manieres universelles… touchant la pratique de la perspective… – Architectura (https://architectura.univ-tours.fr/livres-notice/desargues1636/)",
+        "PTFOLN3.2RES - Desargues, Girard (1591-1661) - Exemple de l'une des manieres universelles du S. G. D. L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage - Cnum (https://cnum.cnam.fr/pgi/redir.php?ident=PTFOLN3.2RES)",
+        "DE LA ROULETTE. 169 (https://upload.wikimedia.org/wikipedia/commons/4/46/Oeuvres_de_Blaise_Pascal%2C_New_ed.%2C_Vol._V_%28IA_dli.granth.18349%29.pdf)",
+        "remontent à la seconde moitié des années 1620¹⁰ ; dès lors, son intérêt pour les arts mécaniques comme la coupe de pierres, la gnomonique et la perspective, et sa passion pour leur amélioration au moyen de la géométrie, étaient constants. Au cours des années 30 et 40, il publia successivement des ouvrages consacrés à chacun de ces arts¹¹. En préfaçant un traité de perspective, publié en 1648 par un de ses disciples, Abraham Bosse, graveur en taille douce qui se consacrait à la diffusion de la doctrine du maître, Desargues évoque sa carrière : (https://repository.dl.itc.u-tokyo.ac.jp/record/35994/files/ff049034.pdf)",
+        "Exemple de l’une des manieres universelles… touchant la pratique de la perspective… – Architectura (https://architectura.univ-tours.fr/en/livres-notice/desargues1636c490/)",
+        "Les machines à calculer et les bureaux en France au XIXe siècle (https://www.persee.fr/doc/etudo_1241-3496_1997_num_9_1_1271)",
+        "Girard Desargues (https://fr.wikipedia.org/wiki/Girard_Desargues)",
+        "{BnFgallica (https://www.aproged.pt/biblioteca/laperspectivecurieuse.pdf)",
+        "La maçonnerie et la taille de pierre, tome 2 / Le témoignage des bâtisseurs (https://www.histoireconstruction.fr/wp-content/uploads/2015/09/Sakarovitch_2010_le-fascicule-de-coupe-de-pierre-de-Girard-D%C3%A9sargues.pdf)",
+        "Microsoft Word - WRAP_THESIS_coversheet (https://wrap.warwick.ac.uk/id/eprint/35527/1/WRAP_THESIS_Mirzoeff_1990.pdf)",
+        "October, 2017 (https://www.andarto.es/pages/Catalogos/eng_15_Science.pdf)",
+        "Manière universelle pour pratiquer la perspective (detail) by DESARGUES, Gérard (https://www.wga.hu/html_m/d/desargue/perspect.html)",
+        "Histoire de la roulette - Wikisource (https://fr.wikisource.org/wiki/Histoire_de_la_roulette)",
+        "Jacques Buot (https://fr.wikipedia.org/wiki/Jacques_Buot)",
+        "Livre:Œuvres de Blaise Pascal, VIII.djvu - Wikisource (https://fr.wikisource.org/wiki/Livre%3A%C5%92uvres_de_Blaise_Pascal%2C_VIII.djvu)",
+        "“Made into Latin by the Author”: Some Reflections on Directionality in Early Modern Prose Self-Translations (https://link.springer.com/chapter/10.1007/978-3-662-71231-3_16)",
+        "Etudes d'histoire des sciences 2503510078, 9782503510071 - DOKUMEN.PUB (https://dokumen.pub/etudes-dhistoire-des-sciences-2503510078-9782503510071.html)",
+        "bibliotheca Augustana (https://www2.hs-augsburg.de/~harsch/Chronologia/Lspost17/Pascal/pas_intr.html)",
+        "Jacques de Billy – APMEP (https://apmep.fr/Jacques-de-Billy)",
+        "Œuvres de Blaise Pascal/Introduction à la seconde série - Wikisource (https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Introduction_%C3%A0_la_seconde_s%C3%A9rie)",
+        "Perspective linéaire (https://fr.wikipedia.org/wiki/Perspective_lin%C3%A9aire)",
+        "Traité de la roulette (https://fr.wikipedia.org/wiki/Trait%C3%A9_de_la_roulette)",
+        "Abraham Bosse (https://fr.wikipedia.org/wiki/Abraham_Bosse)",
+        "Jacques de Billy (https://fr.wikipedia.org/wiki/Jacques_de_Billy)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "MorisS-8-3",
+          "q": "Gérard Desargues 1639 Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan digitized"
+        },
+        {
+          "key": "N000JX",
+          "q": "Pedro Ciruelo 1516 Cursus quattuor mathematicarum artium liberalium digitized"
+        },
+        {
+          "key": "Naples_1702",
+          "q": "Porpora 1702 EVCLIDIS ELEMENTA ex Traditione Federici Commandini digitized"
+        },
+        {
+          "key": "Oxford_1705",
+          "q": "Edmund Scarburgh 1705 The English Euclide, being The First Six Elements of Geometry, translated out of the Greek digitized"
+        }
+      ],
+      "results": [
+        "Brouillon :project: +projet+ d'une Atteinte aux :evenemens: +événements+ des rencontres du cone avec un plan , par L,S,G,D,L (https://catalogue.bnf.fr/ark%3A/12148/cb35944713p.public)",
+        "Biblioteca Virtual del Ministerio de Defensa (https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?control=BMDB20220142038)",
+        "**The English Euclid, being the First Si (https://iiif.library.cmu.edu/file/Posner_Files_513_E86E_1705/Posner_Files_513_E86E_1705.pdf)",
+        "Desargues - Le portail des IREM (https://www.univ-irem.fr/desargues)",
+        "EL LIBRO MÁS ANTIGUO CONSERVADO EN LA BIBLIOTECA CENTRAL DE LA ARMADA. - Noticias - Instituto de Historia y Cultura Naval - Armada - Ministerio de Defensa - Gobierno de España (https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-es/02cienciaihcn--02noticiasohycn--2015--11NOVIEMBRE--LIBROMASANTIGUOBIBLIOTECA-es?_pageAction=selectItem&_pageNum=38&_selectedNodeID=2356002&paramNo=000000)",
+        "Sur les pas de Girard Desargues, mathématicien et architecte lyonnais | Bibliothèque municipale de Lyon (https://prod.bm-lyon.fr/dossiers/sur-les-pas-de-girard-desargues-mathematicien-et-architecte-lyonnais)",
+        "Scarburgh's \"English Euclide\" (1705) (https://www.thinking3d.ac.uk/assets/pdfs/Thinking%203D-Booklet-200219.pdf)",
+        "Girard Desargues English version (https://mathshistory.st-andrews.ac.uk/Strick/desargues.pdf)",
+        "The english Euclide, being the first six elements of geometry, translated out o… :: Grub Street Project (https://www.grubstreetproject.net/publications/N7071/)",
+        "## 12. Brouillon projet d’une atteinte… (1639) (https://www.hist-math.fr/pdf/desargues.pdf)",
+        "Essai de présentation structurée du Brouillon projet de Desargues — 1ère partie — (https://123deta.com/document/zx5mko7v-essai-pr%C3%A9sentation-structur%C3%A9e-brouillon-projet-desargues-%C3%A8re-partie.html)",
+        "Tres siglos.qxd (https://armada.defensa.gob.es/archivo/rgm/2016/01/201601.pdf)",
+        "Le Brouillon project d’une atteinte aux événements des rencontres d’un cône avec un plan - Ecole de la Cause freudienne (https://www.causefreudienne.org/bibliotheques/desargues-et-le-trou-de-la-droite-infinie/)",
+        "Les Cahiers de la Perspective - Points de vue. N° 5. p. 27-42. Heurs et malheurs de l'oeuvre arguésienne. - Publimath (https://publimath.fr/ica91005/)",
+        "Histoire des maths (https://www.apmep.fr/IMG/pdf/Desargues_Plane.pdf)",
+        "Page:Œuvres de Blaise Pascal, I.djvu/298 - Wikisource (https://fr.wikisource.org/wiki/Page%3A%C5%92uvres_de_Blaise_Pascal%2C_I.djvu/298)",
+        "Abbozzo di un progetto d'indagine sulle conseguenze delle intersezioni del cono con un piano - CIRFIM \"Carlo Giacon\" (https://cirfim.unipd.it/abbozzo-progetto-dindagine-sulle-conseguenze-delle-intersezioni-cono-piano/)",
+        "File:Cursus quattuor mathematicarum artium liberalium (IA ARes14408).pdf - Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3ACursus_quattuor_mathematicarum_artium_liberalium_%28IA_ARes14408%29.pdf)",
+        "Girard Desargues (https://fr.wikipedia.org/wiki/Girard_Desargues)",
+        "Pedro Ciruelo (https://en.wikipedia.org/wiki/Pedro_Ciruelo)",
+        "Pedro Ciruelo (https://es.wikipedia.org/wiki/Pedro_Ciruelo)",
+        "Gérard Desargues (https://de.wikipedia.org/wiki/G%C3%A9rard_Desargues)",
+        "Girard Desargues (https://es.wikipedia.org/wiki/Girard_Desargues)",
+        "Pedro Ciruelo (https://de.wikipedia.org/wiki/Pedro_Ciruelo)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Paris_1521",
+          "q": "Johannes de Sacrobosco 1521 Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Pari digitized"
+        },
+        {
+          "key": "Paris_1534",
+          "q": "Johannes de Sacrobosco 1534 TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADDITIONE (QVANtum necessarium est) comm digitized"
+        },
+        {
+          "key": "Paris_1534a",
+          "q": "Johann Vögelin 1534 ELEMENTALE GEOMETRI\nCVM, EX EUCLIDIS GEOMETRIA, á IONNE Vægelin, Hayl-\npronensi, ad omnium Mathemati digitized"
+        },
+        {
+          "key": "Paris_1545",
+          "q": "Pierre de la Ramée 1545 Elementa mathematica digitized"
+        }
+      ],
+      "results": [
+        "Joannes de Sacro Bosco (11.. (https://data.bnf.fr/en/ark%3A/12148/cb137466670.pdf)",
+        "File:Textus de sphaera Joannis de Sacrobosco introductoria additione... commentarioque Jacobi Fabri Stapulensis ad utilitatem studendium philosophiae Parisiensis Academiae illustratus (IA BIUSante 07005x03).pdf - Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AMedical_Heritage_Library_%28IA_BIUSante_07005x03%29.pdf)",
+        "2  Printerly Ingenuity in the Early Estienne Workshop　　　　　　　　　　　　　　　　　35 (https://pure.mpg.de/rest/items/item_3344688_5/component/file_3378799/content)",
+        "97. **SACROBOSCO, Johannes de ; MARTÍNEZ SILICEO, Juan** (https://ilab.org/assets/catalogues/catalogue-general-2021-2.pdf)",
+        "UB Basel / Textus De Sphera Iohannis de Sacrobosco : cum additione (quantum necessarium est) adiecta novo commentario nuper editio ad utilitatem studentium philosophice Parsisiensis academie illustratus (https://www.e-rara.ch/bau_1/content/titleinfo/13525928)",
+        "Elementale geometricium, ex Euclidis Geometria, a Joanne Voegelin, ad omnium mathematices studiosorum utilitatem decerptum / [Euclid]. | Wellcome Collection (https://wellcomecollection.org/works/b3by3c7c)",
+        "Sacrobosco - Editions of the Tractatus de Sphaera (https://www.ghtc.usp.br/server/Sacrobosco/Sacrobosco-ed2.htm)",
+        "Recherche simple \"\" : liste de notices | Accueil | Catalogue général | BnF (https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacLocal_Lcl1CRdj%3BFacNatDoc_a%3BFacLocal_Lcl1AGal&motRecherche=&nbResultParPage=100&numNotice=11886766&triResultParPage=6&trouveDansFiltre=NoticePUB&typeNotice=)",
+        "46　　　　　　　　　　　　　　　　　　　　　　　　　R. J. Oosterhoff (https://pure.mpg.de/rest/items/item_3344688_6/component/file_3378799/content?download=true)",
+        "Paratexts, Printers, and Publishers: Book Production in Social Context (https://link.springer.com/chapter/10.1007/978-3-030-86600-6_10)",
+        "Inhaltsverzeichnis (https://www.schulportal-thueringen.de/tip/resources/medien/28156?dateiname=forum_14.pdf)",
+        "Publishing Sacrobosco’s «De sphaera» in Early Modern Europe. Modes of Material and Scientific Exchange (https://www.researchgate.net/publication/367712303_Publishing_Sacrobosco%27s_De_sphaera_in_Early_Modern_Europe_Modes_of_Material_and_Scientific_Exchange)",
+        "Textus De Sphera Joannis de Sacrobosco. Cum additione (quantum necessarium est) adiecta : novo commentario nuper edito. Ad utilitate[m] stude[n]tiu[m] philosophice Parisien[se] Academie illustratus cu[m] co[m]positione anuli astronomici Boneti Latensis. Et geometria Euclidis Megarensis · UNamur (https://neptun.unamur.be/s/expo-astronomie/ark%3A/83449/00353260f3)",
+        "Textus de sphera Johannis de Sacrobosco cum additione (quantum necessarium est) adiecta: nouo commentario nuper edito ad vtilitate[m] studentiu[m] philosophice Parisien. Academie illustratus cu[m] co[m]positione anuli astronomici Boni Latensis. Et Geometria Euclidis Megarensis (https://cervantesvirtual.com/obra/textus-de-sphera-johannis-de-sacrobosco-cum-additione-quantum-necessarium-est-adiecta-nouo-commentario-nuper-edito-ad-vtilitatem-studentium-philosophice-parisien-academie-1201858/)",
+        "Printing Sacrobosco in Leipzig, 1488–ca. 1521: Local Markets and University Publishing (https://www.researchgate.net/publication/360197852_Printing_Sacrobosco_in_Leipzig_1488-ca_1521_Local_Markets_and_University_Publishing)",
+        "Rechenmeister-Verzeichnis – Cinquecentine.de (https://cinquecentine.de/index.php/Rechenmeister-Verzeichnis)",
+        "Publishing Mathematical Books of Parisian Calculatores (1508–1515) (https://link.springer.com/chapter/10.1007/978-3-030-86600-6_13)",
+        "Johannes Vögelin (https://de.wikipedia.org/wiki/Johannes_V%C3%B6gelin)",
+        "Johannes de Sacrobosco (https://de.wikipedia.org/wiki/Johannes_de_Sacrobosco)",
+        "Johannes de Sacrobosco (https://en.wikipedia.org/wiki/Johannes_de_Sacrobosco)",
+        "Joannes de Sacrobosco (https://fr.wikipedia.org/wiki/Joannes_de_Sacrobosco)",
+        "Tractatus de Sphaera (https://it.wikipedia.org/wiki/Tractatus_de_Sphaera)",
+        "Pierre de La Ramée (https://fr.wikipedia.org/wiki/Pierre_de_La_Ram%C3%A9e)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Paris_1552",
+          "q": "Pierre de Montdoré 1552 Euclidis elementorum LIBER DECIMVS, PETRO Montaureo interprete. Ad Ioannem Bellaïum Cardinalem. digitized"
+        },
+        {
+          "key": "Paris_1602",
+          "q": "François de Foix-Candale 1602 EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIA digitized"
+        },
+        {
+          "key": "Paris_1626a",
+          "q": "Marin Mersenne (?) 1626 ELEMENTORVM EVCLIDIS LIBRI XVI. CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ. ET OPTICORVM LIBRI V. digitized"
+        },
+        {
+          "key": "Paris_1626b",
+          "q": " 1626 Theodosii, Menelai et Mavrolyci sphærica. Ad D. D. De Frenicle, in omni genere litteraturæ versatißi digitized"
+        }
+      ],
+      "results": [
+        "## Paris 1602 (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "Euclidis elementorum LIBER DECIMVS, PE (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "'Evclidis Megarensis Mathematici Clarissimi Elementa : libris 15 ; ad Gennanam geometriae intelligentiam e diversis lapsibus temporis iniuria contractis restituta' - Details | MDZ (https://www.digitale-sammlungen.de/en/details/bsb11724616)",
+        "ETH-Bibliothek / Euclidis elementorum liber decimus (https://www.e-rara.ch/zut/content/titleinfo/9843466)",
+        "mardi 21 juillet 2 (https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/ALDE-21-JUILLET-2020.pdf)",
+        "OseeGenius - IMSS (https://opac.museogalileo.it/imss/search?dls=true&h=any_bc&o=score&p=1177&q=%2A%3A%2A&s=100&t=1&v=l)",
+        "Elementorum Euclidis libri XVI : cum additionibus Maurolyci et Candallae. Et opticorum libri V. (https://www.wbc.poznan.pl/publication/561578/edition/489509/elementorum-euclidis-libri-xvi-cum-additionibus-maurolyci-et-candallae-et-opticorum-libri-v-euclides?language=en)",
+        "Oeuvre | Mercure de France (https://bureaudumercure.org/mercure/work/609669)",
+        "Enchères Lot 10 - EUCLIDE. Elementorum liber decimus, Petro Montaureo interprete.... | Gazette Drouot (https://www.gazette-drouot.com/lots/12863709-euclide--elementorum-liber---)",
+        "Progetti Donzelli (https://padovauniversitypress.it/system/files/download-count/attachments/2024-08/9788855222587.pdf)",
+        "Libros de la geometria y Astronomia | Biblioteca Gondomariensi (https://inventarios.realbiblioteca.es/inventario/libros-de-la-geometria-y-astronomia)",
+        "UB Basel / Euclidis Megarensis... [464 (https://www.e-rara.ch/bau_1/content/pagetext/1680867)",
+        "Katalog - SLUB Dresden (https://katalog.slub-dresden.de/?tx_find_find%5Bq%5D%5Bauthor%5D%5B0%5D=Clavel%2C+Fran%C3%A7ois)",
+        "François de Foix de Candalle: Euclidean authorship in the sixteenth century (https://www.tandfonline.com/doi/full/10.1080/26375451.2024.2384819)",
+        "Euclidis Megarensis mathematica clarissimi Elementorum Geometricorum libri XV (https://books.google.com/books/about/Euclidis_Megarensis_mathematica_clarissi.html?id=7c6K9mHjclYC)",
+        "Erl. 831 (già 970) (https://people.cs.dm.unipi.it/maurolic/instrume/catalogi/topograf/nonautog/09-erl31.htm)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Paris_1630",
+          "q": "Denis Henrion 1630 Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion digitized"
+        },
+        {
+          "key": "Paris_1682",
+          "q": "Claude-François Milliet Dechales 1682 Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles digitized"
+        },
+        {
+          "key": "Paris_1695",
+          "q": "Bernard Lamy 1695 Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analis digitized"
+        },
+        {
+          "key": "Rome_1629",
+          "q": "Christopher Clavius, Christoph Grienberger 1629 EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM\nLibri cum parte Vndecimi Ex maioribus CLAVII Commentari digitized"
+        }
+      ],
+      "results": [
+        "EVCLIDIS SEX PRIMI ELEMENTORUM GEOMETRI (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "Record CFIE024347 (https://opac.braidense.it/bid/CFIE024347)",
+        "Descripción: Les elemens de geometrìe, ou, De la mesure du corps : (https://bibpatrimoniales.iib.unam.mx/Record/000003346)",
+        "Reproduction de textes anciens - Nouvelle série. N° 13. Géométrie ou de la mesure de l'étendue. - Publimath (https://publimath.fr/ips97139/)",
+        "De la géométrie et du calcul des infiniment petits : les réceptions de l'algorithme leibnizien en France (1690-1706) (https://www.academia.edu/103702365/De_la_g%C3%A9om%C3%A9trie_et_du_calcul_des_infiniment_petits_les_r%C3%A9ceptions_de_lalgorithme_leibnizien_en_France_1690_1706_)",
+        "Reading Euclid at the Edward Worth Library – Edward Worth Library (https://edwardworthlibrary.ie/exhibitions-at-the-worth/smaller-exhibitions/reading-euclid-at-the-edward-worth-library/)",
+        "1 (https://patrimoniocultural.defensa.gob.es/sites/default/files/2017-02/Bolet%C3%ADn%20ROA%202011_01.pdf)",
+        "Université Claude llkrmud JLyon Il (https://www.enssib.fr/bibliotheque-numerique/documents/62026-ouvrages-des-xvie-et-xviie-siecles.pdf)",
+        " (https://ummisco.pages.ird.fr/france/bacaer/traductions.html)",
+        "'Les 15 livres des éléments d'Euclide[Texte imprimé] / traduits du latin en fr. par Henrion (https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0019052205)",
+        "Les elemens d'Euclide, expliquez d'une maniere nouvelle & tres-facile. Avec l'usage de chaque proposition pour toutes les parties des mathematiques. Par le p. Claude François Millet Dechalles, .. by Claude-François Milliet de Chales - Books on Google Play (https://play.google.com/store/books/details/Claude_Fran%C3%A7ois_Milliet_de_Chales_Les_elemens_d_Eu?id=ZKjExrwYzw8C)",
+        "parts of the Mathematicks. Written in French, by that Excellent Mathematician, F. CLAUD. FRANCIS MILLIET de CHALES, of the Society of JESUS. Now made English, and a multitude of Errors Corrected, which had escap'd in the Original. The Third Edition. (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "Claude François Milliet Dechales (https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois_Milliet_Dechales)",
+        "Les elemens d'Euclide du r.p. Dechalles ... et de m. Ozanam ... démontrés d'une manière nouvelle & facile, & augmentés d'un grand nombre de propositions & d'usages, & d'un traité complet des rapports (https://www.hist-math.fr/textes/Euclide1753_DeChallesOzanam.pdf)",
+        "SKMBT_22314102214570 (https://bibnum.publimath.fr/IRN/IRN02014.pdf)",
+        "°DE CHALLES, Claude François Millet. Les elemens d'Euclide e - Lot 1285 (https://www.debaecque.fr/lot/185390/35968205-degde-challes-claude-francois-millet-les-elemens-deuclide)",
+        "Recherche simple \"\" : liste de notices | Accueil | Catalogue général | BnF (https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=AUT3&listeAffinages=FacNatDocIMP_aMON&motRecherche=&nbResultParPage=10&numNotice=12397222&triResultParPage=5&trouveDansFiltre=NoticePUB&typeNotice=p)",
+        "Les quinze livres des éléments d'Euclide, traduicts de latin en françois. Avec un sommaire et abbregé de l'algebre, qui sert à faciliter l'intelligence du dixiesme livre. Par D. Henrion... (https://books.google.com/books/about/Les_quinze_livres_des_%C3%A9l%C3%A9ments_d_Eucli.html?id=CSuKSyi39okC)",
+        "1680-1689 | Archives & Special Collections (https://archives.dickinson.edu/norris-decade/1680-1689?page=7)",
+        "Denis Henrion (https://fr.wikipedia.org/wiki/Denis_Henrion)",
+        "Denis Henrion (https://en.wikipedia.org/wiki/Denis_Henrion)",
+        "Éléments (Euclide) (https://fr.wikipedia.org/wiki/%C3%89l%C3%A9ments_%28Euclide%29)",
+        "Bernard Lamy (https://de.wikipedia.org/wiki/Bernard_Lamy)",
+        "Livre VI des Éléments d'Euclide (https://fr.wikipedia.org/wiki/Livre_VI_des_%C3%89l%C3%A9ments_d%27Euclide)",
+        "L'histoire des dictionnaires de langue française : de l'impossible inventaire à l'épopée des mots (https://www.lemonde.fr/idees/article/2025/05/24/l-histoire-des-dictionnaires-de-langue-francaise-de-l-impossible-inventaire-a-l-epopee-des-mots_6608178_3232.html)",
+        "« Œuvres », de René Descartes : la chronique « philosophie » de Roger-Pol Droit (https://www.lemonde.fr/livres/article/2024/11/15/uvres-de-rene-descartes-la-chronique-philosophie-de-roger-pol-droit_6395371_3260.html)",
+        "Des livres scientifiques à explorer : « Chiffre » , « Le Curieux Monde des symboles scientifiques »... (https://www.lemonde.fr/sciences/article/2023/05/12/chiffre-le-curieux-monde-des-symboles-scientifiques-des-livres-scientifiques-a-explorer_6173004_1650684.html)",
+        "Les bonnes affaires de l'Encyclopédie (https://www.lemonde.fr/archives/article/1980/02/25/les-bonnes-affaires-de-l-encyclopedie_2813254_1819218.html)",
+        "Les maths, une langue à part entière (https://www.lemonde.fr/sciences/article/2024/10/30/les-maths-une-langue-a-part-entiere_6366921_1650684.html)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Rouen_1649",
+          "q": "Denis Henrion 1649 Les quinze livres des éléments, , traduicts de latin en françois par D. Henrion digitized"
+        },
+        {
+          "key": "Rouen_and_Paris_1677",
+          "q": "Denis Henrion 1677 Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathemati digitized"
+        },
+        {
+          "key": "Rouen_and_Paris_1685",
+          "q": "Denis Henrion 1685 Les quinze livres des Elemens geometriques d'Euclide; et son Livre des donnez avec des commentaires  digitized"
+        },
+        {
+          "key": "Strasbourg_1529",
+          "q": "Johann Vögelin 1529 Elementale geometricum, ex Euclidis geometria digitized"
+        }
+      ],
+      "results": [
+        "## Oxford 1685 (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "Elementale geometricum: ex Euclidis Geometria by Johannes Vögelin - Books on Google Play (https://play.google.com/store/books/details/Johannes_V%C3%B6gelin_Elementale_geometricum?id=3XlmAAAAcAAJ)",
+        "Bibale - Paris, Conservatoire national des arts et métiers. Bibliothèque Centrale, 12 Pa 16 Res (livre) (https://bibale.irht.cnrs.fr/55166)",
+        "Euclide - Les quinze livres des éléments géométriques et le livre des Données - Traduction de Henrion, 1632/Titres - Wikisource (https://fr.wikisource.org/wiki/Euclide_-_Les_quinze_livres_des_%C3%A9l%C3%A9ments_g%C3%A9om%C3%A9triques_et_le_livre_des_Donn%C3%A9es_-_Traduction_de_Henrion%2C_1632/Titres)",
+        "Elementale geometricum : ex Euclidis Geometria | Collections | The Huntington (https://www.huntington.org/collections/lib-707111)",
+        "'Les 15 livres des éléments d'Euclide[Texte imprimé] / traduits du latin en fr. par Henrion (https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0019052205)",
+        "Les quinze livres des éléments d'Euclide, traduicts de latin en françois / . Avec un sommaire et abbregé de l'algebre, qui sert à faciliter l'intelligence du dixiesme livre. Par D. Henrion... | Wellcome Collection (https://wellcomecollection.org/works/byf2thv8)",
+        "Rechenmeister-Verzeichnis – Cinquecentine.de (https://cinquecentine.de/index.php/Rechenmeister-Verzeichnis)",
+        "Elementale Geometricum, ex Euclidis Geometria (https://bp16.bnf.fr/ark%3A/12148/cb43987408n/?_ept=institution%2F3286&_pn=244&en=9757&ep=72463&er=5609&orql=DISTINCT+Any+M%2CM%2CM%2CLD%2CP%2CA%2C%28ST+%2B+S%29+ORDERBY+6%2C7%2C4+WHERE+X+eid+3286%2C+M+in_library+L%2C+L+has_label+X%2C+C%3F+manifestation+M%2C+M+is+Manifestation%2C+M+main_author_for_search+A%2C+M+edition_year_for_search+SD%2C+SD+year+D%2C+M+literal_edition_date+LD%2C+M+preferred_label+P%2C+M+title_sort_key+S%2C+M+search_titles+ST)",
+        "SKMBT_22314102214570 (https://bibnum.publimath.fr/IRN/IRN02014.pdf)",
+        "Les quinze livres des éléments d'Euclide, traduicts de latin en françois. Avec un sommaire et abbregé de l'algebre, qui sert à faciliter l'intelligence du dixiesme livre. Par D. Henrion... (https://books.google.com/books/about/Les_quinze_livres_des_%C3%A9l%C3%A9ments_d_Eucli.html?id=CSuKSyi39okC)",
+        "Les quinze livres des éléments géométriques d'Euclide, traduicts en françois par D. Henrion... plus le livre des Donnez du mesme Euclide, aussi traduict en françois par ledit Henrion... (https://books.google.com/books/about/Les_quinze_livres_des_%C3%A9l%C3%A9ments_g%C3%A9om%C3%A9.html?id=pGs7QxJAIJwC)",
+        "Digitalna knjižnica Slovenije - dLib.si (https://www.dlib.si/results/?fpublisher=&fyear=1528&pageSize=25&query=%27keywords%3Du%C4%8Dbeniki%27&sort=input&sortDir=DESC)",
+        " (https://ummisco.pages.ird.fr/france/bacaer/traductions.html)",
+        "Arch. Hist. Exact Sci. (2016) 70:591–676 (https://pure.mpg.de/pubman/item/item_2281321_9/component/file_3003201/Risi2016_Article_TheDevelopmentOfEuclideanAxiom.pdf)",
+        "BULLETIN DES SCIENCES (https://www.numdam.org/item/BSMA_1880_2_4_1_65_0.pdf)",
+        "Inhaltsverzeichnis (https://www.schulportal-thueringen.de/tip/resources/medien/28156?dateiname=forum_14.pdf)",
+        "Denis Henrion (https://fr.wikipedia.org/wiki/Denis_Henrion)",
+        "Johannes Vögelin (https://de.wikipedia.org/wiki/Johannes_V%C3%B6gelin)",
+        "Éléments (Euclide) (https://fr.wikipedia.org/wiki/%C3%89l%C3%A9ments_%28Euclide%29)",
+        "Denis Henrion (https://en.wikipedia.org/wiki/Denis_Henrion)",
+        "Livre III des Éléments d'Euclide (https://fr.wikipedia.org/wiki/Livre_III_des_%C3%89l%C3%A9ments_d%27Euclide)",
+        "Livre I des Éléments d'Euclide (https://fr.wikipedia.org/wiki/Livre_I_des_%C3%89l%C3%A9ments_d%27Euclide)",
+        "L'histoire des dictionnaires de langue française : de l'impossible inventaire à l'épopée des mots (https://www.lemonde.fr/idees/article/2025/05/24/l-histoire-des-dictionnaires-de-langue-francaise-de-l-impossible-inventaire-a-l-epopee-des-mots_6608178_3232.html)",
+        "Des livres scientifiques à explorer : « Chiffre » , « Le Curieux Monde des symboles scientifiques »... (https://www.lemonde.fr/sciences/article/2023/05/12/chiffre-le-curieux-monde-des-symboles-scientifiques-des-livres-scientifiques-a-explorer_6173004_1650684.html)",
+        "La bataille sans fin de l'orthographe, du Moyen Age à l'écriture inclusive (https://www.lemonde.fr/idees/article/2023/09/15/la-bataille-sans-fin-de-l-orthographe-du-moyen-age-a-l-ecriture-inclusive_6189488_3232.html)",
+        "Les bonnes affaires de l'Encyclopédie (https://www.lemonde.fr/archives/article/1980/02/25/les-bonnes-affaires-de-l-encyclopedie_2813254_1819218.html)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Strasbourg_1599",
+          "q": "Conrad Dasypodius (?) 1599 ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum. PRO ACADEMIA ARgentinensi. digitized"
+        },
+        {
+          "key": "Valencia_1673",
+          "q": "José Zaragoza 1673 EVCLIDES\nNOVO-ANTIQUVS\nSINGVLARI METHOD O,\nILLVSTRATVS,\nAVTHORE\nR. P. IOSEPHO ZARAGOZA E SOCIETATE I digitized"
+        },
+        {
+          "key": "Venice_1498",
+          "q": "Giorgio Valla 1498 Georgio Valla Placentino Interprete. Hoc in volumine hec con-tinentur. Nicephori logica[.] Georgij v digitized"
+        },
+        {
+          "key": "Venice_1641",
+          "q": "Caterino Doino 1641 EVCLIDIS ELEMENTORVM Libri VI Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam Philosophum. ac Medicum. digitized"
+        }
+      ],
+      "results": [
+        "Online Catalogue (https://hwastro.univie.ac.at/rare/1498_nice.htm)",
+        "Georgio Valla,... interprete, hoc in volumine hec continentur : Nicephori Logica ; Georgii Valle Libellus de argumentis ; Euclidis Quartus decimus elementorum ; Hypsiclis Interpretatio ejusdem libri Euclidis ; Nicephorus de Astrolabo ; Aristarchi Samii de Magnitudinibus et distantiis solis et lune ; Timeus de Mundo ; Cleonidis Musica ; Eusebii Pamphili de Quibusdam theologicis ambiguitatibus ; Cleomedes de Mundo ; Athenagore philosophi de Resurrectione ; Aristotelis de Celo ; Aristotelis Magna ethica ; Aristotelis Ars poetica ; Rhazes de Pestilentia ; Galenus de Inequali distemperantia ; Galenus de Bono corporis habitu ; Galenus de Confirmatione corporis humani ; Galenus de Presagitura ; Galenus de Presagio ; Galeni Introductorium ; Galenus de Succidaneis ; Alexander Aphrodiseus de Causis febrium ; Pselus de Victu humano (https://catalogue.bnf.fr/ark%3A/12148/cb310145707)",
+        "1498: Georgio Valla Placentino Interprete hoc (https://symboleigenschoepfung.wordpress.com/wp-content/uploads/2014/01/hekate-1548.pdf)",
+        "NICOLÒ MAGNANI (https://www.italianisti.it/pubblicazioni/atti-di-congresso/letteratura-e-scienze/Magnani.pdf)",
+        "References: Riccardi 1627¹. Steck IV.29. USTC 2020353. (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "Cleonides - Hoc in volumine haec opera continentur Cleonidae harmonicum introductorium interprete Georgio Valla Placentino. L. Vitruvii Pollionis de Architectura libri decem. Sexti Iulii Frontini de Aquaeductibus liber unus. Angeli policiani opusculum: quod Panepi... - The Metropolitan Museum of Art (https://www.metmuseum.org/art/collection/search/368379)",
+        "in usum Academiæ Argentinensis. (https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf)",
+        "Zeitschrift: (https://www.e-periodica.ch/cntmng?pid=sho-001%3A2014%3A8%3A%3A227)",
+        "Valla1501.PDF (https://www.nuovorinascimento.org/n-rinasc/testi/pdf/de_posituris/valla1501.pdf)",
+        "Hoc in uolumine hæc opera continentur. Cleonidæ Harmonicum / introductorium. Interprete Georgio Valla Placentino. L. Vitruuii Pollionis de Architectura libri decem. Sexti Iulii Frontini de Aquæductibus liber unus. Angeli policiani opusculum; quod Panepistomon inscribitur. Angeli Policiani in priora analytica prælectio. Cui titulus est Lamia. | Wellcome Collection (https://wellcomecollection.org/works/tyb7r5qj)",
+        "Record LIGE004227 (https://opac.braidense.it/bid/LIGE004227)",
+        "Hoc in volumine hec co[n]tinentur: Laurentii Vallensis Elegantiæ de lingua latina (https://refubium.fu-berlin.de/handle/fub188/26712)",
+        "Hoc in uolumine hæc opera continentur. Cleonidæ (https://www.bibliothek-oechslin.ch/einfachesuche.php?Oui=Oui&Showtime=011674494)",
+        "'Compendiaria de arte disserendi ratio : omnium eruditorum iudicio absolutissima, Georgio Valla Placentino interprete. Chirii Fortvnatiani Co[n]sulti Dialectica c[a]eteris omnibus & doctior & argutior. Georgii Vallae Placentini de expedita ratione argumentandi libellus, ad Nicephori imitationem factus' - Details | MDZ (https://www.digitale-sammlungen.de/en/details/bsb10184335)",
+        "Giorgio Valla Editor and Translator of Ancient Scientific Texts (https://www.academia.edu/1566585/Giorgio_Valla_Editor_and_Translator_of_Ancient_Scientific_Texts)",
+        "AGAPE (https://www.agapepatristics.net/public/preview/preview/ideditions/259)",
+        "Digitalna knjižnica Slovenije - dLib.si (https://www.dlib.si/results/?fpublisher=per+Cristoferum+de+Pensis&frights=PDM&language=eng&pageSize=10&query=%27contributor%3D-ok-%27&sort=title&sortDir=ASC)",
+        "RIVISTA DI STORIA DELLA FILOSOFIA (https://www.medra.org/servlet/view?LANG=eng&doi=10.3280%2FSF2017-001004)",
+        "Conrad Dasypodius (https://fr.wikipedia.org/wiki/Conrad_Dasypodius)",
+        "Giorgio Valla (https://fr.wikipedia.org/wiki/Giorgio_Valla)",
+        "Giorgio Valla (https://en.wikipedia.org/wiki/Giorgio_Valla)",
+        "Giorgio Valla (https://it.wikipedia.org/wiki/Giorgio_Valla)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "Wittenberg_1661",
+          "q": "Ambrosius Rhode 1661 Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosi digitized"
+        },
+        {
+          "key": "XHZ2XV",
+          "q": "Elie Vinet 1592 Arithmetica, musica et geometria: Procli sphaera digitized"
+        },
+        {
+          "key": "bib-14",
+          "q": "Luca Pacioli 1494 Somma di arithmetica, geometria, proporzioni e proporzionalità digitized"
+        },
+        {
+          "key": "bib-170",
+          "q": "Oronce Finé, Nicolas Savetier 1526 Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et digitized"
+        }
+      ],
+      "results": [
+        "Aequatorium planetarum (https://bp16.bnf.fr/ark%3A/12148/cb41878188w/)",
+        "Somma de aritmetica, geometria, proporzioni, e proporzionalitá, etc / [Luca Pacioli]. | Wellcome Collection (https://wellcomecollection.org/works/vh9466j6)",
+        "Su[m]ma de arithmetica geometria proportioni [et] proportionalita (https://library.si.edu/digital-library/book/summadearithmeti00paci)",
+        "Wittenberg 1661 (https://devsite.bibsoc.org.uk/wp-content/uploads/2020/11/Euclid_v1.pdf)",
+        "Euclidis Elementorum libri XIII / Succinctis & perspicuis demonstrationibus comprehensi à M. Ambrosio Rhodio, Kembergense, mathematum professore extraordinario in Academia Leucorea (https://catalogo.share-cat.unina.it/sharecat/resource?uri=UNINA9910482536403321)",
+        "Summa de Arithmetica, Geometria, Proportioni et Proportionalita (https://sourcelibrary.org/book/summa-de-arithmetica-geometria-proportioni-et-proportionalit)",
+        "Pacioli, Luca; Pompilius [Editor]; Sommariva, Giorgio [Editor]: Somma di aritmetica, geometria, proporzioni e proporzionalit%a (Venedig, 10.-20. November 1494) [Cicognara, 591] (https://digi.ub.uni-heidelberg.de/diglit/il00315000/0490)",
+        "Cadran Info N° 41 — Mai 2020 (https://ccs.saf-astronomie.fr/wp-content/uploads/Cadran-Info_pdf/Cadran%20Info_41.pdf)",
+        "Euclidis elementorum libri XIII succinctis et perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum. Super: Professore publico in Academia Leucotea. Editio postuma, priore correctior et emendatior (https://www.wbc.poznan.pl/publication/510036/edition/414098/euclidis-elementorum-libri-xiii-succinctis-et-perspicuis-demonstrationibus-comprehensi-a-d-ambrosio-rhodio-kembergensi-mathematum-super-professore-publico-in-academia-leucotea-editio-postuma-priore-correctior-et-emendatior-euclides?language=pl)",
+        "E-book campione Liber Liber (https://www.liberliber.eu/mediateca/libri/p/pacioli/trattato_de_computi/pdf/pacioli_trattato_de_computi.pdf)",
+        "Somma di arithmetica, geometria, proporzioni e proporzionalita [Italian] | Collections | The Huntington (https://www.huntington.org/collections/lib-295000)",
+        "Ancient Greek Mathematics in print, (https://www.benjaminwardhaugh.co.uk/wp-content/uploads/2025/03/Catalogue_v2.pdf)",
+        "The works of Élie Vinet - Wikimedia Commons (https://commons.wikimedia.org/wiki/The_works_of_%C3%89lie_Vinet)",
+        "PACIOLI, Luca (Lucas de Burgo S. Sepulchri; c.1445-1517). Somma di arithmetica, geometria, proporzioni e proporzionalità. Venice: Paganinus de Paganinis, 10-20 November 1494. | Christie's (https://www.christies.com/lot/lot-pacioli-luca-lucas-de-burgo-s-sepulchri-6209339/)",
+        "00.Leonardo.indd (https://www.bne.es/export/sites/BNWEB1/es/Micrositios/Exposiciones/Leonardo/resources/img/CapI_part4.pdf)",
+        "# SUMMA DE ARITHMETICA, GEOMETRIA PROPORZIONI ET PROPORTIONALITA’ (https://dm.unife.it/divulgazione/2015/doc/p_pacioli2.pdf)",
+        "Risultati sintetici (https://opac.bibliotecabraidense.org/opac_braidense/opaclib?+Paganini%2C+Alessandro=&db=solr_braidense&do_cmd=search_show_cmd&from=1&item%3A1003%3ANomi%3A%3A%40frase%40=+Paganini%2C+Paganino+%3C1.%3E+&nentries=10&refine=4006%21%3A%21somma+di+arithmetica%2C+geometria%2C+proporzioni+e+proporzionalita.%21%3A%21somma+di+arithmetica%2C+geometria%2C+proporzioni+e+proporzionalita.%21%3A%21Titolo+uniforme&resultForward=opac%2Fbraidense%2Fbrief.jsp&searchForm=opac%2Fbraidense%2Ferror.jsp)",
+        "Su[m]ma de arithmetica, geometria, proportioni [e] proportionalita. (https://www.loc.gov/resource/rbctos.2017rosen0294/?sp=2&st=gallery)",
+        "Élie Vinet (https://fr.wikipedia.org/wiki/%C3%89lie_Vinet)",
+        "Luca Pacioli (https://it.wikipedia.org/wiki/Luca_Pacioli)",
+        "Ambrosius Rhode (https://de.wikipedia.org/wiki/Ambrosius_Rhode)",
+        "Summa de arithmetica (https://it.wikipedia.org/wiki/Summa_de_arithmetica)",
+        "Summa de arithmetica (https://en.wikipedia.org/wiki/Summa_de_arithmetica)",
+        "Aritmetica nei codici di Leonardo da Vinci (https://it.wikipedia.org/wiki/Aritmetica_nei_codici_di_Leonardo_da_Vinci)",
+        "Luca Pacioli’s Summa, Venezia 1494 - Seminar by Fabio Massimo Bertolo - YouTube (https://www.youtube.com/watch?v=Ia6za37c9Us)",
+        "Luca Pacioli: el monje que puso orden en los números (https://elpais.com/mexico/branded/2024-11-13/luca-pacioli-el-monje-que-puso-orden-en-los-numeros.html)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "bib-184",
+          "q": "Adriaan Metius 1611 Arithmeticae et geometriæ practica digitized"
+        },
+        {
+          "key": "bib-220",
+          "q": "Richard Witt 1613 Arithmeticall questions, ... digitized"
+        },
+        {
+          "key": "bib-232",
+          "q": "Johannes Wolf, Sebald Heyden 1527 Rudimenta arithmetices digitized"
+        },
+        {
+          "key": "bib-263",
+          "q": "Pierre Forcadel 1558 L'arithmetique par les gects digitized"
+        }
+      ],
+      "results": [
+        "Rudimenta arithmetices (https://sourcelibrary.org/book/rudimenta-arithmetices-wolf)",
+        "(#698) WITT, ARITHMETICALL QUESTIONS, LONDON, 1613 (https://www.sothebys.com/en/auctions/ecatalogue/2018/the-library-of-erwin-tomash-l18409/lot.698.html)",
+        "JIA 96 (1970) 121–132 (https://www.actuaries.org.uk/system/files/documents/pdf/0121-0132.pdf)",
+        "Popis: Rvdimenta Arithmetices : :: ŠVK v Košciach Historické fondy (https://sclib.svkk.sk/his01/Record/000006564)",
+        "headqua (https://ieeecs-media.computer.org/assets/pdf/07_F_chapter.pdf)",
+        "L'Arithmetique de P. Forcadel de Beziers · Real Biblioteca · Real Biblioteca Digital (https://rbdigital.realbiblioteca.es/s/realbiblioteca/item/14407)",
+        "ETH-Bibliothek / L'arithmeticque de P. Forcadel ... : en laquelle sont traictées quatre reigles briefves, qui contiennent les deux cents quarante anciennes: & plusieurs autres reigles, pour l'exercice des [...] (https://www.e-rara.ch/zut/content/titleinfo/3286339)",
+        "Les ouvrages de mathématiques dans l'Histoire. Mise en perspective de L'arithmétique par les gects de Pierre Forcadel de Béziers (1558). p. 247-260. - Publimath (https://publimath.fr/iwh13018/)",
+        "[Adriaan Adriaansz Metius],  Biographisch woordenboek der Nederlanden. Deel 12. Tweede stuk, A.J. van der Aa - DBNL (https://www.dbnl.org/tekst/aa__001biog15_01/aa__001biog15_01_0011.php)",
+        "Natalie Zemon Davis, “Sixteenth-Century French Arithmetics on the Business Life,” Journal of the History of Ideas 21:1 (January-March 1960): 18-48 (https://www.academia.edu/37216796/Natalie_Zemon_Davis_Sixteenth_Century_French_Arithmetics_on_the_Business_Life_Journal_of_the_History_of_Ideas_21_1_January_March_1960_18_48)",
+        "Pierre Forcadel ~ L&rsquo;Arithmeticque 1557-1558 (https://www.riley-smith.com/hamish/document_view.php?doc=295)",
+        "LOCOMAT: The LORIA COLLECTION of MATHEMATICAL TABLES (https://locomat.loria.fr/locomat/digital-tables.html)",
+        "Arithmeticae et Geometriæ practica. de METIUS, A. | Antiquariaat Brinkman, since 1954 / ILAB (https://www.iberlibro.com/Arithmeticae-Geometri%C3%A6-practica-METIUS-A/30090027761/bd)",
+        "(With Arjen Dijkstra, Piter van Tuinen and Djoeke van Netten), Wiskunde als familiebedrijf. Menelaus Winsemius  lijkrede op Adriaan Metius (1571-1635). E.H. Waterbolk-reeks 4 (Groningen: Rijksuniversiteit Groningen 2012). (https://www.academia.edu/3036733/_With_Arjen_Dijkstra_Piter_van_Tuinen_and_Djoeke_van_Netten_Wiskunde_als_familiebedrijf_Menelaus_Winsemius_lijkrede_op_Adriaan_Metius_1571_1635_E_H_Waterbolk_reeks_4_Groningen_Rijksuniversiteit_Groningen_2012_)",
+        "Krakau — 1527 (https://diglib.hab.de/edoc/ed000267/texts/Heyden_Formulae_Einleitung.pdf)",
+        "Leases for Lives (https://api.pageplace.de/preview/DT0400.9781108515085_A30398318/preview-9781108515085_A30398318.pdf)",
+        "Rocznik Biblioteki Narodowej XXXIX - XL (https://www.bn.org.pl/download/document/1245420642.pdf)",
+        "Ramus et l'Universite (https://presses.ens.psl.eu/media/upload/document/secure-Ramus%20et%20luniversite%CC%81.pdf)",
+        "Pierre Forcadel (https://fr.wikipedia.org/wiki/Pierre_Forcadel)",
+        "Sebald Heyden (https://de.wikipedia.org/wiki/Sebald_Heyden)",
+        "Adriaan Metius (https://pt.wikipedia.org/wiki/Adriaan_Metius)",
+        "Adriaan Metius (https://de.wikipedia.org/wiki/Adriaan_Metius)",
+        "Adriaan Metius (https://en.wikipedia.org/wiki/Adriaan_Metius)",
+        "1611 en science (https://fr.wikipedia.org/wiki/1611_en_science)"
+      ]
+    },
+    {
+      "queries": [
+        {
+          "key": "bib-268",
+          "q": "Samuel Marolois 1625 Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et for digitized"
+        },
+        {
+          "key": "bib-3",
+          "q": "Jean Bullant 1562 Petit traicte de geometrie et d'horologiographie pratique digitized"
+        },
+        {
+          "key": "bib-30",
+          "q": "Johann Ardüser 1627 Geometriae, Theoricae Et Practicae. XII. Bücher: Inn welchen die Geometrischen Fundament Euclidis, u digitized"
+        },
+        {
+          "key": "bib-37",
+          "q": "Pierre Bourdín 1639 Le Premier Inventaire des termes et pieces de la fortification.\nPrimvs Nomenclator Militaris ... digitized"
+        }
+      ],
+      "results": [
+        "ZB Zürich / Geometriae, theoricae et practicae : XII. Bücher, jnn welchen die geometrischen Fundament Euclidis unnd der selben Gebrauch auff das kürtzest unnd leichtest als in einem Handbuch beschrieben [...] (https://www.e-rara.ch/zuz/content/titleinfo/3220270)",
+        "File:Geometriae, theoricae et practicae - XII. Bücher, inn welchen die geometrischen fundament Euclidis, vnnd der selben gebrauch, auff das kürtzest (IA geometriaetheori00ardu).pdf - Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AGeometriae%2C_theoricae_et_practicae_-_XII._B%C3%BCcher%2C_inn_welchen_die_geometrischen_fundament_Euclidis%2C_vnnd_der_selben_gebrauch%2C_auff_das_k%C3%BCrtzest_%28IA_geometriaetheori00ardu%29.pdf)",
+        "Petit traicte de geometrie et d’horologiographie pratique – Architectura (https://architectura.univ-tours.fr/livres-notice/ensbales0130a/)",
+        "Geometriae, theoricae et practicae : XII. Bücher, inn welchen die geometrischen fundament Euclidis, vnnd der selben gebrauch, auff das kürtzest, vnnd leichtest als in einem Handbuch beschriben werden : allen Baw- vnd Kriegsverstendigen, Feldmessern, vnd andern Kunstliebenden, zu nutz vnd wolgefallen in Truck geben (https://upload.wikimedia.org/wikipedia/commons/a/ae/Geometriae%2C_theoricae_et_practicae_-_XII._B%C3%BCcher%2C_inn_welchen_die_geometrischen_fundament_Euclidis%2C_vnnd_der_selben_gebrauch%2C_auff_das_k%C3%BCrtzest_%28IA_geometriaetheori00ardu%29.pdf)",
+        "Le premier inventaire des termes et pieces de la fortification… – Architectura (https://architectura.univ-tours.fr/livres-notice/l602/)",
+        "Written by Samuel Marolois - Opera Mathematica ou Oeuvres Mathematiques Traictant de Geometrie, Perspective, Architecture, et Fortification - The Metropolitan Museum of Art (https://www.metmuseum.org/art/collection/search/353700)",
+        "Microsoft Word - KleinWP_Dt_Gelehrsamkeit_Titelblatt.docx (https://www.germanistik.uni-wuerzburg.de/fileadmin/04100400/Mitarbeiter/Klein/Klein2011_Dt-Sprache-Gelehrsamkeit.pdf)",
+        "Descripción: Opera mathematica, ou, Oeuvres mathematiqves traictans de geometrie, perspective, architectvre et fortification / (https://bibpatrimoniales.iib.unam.mx/Record/000009454)",
+        "Marolois, Samuel 1572 - 1627, auteur, Opera Mathematica. ou Oeuvres Mathématicques. Traictans de Géométrie, Perspective, Architecture, et Fortification par Samuel Marolois. Ausquels sont ajoints les fondements de la Perspective, & Architecture, de I: Vredm. Vriese Augmenteé, & Corrigeé, en divers endroicts, par le mesme Auteur, livre (1614) (https://agorha.inha.fr/ark%3A/54721/985e074e-1db0-40f9-9489-9cc9fcea34bc)",
+        "OUVRAGES DES XVIe ET XVIIe SIÈCLES PROVENANT D’UNE COLLECTION PARTICULIÈRE (https://ilab.org/assets/catalogues/catalogs_files_Liste1Webdef.pdf)",
+        "OPERA MATHEMATICA OU OEUVRES MATHEMATIQUES TRAICTANT DE GEOMETRIE, PERSPECTIVE, ARCHITECTURE, ET FORTIFICATION by Marolois, Samuel | Search for Rare Books | ABAA (https://www.abaa.org/book/1351706714)",
+        "Transcription : Maryse Charles (https://architectura.cesr.univ-tours.fr/traite/Textes/Bullant1562.pdf)",
+        "102  THÈSES DE 1968 (https://raw.githubusercontent.com/chartes/encpos/metadata/data/ENCPOS_1968/ENCPOS_1968_12.PDF)",
+        "Petit traicté de geometrie et d'horologiographie pratique by Jean Bullant - Books on Google Play (https://play.google.com/store/books/details/Jean_Bullant_Petit_traict%C3%A9_de_geometrie_et_d_horol?id=_P9lAAAAcAAJ)",
+        "Opera mathematica ou oeuvres mathématiqves traictans de géometrie, perspective, architectvre et fortification / Par Samvel Marolois. De nouveau reueüe, augmentée, et corrigée, par Albert Girard. | Wellcome Collection (https://works.www.wellcomecollection.org/works/kut7ydxu)",
+        "Samuel Marolois (https://fr.wikipedia.org/wiki/Samuel_Marolois)",
+        "www.e-rara.ch (https://www.e-rara.ch/zut/download/pdf/290294)",
+        "Johannes Ardüser (https://de.wikipedia.org/wiki/Johannes_Ard%C3%BCser)",
+        "Rekonstruktion historischer Bibliotheken (https://libreto.de.dariah.eu/libreto-search/index.php?field=fullText&owner%5B%5D=all&refine%5B%5D=histSubject_str%3ALibri+Mathematici&value=)",
+        "Enchères Lot 153 - MAROLOIS (Samuel) Opera mathematica ou OEuvres mathematiques... | Gazette Drouot (https://www.gazette-drouot.com/lots/30874457-marolois-samuel--opera-)",
+        "Samuel Marolois (https://de.wikipedia.org/wiki/Samuel_Marolois)",
+        "Samuel Marolois (https://en.wikipedia.org/wiki/Samuel_Marolois)",
+        "Jean Bullant (https://fr.wikipedia.org/wiki/Jean_Bullant)",
+        "Samuel Marolois (https://it.wikipedia.org/wiki/Samuel_Marolois)",
+        "L'histoire des dictionnaires de langue française : de l'impossible inventaire à l'épopée des mots (https://www.lemonde.fr/idees/article/2025/05/24/l-histoire-des-dictionnaires-de-langue-francaise-de-l-impossible-inventaire-a-l-epopee-des-mots_6608178_3232.html)"
+      ]
+    }
+  ]
+}

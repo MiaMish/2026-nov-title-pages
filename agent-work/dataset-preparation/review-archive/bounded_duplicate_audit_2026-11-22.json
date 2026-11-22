@@ -1,0 +1,734 @@
+{
+  "authorization": "Author approves bounded existing same-author/title/year duplicate audit, 22 November 2026",
+  "scope": "Existing 47 author-year-city groups; text similarity retrieves candidates only. No automatic duplicate inference. Already merged aliases excluded.",
+  "candidates": [
+    {
+      "items": [
+        "MorisS-4-1",
+        "MorisS-4-2"
+      ],
+      "text_similarity": 0.779,
+      "same_image_digest": false,
+      "titles": [
+        "LA\nPRATIQVE\nDV TRAIT\nA PREVVES,\nDE\nMr DESARGVES\nLYONNOIS,\nPour la Coupe des Pierres\nen l’Architecture.\n\nPar A. BOSSE, Graueur en Taillé\nDouce, en l’Isle du Palais, à la Roze\nRouge, deuant la Megisseri",
+        "LA\nMANIERE\nVNIVERSELLE\nDE\nMr DESARGVES\nLYONNOIS,\nPOVR POSER L’ESSIEV,\n& placer les heures & autres choses\naux\nCADRANS AV SOLEIL.\n\nPar A. BOSSE Graueur en Taille\nDouce, en l’Isle du Palais deuant\nla Me"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "4C287U",
+        "MorisS-14-1"
+      ],
+      "text_similarity": 0.99,
+      "same_image_digest": false,
+      "titles": [
+        "TABLES\nDES SINVS\nTANGENTES & SECAN-\nTES, SELON LE RAID\nDE 100000 PARTIES.\n\nAvec un traité succinct de la Tri-\ngonometrie tant des triangles\nplans, que Spheriques.\n\nOù sont plusieurs operations nouvell",
+        "TABLES\nDES SINVS\nTANGENTES & SECANTES, SELON LE RAID\nDE 100000 PARTIES.\n\nAvec un traité succinct de la Tri-\ngonometire tant des triangles\nplans, que Spheriques.\n\nOù sont plusieurs operations nouvelles"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Rome_1545",
+        "Rome_1545a"
+      ],
+      "text_similarity": 0.523,
+      "same_image_digest": false,
+      "titles": [
+        "ΕΥ’ΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ιε’. EVCLIDIS ELEMENTORVM LIBRI XV.\n\nROMÆ. MDXXXXV. Cum priuilegio S. D. N. Pauli III, & inclytæ Reip. Venetiarum, ad quinquennium.\n",
+        "I QVINDICI LIBRI DEGLI ELEMENTI DI EVCLIDE, DI GRECO TRADOTTI IN LINGVA THOSCANA.\n\nIN ROMA. MDXXXXV. Con gratia & priuilegio del S. N.\nS. Paulo Terzo, & della Serenissima republica Venetiana per cinqu"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Arnhem_1605",
+        "Arnhem_1605a"
+      ],
+      "text_similarity": 0.799,
+      "same_image_digest": false,
+      "titles": [
+        "C. DIBVADII\nIN\nARITHMETICAM RATIO-\nNALIVM\nEVCLIDIS\n\nSeptimo, Octavo & Nono Elementorum libris\ncomprehenſam\n\nDemonſtratio.\n\nAD\nIACOBVM I. Magnæ Britanniæ Franciæ\n& Hyberniæ Regem.\n\nARNHEMII GELDRIÆ,\nAp",
+        "C. DIBVADII IN ARITHMETICAM IRRATIONALIVM EV-\nCLIDIS Decimo Elementorum libro comprehensam Demonstratio Linealis & Numeralis. AD HENRICVM Walliæ Principem; Regno-rumque Britanniæ Magnæ, Franciæ & Hybe"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1677a",
+        "bib-54"
+      ],
+      "text_similarity": 0.645,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nELEMENS\nD’EVCLIDE\nEXPLIQUEZ D’UNE MANIERE\nnouvelle & tres-facile.\nAVEC L’VSAGE DE CHAQVE\nProposition pour toutes les parties\ndes Mathematiques.\nPAR LE P. CLAUDE FRANÇOIS\nMILLIET DECHALES,\nde la Co",
+        "L’ART\nDE\nFORTIFIER,\nDE DEFENDRE,\nET D’ATTAQUER\nLES PLACES,\n\nSuivant les Methodes\nFrancoises, Hollandoises, Italiennes & Espagnoles. Le tout enrichy\nde Figures en taille douce.\n\nPar le R. P. Claude Fra"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Strasbourg_1564",
+        "Strasbourg_1564a"
+      ],
+      "text_similarity": 0.553,
+      "same_image_digest": false,
+      "titles": [
+        "ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, & Latinè. Cui accesserunt Scholia, in qu",
+        "ΕΥΚΛΕΙΔΟΥ\nΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙ-\nΧΕΙΩΝ ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ\nσυνουσιῶν τὸ δεύτερον.\n\nΚαὶ\nΒΑΡΛΑΑΜ ΜΟΝΑΧΟΥ ΑΡΙΘΜΗ-\nτικὴ ἀπόδειξις τῶν γεωμετρικῶς ἐν τῷ\nδευτέρῳ τῶν στοιχείων ἀπο-\nδεχθέντων.\n\nId est,\nEVCLI"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Strasbourg_1564",
+        "Strasbourg_1564b"
+      ],
+      "text_similarity": 0.543,
+      "same_image_digest": false,
+      "titles": [
+        "ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ, ΕΚ ΤΩΝ ΤΟΥ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον. EVCLIDIS QVIN-DEcim Elementorum Geometriæ primum: ex Theonis Commentarijs Græcè, & Latinè. Cui accesserunt Scholia, in qu",
+        "PROPOSITIOnes reliquorum Librorum Geometriæ Euclidis, Græcè, & Latinè, in vsum eorum, qui volumine Euclidis carent. Per Cunradum Dasypodium, scholæ Argentinensis professorem.\n\nARGENTORATI APVD Christi"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Strasbourg_1570",
+        "Strasbourg_1570a"
+      ],
+      "text_similarity": 0.594,
+      "same_image_digest": false,
+      "titles": [
+        "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΤΟ ΠΡΩΤΟΝ. ΗΡΩΝΟΣ ΑΛΕΞΑΝΔΡΕΩΣ ὀνόματα γεωμετρικά. EVCLIDIS ELEMENTorum Liber primus. HERONIS ALEXANDRIni vocabula geometrica: antehac nunquam edita. græcè & latinè. Per Cunradum Da",
+        "ΕΥΚΛΕΙΔΟΥ ΠΡΟΤΑΣΕΙΣ Στοιχείων ιε. Ὀπτικῶν. Κατοπτρικῶν. Ἁρμονικῶν. Καὶ Φαινομένων. EVCLIDIS Propositiones. Elementorum. 15. Opticorum. Catoptricorum. Harmonicorum. Et Apparentiarum. Per Cunradum Dasyp"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Strasbourg_1571",
+        "Strasbourg_1571a"
+      ],
+      "text_similarity": 0.701,
+      "same_image_digest": false,
+      "titles": [
+        "EVCLIDIS ELEMENTORVM Liber primus. Item, HERONIS ALEXANDRINI vocabula quædam geometrica: ante hac nunquam edita, græcè & latinè. Per M. Cunradum Dasypodium.\n\nCum gratia & priuilegio Cæsareo, atque Reg",
+        "EVCLIDIS OMNES OMNIVM LIBRORVM PROPOSITIOnes,\ngræcè & latinè: editæ per M. Cunradum Dasypodium.\n\nCum gratia & priuilegio Cæsareo, Regisque Galliæ, ad sexennium. ARGENTINAE, 1571.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "JTRIRS",
+        "JXC181"
+      ],
+      "text_similarity": 0.538,
+      "same_image_digest": false,
+      "titles": [
+        "\nLA\nPRATICA DELLA\nPERSPETTIVA\nDI MONSIGNOR\nDANIEL BARBARO\nELETTO PATRIARCA\nD'AQVILEIA, OPERA\nMOLTO PROFITTE-\nVOLE A PITTORI,\nSCVLTORI, ET\nARCHITETTI.\n",
+        "\nLA PRATICA\nDELLA PERSPETTIVA\nDI MONSIGNOR\nDANIEL BARBARO\nELETTO PATRIARCA D'AQVILEIA,\nOpera molto vtile a Pittori, a Scultori, & ad Architetti.\nCon due tavole, una de' capitoli principali, l'altra de"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-16-3",
+        "ustc-33"
+      ],
+      "text_similarity": 0.504,
+      "same_image_digest": false,
+      "titles": [
+        "VSAGE\nDV\nCOMPAS\nDE\nPROPORTION.\n\nPar D. Henrion, Mathem.\n\n\nA PARIS,\nChez Michel Daniel, en l’Isle du Pa-\nlais, pres le Cheual blanc.\n\nM. DC. XVIII.\nAVEC PRIVILEGE DV ROY.\n",
+        "TRAICTE'\nDES\nGLOBES,\nET\nDE LEVR\nVSAGE.\nTraduict du Latin de ROBERT HVES.\nET\nAugmenté de plusieurs nottes & operations du\ncompas de proportion.\nPar D. HENRION, Mathematicien.\n\nA PARIS,\nChez ABRAHAM PAC"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-16-7",
+        "Paris_1623"
+      ],
+      "text_similarity": 0.563,
+      "same_image_digest": false,
+      "titles": [
+        "SOMMAIRE\nDE L’ALGEBRE,\nTRES-NECESSAIRE\npour faciliter l’interpretation du\ndixiesme Liure d’Euclide.\n\nEnsemble la response Apologetique, pour les\ntraducteurs & interpretes des Elements\nGeometriques d’E",
+        "Les Qvinze livres des elements d’Evclide. Traduicts de Latin en François. Auec un Sommaire de l’Algebre, qui sert à faciliter l’intelligence du dixiesme Liure. Reueu & augmenté en ceste seconde editio"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-16-7",
+        "ustc-60"
+      ],
+      "text_similarity": 0.588,
+      "same_image_digest": false,
+      "titles": [
+        "SOMMAIRE\nDE L’ALGEBRE,\nTRES-NECESSAIRE\npour faciliter l’interpretation du\ndixiesme Liure d’Euclide.\n\nEnsemble la response Apologetique, pour les\ntraducteurs & interpretes des Elements\nGeometriques d’E",
+        "RÉPONSE\nAPOLOGETIQVE\nPOVR LES TRADVCTEVRS\nET INTERPRETES DES\nElemens Geometriques\nd'Euclide,\nA VN QVIDAN QVI SOVS\nle nom de P. le Mardelé, a mis en lumiere\nvne pretendue traduction d'iceux\nElemens.\nPa"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Pesaro_1619",
+        "Pesaro_1619a"
+      ],
+      "text_similarity": 0.499,
+      "same_image_digest": false,
+      "titles": [
+        "EVCLIDIS ELEMENTORVM LIBRI XV. VNA CVM SCHO-LIIS ANTIQVIS A FEDERICO COMMANDINO Vrbinate in\nlatinum conuersi. Ac nuper a multis mendis quibus antea scatebat vendicati.\tILLVSTRISSIMO, ET REVERENDISSIMO",
+        "DE GLI ELEMENTI D’EVCLIDE LIBRI QVINDICI. CON\nGLI SCHOLII ANTICHI. Volgarizzati già d’ordine del famosissimo Matematico FEDERIGO COMMANDINO DA VRBINO; e con Commentarij illustrati. Et hora con diligen"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Tours_1593",
+        "bib-65"
+      ],
+      "text_similarity": 0.998,
+      "same_image_digest": false,
+      "titles": [
+        "Francisci Vietæ\nVariorum de Rebus Mathematicis\nResponsorum, Liber VIII.\nCuius præcipua capita sunt,\nDe duplicatione Cubi, & Quadratione Circuli.\nQuæ claudit\nΠρόχειρον, seu Ad usum Mathematici Canonis ",
+        "Francisci Vietæ\nVARIORVM DE\nREBUS MATHEMATICIS\nRESPONSORVM, LIBER VIII.\n\nCuius præcipua capita sunt,\nDe duplicatione Cubi, & Quadratione Circuli.\nQuæ claudit\nΠρόχειρον, seu Ad usum Mathematici Canonis"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Tours_1593",
+        "bib-66"
+      ],
+      "text_similarity": 0.485,
+      "same_image_digest": false,
+      "titles": [
+        "Francisci Vietæ\nVariorum de Rebus Mathematicis\nResponsorum, Liber VIII.\nCuius præcipua capita sunt,\nDe duplicatione Cubi, & Quadratione Circuli.\nQuæ claudit\nΠρόχειρον, seu Ad usum Mathematici Canonis ",
+        "Francisci Vietæ\nSVPPLEMENTVM GEOMETRIÆ.\n\nEx opere restitutæ Mathematicæ Analyses, seu\nAlgebrâ novâ.\n\nTvronis,\nExcudebat Iametius Mettayer, Typographus Regius.\n1593.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "bib-65",
+        "bib-66"
+      ],
+      "text_similarity": 0.49,
+      "same_image_digest": false,
+      "titles": [
+        "Francisci Vietæ\nVARIORVM DE\nREBUS MATHEMATICIS\nRESPONSORVM, LIBER VIII.\n\nCuius præcipua capita sunt,\nDe duplicatione Cubi, & Quadratione Circuli.\nQuæ claudit\nΠρόχειρον, seu Ad usum Mathematici Canonis",
+        "Francisci Vietæ\nSVPPLEMENTVM GEOMETRIÆ.\n\nEx opere restitutæ Mathematicæ Analyses, seu\nAlgebrâ novâ.\n\nTvronis,\nExcudebat Iametius Mettayer, Typographus Regius.\n1593.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1654",
+        "Paris_1654a"
+      ],
+      "text_similarity": 0.494,
+      "same_image_digest": false,
+      "titles": [
+        "EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI Sex\npriores breuiùs demonstrati A.P. GEORGIO FOVRNIER è Societate IESV. SECVNDA EDITIO correctior.\n\nPARISIIS, Apud IOANNEM HENAVLT, Bibliopolam iuratum viâ Iac",
+        "LES\nELEMENTS\nD’EVCLIDE,\nEXPLIQVEZ\nPar le R. P. G. FOVRNIER, de la\nCompagnie de IESVS.\nDediés\nA MONSIEVR LE CHEVALIER\nDE MESMES.\n\nA PARIS, Chez IEAN HENAVLT, Imprimeur Libraire\nIuré, ruë sainct Iacques"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Venice_1498",
+        "Venice_1498a"
+      ],
+      "text_similarity": 0.483,
+      "same_image_digest": false,
+      "titles": [
+        "Georgio Valla Placentino Interprete. Hoc in volumine hec con-tinentur. Nicephori logica[.] Georgij valle libellus de argumentis[.] Euclidis quartus decimus elementorum.  Hypsiclis interpretatio\neiusde",
+        "Georgio Valla Placentino Interprete.\n\nHoc in volumine hec continentur\nNicephori logica\nGeorgii Valle libellus de argumentis\nEuclidis quartus decimus elementorum\nHypothesis interpretatio eiusdem libri "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Bologna_1651",
+        "Bologna_1651a"
+      ],
+      "text_similarity": 0.91,
+      "same_image_digest": false,
+      "titles": [
+        "DE GLI ELEMENTI DI EVCLIDE Li Primi sei Libri Tradotti in lingua Italiana. ALL’ILLVSTRISS. SENATO DI BOLOGNA.\n\nIn Bologna, presso Gio. Batt. Ferroni 1651. Con licenza de’ Superiori.\n",
+        "DE GLI ELEMENTI DI EVCLIDE Li Primi sei Libri Tradotti in lingua Italiana ALL’ILLVSTRISS. SENATO DI BOLOGNA.\n\nIn Bologna, per Gioseffo Longhi. Con licenza de’ Superiuri.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "D40ZCO",
+        "Jena_1628"
+      ],
+      "text_similarity": 0.974,
+      "same_image_digest": false,
+      "titles": [
+        "Heinrici Hofmanni Professoris Mathematici in der Universitet Jehna Teutscher Euclides, Das ist seiner Geometriæ Erster Theil/ Von derselben Elementen\n\nGedruckt daselbst bey Johan Weiderns Witwe/ in Ve",
+        "HEINRICI HOFMANNI\nPROFESSORIS MATHEMATICI\nin der Universität Jehna\nTeutscher Eu-\nCLIDES,\nDas ist, seiner\nGEOMETRIAE\nErster Theil\nVon derselben Elementen.\nGedruckt daselbst bey Johan Weichners Wittwe, "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "bib-5",
+        "bib-90"
+      ],
+      "text_similarity": 0.986,
+      "same_image_digest": false,
+      "titles": [
+        "LA\nPRATIQVE VNIVER-\nSELLE DE GEOMETRIE DE IAC-\nQVES CHAVVET CHAMPENOIS, Pro-\nfesseur & Lecteur ordinaire és Mathematiques, en\nl’Vniuersité de Paris, contenant l’explication de\nson Cosmomètre & de tous",
+        "LA\nPRATIQVE VNIVER-\nSELLE DE GEOMETRIE DE IAC-\nQVES CHAVVET CHAMPENOIS, PROFES-\nseur & Lecteur ordinaire és Mathematiques, en\nl'Vniuersité de Paris, contenant l'explication de\nson Cosmometre & de tous"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1557a",
+        "Paris_1557b"
+      ],
+      "text_similarity": 0.658,
+      "same_image_digest": false,
+      "titles": [
+        "ΕΥΚΛΕΙΔΟΥ ὈΠΤΙΚΑ ΚΑΙ ΚΑΤΟΠΤΡΙΚΑ. Euclidis Optica & Catoptrica, nunquam antehac Graece ædita.\nEADEM  LATINE  REDDITA  PER  Ioannem  Penam  Regium Mathematicum.\tHis præposita est eiusdem Ioannis Penæ de",
+        "ΕΥΚΛΕΙΔΟΥ ΕἸΣΑΓΩΓΗ ἉΡΜΟΝΙΚΗ. Τοῦ αὐτοῦ κατατομὴ κανόνος. Euclidis Rudimenta MUSICÆ. Eiusdem sectio regulæ harmonicæ. E Regia bibliotheca desumpta, ac nunc primùm Graecè & Latinè excusa, Ioanne Pena Re"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "BCYM68",
+        "MorisS-24-1"
+      ],
+      "text_similarity": 0.995,
+      "same_image_digest": false,
+      "titles": [
+        "LA\nPERSPECTIVE\nCVRIE VSE\nOV\nMAGIE ARTIFICIELE\nDES EFFETS MERVEILLEVX.\n\nDe\n{ L’Optique, par la vision directe.\n{ La Catoptrique, par la reflexion des miroirs\n{ plats, Cylindriques & Coniques.\n{ La Diop",
+        "LA\nPERSPECTIVE\nCVRIEVSE\nOV\nMAGIE ARTIFICIELE\nDES EFFETS MERVEILLEVX.\n\nDe\n{ L’Optique, par la vision directe.\n{ La Catoptrique, par la reflexion des miroirs\n  plats, Cylindriques & Coniques.\n{ La Diopt"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "99CARP",
+        "MorisS-24-3"
+      ],
+      "text_similarity": 0.969,
+      "same_image_digest": false,
+      "titles": [
+        "R. P.\nIOANNIS FRANCISCI\nNICERONIS\nPARISINI, EX ORD. MINIM.\nTHAVMATVRGVS\nOPTICVS,\nSEV\nADMIRANDA\nOPTICES, per radium directum:\nCATOPTRICES, per reflexum è politis corporibus, planis, cylindricis,\nconici",
+        "R. P.\nIOANNIS FRANCISCI\nNICERONIS\nPARISINI, EX ORD. MINIM.\n\nTHAVMATVRGVS\nOPTICVS,\nSEV\nADMIRANDA\n\nOPTICES, per radium directum:\nCATOPTRICES, per reflexum è politis corporibus, planis, cylindricis,\nconi"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "bib-31",
+        "bib-75"
+      ],
+      "text_similarity": 0.886,
+      "same_image_digest": false,
+      "titles": [
+        "GEOMETRIA\nTheorica und Practica\nOder\nVon dem Feldmäsßen\n14. Bücher.\n\nIn welchen die Fundament Euclidis und derselbigen Gebrauch,\nim Abmäsßen und Visieren aller Längen, Flächen und Cörpern:\nmit dem Fel",
+        "GEOMETRIÆ\n\nTheoricæ et Practicæ\nOder\nVon dem Feldmassen\n14. Bücher:\n\nIn welchen die Fundament Euclidis und derselbigen gebrauch/im\nabmassen und visieren aller Längen/\nFlächen und Cörper: mit dem Feld-"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "9D1KT8",
+        "bib-94"
+      ],
+      "text_similarity": 0.669,
+      "same_image_digest": false,
+      "titles": [
+        "Pratica d'arithmetica, e geometria del rev. P. Lorenzo Forestani da Pescia de'Minori Conuentuali di S: Francesco. Di nuouo Ristampata, e con somma diligenza Ricorretta. \n\nIn Siena nella Stamparia del ",
+        "PRATICA\nD’ARITHMETICA,\nE GEOMETRIA\n\nDEL REV. P. LORENZO FORESTANI DA PESCIA\nde’ Minori Conuentuali di S. Francesco.\n\nDi nuovo Ristampata, e con somma diligenza Ricorretta.\n\nAll’ Illustrissimo, e Clari"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-4",
+        "MorisS-21-5"
+      ],
+      "text_similarity": 0.519,
+      "same_image_digest": false,
+      "titles": [
+        "Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes vitesses. Dans lequel l'on verra plusieurs experiences tres-exactes.\n\nA Paris Chez Jacques Villery, r",
+        "QVESTIONS\nHARMONIQVES.\n\nDans lesquelles sont contenues plu-\nsieurs choses remarquables pour\nla Physique, pour la Morale,\n& pour les autres sciences.\n\nA PARIS\nChez IACQVES VILLERY, ruë Clopin\nà l'Escu "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-4",
+        "ustc-24"
+      ],
+      "text_similarity": 0.536,
+      "same_image_digest": false,
+      "titles": [
+        "Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes vitesses. Dans lequel l'on verra plusieurs experiences tres-exactes.\n\nA Paris Chez Jacques Villery, r",
+        "QVESTIONS\nINOVYES,\nOV\nRECREATION\nDES SCAVANS.\nQui contiennent beaucoup de cho-\nſes concernantes la Theologie\nla Philoſophie, & les\nMathematiques.\n\nA PARIS\nChez HVGUES VILLERY, ruë Clopin\nà l'Eſcu de F"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-5",
+        "ustc-24"
+      ],
+      "text_similarity": 0.601,
+      "same_image_digest": false,
+      "titles": [
+        "QVESTIONS\nHARMONIQVES.\n\nDans lesquelles sont contenues plu-\nsieurs choses remarquables pour\nla Physique, pour la Morale,\n& pour les autres sciences.\n\nA PARIS\nChez IACQVES VILLERY, ruë Clopin\nà l'Escu ",
+        "QVESTIONS\nINOVYES,\nOV\nRECREATION\nDES SCAVANS.\nQui contiennent beaucoup de cho-\nſes concernantes la Theologie\nla Philoſophie, & les\nMathematiques.\n\nA PARIS\nChez HVGUES VILLERY, ruë Clopin\nà l'Eſcu de F"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-6",
+        "ustc-45"
+      ],
+      "text_similarity": 0.594,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nPRELVDES\nDE L’HARMONIE\nVNIVERSELLE,\nOV\nQVESTIONS CVRIEVSES.\n\nVtiles aux Predicateurs, aux Theologiens,\naux Astrologues, aux Medecins\n& aux Philosophes.\n\nComposées par le L. P. M. M.\n\nA PARIS,\nChez",
+        "LES\nQVESTIONS\nTHEOLOGIQVES.\nPHYSIQVES, MORALES,\nET MATHEMATIQVES.\nOù chacun trouuera du contentement,\nou de l'exercice.\nComposées par le P. M.\n\nA PARIS, M. DC. XXXIV.\nChez HENRY GVENON, rue sain&\nIacq"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-6",
+        "ustc-5"
+      ],
+      "text_similarity": 0.58,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nPRELVDES\nDE L’HARMONIE\nVNIVERSELLE,\nOV\nQVESTIONS CVRIEVSES.\n\nVtiles aux Predicateurs, aux Theologiens,\naux Astrologues, aux Medecins\n& aux Philosophes.\n\nComposées par le L. P. M. M.\n\nA PARIS,\nChez",
+        "LES\nQVESTIONS\nTHEOLOGIQVES.\nPHYSIQVES, MORALES,\nET  MATHEMATIQVES.\nOù chacun trouuera du contentement,\nou  de l'exercice.\nComposées par Le. P. Mersenne.\n\nA PARIS, M. DC. XXXIV.\nChez HENRY GVENON, ruë "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "ustc-45",
+        "ustc-5"
+      ],
+      "text_similarity": 0.974,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nQVESTIONS\nTHEOLOGIQVES.\nPHYSIQVES, MORALES,\nET MATHEMATIQVES.\nOù chacun trouuera du contentement,\nou de l'exercice.\nComposées par le P. M.\n\nA PARIS, M. DC. XXXIV.\nChez HENRY GVENON, rue sain&\nIacq",
+        "LES\nQVESTIONS\nTHEOLOGIQVES.\nPHYSIQVES, MORALES,\nET  MATHEMATIQVES.\nOù chacun trouuera du contentement,\nou  de l'exercice.\nComposées par Le. P. Mersenne.\n\nA PARIS, M. DC. XXXIV.\nChez HENRY GVENON, ruë "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-10",
+        "MorisS-21-11"
+      ],
+      "text_similarity": 0.556,
+      "same_image_digest": false,
+      "titles": [
+        "VNIVERSÆ\nGEOMETRIÆ,\nMIXTÆQVE\nMATHEMATICÆ\nSYNOPSIS,\n\nET BINI REFRACTIONVM\nDEMONSTRATARVM TRACTATVS.\n\nStudio & Operâ F. M. MERSENNI M.\n\nPARISIIS,\nApud ANTONIVM BERTIER, viâ Iacobæâ,\nsub signo Fortuna.\n\n",
+        "F. MARINI\nMERSENNI\nMINIMI\n\nCOGITATA\nPHYSICO\nMATHEMATICA.\n\nIn quibus tam naturæ quam artis effectus\nadmirandi certissimis demonstra-\ntionibus explicantur.\n\nPARISIIS;\nSumptibus ANTONII BERTIER, viâ Jaco"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-10",
+        "Paris_1644c"
+      ],
+      "text_similarity": 0.997,
+      "same_image_digest": false,
+      "titles": [
+        "VNIVERSÆ\nGEOMETRIÆ,\nMIXTÆQVE\nMATHEMATICÆ\nSYNOPSIS,\n\nET BINI REFRACTIONVM\nDEMONSTRATARVM TRACTATVS.\n\nStudio & Operâ F. M. MERSENNI M.\n\nPARISIIS,\nApud ANTONIVM BERTIER, viâ Iacobæâ,\nsub signo Fortuna.\n\n",
+        "VNIVERSÆ GEOMETRIÆ, MIXTÆQVE MATHEMATICÆ SYNOPSIS, ET BINI REFRACTIONVM DEMONSTRATARVM TRACTATVS. Studio & Operâ F. M. MERSENNI M.\n\nPARISIIS, Apud ANTONIVM BERTIER, viâ Iacobæâ, sub signo Fortunæ. M. "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-21-11",
+        "Paris_1644c"
+      ],
+      "text_similarity": 0.536,
+      "same_image_digest": false,
+      "titles": [
+        "F. MARINI\nMERSENNI\nMINIMI\n\nCOGITATA\nPHYSICO\nMATHEMATICA.\n\nIn quibus tam naturæ quam artis effectus\nadmirandi certissimis demonstra-\ntionibus explicantur.\n\nPARISIIS;\nSumptibus ANTONII BERTIER, viâ Jaco",
+        "VNIVERSÆ GEOMETRIÆ, MIXTÆQVE MATHEMATICÆ SYNOPSIS, ET BINI REFRACTIONVM DEMONSTRATARVM TRACTATVS. Studio & Operâ F. M. MERSENNI M.\n\nPARISIIS, Apud ANTONIVM BERTIER, viâ Iacobæâ, sub signo Fortunæ. M. "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "0CKY65",
+        "6AMYTJ"
+      ],
+      "text_similarity": 0.615,
+      "same_image_digest": false,
+      "titles": [
+        "L'ARITHMETICQVE\nDE P. FORCADEL,\nDE BEZIERS.\nEN LAQVELLE SONT TRAICTEES\nquatre reigles briefues, qui contiennent les deux cents quarante\nanciennes & plusieurs autres reigles, pour l'exercice des nombre",
+        "LE\nTROYSIESME LI-\nVRE DE L'ARITHMETIQVE\nDE P. FORCADEL DE BEZIERS.AVQVEL SONT TRAICTEES LES DE-\nnominations de toutes les sortes de racines, auecques l'entiere pra-\ntique de l'extraction d'icelles, en"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565",
+        "Paris_1565a"
+      ],
+      "text_similarity": 0.734,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nSEPTIEME, HVICTIEME\nET NEVFIEME, LIVRES\nDES ELEMENS D’EVCLIDE,\nCOMPRENANS TOVTE LA SCIEN-\nce des nombres,\ntraduits & com-\nmentez par Pierre Forcadel de\nBeziés, lecteur ordinaire\ndu Roy és Mathema-",
+        "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nC"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565",
+        "UEIZFO"
+      ],
+      "text_similarity": 0.559,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nSEPTIEME, HVICTIEME\nET NEVFIEME, LIVRES\nDES ELEMENS D’EVCLIDE,\nCOMPRENANS TOVTE LA SCIEN-\nce des nombres,\ntraduits & com-\nmentez par Pierre Forcadel de\nBeziés, lecteur ordinaire\ndu Roy és Mathema-",
+        "ARITHMETIQVE\nENTIERE ET ABREGEE\nDE PIERRE FORCADEL,\nLECTEVR DV ROY ES\nMATHEMATIQVES.\n\nA PARIS.\nChez Charles Perier, rue S.Iean de Beauuais,\nau Bellerophon.\n1565.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565",
+        "YCXMIJ"
+      ],
+      "text_similarity": 0.722,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nSEPTIEME, HVICTIEME\nET NEVFIEME, LIVRES\nDES ELEMENS D’EVCLIDE,\nCOMPRENANS TOVTE LA SCIEN-\nce des nombres,\ntraduits & com-\nmentez par Pierre Forcadel de\nBeziés, lecteur ordinaire\ndu Roy és Mathema-",
+        "DEVX LIVRES DE\nPROCLVS, DV MOVVE-\nMENT, TRADVICTZ ET COM-\nmentés par Pierre Forcadel de Be-\nziés lecteur ordinaire du Roy\nés Mathematiques en\nl'vniuerfité de\nParis.\n\nA PARIS.\nChez Charles Perier, rue "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565",
+        "YPQYIR"
+      ],
+      "text_similarity": 0.651,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nSEPTIEME, HVICTIEME\nET NEVFIEME, LIVRES\nDES ELEMENS D’EVCLIDE,\nCOMPRENANS TOVTE LA SCIEN-\nce des nombres,\ntraduits & com-\nmentez par Pierre Forcadel de\nBeziés, lecteur ordinaire\ndu Roy és Mathema-",
+        "LE\nLIVRE D'ARCHIME-\nDE DES POIS, QVI AUSSI EST\nDICT DES CHOSES TOMBANTES EN L'HY-\nMIDE, TRADVICT ET COMMEN-\nté par Pierre Forcadel de Bezies\nlecteur ordinaire du Roy es\nMathematiques en l'V-\nniuerfité"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565",
+        "YQDZSW"
+      ],
+      "text_similarity": 0.734,
+      "same_image_digest": false,
+      "titles": [
+        "LES\nSEPTIEME, HVICTIEME\nET NEVFIEME, LIVRES\nDES ELEMENS D’EVCLIDE,\nCOMPRENANS TOVTE LA SCIEN-\nce des nombres,\ntraduits & com-\nmentez par Pierre Forcadel de\nBeziés, lecteur ordinaire\ndu Roy és Mathema-",
+        "LE\nPREMIER LIVRE\nD'ARCHIMEDE DES CHO-\nSES EGALEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l'vniuerfité\nde Paris.\n\nA PARIS.\nCh"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565a",
+        "UEIZFO"
+      ],
+      "text_similarity": 0.647,
+      "same_image_digest": false,
+      "titles": [
+        "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nC",
+        "ARITHMETIQVE\nENTIERE ET ABREGEE\nDE PIERRE FORCADEL,\nLECTEVR DV ROY ES\nMATHEMATIQVES.\n\nA PARIS.\nChez Charles Perier, rue S.Iean de Beauuais,\nau Bellerophon.\n1565.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565a",
+        "YCXMIJ"
+      ],
+      "text_similarity": 0.848,
+      "same_image_digest": false,
+      "titles": [
+        "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nC",
+        "DEVX LIVRES DE\nPROCLVS, DV MOVVE-\nMENT, TRADVICTZ ET COM-\nmentés par Pierre Forcadel de Be-\nziés lecteur ordinaire du Roy\nés Mathematiques en\nl'vniuerfité de\nParis.\n\nA PARIS.\nChez Charles Perier, rue "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565a",
+        "YPQYIR"
+      ],
+      "text_similarity": 0.669,
+      "same_image_digest": false,
+      "titles": [
+        "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nC",
+        "LE\nLIVRE D'ARCHIME-\nDE DES POIS, QVI AUSSI EST\nDICT DES CHOSES TOMBANTES EN L'HY-\nMIDE, TRADVICT ET COMMEN-\nté par Pierre Forcadel de Bezies\nlecteur ordinaire du Roy es\nMathematiques en l'V-\nniuerfité"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1565a",
+        "YQDZSW"
+      ],
+      "text_similarity": 0.99,
+      "same_image_digest": false,
+      "titles": [
+        "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nC",
+        "LE\nPREMIER LIVRE\nD'ARCHIMEDE DES CHO-\nSES EGALEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l'vniuerfité\nde Paris.\n\nA PARIS.\nCh"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "UEIZFO",
+        "YCXMIJ"
+      ],
+      "text_similarity": 0.701,
+      "same_image_digest": false,
+      "titles": [
+        "ARITHMETIQVE\nENTIERE ET ABREGEE\nDE PIERRE FORCADEL,\nLECTEVR DV ROY ES\nMATHEMATIQVES.\n\nA PARIS.\nChez Charles Perier, rue S.Iean de Beauuais,\nau Bellerophon.\n1565.\n",
+        "DEVX LIVRES DE\nPROCLVS, DV MOVVE-\nMENT, TRADVICTZ ET COM-\nmentés par Pierre Forcadel de Be-\nziés lecteur ordinaire du Roy\nés Mathematiques en\nl'vniuerfité de\nParis.\n\nA PARIS.\nChez Charles Perier, rue "
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "UEIZFO",
+        "YQDZSW"
+      ],
+      "text_similarity": 0.665,
+      "same_image_digest": false,
+      "titles": [
+        "ARITHMETIQVE\nENTIERE ET ABREGEE\nDE PIERRE FORCADEL,\nLECTEVR DV ROY ES\nMATHEMATIQVES.\n\nA PARIS.\nChez Charles Perier, rue S.Iean de Beauuais,\nau Bellerophon.\n1565.\n",
+        "LE\nPREMIER LIVRE\nD'ARCHIMEDE DES CHO-\nSES EGALEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l'vniuerfité\nde Paris.\n\nA PARIS.\nCh"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "YCXMIJ",
+        "YPQYIR"
+      ],
+      "text_similarity": 0.645,
+      "same_image_digest": false,
+      "titles": [
+        "DEVX LIVRES DE\nPROCLVS, DV MOVVE-\nMENT, TRADVICTZ ET COM-\nmentés par Pierre Forcadel de Be-\nziés lecteur ordinaire du Roy\nés Mathematiques en\nl'vniuerfité de\nParis.\n\nA PARIS.\nChez Charles Perier, rue ",
+        "LE\nLIVRE D'ARCHIME-\nDE DES POIS, QVI AUSSI EST\nDICT DES CHOSES TOMBANTES EN L'HY-\nMIDE, TRADVICT ET COMMEN-\nté par Pierre Forcadel de Bezies\nlecteur ordinaire du Roy es\nMathematiques en l'V-\nniuerfité"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "YCXMIJ",
+        "YQDZSW"
+      ],
+      "text_similarity": 0.858,
+      "same_image_digest": false,
+      "titles": [
+        "DEVX LIVRES DE\nPROCLVS, DV MOVVE-\nMENT, TRADVICTZ ET COM-\nmentés par Pierre Forcadel de Be-\nziés lecteur ordinaire du Roy\nés Mathematiques en\nl'vniuerfité de\nParis.\n\nA PARIS.\nChez Charles Perier, rue ",
+        "LE\nPREMIER LIVRE\nD'ARCHIMEDE DES CHO-\nSES EGALEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l'vniuerfité\nde Paris.\n\nA PARIS.\nCh"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "YPQYIR",
+        "YQDZSW"
+      ],
+      "text_similarity": 0.676,
+      "same_image_digest": false,
+      "titles": [
+        "LE\nLIVRE D'ARCHIME-\nDE DES POIS, QVI AUSSI EST\nDICT DES CHOSES TOMBANTES EN L'HY-\nMIDE, TRADVICT ET COMMEN-\nté par Pierre Forcadel de Bezies\nlecteur ordinaire du Roy es\nMathematiques en l'V-\nniuerfité",
+        "LE\nPREMIER LIVRE\nD'ARCHIMEDE DES CHO-\nSES EGALEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l'vniuerfité\nde Paris.\n\nA PARIS.\nCh"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1566a",
+        "Paris_1566b"
+      ],
+      "text_similarity": 0.743,
+      "same_image_digest": false,
+      "titles": [
+        "LES SIX\nPREMIERS\nLIVRES DES ELE-\nments d’Euclide,\ntraduictz par\nPIERRE FORCADEL\nLecteur du Roy és Ma-\nthematiques.\n\nA PARIS. Chez Charles Perier, rue S. Iean de Beauuais au Bellerophon. 1566.\n",
+        "LE\nLiure de la Mu-\nsique d'Euclide\ntraduit par P. Forcadel\nlecteur du Roy es\nMathematiques.\n\nA PARIS,\nChez Charles Perier, au Bellerophon rue\nS.Iehan de Beauuais.\n1566.\n"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MorisS-13-2",
+        "MorisS-13-3"
+      ],
+      "text_similarity": 0.599,
+      "same_image_digest": false,
+      "titles": [
+        "PETRI GASSENDI\nDE MOTU IMPRESSO\nA MOTORE\nTRANSLATO.\nEPISTOLAE DUAE.\n\nIN QUIBUS ALIQUOT PRAECIPUAE\ntum de Motu universè, tum speciatim de Motu\nTerrae attributo difficultates explicantur.\n\nPARISIIS,\nApu",
+        "PETRI GASSENDI\nDE APPARENTE\nMAGNITVDINE\nSOLIS HVMILIS\nET SVBLIMIS.\nEPISTOLAE QVATVOR.\n\nIN QVIBVS COMPLVRA\nPhysica, Opticæque Problemata propo-\nnuntur, & explicantur.\n\nPARISIIS,\nApud Ludovicum de Heuqu"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "Paris_1644",
+        "Paris_1644b"
+      ],
+      "text_similarity": 0.512,
+      "same_image_digest": false,
+      "titles": [
+        "LES SIX PREMIERS LIVRES\nDES ELEMENTS\nD’EVCLIDE,\nDemonstrez par Notes, d’vne Methode\ntres-brieve & intelligible.\nAuec les principalles parties des Mathematiques, ex-\npliquées succinctement sans Notes.\n",
+        "CVRSVS\nMATHEMATICVS,\nNOVA, BREVI, ET CLARA\nMETHODO DEMONSTRATVS.\nPer NOTAS reales & vniuersales, citra vsum\ncuiuscunque idiomatis, intellectu faciles.\nCOVRS\nMATHEMATIQVE,\nDEMONSTRÉ D’VNE NOVVELLE,\nBRI"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "N61RR8",
+        "bib-63"
+      ],
+      "text_similarity": 0.5,
+      "same_image_digest": false,
+      "titles": [
+        "TROISIESME\nVOLVME DES\nMEMOIRES MATHE-\nMATIQVES\nDES\nPERSPECTIVES.\nContenant ce en quoy s'est exercé\nLE TRES-ILLVSTRE,\nTres-excellent Prince & Seigneur MAVRICE\nPrince d'Orange, Comte de Nassau, Catzenel",
+        "TOMVS\nSECVNDVS\nMATHEMATICORVM\nHYPOMNEMATVM\nDE\nGEOMETRIAE\nPRAXI.\n\nQuo comprehenduntur ea in quibus sese exercuit\nILLVSTRISSIMVS\nIllustrissimo & antiquissimo stemmate ortus Princeps ac\nDominus MAURITIUS"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    },
+    {
+      "items": [
+        "MMJVXG",
+        "bib-269"
+      ],
+      "text_similarity": 0.981,
+      "same_image_digest": false,
+      "titles": [
+        "ARITHMETIQVE\nDE\nSIMON STEVIN\nDE BRVGES,\n\nReceuë, corrigée & augmen-\ntée de plusieurs traictez\net annotations\npar\nALBERT GIRARD\nSamielois Mathema-\nticien.\n\nA LEIDE,\nde l’Imprimerie des\nELZEVIRS.\ncIo Iɔ",
+        "L'ARITHMETIQVE\nDE\nSIMON STEVIN\nDE BRVGES,\nRecueüe, corrigee & augmentée de plusieurs traictez\net annotations\npar\nALBERT GIRARD\nSamielois Mathematicien.\n\nA LEIDE,\nde l’Imprimerie des\nELZEVIERS.\ncIo Iᴅc"
+      ],
+      "status": "candidate retrieval only; own-leaf decision required"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "base_key_check": "Passed; frozen research populations and historical writing sources unchanged.",
+  "standalone_rebuild": {
+    "outputs_checked": 21,
+    "byte_identical": true,
+    "commands": {
+      "build_dataset.py": {
+        "exit_code": 0,
+        "stdout_sha256": "6200c0f78b38c16056fdf3f40ed82435b10a1a586af3055d831b15c4ebeef1fe"
+      },
+      "validate_dataset.py": {
+        "exit_code": 0,
+        "stdout_sha256": "cfa78951093fd29e94a15d69823a89e9459d3d0e1a39cfa0bb67f83e9cff5e2f"
+      },
+      "validate_review.py": {
+        "exit_code": 0,
+        "stdout_sha256": "52579eb10be9b9e970a07fedf4441752c04663094fe3205977566ea99997fab9"
+      },
+      "audit_metadata.py": {
+        "exit_code": 0,
+        "stdout_sha256": "4982f85632b1ae188a6fd6bec64b32a9889e50ffbdd6b3de5fe059f090ef7431"
+      },
+      "audit_semantic_coverage.py": {
+        "exit_code": 0,
+        "stdout_sha256": "64ea14148048026ff550a6cd782b6e38532545d4530652edd78abe5d05964a35"
+      },
+      "reproduce_paper_numbers.py": {
+        "exit_code": 0,
+        "stdout_sha256": "758663be4983379980e0973c7de44d242f83ad40753f73a3d34a7723413a82b2"
+      }
+    }
+  },
+  "current_populations": {
+    "retained_items": 843,
+    "comparison": 811,
+    "elements_representatives": 260,
+    "elements_geography": 290
+  },
+  "assistant_owned_records": {
+    "original_conflicts": 37,
+    "unavailable_or_placeholder": 16,
+    "comparison_records_unchanged": true
+  },
+  "historical_inputs": "research_inputs.json, provenance.json and retained Scarburgh JPEG unchanged byte-for-byte against HEAD.",
+  "classification_status": {
+    "approved_pilot": 20,
+    "additional_source_readings": 154,
+    "source_reviewed_items": 174,
+    "matching_leaf_eligible": 729,
+    "pending_matching_leaves": 555,
+    "fully_reviewed_active_categories": 28,
+    "scheme_version": "approved-2",
+    "method_policy": "active; item-specific denominators and uncertainty",
+    "method_items_reviewed": 28,
+    "partial_method_reviews": 146
+  },
+  "manuscript": "Dataset agent made no manuscript edits; concurrent working-draft bibliography edits observed and left untouched.",
+  "new_dataset_agent_conflicts": [
+    "ustc-59: catalogue Daniel imprint versus inspected Pacard title",
+    "EW54CX: geometry/perspective metadata versus Nicandrus sermon leaf"
+  ],
+  "concurrent_writing_changes_observed": [
+    "writing/working-draft/README.md",
+    "writing/working-draft/bibliography-gaps.md",
+    "writing/working-draft/main.tex",
+    "writing/working-draft/references.bib"
+  ]
+}

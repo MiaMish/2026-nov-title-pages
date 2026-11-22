@@ -1,34 +1,34 @@
 # Codebook
 
-Status: incomplete development version 0.5.0.
+Version: v1.0.0. Status: frozen_for_author_review.
 
 ## Layers and keys
 
 Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, relationships and historical regions. `bibliographic_category` is an interpretation stored with the item metadata for convenience.
 
-`item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.
+`item_aliases.csv` resolves author-approved duplicate identifiers to canonical items without adding to any denominator. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.
 
 ## Missing values and evidence
 
-Empty CSV cells are missing. Explicit yes/no/unknown decisions are distinct from a missing annotation. Retained false markers describe the retained classification, not demonstrated historical absence. `retained_unverified` does not claim a new human review. `unreviewed` marks imported person relationships awaiting disambiguation. Annotation evidence links now identify reproducible lexical triggers under the recovered historical rule, in the item's own extracted segments. They are computational evidence, not a new semantic reading. No cross-item or merely nearby segment is used as evidence.
+Empty CSV cells are missing. Explicit yes/no/unknown decisions are distinct from a missing annotation. Retained false markers describe the retained classification, not demonstrated historical absence. `retained_unverified` does not claim a new human review. `unreviewed` marks imported person relationships awaiting disambiguation. Historical annotation evidence links identify reproducible lexical triggers under the recovered rules. New tp_ annotations instead contain documented source readings under the author-approved scheme, with literal wording links where aligned; image-only readings remain explicit in their source record. Philological and symbolic methods are active under approved-2; category-specific assessed denominators and uncertainty are required, and unreviewed methods remain unassessed. Source-based contributor roles and inclusion rationales have their own methods and references. No cross-item or merely nearby segment is used as evidence.
 
 ## Recovered historical rules
 
-The June chat 'Reassess title page trends' preserves the exact Python predicates for the 11 exported claim markers, 26 granular social markers, and the earlier broad religious marker. Their replay reproduces all 30,856 retained representative-level decisions checked. Some historical feature values were aggregated at representative/reprint-group level and differ from the own-item segments; disagreements are identified in annotation notes and scripts/inputs/recovered/replay_audit.json. Retained decisions are not silently replaced by own-item replays.
+The June chat 'Reassess title page trends' preserves the exact Python predicates for the 11 exported claim markers, 26 granular social markers, and the earlier broad religious marker. Their replay reproduces all 30,856 retained representative-level decisions checked, including historical records subsequently merged as aliases. Some historical feature values were aggregated at representative/reprint-group level and differ from the own-item segments; disagreements are identified in annotation notes and scripts/inputs/recovered/replay_audit.json. Retained decisions are not silently replaced by own-item replays.
 
 The recovered eight-way assignments reproduce the 78-item historical heuristic. It searched metadata and subject labels as well as title-page text, with later keyword matches overriding earlier ones. Its original note explicitly calls the scheme provisional. Narrow categories such as brevity, philological restoration, symbolic/algebraic method and institutional audience remain distinct; the broad recovered markers do not automatically populate them. Operational rules can be much broader than their interpretive labels: canonical identity includes generic geometry/principles terms; translation includes language names; named_private_patron means any dedication; the legacy Jesuit union can match non-Jesuit religious wording.
 
 ## Transcriptions and segments
 
-Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded, except that the author has explicitly accepted the handwritten title of bib-174 as a substitute; its text remains unavailable pending verification. s.l_1650 has no title page; Venice_1482 has an opening heading rather than a separate title page. Both remain bibliographic records and are excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.
+Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. The separately recorded elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb supplies two recovered Girard title/imprint texts and exact source-copy deltas; see scripts/inputs/upstream_assistant_commit_675d6cd.json. Its two ProQuest images remain development evidence outside release media, and its English translations remain separately identified source data outside the release schema. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded. On 22 November the author superseded the former handwritten-substitute decision for bib-174: it has no title page. The same author-confirmed absence applies to 70Q8M8 and OT231L. Together with s.l_1650 and the Book I opening of Venice_1482, these five remain bibliographic records excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.
 
-All 845 items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. Corrected marks documented changes to imported text. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.
+All retained items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. author_verified_text instead means complete EiP text verified by the author without local image inspection; these readings retain a text digest and an explicitly null image digest. The author confirmed the three Chinese headings are complete and selected volume1 for two multi-volume imports. Corrected marks documented changes to imported text. A remote witness may establish verification without a bundled image: its exact image URL, leaf identifier, hash, edition comparison and copy-specific rights are retained in the comparison record. Internet Archive scan leaf numbers refer to exact JP2 members, not an assumed equivalence with page-labelled JPEG downloads. Bounded searches of the initial 60 no-local-image records are in `scripts/inputs/source_search.json`; five witnesses were initially accepted. Later author verification of complete EiP texts is recorded separately in eip_author_text_verification_2026-11-22.json; current source outcomes distinguish it from image inspection. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.
 
 A segment is a literal span of the distributed transcription, carrying an imported category assignment. Joined historical extractions are split at ` | `, then aligned conservatively after normalization of case, whitespace, compatibility ligatures/long s and line-wrap hyphenation. The original source substring and exact Unicode code-point offsets are exported. Ambiguous or unmatched extractions are omitted from segments and recorded in scripts/inputs/segmentation_audit.json; original values remain in the input snapshot. No reading order is inferred from feature columns. This verifies textual location, not semantic categorization or source-copy identity. Items without title text receive no title-page semantic annotations. The 26 Appendix A categories and three additional extraction categories are defined separately from their observed assignments. Empty categories do not imply assessed absence.
 
 ## Reproduction and counting
 
-The package is restricted to dated items within 1482–1705. Its 845 records start from 812 comparison representatives and 292 items in the period-restricted frozen geography source population. Author corrections yield 260 Elements and 552 other comparison representatives and 291 Elements-geography items. The Rotterdam Stevin item 1QQS64 is excluded from Elements geography but retained as a related-item witness for RH6KEE. Elements-only memberships follow documented item categorizations; frozen source memberships remain distinguishable in the input snapshot. The former unrestricted population and its 25 extra items are excluded. There is no complete preserved raw-to-matrix reconstruction. The bundled selected-input snapshot is the explicit reproduction boundary for this export.
+The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain 822 items, with 777 comparison representatives, 256 Elements representatives and 285 Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_aliases.csv resolves duplicate identifiers without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.
 
 Date filtering and quarter-century assignment use year_start. By author instruction, London_1680–81 is dated to 1680, Mainz_1611_1612 to 1611, and bib-248 to 1491; year_end equals year_start for these items, and their source dates are preserved in notes. Language capitalization is normalized and comma-separated languages are counted individually; multilingual items can contribute to several denominators. Firenze is normalized to Florence and Louvain to Leuven, with original labels preserved in item_places.place_as_recorded. Profiles group the complete literal author/editor string; they are not automatically individual-person counts or established textual lineages.
 
@@ -38,7 +38,7 @@ The reason included in 'Euclid in print' catalog is assigned from explicit origi
 
 ## Image rights
 
-Rights are interpreted per source-copy row. Public-domain/no-copyright declarations and explicit CC BY 4.0 statements can qualify a matching local image for inclusion. Restrictive, qualified, unknown or absent statements are not automatically cleared. The selected permitted image is copied byte-for-byte in its original format. Other copies retain their source links and statements even when no image is distributed. Explicit new examinations and rights checks are recorded in source_evidence.json. The reproducible OCR coverage screen in source_screen.json is a triage aid, not visual verification or proof of source-copy alignment. Known wrong-work images and dedication leaves are excluded from title-page use with the reason retained on their source rows.
+Rights are interpreted per source-copy row. Public-domain/no-copyright declarations and explicit CC BY 4.0 statements can qualify a matching local image for inclusion. Restrictive, qualified, unknown or absent statements are not automatically cleared. The selected permitted image is copied byte-for-byte in its original format. Other copies retain their source links and statements even when no image is distributed. Explicit new examinations and rights checks are recorded in source_evidence.json. The reproducible OCR coverage screen in source_screen.json is a triage aid, not visual verification or proof of source-copy alignment. Known wrong-work images and dedication leaves are excluded from title-page use with the reason retained on their source rows. Eleven replacement images supplied with the assistant findings were inspected and retained in the development review directory, without inferring permission to redistribute them in the release media. The additional supplied Venice_1491 image matches the already accepted image byte-for-byte. Five further images supplied on 22 November are preserved unchanged in the research repository’s agent-work/dataset-preparation/review-archive/research_assistant_2026-11-22/images/ (outside the dataset); source links, hashes, metadata replacements and outcomes are in research_assistant_completion_2026-11-22.json. No new image redistribution permission is inferred.
 
 ## Tables and columns
 
@@ -51,15 +51,28 @@ Primary key: `item_id`.
 | Column | Definition |
 |---|---|
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
-| `short_title` | Identifying title from frozen bibliographic metadata; empty where absent. |
+| `short_title` | Identifying title from frozen metadata or an explicit source-based correction in scripts/inputs/metadata_corrections.json; empty where still unknown. |
 | `year_start` | First publication year, with explicitly documented author-selected single-year decisions applied. |
 | `year_end` | Last publication year; equals year_start for a single year, including author-resolved slash dates. |
 | `ustc_id` | USTC identifier stored as text; dash-only placeholders become missing. |
-| `bibliographic_category` | Research categorization: Elements or other mathematical book. |
-| `format` | Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 18=Octodecimo. |
+| `bibliographic_category` | Research categorization: Elements, other mathematical book, or nonmathematical historical witness retained outside release analyses. |
+| `format` | Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 16=Sextodecimo, 18=Octodecimo. |
 | `languages` | Comma-separated normalized bibliographic language names; not title-page language-transfer claims. |
 | `elements_books` | Book coverage as retained in frozen Elements metadata, without silently revising it. |
 | `reprint_of` | Related included item ID from the explicit source reprint_of field, or an unambiguous two-member reprint cluster documented in notes; reciprocal and forward-date links do not imply chronological direction. Blank does not establish independence. |
+| `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
+
+### item_aliases.csv
+
+Former item identifiers merged by a documented author decision; resolve to retained canonical items.
+
+Primary key: `alias_id`.
+
+| Column | Definition |
+|---|---|
+| `alias_id` | Historical item identifier retained as an alias after a documented duplicate merge; not an additional item. |
+| `item_id` | Stable item key, preserved verbatim from the research inputs. |
+| `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### title_pages.csv
@@ -72,7 +85,7 @@ Primary key: `item_id`.
 |---|---|
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `title_page_status` | printed or handwritten_substitute where established by source inspection/author decision; absent for an established missing title page; unverified otherwise. Unavailable text does not establish absence. |
-| `source_comparison_status` | matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json. |
+| `source_comparison_status` | matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; author_verified_text: EiP text verified by the author without a local image inspection; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json. |
 | `holding_institution` | Explicitly recorded holding institution; not inferred from a website domain. |
 | `shelfmark` | Shelfmark/copy description as retained by the source metadata. |
 | `source_url` | Source-copy access link as recorded; not a blanket catalogue provenance claim. |
@@ -128,13 +141,13 @@ Primary key: `segment_id`.
 | `text` | Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed. |
 | `start_offset` | Zero-based inclusive Unicode code-point offset in the distributed transcription; always supplied for exported spans. |
 | `end_offset` | Zero-based exclusive offset in that transcription; Python Unicode code-point indexing. |
-| `review_status` | retained_unverified or unreviewed, until a documented human review supports reviewed. |
+| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### annotations.csv
 
-Item-level interpretations and explicit analysis memberships.
+Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.
 
 Primary key: `annotation_id`.
 
@@ -144,14 +157,14 @@ Primary key: `annotation_id`.
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `value` | Category-specific value; explicit no differs from missing annotation or unknown. |
-| `method` | How a decision was obtained: retained_matrix, derived_union, frozen_membership, author_curation, corpus_metadata, or recovered_heuristic. |
+| `method` | How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review. |
 | `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
-| `review_status` | retained_unverified or unreviewed, until a documented human review supports reviewed. |
+| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### annotation_evidence.csv
 
-Annotation-to-segment links identifying reproducible recovered-rule lexical triggers; not newly reviewed semantic interpretations.
+Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.
 
 Primary key: `annotation_id`, `segment_id`.
 
@@ -169,7 +182,7 @@ Primary key: `category_id`.
 | Column | Definition |
 |---|---|
 | `category_id` | Identifier defined in classification_scheme.csv. |
-| `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, or analysis_membership. |
+| `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership. |
 | `label` | Human-readable category name. |
 | `definition` | Meaning and scope of the category or region. |
 | `applies_to` | segment for segmentation categories; item for annotations. |
@@ -211,14 +224,14 @@ Primary key: `item_id`, `person_id`, `relationship_type`.
 |---|---|
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `person_id` | Stable identifier derived from a literal normalized bibliographic name. |
-| `relationship_type` | adapter for imported author/editor associations; printing_place for imported places. |
+| `relationship_type` | adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations. |
 | `name_as_recorded` | Name token retained from the bibliographic author/editor field. |
 | `role_as_recorded` | Explicit historical role wording, only when supported; not inferred from a metadata association. |
 | `adapter_profile_id` | Literal joint author/editor grouping identifier; not an established textual genealogy. |
 | `adapter_profile_label` | Complete frozen author/editor string defining the literal grouping. |
 | `evidence_segment_id` | Explicit supporting segment, when established; no heuristic evidence attribution. |
 | `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
-| `review_status` | retained_unverified or unreviewed, until a documented human review supports reviewed. |
+| `review_status` | retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |
 
 ### places.csv
@@ -243,7 +256,7 @@ Primary key: `item_id`, `place_id`, `relationship_type`.
 |---|---|
 | `item_id` | Stable item key, preserved verbatim from the research inputs. |
 | `place_id` | Stable identifier for a distinct retained printing-place label. |
-| `relationship_type` | adapter for imported author/editor associations; printing_place for imported places. |
+| `relationship_type` | adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations. |
 | `place_as_recorded` | Printing-place token retained from frozen item metadata. |
 | `source_reference` | Package-relative source snapshot reference, with a JSON Pointer after # where applicable. |
 | `notes` | Source qualifications or factual processing notes; no editorial task placeholders. |

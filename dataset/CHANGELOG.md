@@ -1,5 +1,21 @@
 # Changelog
 
+## Layout cleanup — 22 November 2026
+
+- Consolidated the current deposit files in `dataset/`; removed the separate `releases/` working tree.
+- Moved manuscript-specific calculations and reconciliation to `writing/dataset-reconciliation/`.
+- Moved development reviews, supporting attachments and maintainer intake history to the clearly labeled `agent-work/` archive.
+- Retained scientific data, classifications, frozen memberships and core correction provenance unchanged; regenerated layout-dependent validation and manifests.
+
+## v1.0.0 — 22 November 2026 (prepared for author review)
+
+- Completed all 23 approved categories for all 778 eligible own title texts (754 inspected images and 24 author-verified EiP texts without local images), with image/text hashes, reasons, supporting wording and explicit uncertainty. Preserved historical lexical measures separately.
+- Applied author scope decisions and the bounded same-title/year duplicate audit: 822 retained items, 777 comparison representatives (256 Elements / 521 other mathematics), 285 Elements geography items and 21 aliases. Original inputs and 1,259 source-copy histories remain preserved.
+- Applied explicit date, language, source-identity and transcription corrections, with prior values retained in provenance records. Froze item memberships and counting rules.
+- Broadened the symbolic-language category by author instruction to include terminology signs and abbreviations, without implying algebraic proof procedures; retained subtype evidence and reviewed concrete consistency cases.
+- Added reproducible manuscript-number reconciliation, literal metadata-profile city distributions, French-language/explicit-transfer counts, reviewed Jesuit comparisons and language/period calculations. Manuscript files remain unchanged.
+- Prepared creator/citation metadata for Joskowicz, Mia; included only 25 matching-copy images with recorded redistribution permission. Development attachments, review queues and working notes remain outside the deposit. No publication or external notification is performed.
+
 ## 0.5.0 — 21 November 2026
 
 - Recorded a source-comparison outcome for every item, with inspected local-image hashes and explicit limits on visual agreement and physical-copy provenance.

@@ -1,0 +1,2994 @@
+{
+  "version": "pilot-1",
+  "date": "2026-11-21",
+  "status": "author approved on 21 November 2026; two narrow method categories superseded to unassessed by explicit author decision",
+  "scheme": "classification_scheme_proposed.json",
+  "selection": "20 purposively varied items with inspected matching title-leaf evidence. New remote witnesses Leiden_1607 and bib-30 supplement 18 bundled images.",
+  "items": [
+    {
+      "item_id": "Venice_1491",
+      "year": "1491",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Venice_1491.png",
+        "image_sha256": "c7c95e8bc651f65d1a561981cdb69fb633cde5bf8cf441436cc3167d21a7b82d",
+        "source_url": "https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up",
+        "facsimile_url": "https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Venice_1491"
+      },
+      "transcription_sha256": "3b66ae59ca1f712a535b3324a34f1e4c5ec4a9bc6c0900f13486353d3b644536",
+      "decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "No Euclid in printed title wording.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Boethius",
+          "advertised_role": "named author",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ],
+      "qualification": "Undated sparse leaf; author-selected 1491 retained with prior Boston catalogue-1492 qualification. Visual reading does not independently resolve the edition date."
+    },
+    {
+      "item_id": "4ZSED7",
+      "year": "1589",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/4ZSED7.jpg",
+        "image_sha256": "d2f37482a2e1ab81d5094b2ba4952d9ba950a4e2ec91030d422bb786eb70b3c7",
+        "source_url": "https://doi.org/10.11588/diglit.30520",
+        "facsimile_url": "https://digi.ub.uni-heidelberg.de/diglit/michael1589/0005",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/4ZSED7"
+      },
+      "transcription_sha256": "97565c86af362ac5e0bc8c2439a271b6091ca4fb7293147f9eab6308183fa74a",
+      "decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "No Euclid in printed title wording.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "yes",
+          "rationale": "Public benefit is claimed in a printed imperial quotation.",
+          "evidence": {
+            "wording": "publicè interest.",
+            "start_offset": 222,
+            "end_offset": 239,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Public value of exercising geometry is stated, but no determinate task or application. Under the author-approved task requirement, code general benefit rather than practical application.",
+          "evidence": {
+            "wording": "Artem Geometriae discere atque ex-\nercere, publicè interest.",
+            "start_offset": 179,
+            "end_offset": 239,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "The academy identifies Meurer’s office, not a recipient group.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Meurer is advertised through his professorial office.",
+          "evidence": {
+            "wording": "Mathematum Professoris publici\nin Academia Lipsiensi.",
+            "start_offset": 93,
+            "end_offset": 146,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Psellus",
+          "advertised_role": "named author",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Christoph Meurer",
+          "advertised_role": "editor; institutional credential",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Diocletian and Maximian",
+          "advertised_role": "authorities in quoted maxim",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "MM0YD0",
+      "year": "1643",
+      "languages": "French",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/MM0YD0.jpg",
+        "image_sha256": "2c353c60f98e534e34ee481026cf02826c44447f97622d2c59a4ad521ab0fa3e",
+        "source_url": "https://doi.org/10.3931/e-rara-28475",
+        "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/9068444",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/MM0YD0"
+      },
+      "transcription_sha256": "682862c8339cbc409cc4bbf6684d6b0bb666213f4e522c4ae6c32a1a3494773e",
+      "decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "No Euclid in printed title wording.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Stone cutting in architecture is an explicit task, not inferred from Bosse’s profession.",
+          "evidence": {
+            "wording": "Pour la Coupe des Pierres\nen l'Architecture.",
+            "start_offset": 58,
+            "end_offset": 102,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Bosse’s engraver credential names the contributor, not intended readers.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Desargues",
+          "advertised_role": "method author",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Abraham Bosse",
+          "advertised_role": "author/presenter; engraver credential",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "9D1KT8",
+      "year": "1682",
+      "languages": "Italian",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/9D1KT8.png",
+        "image_sha256": "2b120f4bce356d003b9098f0576f715582b90b55a79024f82f5692ad9f62893b",
+        "source_url": "https://archive.org/details/bub_gb_vSAYyWVBK9YC",
+        "facsimile_url": "https://archive.org/details/bub_gb_vSAYyWVBK9YC",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/9D1KT8"
+      },
+      "transcription_sha256": "6b836eb39c946078ac14ad75b052b8fc873a4dd5092533347d07040719e7dc1d",
+      "decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "No Euclid in printed title wording.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit corrected reprinting, rather than ristampata alone.",
+          "evidence": {
+            "wording": "con somma diligenza Ricorretta",
+            "start_offset": 137,
+            "end_offset": 167,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Explicit practical arithmetic and geometry; task breadth retained, no inference to a specific trade.",
+          "evidence": {
+            "wording": "Pratica d'arithmetica, e geometria",
+            "start_offset": 0,
+            "end_offset": 34,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Franciscan wording and Reverend Father do not establish Jesuit affiliation.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "other_religious_credential": {
+          "value": "yes",
+          "rationale": "Explicit Franciscan order wording.",
+          "evidence": {
+            "wording": "de'Minori Conuentuali di S: Francesco.",
+            "start_offset": 75,
+            "end_offset": 113,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Printed dedication visible in image; omitted from imported transcription. No claim of financial support.",
+          "evidence": {
+            "wording": "All’ Illustrissimo, e Clarissimo Sig. e Padron Colendissimo, IL SIG. SENATORE, MARCHESE FRANCESCO FERRONI",
+            "locator": "visual reading on identified title leaf; not an aligned span in the incomplete/normalized imported transcription",
+            "alignment_status": "unmatched"
+          }
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Lorenzo Forestani",
+          "advertised_role": "author; Franciscan affiliation",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Francesco Ferroni",
+          "advertised_role": "dedicatee, visible in image but omitted from imported transcription",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ],
+      "qualification": "Imported transcription omits the printed Ferroni dedication; pilot uses a labelled image-only reading rather than inventing transcription offsets."
+    },
+    {
+      "item_id": "Basel_1550",
+      "year": "1550",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Basel_1550.jpg",
+        "image_sha256": "beab5128493e263320a120552755e8df1913c9b47ba268488bd3904d11595854",
+        "source_url": "https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464",
+        "facsimile_url": "https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Basel_1550"
+      },
+      "transcription_sha256": "1e83a108db43412aa40614805e4b8351bdb443294eb02644ad6da66c2d5f76a7",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Language pairing alone is not an explicit transfer action.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Advertised Greek and Latin books.",
+          "evidence": {
+            "wording": "Græci & Latini",
+            "start_offset": 110,
+            "end_offset": 124,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Proofs are advertised; novelty not inferred.",
+          "evidence": {
+            "wording": "demonstrationibus propositionum",
+            "start_offset": 134,
+            "end_offset": 165,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Explicit six-book coverage; does not establish abridged propositions.",
+          "evidence": {
+            "wording": "SEX LIBRI PRIORES",
+            "start_offset": 64,
+            "end_offset": 81,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "yes",
+          "rationale": "General learning benefit, distinct from specified practical operation.",
+          "evidence": {
+            "wording": "huius artis studiosorum emol-umentum",
+            "start_offset": 274,
+            "end_offset": 310,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "No named external task; usum earum concerns use of propositions but does not specify an operation or application.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Benefit explicitly addressed to students of the art.",
+          "evidence": {
+            "wording": "huius artis studiosorum emol-umentum",
+            "start_offset": 274,
+            "end_offset": 310,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "A professorial office is not a statement of institutional use.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Scheubel’s professorship.",
+          "evidence": {
+            "wording": "Academia Tubingensi Euclidis professore ordinario",
+            "start_offset": 490,
+            "end_offset": 539,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "yes",
+          "rationale": "Algebraic rules are advertised before the books.",
+          "evidence": {
+            "wording": "ALGEBRAE PORRO REGVLAE",
+            "start_offset": 321,
+            "end_offset": 343,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [],
+      "qualification": "Leaf is undated; prior matching source comparison and recorded witness retained. Printed title supports semantics but does not independently date the copy."
+    },
+    {
+      "item_id": "Brussels_1689",
+      "year": "1689",
+      "languages": "Spanish",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Brussels_1689.jpg",
+        "image_sha256": "474db9357a1f4480ba30ce1057095383e1bf8c4b75e3cda3380f0154da3b9fc8",
+        "source_url": "https://dlc.mpg.de/image/868393843/7/",
+        "facsimile_url": "https://dlc.mpg.de/image/868393843/7/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Brussels_1689"
+      },
+      "transcription_sha256": "b0609c779b6e82945e97091c9579bc60c186f3f5f05435afd44b589e8446eb90",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "DE EVCLIDES",
+            "start_offset": 22,
+            "end_offset": 33,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "DE EVCLIDES",
+            "start_offset": 22,
+            "end_offset": 33,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit translation; source language not supplied.",
+          "evidence": {
+            "wording": "TRADVCIDOS",
+            "start_offset": 160,
+            "end_offset": 170,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanation, no automatic ease claim.",
+          "evidence": {
+            "wording": "EXPLICA-DOS",
+            "start_offset": 174,
+            "end_offset": 185,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Selection refers to Archimedean theorems; retain referent rather than assume shortened Elements.",
+          "evidence": {
+            "wording": "SELECTOS THEOREMAS DE ARCHIMEDES",
+            "start_offset": 126,
+            "end_offset": 158,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "College and navy occur as Kresa’s offices, not intended recipients.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Credential identifies Kresa’s appointment.",
+          "evidence": {
+            "wording": "Cathedratico de Mathematicas en los Estudios Reales del Colegio Imperial de Madrid",
+            "start_offset": 234,
+            "end_offset": 316,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Kresa’s affiliation is explicit.",
+          "evidence": {
+            "wording": "COMPAñIA DE JESVS",
+            "start_offset": 215,
+            "end_offset": 232,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Jacobo Kresa",
+          "advertised_role": "translator/explainer; Jesuit affiliation",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Archimedes",
+          "advertised_role": "selected component author",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "Cologne_1564",
+      "year": "1564",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Cologne_1564.jpg",
+        "image_sha256": "06699fa81e3b0c213fe985756a4b50c7b1ecb1fa39267a7c14cd1a67aa069db2",
+        "source_url": "https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",
+        "facsimile_url": "https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Cologne_1564"
+      },
+      "transcription_sha256": "b33d5c046bd10dd7d42b37f688310ee06ef5566aff2e5b4e442f413baeb7f201",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "No transfer action claimed; bilingualism alone does not suffice.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Explicit bilingual presentation.",
+          "evidence": {
+            "wording": "GRAECE ET LATINE",
+            "start_offset": 31,
+            "end_offset": 47,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Easy access is advertised; not evidence of actual teaching practice.",
+          "evidence": {
+            "wording": "facilis comparatur aditus.",
+            "start_offset": 144,
+            "end_offset": 170,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "D40ZCO",
+      "year": "1628",
+      "languages": "German",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/D40ZCO.jpg",
+        "image_sha256": "d3a2d29f46eebf99fa4a7ebe3606227b1291bd0d10f3ee2cdff348b1c7430916",
+        "source_url": "https://www.e-rara.ch/zuz/content/zoom/13950271",
+        "facsimile_url": "https://www.e-rara.ch/zuz/content/zoom/13950271",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/D40ZCO"
+      },
+      "transcription_sha256": "a0d2b93263e48f55d3e8dc3c7d2f420f2fa823a1f5261905d50880a006a4b17f",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "Teutscher Euclides",
+            "start_offset": 67,
+            "end_offset": 85,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "Teutscher Euclides",
+            "start_offset": 67,
+            "end_offset": 85,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Teutscher Euclides labels a vernacular presentation without an explicit translation action.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "University office alone does not identify a student audience.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Hofmann’s mathematical professorship.",
+          "evidence": {
+            "wording": "Professoris Mathematici in der Universitet Jehna",
+            "start_offset": 18,
+            "end_offset": 66,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Oxford_1705",
+      "year": "1705",
+      "languages": "English",
+      "source_comparison_status": "corrected",
+      "witness": {
+        "local_image": "sources/images/F2WVY3.jpg",
+        "image_sha256": "a49b37a73d5df6ded7921a45f53db77ecc31b8a26499a8ecd7616a0085ca0cfc",
+        "source_url": "https://archive.org/details/b30452806",
+        "facsimile_url": "https://archive.org/details/b30452806/page/n7/mode/1up",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Oxford_1705"
+      },
+      "transcription_sha256": "74582859c0e2184937587cf6d39b3a9dd9c09489bafa09470ae71f51c28301e5",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "ENGLISH EUCLIDE",
+            "start_offset": 4,
+            "end_offset": 19,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "ENGLISH EUCLIDE",
+            "start_offset": 4,
+            "end_offset": 19,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit source Greek; target English is supplied by English Euclide.",
+          "evidence": {
+            "wording": "Translated out of the GREEK",
+            "start_offset": 63,
+            "end_offset": 90,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Annotations explicitly advertised.",
+          "evidence": {
+            "wording": "Annotations",
+            "start_offset": 97,
+            "end_offset": 108,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Supplementary material explicitly advertised.",
+          "evidence": {
+            "wording": "useful Supplements",
+            "start_offset": 113,
+            "end_offset": 131,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Ecclesiastical offices do not identify a Jesuit.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "other_religious_credential": {
+          "value": "yes",
+          "rationale": "Contributor’s ecclesiastical office; denomination not inferred from title.",
+          "evidence": {
+            "wording": "Chaplain to his Grace the Duke of BUCKINGHAMSHIRE",
+            "start_offset": 159,
+            "end_offset": 208,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "The duke is named within a chaplaincy credential, not an express dedication.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Edmund Scarburgh",
+          "advertised_role": "translator/annotator",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Duke of Buckinghamshire",
+          "advertised_role": "employer in chaplaincy credential; not an express dedicatee",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "GY5QLD",
+      "year": "1537",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/GY5QLD.jpg",
+        "image_sha256": "b2d11881c7e7d7d053fd7797147a40d00c8423a9413e239bde43e19a4038e21c",
+        "source_url": "https://digital.slub-dresden.de/werkansicht/dlf/19199/5",
+        "facsimile_url": "https://digital.slub-dresden.de/werkansicht/dlf/19199/5",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/GY5QLD"
+      },
+      "transcription_sha256": "53367887c78e273a199edaeefd7248d55281936022c98e128ba86b4952c1d54e",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "Elementorum geometricorum Lib. XV.",
+            "start_offset": 43,
+            "end_offset": 77,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "Elementorum geometricorum Lib. XV.",
+            "start_offset": 43,
+            "end_offset": 77,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Exposition rendered into Latin; the grammatical object is Theon’s exposition, not automatically every component.",
+          "evidence": {
+            "wording": "latinitate donata",
+            "start_offset": 141,
+            "end_offset": 158,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Commentator attribution distinct from editor identity.",
+          "evidence": {
+            "wording": "Cum expositione Theonis",
+            "start_offset": 79,
+            "end_offset": 102,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicitly added works, not simply a subject list.",
+          "evidence": {
+            "wording": "His adiecta",
+            "start_offset": 221,
+            "end_offset": 232,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Theon",
+          "advertised_role": "commentator",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Bartolomeo Veneto",
+          "advertised_role": "translator of exposition",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Campanus",
+          "advertised_role": "commentator",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "Hypsicles",
+          "advertised_role": "component/commentator attribution",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "London_1678",
+      "year": "1678",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/London_1678.jpg",
+        "image_sha256": "b87666ec9bf89944a26fa8ee55b9b06c94cb9ee6726e98f210fa7d653b6796c4",
+        "source_url": "https://dlc.mpg.de/!image/880550171/7/-/",
+        "facsimile_url": "https://dlc.mpg.de/!image/880550171/7/-/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/London_1678"
+      },
+      "transcription_sha256": "8ebcf2a5495aa4cc532ddecc1d8bf8f2da5007e363bfe270bc1f061285bf3e6c",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EUCLIDIS ELEMENTORUM",
+            "start_offset": 0,
+            "end_offset": 20,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EUCLIDIS ELEMENTORUM",
+            "start_offset": 0,
+            "end_offset": 20,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Specifically typographical corrections, not philological restoration.",
+          "evidence": {
+            "wording": "mendis typographicis nunc demum purgati",
+            "start_offset": 118,
+            "end_offset": 157,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Demonstrations are claimed, not necessarily new demonstrations.",
+          "evidence": {
+            "wording": "breviter demonstrati",
+            "start_offset": 31,
+            "end_offset": 51,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "brevity": {
+          "value": "yes",
+          "rationale": "Brevity applies to demonstrations; all XV books still advertised.",
+          "evidence": {
+            "wording": "breviter demonstrati",
+            "start_offset": 31,
+            "end_offset": 51,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "All XV books advertised; breviter alone does not establish selection or shortened text.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "A fellowship credential is not an intended institutional audience.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Barrow’s Trinity fellowship.",
+          "evidence": {
+            "wording": "Coll. TRIN. Soc.",
+            "start_offset": 88,
+            "end_offset": 104,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Strasbourg_1570",
+      "year": "1570",
+      "languages": "Greek, Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Strasbourg_1570.jpg",
+        "image_sha256": "362cb58e39f0df75ae173d50dd89b35e811839d4fc639cd8b6e7f91621c9a467",
+        "source_url": "https://dlc.mpg.de/image/868390879/5/",
+        "facsimile_url": "https://dlc.mpg.de/image/868390879/5/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Strasbourg_1570"
+      },
+      "transcription_sha256": "082b9f4fb47f39f7eaf466c10aed9d6cbfe37b4c0bb5853dd9162006565219f4",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS ELEMENTorum Liber primus.",
+            "start_offset": 70,
+            "end_offset": 104,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS ELEMENTorum Liber primus.",
+            "start_offset": 70,
+            "end_offset": 104,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Two presentation languages without explicit transfer action.",
+          "evidence": {
+            "wording": "græcè & latinè",
+            "start_offset": 169,
+            "end_offset": 183,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "One-book coverage, not evidence that its propositions are abridged.",
+          "evidence": {
+            "wording": "ELEMENTorum Liber primus.",
+            "start_offset": 79,
+            "end_offset": 104,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Collective institutional audience.",
+          "evidence": {
+            "wording": "in vsum Academiæ Argentinensis.",
+            "start_offset": 210,
+            "end_offset": 241,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_audience": {
+          "value": "yes",
+          "rationale": "The academy is explicitly the intended user.",
+          "evidence": {
+            "wording": "in vsum Academiæ Argentinensis.",
+            "start_offset": 210,
+            "end_offset": 241,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Venice_1569",
+      "year": "1569",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Venice_1569.jpg",
+        "image_sha256": "9a062f17d6b39874996c727086fb29e4f4483e6369a0dbf94c28e9c75415cda8",
+        "source_url": "https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath",
+        "facsimile_url": "https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Venice_1569"
+      },
+      "transcription_sha256": "9e1b702338b563134726796b97b3bc39bda61e930d4bc5fc3843d958f555fbf7",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDE MEGARENSE",
+            "start_offset": 0,
+            "end_offset": 17,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDE MEGARENSE",
+            "start_offset": 0,
+            "end_offset": 17,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Two translations explicitly advertised; source and target not inferred from the phrase alone.",
+          "evidence": {
+            "wording": "SECONDO LE DVE TRADOTTIONI.",
+            "start_offset": 208,
+            "end_offset": 235,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Extended exposition.",
+          "evidence": {
+            "wording": "AMPLA ESPO-\nSITIONE",
+            "start_offset": 244,
+            "end_offset": 263,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "yes",
+          "rationale": "Return to integrity is an advertised restoration claim.",
+          "evidence": {
+            "wording": "ALLA integrità ridotto",
+            "start_offset": 117,
+            "end_offset": 139,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Understanding advertised as easy.",
+          "evidence": {
+            "wording": "con facilità",
+            "start_offset": 410,
+            "end_offset": 422,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Expressly addresses readers of ordinary capacity; no social class inferred.",
+          "evidence": {
+            "wording": "OGNO MEDIOCRE ingegno",
+            "start_offset": 329,
+            "end_offset": 350,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Paris_1578",
+      "year": "1578",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Paris_1578.jpg",
+        "image_sha256": "43652f17203632394648501d6786ebe702da49826dc14fbe249af6ad78871cb5",
+        "source_url": "",
+        "facsimile_url": "",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Paris_1578"
+      },
+      "transcription_sha256": "422e8b8ef9b190c9a8aa402b1bcb97a555b0e839eb07fa38b00a93721efc1ec8",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "yes",
+          "rationale": "Explicit restoration from faults contracted over time.",
+          "evidence": {
+            "wording": "lapsibus temporis iniuria contractis restituta",
+            "start_offset": 114,
+            "end_offset": 160,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit added sixteenth book; further books also advertised.",
+          "evidence": {
+            "wording": "Accessit decimussextus liber",
+            "start_offset": 270,
+            "end_offset": 298,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Title-leaf address to Charles IX; no inference to actual subsidy.",
+          "evidence": {
+            "wording": "AD CAROLVM\nIX. CHRISTIANISSIMVM GALLIARVM REGEM.",
+            "start_offset": 610,
+            "end_offset": 658,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Paris_1605",
+      "year": "1605",
+      "languages": "French",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Paris_1605.jpg",
+        "image_sha256": "0d36b5323a52d7e1fb299bff93f8d3da76771dadc41d9e29330a041f6b88610f",
+        "source_url": "https://dlc.mpg.de/!metadata/870649361/5/-/",
+        "facsimile_url": "https://dlc.mpg.de/!metadata/870649361/5/-/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Paris_1605"
+      },
+      "transcription_sha256": "13d9ad7853e16409ef5f4b99dd72f79ef51c60cb97652fd6d6771b8d6e7c6110",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "D’EVCLIDE",
+            "start_offset": 37,
+            "end_offset": 46,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "D’EVCLIDE",
+            "start_offset": 37,
+            "end_offset": 46,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit translation without source language in this phrase.",
+          "evidence": {
+            "wording": "TRADVITS",
+            "start_offset": 48,
+            "end_offset": 56,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit commentary.",
+          "evidence": {
+            "wording": "commentez",
+            "start_offset": 59,
+            "end_offset": 68,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit authorial revision and correction.",
+          "evidence": {
+            "wording": "Reueus & corrigez",
+            "start_offset": 176,
+            "end_offset": 193,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Errard’s engineer credential alone does not state a task for the book.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Express dedication to royal majesty.",
+          "evidence": {
+            "wording": "Dediez à sa MAIESTÉ.",
+            "start_offset": 155,
+            "end_offset": 175,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Jean Errard",
+          "advertised_role": "translator/commentator; engineer credential",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        },
+        {
+          "name": "King of France and Navarre",
+          "advertised_role": "dedicatee",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "Paris_1654a",
+      "year": "1654",
+      "languages": "French",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Paris_1654a.jpg",
+        "image_sha256": "5f3fa1e960ae21a6ee44ced5d2408a6364c8844f2fb207a3a46b5566c86ec192",
+        "source_url": "https://dlc.mpg.de/image/870752472/5/",
+        "facsimile_url": "https://dlc.mpg.de/image/870752472/5/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Paris_1654a"
+      },
+      "transcription_sha256": "f3c86e2566d5fee70b518cfcc20263d0d62d3b0408183ca4256a947f160905a7",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "D’EVCLIDE",
+            "start_offset": 13,
+            "end_offset": 22,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "D’EVCLIDE",
+            "start_offset": 13,
+            "end_offset": 22,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explanation explicitly claimed.",
+          "evidence": {
+            "wording": "EXPLIQVEZ",
+            "start_offset": 24,
+            "end_offset": 33,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Expliqu ez/EXPLIQVEZ alone supplies no ease or clarity adjective.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Explicit affiliation, not inferred from R. P.",
+          "evidence": {
+            "wording": "Compagnie de IESVS.",
+            "start_offset": 66,
+            "end_offset": 85,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Named in the express Dediés address; separate from contributor affiliation.",
+          "evidence": {
+            "wording": "DE MESMES.",
+            "start_offset": 117,
+            "end_offset": 127,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Pesaro_1572",
+      "year": "1572",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Pesaro_1572.jpg",
+        "image_sha256": "f2caec6dce250e8bd8f54926037c6623437416f9551bdcd3bb6450d1124316e7",
+        "source_url": "https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#",
+        "facsimile_url": "https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Pesaro_1572"
+      },
+      "transcription_sha256": "7321ac83cf319d38c80a50c4754edc63f47aca5c8a16155d58ed2d0c43554366",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit target Latin; does not supply source language.",
+          "evidence": {
+            "wording": "IN\nLATINVM conuersi",
+            "start_offset": 95,
+            "end_offset": 114,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Ancient scholia and Commandino’s commentary separately advertised.",
+          "evidence": {
+            "wording": "Scholijs antiquis",
+            "start_offset": 39,
+            "end_offset": 56,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Ancient scholia and translation do not alone claim restoration.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Federico Commandino",
+          "advertised_role": "translator/commentator",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    },
+    {
+      "item_id": "Rome_1680",
+      "year": "1680",
+      "languages": "Italian",
+      "source_comparison_status": "matched",
+      "witness": {
+        "local_image": "sources/images/Rome_1680.jpg",
+        "image_sha256": "39bcf986806f78e8b6a765636403085946636a560cd550c22f141a1b76fc6c49",
+        "source_url": "https://dlc.mpg.de/!image/868387177/7/-/",
+        "facsimile_url": "https://dlc.mpg.de/!image/868387177/7/-/",
+        "prior_comparison_reference": "scripts/inputs/source_comparison.json#/items/Rome_1680"
+      },
+      "transcription_sha256": "f7d62bf4c7e3b9218c245b57fbb59a7249bddb6d48a8d11828fe9fbeb78b53eb",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDE",
+            "start_offset": 0,
+            "end_offset": 7,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDE",
+            "start_offset": 0,
+            "end_offset": 7,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "yes",
+          "rationale": "Restoration rhetoric is explicit.",
+          "evidence": {
+            "wording": "RESTITVTO",
+            "start_offset": 8,
+            "end_offset": 17,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Facilitation explicitly claimed.",
+          "evidence": {
+            "wording": "facilitati",
+            "start_offset": 70,
+            "end_offset": 80,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "No express statement that the academy is the intended user.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Giordano’s lectureship is a credential.",
+          "evidence": {
+            "wording": "Lettore delle Matematiche nella Reale Accademia",
+            "start_offset": 112,
+            "end_offset": 159,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "Leiden_1607",
+      "year": "1607",
+      "languages": "Dutch",
+      "source_comparison_status": "matched",
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/3282391",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3282391/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391",
+        "image_sha256": "2942b450c1031e4636184275b428b45e89952b8f5f0a5333127566fab454bfd2",
+        "image_format": "JPEG",
+        "holding_institution": "ETH-Bibliothek Zürich",
+        "shelfmark": "Rar 5386: 1",
+        "edition_identity": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "transcription_sha256": "be0a214ccce4d2919baa64c4dfdff86a0d1b8316b47ff8f02aabb487d0217e2d",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 22,
+            "end_offset": 30,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 22,
+            "end_offset": 30,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit linguistic transfer.",
+          "evidence": {
+            "wording": "Overgheset",
+            "start_offset": 292,
+            "end_offset": 302,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanation.",
+          "evidence": {
+            "wording": "verclaert, ende uytgheleyt",
+            "start_offset": 304,
+            "end_offset": 330,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "First six books explicitly limited.",
+          "evidence": {
+            "wording": "De ses eerste Boucken",
+            "start_offset": 0,
+            "end_offset": 21,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "ease": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Specified operations on geometrical figures; task retained without inferring actual users.",
+          "evidence": {
+            "wording": "’t samenvougen, aftrecken, ver-menichvuldigen, ende deelen",
+            "start_offset": 232,
+            "end_offset": 290,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Explicit learners and lovers of the art.",
+          "evidence": {
+            "wording": "van alle leergierige, liefhebbers",
+            "start_offset": 365,
+            "end_offset": 398,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": []
+    },
+    {
+      "item_id": "bib-30",
+      "year": "1627",
+      "languages": "German",
+      "source_comparison_status": "corrected",
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "facsimile_url": "https://www.e-rara.ch/zuz/content/pageview/3220277",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3220277/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277",
+        "image_sha256": "b66b8dafe89efab31c065f45649b35337d35dcb2f636fc10f9b87c113bf3e704",
+        "image_format": "JPEG",
+        "holding_institution": "Zentralbibliothek Zürich",
+        "shelfmark": "Rx 159",
+        "edition_identity": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "transcription_sha256": "fc3c2af260fd4aa2719fcf35b364231fcdc85ff8904343e6f8044798b3b8d8ea",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicitly named Euclid; generic geometry is not used as a substitute.",
+          "evidence": {
+            "wording": "Fundament Euclidis",
+            "start_offset": 79,
+            "end_offset": 97,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "euclid_relation": {
+          "value": "foundational_reference",
+          "rationale": "A practical handbook describes Euclidean foundations; this is not a title naming the Elements as its primary text.",
+          "evidence": {
+            "wording": "Fundament Euclidis",
+            "start_offset": 79,
+            "end_offset": 97,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "translation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "bilingual_presentation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "commentary_explanation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "correction": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "restoration_claim": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "philological_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        },
+        "addition": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "demonstration": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "brevity": {
+          "value": "yes",
+          "rationale": "Brief presentation in a handbook.",
+          "evidence": {
+            "wording": "auff das kürtzest",
+            "start_offset": 125,
+            "end_offset": 142,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "XII Bücher describes this handbook’s organization; it is not automatically twelve selected books of the Elements.",
+          "evidence": {
+            "locator": "Whole legible identified title leaf inspected; no qualifying wording found."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Easy presentation is advertised.",
+          "evidence": {
+            "wording": "vnnd leichtest",
+            "start_offset": 143,
+            "end_offset": 157,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "general_benefit": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "practical_application": {
+          "value": "yes",
+          "rationale": "Building, military and surveying users expressly addressed alongside practical geometry.",
+          "evidence": {
+            "wording": "Allen Baw vnd Kriegs verständigen, Feldmessern",
+            "start_offset": 201,
+            "end_offset": 247,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Explicit occupational recipients, not merely the engineer author’s credentials.",
+          "evidence": {
+            "wording": "Allen Baw vnd Kriegs verständigen, Feldmessern",
+            "start_offset": 201,
+            "end_offset": 247,
+            "locator": "distributed transcription; visually checked against identified leaf"
+          }
+        },
+        "institutional_audience": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "institutional_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "jesuit_affiliation": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "other_religious_credential": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "dedication": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "algebraic_content": {
+          "value": "unassessed",
+          "rationale": "Outside the decisions selected for this pilot item."
+        },
+        "symbolic_method": {
+          "value": "unassessed",
+          "rationale": "Provisional by author decision; no positive method example established and no published counts permitted."
+        }
+      },
+      "named_references": [
+        {
+          "name": "Johann Ardüser",
+          "advertised_role": "author; city engineer credential",
+          "status": "pilot interpretation from inspected title; no external person authority match asserted"
+        }
+      ]
+    }
+  ]
+}

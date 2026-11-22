@@ -18,7 +18,7 @@ The earlier Zotero/frozen-metadata pass matched 83 historical keys, enriched 56 
 | `dasypodius1564b` | `Strasbourg_1564b` | Direct suffix match: remaining propositions. |
 | `ozanam1697` | `Paris_1697` | Inference from manuscript context: first part includes Euclid and the introduction; Amsterdam title-page record describes arithmetic/trigonometry. |
 
-There is no `Strasbourg_1564c` in the frozen snapshot; that citation remains unresolved. The metadata has no suffixes for the Dechales and Foix-Candale city alternatives, so direct suffix matching cannot resolve them. Foix-Candale's two 1602 records now correctly identify one adapter. The earlier queue mistakenly treated `bib-54` as Paris 1700; it is dated **1677** and has been removed from the candidates.
+At the 20 November stage, there was no `Strasbourg_1564c` in the frozen snapshot, and the metadata suffixes did not resolve the Dechales and Foix-Candale city alternatives. The 21 November author decisions below supersede those unresolved mappings. Foix-Candale's two 1602 records now correctly identify one adapter. The earlier queue mistakenly treated `bib-54` as Paris 1700; it is dated **1677** and has been removed from the candidates.
 
 The unsuffixed `dechales1700` remains identified by `images/image1.png`: Oxford, printed by L. L. for M. Gillyflower and W. Freeman, 1700, third edition (`Oxford_London_1700`). It does not identify the separate a/b keys.
 
@@ -45,20 +45,32 @@ Sources consulted 20 November 2026. Entry-level comments in `references.bib` als
 
 Duplicate citation keys remain distinct records for compatibility. This includes the newly identified Larminie/Trim and conflicting-year aliases, as well as the previously documented Clavius 1629 and Dasypodius/Herlin 1566 pairs. A later citation-consolidation pass could remove duplicate printed bibliography records without losing citation coverage.
 
+## Live USTC review, 21 November 2026
+
+All 98 keys cited by the working manuscript with publication years before 1700 were searched in the live USTC catalogue. Ninety-three keys now carry verified or author-selected identifiers, including 80 new bibliography identifiers, and map to 88 distinct companion-dataset items. Five keys remain unresolved by author instruction. The audit and item/citation crosswalk are in `../../dataset/scripts/inputs/ustc_verification.json`; it retains catalogue excerpts, search URLs, candidate identifiers and the basis for each accepted match. The dataset gained 75 identifiers; its original inputs and memberships are unchanged. The strict cutoff excludes 1700 publications.
+
+The author identified `dasypodius1564c` as USTC 687748, an alias of `dasypodius1564b` / `Strasbourg_1564b`. Both 1690 Dechales keys occur together in one manuscript note, and both 1602 Foix-Candale keys occur together in another; the author authorized suffix assignments where the manuscript does not distinguish them. Dechales a/b now mean Lyon/Paris, respectively; Foix-Candale a/b now mean Cologne/Paris. The Paris 1602 USTC match remains unresolved: the available Lyon record is not silently substituted for the title leaf explicitly naming Paris. Newly identified entries now use numeric publication years without citation-key suffixes.
+
+Exact stored copy links distinguish Dasypodius/Herlin 1566 (BSB10139475, USTC 611271) and Barrow 1660 (ProQuest 2248494297, USTC 3078383) from otherwise plausible alternatives. Foix-Candale 1578 matches USTC 141560, whose imprint names Lyon printer Jean de Tournes and Paris seller Jacques du Puys; the stored title transcription names the latter. Naples 1679 matches USTC 1741730; the stored transcription names Novello de Bonis as printer and Cosmi Fioravanti as financier. Existing publisher fields are preserved.
+
+The author selected the first listed candidates for Forcadel 1564 (23241), Meynier 1652 (6090759), Clavius 1607 (2027482), Rhode 1609 (2093245), and Ozanam 1693 (6102823), and the second candidate for Ozanam 1697 (6165625). Alternatives remain in the audit. A manuscript todo records all duplicate-record candidates for an email to USTC, including the differences that could identify distinct issues or volumes; no email was sent.
+
+Unresolved by author instruction: `dasypodius1599`, `le-mardele1646`, `fournier1654a`, `dechales1674`, and `de-foix-and-de-candalle1602b`. The first, second and fifth have individual manuscript todos. All five have explicit incomplete annotations and no USTC ID. Candidate IDs and exact distinctions remain in the audit.
+
 ## Remaining explicit gaps
 
-The table is generated from current `INCOMPLETE` annotations. Online searches did not confidently identify the intended Cifoletti 2019 or Rommevaux et al. 2012 work, establish a printer for Meynier 1652, or resolve the missing city/key mappings. They remain explicit rather than receiving guessed metadata.
+The table lists the remaining `INCOMPLETE` annotations after the author-authorized edition identifications above. Online searches did not confidently identify the intended Cifoletti 2019 or Rommevaux et al. 2012 work, establish a printer for Meynier 1652, or resolve the missing city/key mappings. They remain explicit rather than receiving guessed metadata.
 
 | Key | Current source gap |
 |---|---|
 | `rommevaux-et-al2012` | INCOMPLETE: Export has the coauthored Pluralite de l'algebre a la renaissance (charrier-spiesser_pluralite_2012) and the single-author Christoph Clavius chapter (rommevaux_christoph_2012); neither can be confidently identified from this short citation. |
 | `hoyrup2023` | INCOMPLETE: Roskilde records the journal issue year as 2021, but its attached manuscript is dated November 2022; the inherited 2023 date may be actual publication. Nominal versus actual publication year still needs publisher verification. |
 | `de-meynier1652` | INCOMPLETE: publisher absent from frozen metadata. |
-| `dasypodius1564c` | INCOMPLETE: No Strasbourg_1564c exists in the frozen metadata. The unsuffixed, a and b records are now mapped directly; this extra citation key still requires identification. |
-| `dechales1690a` | INCOMPLETE: Paris_1690 (Elements) or Lyon_1690 (Cursus); manuscript suffix a is unmapped. Lausanne_1690 is not in the frozen snapshot. |
-| `dechales1690b` | INCOMPLETE: Paris_1690 (Elements) or Lyon_1690 (Cursus); manuscript suffix b is unmapped. Lausanne_1690 is not in the frozen snapshot. |
 | `dechales1700a` | INCOMPLETE: Oxford_London_1700 or Amsterdam_1700; no suffixed snapshot keys identify the intended city. bib-54 is dated 1677 and is not a 1700 candidate. |
 | `dechales1700b` | INCOMPLETE: Oxford_London_1700 or Amsterdam_1700; no suffixed snapshot keys identify the intended city. bib-54 is dated 1677 and is not a 1700 candidate. |
-| `de-foix-and-de-candalle1602a` | INCOMPLETE: Cologne_1602 or Paris_1602; no corresponding suffixed metadata keys. One adapter, Francois de Foix-Candale; city mapping still required. |
-| `de-foix-and-de-candalle1602b` | INCOMPLETE: Cologne_1602 or Paris_1602; no corresponding suffixed metadata keys. One adapter, Francois de Foix-Candale; city mapping still required. |
 | `cifoletti2019` | INCOMPLETE: No confident matching edition/work found in the supplied Zotero export. Original short citation retained; full bibliographic details require verification. |
+| `dasypodius1599` | INCOMPLETE: no exact Strasbourg 1599 USTC match; author requested leaving unresolved. |
+| `le-mardele1646` | INCOMPLETE: no exact Lyon 1646 USTC match; author requested leaving unresolved. |
+| `de-foix-and-de-candalle1602b` | INCOMPLETE: Paris 1602 USTC match unresolved; Lyon 6000135 not substituted. |
+| `fournier1654a` | INCOMPLETE: candidate 6057825 has an attribution/format discrepancy; author declined assignment. |
+| `dechales1674` | INCOMPLETE: candidate 6157801 says Tractatus I rather than the cited tome I; author declined assignment. |

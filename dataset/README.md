@@ -1,103 +1,54 @@
-# Framing Communities of Learning
+# Title-page companion dataset
 
-Companion dataset for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**.
+For **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**, by Mia Joskowicz.
 
-**Status: incomplete. Version 0.5.0, prepared 21 November 2026.** This development package has not been deposited in Zenodo. Data, documentation and research classifications use CC BY 4.0; scripts use MIT. Third-party image and transcription rights remain separate; see `LICENSE.md`.
+Status: v1.0.0 prepared for author review; memberships and counting rules are frozen. No Zenodo deposit has been published by this workflow.
 
-## Scope
+## Contents and counting units
 
-The package contains 845 bibliographic items, all dated within 1482–1705, with explicitly recorded research populations:
+The frozen first-release data retain 822 bibliographic items dated 1482–1705. Explicit analysis flags identify 777 comparison representatives (256 Elements and 521 other mathematical books) and 285 Elements print-geography items. These populations overlap and must not be added. Nonmathematical historical witnesses remain in the evidence collection where explicitly excluded from analyses. Twenty-one aliases resolve duplicate records without creating extra items; all 1,259 source-copy rows and the original input snapshot are preserved.
 
-| Population | Items | Counting unit |
-|---|---:|---|
-| Comparison corpus, 1482–1705 | 812 | 260 Elements and 552 other mathematical representatives |
-| Elements representatives, 1482–1705 | 260 | Period-restricted representatives with author-corrected categories |
-| Elements print-geography corpus, 1482–1705 | 291 | Author-corrected subset of the frozen geography source population |
+`data/items.csv` contains bibliographic items; `title_pages.csv` records each selected leaf and its source status; `title_page_sources.csv` preserves copy-specific access and rights records. `annotations.csv`, `segments.csv` and `annotation_evidence.csv` distinguish decisions from exact supporting spans. The machine-readable schemas, table counts and checksums are in `datapackage.json`; field definitions are in `CODEBOOK.md`.
 
-These populations overlap; their counts must not be added. The 845 retained records start from the 812 comparison representatives and 33 additional items in the period-restricted frozen geography source population. One of those additional items, Stevin's Rotterdam *La castrametation* (`1QQS64`), is now categorized as other mathematical book and excluded from Elements geography; it remains as a related-item witness for the Leiden item (`RH6KEE`). Both Stevin items were reclassified by the author. Borelli's `Rome_1679` remains Elements, with unknown book coverage. Out-of-period and undated items from the former unrestricted Elements population, and their exclusively related records and media, are excluded. Membership is encoded by `in_...` annotations. An item is a neutral research unit; the terminology does not resolve historical distinctions between editions, impressions, versions and reprints.
+The 23 approved categories are overlapping. “Symbolic language or algebraic method” is deliberately broad: advertised terminology signs, abbreviations and calendrical notation qualify without implying an algebraic proof procedure. Production categories prefixed `tp_` are item-specific readings of each identified own leaf. Each reading records its reason, exact wording and offsets where aligned, with a transcription hash and, for image-based readings, a witness hash. Visual-only wording remains explicitly image-located. Text-only records carry a null image digest and explicitly record no image inspection. No classification is inherited from another publication. Coverage is 778 complete reviews: 754 from inspected own images and 24 from complete EiP title texts verified by the author without local images. The author confirms the three four-character Chinese titles are complete and selects volume 1 for the two multi-volume imports. The 44 other retained items lack usable verified title text or have an explicitly absent/excluded title page. Missing coverage does not mean a negative finding. Uncertainty is an assessed interpretation, distinct from missing coverage; binary rates use category-specific yes-plus-no denominators.
 
-By author instruction, the slash-dated items `London_1680–81`, `Mainz_1611_1612` and `bib-248` are dated to 1680, 1611 and 1491 respectively. Both year fields use the selected year; source date strings are preserved in item notes. Printing-place identities normalize Firenze to Florence and Louvain to Leuven; `place_as_recorded` retains the original wording.
+The image and verified-text readings were made by research agents under the author-approved scheme. The author supplied source corrections and resolved specified interpretation and scope boundaries; this is not independent human double coding of every annotation. `scripts/inputs/semantic_review.json` preserves the readings. Scheme definitions and author decision records are bundled beside it.
 
-The bibliographic language of Carducci's `Alcala_1637` is corrected to Spanish by author instruction; the former Dutch/Latin metadata is documented in notes. These decisions are recorded separately from the frozen inputs.
+Historical lexical measures and the recovered eight-way heuristic remain separately identified. They reproduce retained analytical decisions and computational triggers; they are not verified semantic readings. The recovered predicates replay 30,856 historical decisions. Own-item versus representative-feature disagreements remain explicit in the replay audit. Historical report memberships and newer release memberships are not interchangeable.
 
-## Catalogue inclusion and related items
+## Sources and provenance
 
-The catalogue cited by the inclusion reason **included in 'Euclid in print' catalog** is Benjamin Wardhaugh, Philip Beeley and Yelda Nasifoglu, [*Euclid in print, 1482–1703. A catalogue of the editions of the Elements and other Euclidean works*](https://zenodo.org/records/4269490) (2020), DOI: 10.5281/zenodo.4269490.
+The frozen selected input `scripts/inputs/research_inputs.json` is the reproducible boundary. The original research workspace did not preserve a complete raw-to-matrix reconstruction. The package rebuilds the released tables from this retained snapshot and explicit additive corrections; it does not claim to reconstruct the original exploratory process.
 
-That reason is assigned to 222 items explicitly tagged `origin_eip_csv` in the imported `elements-dh` corpus metadata. This is a documented provenance check, not a new item-by-item audit of the catalogue PDF. Absence of that tag does not prove absence from the catalogue; other inclusion reasons require separate evidence.
+Source identity, selected-witness hashes and corrections are recorded in `source_comparison.json` and `source_evidence.json`. Image-based source comparison establishes title/work and available-imprint agreement, not exhaustive diplomatic proofreading or original physical-copy provenance. Author-verified EiP text is a distinct source status and does not claim a new image examination. Original imports, superseded readings, duplicate evidence and author decisions remain in the bundled provenance audits. Missing facsimiles already investigated are recorded outcomes. Separate volume leaves, colophons, dedications and ownership marks are not silently combined with the selected title leaf.
 
-`reprint_of` contains 98 in-package related-item links: 85 from the explicit field in `elements-dh`'s selected-studies metadata export, and 13 additional links from unambiguous two-member reprint clusters. Cluster-derived links identify their source cluster in item notes. Reciprocal and forward-date links are not treated as a chronological genealogy. Three further external-target references are preserved in notes and the source snapshot rather than used as broken foreign keys or reasons to expand the corpus.
+Metadata names and complete author/editor profiles are literal labels, not fully disambiguated people. Printing places do not establish readership, teaching or circulation. Related-item links are imported or explicitly curated relationships, not a reconstructed chronological genealogy. Optional short titles, formats and book coverage remain missing where they are not needed for the retained analysis.
 
-## Layers
+## Rebuild and validate
 
-| Layer | Resources |
-|---|---|
-| Historical evidence | Bibliographic metadata in `items.csv`; `title_pages.csv`; `title_page_sources.csv`; images and transcriptions in `sources/` |
-| Researcher interpretation | `segments.csv`; `annotations.csv`; `classification_scheme.csv`; person/place identifications and relationships; historical regions |
-
-`bibliographic_category` is a researcher categorization retained in `items.csv` for convenience. Source metadata and research interpretation remain distinguishable through the codebook, annotation methods and snapshot references. Bibliographic languages are recorded in `items.csv`; claims such as “translated from Greek” are separate textual segments and interpretations.
-
-## Files
-
-`data/` contains 14 CSV resources. `datapackage.json` supplies field schemas, primary and foreign keys, row counts, checksums, asset checksums and completion status. `CODEBOOK.md` defines every column and the counting rules. `classification_scheme.csv` defines the categories. Some resources have headers only because no verified records have yet been established for them; this is distinct from a negative research finding.
-
-Each item has one title-page record. `title_page_sources.csv` preserves multiple source-copy references, access links and rights statements without treating them as additional items. Only a matching image with recorded redistribution permission is included. Image files keep their original format and are copied without modification. The existence of a file does not establish researcher examination. Copy-specific visual readings and author decisions are recorded in `scripts/inputs/source_evidence.json`; source-comparison outcomes are recorded separately from physical-copy provenance. Visual agreement does not reconstruct the original copy used for an imported transcription. `title_page_status` distinguishes established printed pages, the author-approved handwritten substitute, an absent title page, and unverified cases.
-
-## Title-page evidence assessment
-
-Seven missing title transcriptions were recovered by visual reading: `Venice_1491`, `4ZSED7`, `MM0YD0`, `Venice_1647`, `2BRI1Z`, `bib-90` and `WNYVAP`. Their methods and source qualifications are explicit. Newly supplied public-domain images are credited to Boston Public Library, Universitätsbibliothek Heidelberg and ETH-Bibliothek Zürich. The Boston mathematical section is catalogued as 1492; its undated title leaf is retained under the author's 1491 item date, with the discrepancy documented.
-
-`s.l_1650` has no title page; the available `Venice_1482` leaf is the opening of Book I rather than a separate title page. Both remain bibliographic records and are excluded from title-page analysis by author decision. The author has approved the handwritten title of `bib-174` for equivalent analysis, but its wording remains unavailable.
-
-All 845 items now have an explicit `source_comparison_status`:
-
-| Outcome | Items | Meaning |
-|---|---:|---|
-| matched | 710 | Visual title/work and available-imprint agreement |
-| corrected | 20 | Documented source-based corrections to imported text |
-| conflicting | 37 | Unresolved work, printing, volume, page or text mismatch |
-| no_local_image | 60 | Imported text retained as explicitly unverified |
-| missing_transcription | 16 | No usable text, including two question-mark placeholders |
-| absent | 2 | Bibliographic-only records described above |
-
-This is an identity and substantive-text comparison, not exhaustive diplomatic proofreading or proof of the original physical-copy provenance. The item-specific audit, image filenames and SHA-256 hashes, corrections and limitations are in `scripts/inputs/source_comparison.json`. Seven previously recovered visual readings retain their more detailed witness records in `source_evidence.json`. The initial OCR screen in `source_screen.json` is provenance for triage, not validation.
-
-The package distributes 790 usable transcriptions and 25 matching images with recorded redistribution permission. Conflicting, missing-text and absent-title-page records have no distributed transcription, segments or title-page semantic classifications. Original imports remain in the frozen snapshot, so exclusions are reviewable. The 60 texts without a usable local image remain unverified; retaining them does not assert that their source-copy identity is established. Correcting a transcription does not validate the historical classifications attached to its surviving passages.
-
-The review detected a systematic mismatch between numbered `ustc-` item keys and local image filenames. Visually supported associations are documented, but a reassignment does not transfer another source row’s permissions. Images without a confirmed matching copy/rights association are not bundled. Multivolume transcriptions corrected in this pass are restricted to the inspected general or specified volume title; unseen additional volume titles are not combined with it. Missing or withheld text does not establish that a historical title page never existed.
-
-Historical extraction strings joined by ` | ` are split. Only uniquely located literal transcription spans are published as segments, with exact character offsets. Ambiguous and unmatched extractions are retained as provenance in `scripts/inputs/segmentation_audit.json`; they are not treated as continuous text or supporting passages. Category assignments remain unverified interpretations. Illustration coding excludes printer's devices, small ornaments, basic frames and bleed-through; scenes, portraits and mathematical diagrams qualify. Values remain unknown except for individually examined pages.
-
-## Reproduce and validate
-
-Python 3.10 or newer is sufficient; no third-party libraries, original checkout, internet service or API is required for normal use.
-
-```sh
-python3 scripts/validate_dataset.py
-python3 scripts/reproduce_paper_numbers.py
-```
-
-Run these commands from `dataset/`. The second command calculates corpus distributions, mediation counts, canonical-identity rates and Jesuit comparisons directly from the package CSVs, writing JSON to standard output. It does not change the manuscript.
-
-To regenerate the CSVs, schemas and codebook from the bundled selected-input snapshot:
+Python 3.10 or newer is sufficient. This folder is the single current dataset; rebuilding needs no third-party libraries, original checkout, network service, manuscript or agent archive.
 
 ```sh
 python3 scripts/build_dataset.py
-python3 scripts/validate_dataset.py
+python3 scripts/check_standalone.py
 ```
 
-The build reuses the already distributed permitted images. Initial media import requires `--media-dir` pointing to the original image store. `capture_inputs.py` is a maintainer import utility; it requires the research repository and an explicitly supplied source checkout. It refuses to overwrite an existing snapshot without `--replace`. The optional maintainer OCR-screening utility, `audit_source_evidence.py`, additionally requires Tesseract and the relevant language packs; it is not needed to build or validate the package.
+Run from this directory. The build recreates CSVs, schemas, the codebook and asset checksums from bundled inputs and reuses the permitted images. For a quick schema/evidence check alone, run `python3 scripts/validate_dataset.py`. The standalone check also runs the coverage and metadata audits. These audits write current coverage and metadata inventories to `validation/`; they do not classify records or authorize enrichment. `validation/standalone_rebuild.json` records the independent rebuild check. `SHA256SUMS` covers the current dataset files.
 
-## Provenance and limits
+`zenodo-metadata.json` contains the prepared deposit metadata. This directory contains no upload ZIP or separate staged copy. Publication still requires the author's instruction.
 
-The bibliographic metadata and retained analytical decisions come from the research repository’s frozen inputs. Full title/imprint transcriptions, source-copy rights, corpus membership and explicit related-item metadata were imported separately from `elements-dh` on 21 November 2026. These additive imports do not implicitly replace the frozen analytical metadata. Author-approved date and place normalization is recorded separately in `scripts/inputs/curation.json`. Source paths and SHA-256 hashes are recorded in `scripts/inputs/provenance.json`; the selected records required to reproduce this package are bundled in `scripts/inputs/research_inputs.json`.
+## Dataset, manuscript work and development history
 
-The original study did not preserve a complete raw-to-matrix reconstruction. Historical recovery has now restored the exact rules for 38 exported marker categories and the provisional eight-way assignments for all 78 comparison reference items. Source material is preserved in `scripts/inputs/recovered/`, with Git and chat provenance. The historical source is the June chat **Reassess title page trends** and the pre-cleanup Git revision `94fd7485f1eb47a8c6d960efa3c7915531853058` of `elements-dh`.
+- This `dataset/` folder contains the research data, schemas, source and correction provenance, permitted media, citation/licence information, metadata and rebuild/validation scripts.
+- The repository's `writing/dataset-reconciliation/` folder contains the paper-number calculations, claim-by-claim reconciliation and their scripts. Those are manuscript preparation outputs and are outside the dataset deposit.
+- The repository's `agent-work/dataset-preparation/` folder preserves agent scratch work, historical review batches, old packaging attempts, maintainer intake tools and supplied source evidence. It is excluded from the deposit and is not a rebuild dependency.
 
-Replaying the recovered rules reproduces all 30,856 checked historical decisions. Applying those same predicates to each item's own extracted features instead produces 39 disagreements across 21 items: some historical decisions used representative/reprint-group feature aggregates. Those differences are explicit in annotation notes and `replay_audit.json`; they have not been silently overwritten.
+The production readings and necessary correction records in `scripts/inputs/` are substantive dataset provenance. They remain here. Some historical records retain their original `review/...` attachment paths; those attachments now live under `agent-work/dataset-preparation/review-archive/` in the research repository. Original provenance records and core frozen input hashes are preserved.
 
-`annotation_evidence.csv` links only literal, uniquely aligned spans that themselves trigger a recovered rule in an allowed field. These are computational triggers, not a recovered human-review trail. Historical type assignments are retained only where title text is available; their original algorithm searched metadata and subject labels as well as title-page text. `retained_unverified` therefore remains appropriate. Narrow semantic interpretations and claimed textual relationships still require close reading.
+## Rights and citation
 
-The bibliography's named-reference lists have been reconciled at the identifier level in `named_reference_citations.json`: 13 Clavius citation keys map to 12 items, the Jesuit list's 10 keys map to nine items, and seven Commandino keys map to seven items. Two Clavius keys both identify `Rome_1629`. This resolves the counting discrepancy without independently proving every claimed historical relationship.
+Research data, documentation and classifications are CC BY 4.0; code is MIT. Third-party source materials retain their recorded rights. Matching-copy permission is assessed per source-copy row. Only 25 permitted matching images are included; a catalogue link, public-domain original or another copy’s permission does not automatically clear an image. Other inspected images remain outside the deposit, with source links and hashes preserved. Transcription and image rights are separate.
 
-Title pages document public presentation. They do not by themselves establish actual readership, circulation, teaching practice or complete book contents.
+Creator: **Joskowicz, Mia**. First release version: **v1.0.0**. See `CITATION.cff`. The Zenodo DOI can be added when the author publishes the deposit; no DOI is invented here.
+
+Agent development history and manuscript wrap-up outputs are outside this folder. Catalogue-notification drafts remain in the agent archive and are unsent.

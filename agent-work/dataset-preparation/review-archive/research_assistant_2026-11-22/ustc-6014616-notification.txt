@@ -1,0 +1,9 @@
+DRAFT — NOT SENT
+
+Subject: Date review requested for USTC 6014616 (Bovelles, Géométrie practique)
+
+Dear USTC team,
+
+Could you review the publication date in https://www.ustc.ac.uk/editions/6014616? The record retrieved on 22 November 2026 gives Paris, Denise Cavellat, 1605. Our inspected title leaf for the matching work/imprint prints the unusual date “M. DC V X.”, which our research assistant identifies as 1610. We have adopted 1610 in our research dataset and would appreciate verification/correction of the catalogue date.
+
+The inspected ProQuest/Bibliothèque nationale de France image is preserved in our research audit as ustc-25_tp.jpeg, SHA-256 467c262bf221bc2d788a87fa2ecc5834f23a408d890f0a738ae534fea21266f4. Please confirm the unusual numeral and the matching edition before amending the catalogue.

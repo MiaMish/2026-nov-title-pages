@@ -63,10 +63,12 @@
       "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
     },
     "Cologne_1591": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "Cologne_1591_tp.png",
       "image_sha256": "85fd68d9a3f15f168b27a49b3c5b46f93958a65776a35146ad5afbe68a292c88",
-      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread. Corpus coding follow-up: distributed text now restricted to the inspected first-volume title and its own imprint. Removed second-volume wording remains in historical research_inputs.json; no comparison of that second leaf is claimed.",
+      "transcription": "EVCLIDIS ELEMENTORVM LIBRI XV. Accessit XVI.\nde SOLIDORVM REGVLARIVM cuiuslibet intra quodlibet compa-ratione. Omnes perspicuis DEMONSTRATIONIBVS, accuratisque SCHOLIIS illustrati, ac multarum rerum accessione locupletati: Nunc tertiò editi, summaque diligentia recogniti, atque emendati. Auctore CHRISTOPHORO CLAVIO BAMBERGENSI, è Societate IESV.\n\nCOLONIAE, Expensis IOH. BAPTISTAE CIOTTI M D XCI.",
+      "transcription_method": "Visual restriction to the inspected first-volume/general title; editorial volume labels and uninspected second-volume title/imprint removed. Not a diplomatic proofread."
     },
     "Cologne_1602": {
       "status": "matched",
@@ -112,22 +114,28 @@
       "transcription": "I PRIMI SEI LIBRI\nDE GL’ ELEMENTI\nd’Euclide ridotti alla Pratica\nDA PIETRO ANTONIO CATALDI, LETTORE DELLE SCIENZE\nMatematiche nello Studio di Bologna.\nDOVE SI MOSTRANO LE INVENTIONI DELLE REGOLE GEOMETRICHE,\n& Algebraiche necessarie, & di continuo uso.\nALL’ILL. ET NOBILISS. SIG.\nIL SIG. GREGORIO MALVEZZI\n\nIN BOLOGNA, Per Sebastiano Bonomi.\nM. DC. XX.\nCon licenza de’ Superiori."
     },
     "8DP4C1": {
-      "status": "conflicting",
+      "status": "missing_transcription",
       "image_filename": "8dp4c1_tp_4gurw7.jpg",
       "image_sha256": "a9a76becb3258fbc77e1db9b1a21a4ae1aeabbaa1f5852c981b4522d44ff9ee2",
-      "notes": "Image is the 1620 Cataldi title (M. DC. XX), not evidence of the catalogued 1613 item. The imported text includes an English translation not printed on the page. No usable verified transcription for this item."
+      "notes": "Assistant reports no matching title-page image available. Wrong-work/dedication/opening-text image rejected; imported text remains withheld. This is unavailable evidence, not proof that the publication lacked a title page. Author supplied finding, 21 November 2026.",
+      "availability_outcome": "no_matching_title_page_image_available",
+      "withhold_local_image": true
     },
     "ABSZLW": {
       "status": "conflicting",
       "image_filename": "abszlw_tp_x9impt.png",
       "image_sha256": "16882b554cb193b216cb2fb1a31cbea2fb6ad0fd28c57ed171535e9985fcf46c",
-      "notes": "Item metadata identifies Faulhaber on perspective; both image and transcription instead concern Der Niederländischen Historien Dritter Theil (Amsterdam, Janson, 1630). Wrong work, not just OCR error. Imported title-page evidence quarantined."
+      "notes": "Item metadata identifies Faulhaber on perspective; both image and transcription instead concern Der Niederländischen Historien Dritter Theil (Amsterdam, Janson, 1630). Wrong work, not just OCR error. Imported title-page evidence quarantined.",
+      "withhold_local_image": true
     },
     "1496": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "1496_tp.png",
       "image_sha256": "cdeeab86cf45ab3dbbe7c5c96afed4afec6ed11d40f868a8a63fea1c2439d0ad",
-      "notes": "The imported title is only a question-mark placeholder; the image has the printed contents-title In hoc opere contenta / Arithmetica decem libris demonstrata / Musica libris demonstrata quattuor / Epitome ... Boetii / Rithmimachie .... Placeholder is not a transcription."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Use the printed contents-title. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Contents-title block only, following explicit author request; accompanying laudatory poem not transcribed.",
+      "transcription": "In hoc opere contenta.\nArithmetica decem libris demonstrata\nMusica libris demonstrata quattuor\nEpitome i[n] libros arithmeticos diui Seuerini Boetij\nRithmimachie ludus q[ui] [et] pugna nūmero[rum] appellat[ur]",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Basel_1562": {
       "status": "matched",
@@ -136,16 +144,20 @@
       "notes": "German Xylander Elements title agrees. The same image is also incorrectly attached to Amsterdam_1634; that other association must be excluded."
     },
     "Cologne_1607a": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "Cologne_1607a_tp.png",
       "image_sha256": "42e766691bff368d5a5782842bcc4a62331e2f4b161ac933f2370c98d062f961",
-      "notes": "Inspected first-volume title. Imported [Vol. 1]/[Vol. 2] labels and second-volume imprint are editorial/multi-page additions, not wording of this single title page; comparison covers volume 1 only."
+      "notes": "Inspected first-volume title. Imported [Vol. 1]/[Vol. 2] labels and second-volume imprint are editorial/multi-page additions, not wording of this single title page; comparison covers volume 1 only. Corpus coding follow-up: distributed text now restricted to the inspected first-volume title and its own imprint. Removed second-volume wording remains in historical research_inputs.json; no comparison of that second leaf is claimed.",
+      "transcription": "ANTONII POSSEVINI MANTVANI SOCIETATIS IESV BIBLIOTHECA SELECTA DE RATIONE STVDIORVM, Ad Dis-\nciplinas, & ad Salutem omnium gentium procurandam. RECOGNITA NOVISSIME AB EODEM, ET AVCTA, & in duos Tomos distributa. TRIPLEX ADDITVS INDEX. ALTER Librorum, ALTER Capitum,\nTERTIVS Verborum, et Rerum. Quid autem in quolibet Tomo contineatur, Vide post Epist. Dedicatoriam. PERMISSV AVCTORIS NVNC PRIMVM IN GERMANIA EDITA\n\nCOLONIÆ AGRIPPINÆ Apud Ioannem Gymnicum sub Monocerote. M.D.CVII. Cum gratia et priuileg. S. Cæs. Maiest.",
+      "transcription_method": "Visual restriction to the inspected first-volume/general title; editorial volume labels and uninspected second-volume title/imprint removed. Not a diplomatic proofread."
     },
     "Frankfurt_1607": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "Frankfurt_1607_tp.png",
       "image_sha256": "628915dfca7cc213957c14eb042949325d4cd56543f4014fe445df486c525f8b",
-      "notes": "Inspected first-volume title and 1607 Frankfurt imprint. Imported volume labels and second-volume imprint are not wording on this leaf; comparison covers volume 1 only."
+      "notes": "Inspected first-volume title and 1607 Frankfurt imprint. Imported volume labels and second-volume imprint are not wording on this leaf; comparison covers volume 1 only. Corpus-reading follow-up: second-volume import and volume labels removed from current text; original combined import preserved in research_inputs.json. Own first-volume imprint read.",
+      "transcription": "EVCLIDIS ELEMENTORVM LIBRI XV. Accessit liber\nXVI. De Solidorum Regularium cuiuslibet intra quodlibet compara-tione. OMNES PERSPICVIS DEMONSTRAtionibus, accuratísque scholiis illustrati: nunc quartò editi, ac multarum rerum accessione post primam editionem locupletati. Auctore CHRISTOPHORO CLAVIO Bambergensi è Societate IESV.\n\nFRANCOFVRTI, Ex Officina Typographica Nicolai Hoffmanni, Sumptibus Jonæ Rhodii. M. DC. VII.",
+      "transcription_method": "Restricted visually to inspected first-volume/general title; uninspected second-volume title/imprint and editorial labels excluded; not a diplomatic proofread."
     },
     "ustc-2": {
       "status": "matched",
@@ -184,16 +196,19 @@
       "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
     },
     "ustc-8": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "ustc-25_tp.jpeg",
       "image_sha256": "467c262bf221bc2d788a87fa2ecc5834f23a408d890f0a738ae534fea21266f4",
-      "notes": "Correct-work image and imported text say 1610; frozen bibliographic year is 1605. Copy/year identity unresolved."
+      "notes": "Use 1610 throughout current item dating by author instruction, 22 November 2026; former date 1605 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread.",
+      "transcription": "GEOMETRIE\nPRATIQVE, COMPOSEE\nPAR NOBLE PHILOSOPHE\nM. Charles de Bouïelles, iadis\nChanoine de Noyon.\nAVEC\nVn Traicté des mesures Geometriques, des hauteurs accessibles,\nou inaccessibles. Co de toutes choses plienes ou profondes, selon\nleur longueur, largeur, & profondeur: par M. Iean Pierre de\nMelmes, tres-excellent Mathematicien, augmenté par iceluy\nde quelques Annotations.\nPLUS\nL'Art de mesurer toutes superficies Rectilignes tiré des\nElemens d'Euclide. Par M. Iean des Meliers d'Amiens\nLecteur & Professeur du Roy és Mathematiques.\nAvec Tables des chapitres contenus es faits liures.\nEN MOY LA MORT.\nEN MOY LA VIE.\n\nA PARIS,\nChez Denise Cavellat, au mont\nS. Hilaire, à l'enseigne du Pelican.\nM. DC V X.",
+      "transcription_method": "Imported text retained with spacing of the printed date checked visually. Printed date retained as M. DC V X.; interpreted as 1610 by author/assistant finding. Not a full diplomatic proofread."
     },
     "ustc-9": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "ustc-26_tp.jpeg",
       "image_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
-      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread. Minimal own-leaf wording repair; see scripts/inputs/review_consistency_2026-11-22.json.",
+      "transcription": "ARITHMETIQVE\nLOGARITHMETIQVE,\nOV\nLa Construćtion & Vſage des Ta-\nbles Logarithmetiques.\nPar le moyen deſquelles, multiplication ſe\nfait par addition, diuiſion par ſou-\nſtraction, l’extraction de la racine quar-\nrée par bipartition, & de la racine cu-\nbique par tripartition, &c. Finalement la\nregle de trois, & la reſolution des trian-\ngles tant rectilignes que ſpheriques par\naddition & ſouſtraction.\nPar Edmond VVingate,\nGentil-homme Anglois.\nEn la page ſuiuante vous verrez le con-\ntenté de ce qu'naus auons adiouſté.\n\nA PARIS,\nChez MELCHIOR MONDIERE,\nen l'Iſle du Palais, ruë de Har-\nlay, aux deux Viperes.\nM. DC. XXVI."
     },
     "ustc-10": {
       "status": "matched",
@@ -226,10 +241,10 @@
       "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
     },
     "ustc-15": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "ustc-7_tp.jpeg",
       "image_sha256": "d268c56722032c776113dc06927b9d8ebf000a1128e4d77394e17cada92892ee",
-      "notes": "Correct-work image and imported text say 1634; frozen bibliographic year is 1630. Copy/year identity unresolved."
+      "notes": "Use 1634 throughout current item dating by author instruction, 22 November 2026; former date 1630 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
     },
     "ustc-17": {
       "status": "matched",
@@ -244,10 +259,11 @@
       "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
     },
     "ustc-19": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "ustc-11_tp.jpeg",
       "image_sha256": "31d951322ce8a2868bae0793a589f8bcfcb3fd98ec78c6d2cb6a4641ed77eab8",
-      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
+      "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread. Author-approved date transcription repair; see scripts/inputs/final_author_decisions_2026-11-22.json.",
+      "transcription": "L'ALGEBRE\nEFFECTIONS\nGeometriques, & par-\ntie de l'Exege'tique\nnombreuse de l'Illu-\nstre F. Viete.\nTraduites de Latin en Fran-\nçois, ou eſt adjouté des notes\nCommentaires,\nquantité de Problemes Ze-\nteticques.\nPar N. DVRRET, Cosmogra-\nphe ordinaire du Roy.\n\nA PARIS.\nAux depens de l'Auteur, chez le\nquel ils se vedent, & chex Cervais\nAlliott, au Palais, prés la Chapelle\nS. Michel, & chez la V. ve M.\nrez rue S. Jacques in Gloue.\nM. DC. XLIV.\nAne'e Premulieu in Son."
     },
     "ustc-20": {
       "status": "matched",
@@ -274,10 +290,12 @@
       "notes": "Title identity and available imprint agree with the imported transcription; minor spacing/spelling normalization is not a diplomatic proofread."
     },
     "ustc-26": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "ustc-19_tp.jpeg",
       "image_sha256": "1301b7f940072703405e7e2af4904284294d1bcd5c6c99ae384b15cdaabbab95",
-      "notes": "Correct-work image and imported first-volume text say 1623; frozen metadata says 1627, possibly a multi-volume/issue distinction. Do not silently assign this 1623 leaf to the 1627 item."
+      "notes": "Selected first volume dates to 1623 by author finding and inspected PREMIER VOLUME / M. DC. XXIII leaf. It explicitly advertises SECONDE EDITION. Possible second-volume date 1627 and its earlier/reprint history remain uncertain; no second-volume title or date range is inferred. Existing USTC 6031841 is retained as the broader set reference, not independently verified as a first-volume-only record.",
+      "transcription": "MEMOIRES\nMATHEMATIQVES,\nRECEVILLIS ET DRESSEZ\nEN FAVEVR DE LA NOBLESSE\nFRANÇOISE,\nPar D. HENRION, Mathematicien.\nPREMIER VOLUME,\nAuquel eſt traité\nDe l’Arithmetique militaire ; Conſtruction des tables des Sinus,\nchanzes & Coupantes ; Doctrine des triangles Recitilignes ; Pratique\nde diuers problemes Geometriques ; Dimeſon des lignes droites,\nperficies & Corps ; Pratique du Compas de proportion ; ȣ de la\nConſtruction des Fortereſses, ſeruant d’application & augmentacion eſ\ndeux & troisſiemes Liures des Fortifications de Monſieur Errard.\nSECONDE EDITION, reueuë, corrigée & augmentée en diuers en\ndroicts ; & meſme d'vn traicté entier, contenant vne briefve inconſtr\ntion pour conſtruire les fortifications pées aux pays bas.\n\nA PARIS,\nImprimé par FLEVRY BOVRRIQVANT, ayant sa boutique\nen l'Isle du Palais aux fleurs Royalles.\nM. DC. XXIII.\nAVEC PRIVILEGES.",
+      "transcription_method": "Existing first-volume transcription with imprint-name correction and removal of a copy-specific pasted library restriction; identity/date checked visually, not a complete diplomatic proofread."
     },
     "ustc-16": {
       "status": "matched",
@@ -286,22 +304,31 @@
       "notes": "Printed work and 1604 imprint agree; image duplicated under the wrong ustc-8 association."
     },
     "ustc-23": {
-      "status": "conflicting",
-      "image_filename": "ustc-23_tp.jpeg",
-      "image_sha256": "af32384bdf160943178254ab9d5c60a1c02bce8269163dc1a864a7ef0410ce9e",
-      "notes": "Attached image is Malthus 1629 (now correctly associated with ustc-6), not Logocanon 1626. A matching Logocanon title has not yet been found locally."
+      "status": "corrected",
+      "image_filename": "ustc-23.png",
+      "image_sha256": "9ea296d91b916260cf0542e5e44534abd60c3b532f3d62a01edb9cf716f8622e",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. ",
+      "transcription": "LOGOCANON\nOV\nREGLE PROPORTIONELLE:\nSVR\nLaquelle sont appliquées plusieurs lignes & figures,\ndiuisées selon diuerses proportions & mesures,\nen faueur de ceux qui se delectent en la pra-\ntique des diuines Mathematiques.\nPar D. HENRION, Mathematicien.\n\nA PARIS,\nImprimé par I. Bourriquant pour l’Autheur,\nEt se vend\nChez SAMVEL THIBOVST, au Palais,\nen la Gallerie des Prisonniers.\nM. DC. XXVI.\nAuec Priuilege du Roy.",
+      "transcription_method": "Visual transcription of the supplied printed title leaf; long s and spacing normalized, manuscript additions and library marks excluded; bracketed letters expand printed abbreviations. No unseen imprint supplied.",
+      "withhold_local_image": true,
+      "withhold_historical_classifications": true
     },
     "GDC2CP": {
-      "status": "conflicting",
-      "image_filename": "GDC2CP_tp_1.jpeg",
-      "image_sha256": "888225114e28ea2997a38e3749c07efc7d541561a9696101363436e88c9e32e4",
-      "notes": "The image is Grandi/Andreini, Florence, MDCCXLVII (1747), outside the corpus period; it is not Archimedes/Rivault, Paris 1615. Earlier working description as nineteenth-century is corrected here."
+      "status": "corrected",
+      "image_filename": "GDC2CP.png",
+      "image_sha256": "c681d284555e62e9aad99577010e692659b80dde490a168b134cd976b10cb745",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Correct title page supplied from existing facsimile. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "ΑΡΧΙΜΗΔΟΥΣ\nΠΑΝΤΑ ΣΩΖΟΜΕΝΑ.\nARCHIMEDIS OPERA\nQVAE EXTANT.\nNOVIS DEMONSTRATIONIBVS\nCOMMENTARIISQVE ILLVSTRATA.\nPer DAVIDEM RIVALTVM A FLVRANTIA Cœno-\nmanum, è Regia Turma sacri Cubiculi, sanctiori-\nbusque regni Consiliis & à literarum pietatisque\nstudiis Christianissimi Gallorum & Nauarræ Regis\nLVDOVICI XIII. semper Augusti.\nOperum Catalogus sequenti pagina habetur.\n\nPARISIIS,\nApud CLAVDIVM MORELLVM, via Iacobæa,\nad insigne Fontis.\nCIƆ IƆC XV.\nEX REGIS PRIVILEGIO.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Cambridge_1665": {
-      "status": "conflicting",
+      "status": "missing_transcription",
       "image_filename": "Cambridge_1665_tp_alt.jpeg",
       "image_sha256": "175993397d557f7b631eeed4074343f7d1e2a53aec44fcc9f0e59c96c4ea17dc",
-      "notes": "Only local image is a dedication to Nicolas Fouquet, not a title page or evidence of the Cambridge 1665 imprint. Retain the access link as an unverified lead."
+      "notes": "Assistant reports no matching title-page image available. Wrong-work/dedication/opening-text image rejected; imported text remains withheld. This is unavailable evidence, not proof that the publication lacked a title page. Author supplied finding, 21 November 2026.",
+      "availability_outcome": "no_matching_title_page_image_available",
+      "withhold_local_image": true
     },
     "KLSGAN": {
       "status": "matched",
@@ -401,28 +428,41 @@
       "transcription": "CHRISTOPHORI CLAVII BAMBERGENSIS E Societate IESV OPERA MATHEMATICA V. Tomis distributa. Ab auctore nunc denuo correcta, et plurimis locis aucta. Ad Reverendiss. et Illustriss. Principem ac Dominum, D. JOANNEM GODEFRIDVM EPISCOpum Bambergensem &c.\n\nMOGVNTIAE Sumptibus Antonij Hierat Excudebat Reinhardus Eltz Cum gratia et privilegio Sac. Cæs. Maiest. Anno M. DCXII."
     },
     "MorisS-21-6": {
-      "status": "conflicting",
-      "image_filename": "MorisS-21-6_tp.png",
-      "image_sha256": "12d40d2e7e186818ed168e70911b458c97670bbaeff4b1121aa39910ae2bd216",
-      "notes": "Image is Questions harmoniques, Paris Villery 1634, identical to the image under MorisS-21-5. Imported transcription is Les Preuves de l’harmonie universelle / Questions curieuses, Paris Guenon 1634. Different printed titles and publishers; association rejected."
+      "status": "corrected",
+      "image_filename": "MorisS-21-6.png",
+      "image_sha256": "a550a0d353723230517927210e9ef4bf3cd6aa222dcc66aac66be8d18cb0a13f",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from Google Books zOU2mAAvev0C. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "LES\nPRELVDES\nDE L’HARMONIE\nVNIVERSELLE,\nOV\nQVESTIONS CVRIEVSES.\n\nVtiles aux Predicateurs, aux Theologiens,\naux Astrologues, aux Medecins\n& aux Philosophes.\n\nComposées par le L. P. M. M.\n\nA PARIS,\nChez HENRY GVÉNON, ruë S. Iacques,\nprés les Iacobins, à l’image S. Bernard.\n\nM. DC. XXXIV.\n\nAVEC PRIVILEGE ET APPROBATION.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "MorisS-4-2": {
-      "status": "conflicting",
-      "image_filename": "MorisS-4-2_frontispiece.png",
-      "image_sha256": "39765bd342997f55505a89465822f311b3b94ecd861594019e0981606042aba4",
-      "notes": "Local image is the dedication to de Noyers, not the printed La Maniere universelle title page. It does not verify the imported title/imprint."
+      "status": "corrected",
+      "image_filename": "MorisS-4-2.png",
+      "image_sha256": "f02fee41909ac8c65cac88639df120cf1d417fde11bf8c7e9c7b692c8a85bfdf",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from Google Books IQJfAAAAcAAJ. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "LA\nMANIERE\nVNIVERSELLE\nDE\nMr DESARGVES\nLYONNOIS,\nPOVR POSER L’ESSIEV,\n& placer les heures & autres choses\naux\nCADRANS AV SOLEIL.\n\nPar A. BOSSE Graueur en Taille\nDouce, en l’Isle du Palais deuant\nla Megisserie, à la Roze Rouge.\n\nA PARIS,\nDe l’Imprimerie de PIERRE DES-HAYES,\nruë de la Harpe, à la Roze Rouge.\n\nM. DC. XLIII.\nAVEC PRIVILEGE.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Paris_1500": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "Paris_1500_tp.jpeg",
       "image_sha256": "213045f7f7eb90106cf8966bfb2ef5ed9b33786406f39c7d37ffc817cd8ab192",
-      "notes": "Image advertises composition of the astronomical ring of Boni Latensis; imported transcription instead mentions Lili expositione / Iacobi Lefranc. Similar Sacrobosco title, but these clauses conflict; not accepted as the same title-page wording."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Retranscribe. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "TEX\ntus De Sphe\nra Johannis de Sa-\ncro bosco Cum additione\n(quantum necessarium est) ad-\niecta: Nouo commentario nuper\nedito Ad vtilitatem studiosæ Philo[sophiæ]\nParisiē[si] Academie illustratus\nCū Co[m]positione Anuli Astro-\nnomici Boni Latensis.\nEt Geometria Eu-\nclidis Mega-\nrensis.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Rome_1593": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "Rome_1593_tp.png",
       "image_sha256": "98ba814f95ed77c064e4a7f332217d6a5eb73746817e5f0177b84b1529ee7821",
-      "notes": "Image is Possevino, Iudicium, Lyon, Buisson 1593; imported title is Bibliotheca selecta, Rome, Vatican press 1593. Wrong work and imprint. Both local alternatives were visually inspected and show the Lyon Iudicium, not Bibliotheca selecta."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Use title-page information instead of metadata; update metadata. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Imported feature strings and historical semantic assignments describe the superseded work/page and are withheld pending fresh classification.",
+      "transcription": "ANTONII\nPOSSEVINI\nE SOCIETATE\nIESV\nIVDICIVM,\nDe Nuæ militis Galli, Ioannis Bodini, Philippi\nMornai, & Nicolai Machiauelli quibusdam\nscriptis quorum Catalogum inuersa\npagina indicabit.\nITEM,\nDefensio veritatis aduersus assertiones Catholicæ fidei\nrepugnantes eiusdem Nuæ libris aspersas, auctore\nPetro Coreto Tolosati Canonico.\nITEM\nEiusdem Antonij Posseuini de Confessione Augustana,\nac num admittendi sint hæretici ad colloquium publi-\ncum de fide, De Desiderio Erasmo, & secta Picardica\niudicium.\nAccessit index capitum initio præfixus, & alius in\nfine rerum omnium copiosissimus.\n\nLVGDVNI,\nAPVD IOANNEM BAPTISTAM BVYSSON.\nM. D. XCIII.\nSuperiorum permissu.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_historical_classifications": true,
+      "withhold_local_image": true
     },
     "TDJC06": {
       "status": "corrected",
@@ -566,16 +606,20 @@
       "notes": "Visually compared printed title identity and available imprint with the imported transcription. Minor orthographic/spacing differences are not a diplomatic proofread; date absent on the leaf is not independently verified."
     },
     "bib-102": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "bib-102_tp.png",
       "image_sha256": "101025c30ea5e0c540616a160a12d9d1b69cdbc105ec35770433a9d98f5c991f",
-      "notes": "Image shows 1653, whereas imported transcription and item metadata say 1652. Work otherwise agrees; printing/year identity unresolved."
+      "notes": "Assistant-selected 1653 date confirmed in the inspected printed imprint; replaces 1652 in item metadata and distributed transcription. Superseded review in scripts/inputs/research_assistant_findings.json.",
+      "transcription": "HEINRICI\nHOFMANNI PRO-\nFESSORIS MATHEMA-\nTICI in der Univer-\nsitet Jehna\nTeutscher Eu-\nCLIDES,\nDas ist:\nGeometrische Beschreibung\nund zwar\nFürnemlich\nVon\nderselben\nELEMENTEN.\n\nGedruckt zu Jehna / in Verlegung\nJohann Birckners / Buchhändlers\ndaselbst / und in Erffuhrt /\nIm Jahr Christi / 1653.",
+      "transcription_method": "Visual transcription; long s normalized, printed line breaks retained; manuscript additions excluded.",
+      "withhold_local_image": true
     },
     "bib-179": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-179_tp.png",
       "image_sha256": "54a2ad96261b684efbdf6e3c33f8c86611a615669346a24da96e2214b7849db6",
-      "notes": "Engraved plate dated 1628; metadata item date 1641 could reflect later use of the plate. Title text agrees, but the imprint of the 1641 item is not established by this plate."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Retain discrepancy: printed before later publication. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "bib-224": {
       "status": "corrected",
@@ -612,10 +656,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "144JC3": {
-      "status": "conflicting",
-      "image_filename": "144jc3_tp_1abumf.png",
-      "image_sha256": "b8db1e8b28940b15ed57c9dab5b8fd52a6443d45bbfe5c86930c77dcb33879f7",
-      "notes": "Title, dedication and imprint agree with transcription, dated 1587; frozen item year is 1586. Printing/year identity needs resolution."
+      "status": "corrected",
+      "image_filename": "144JC3.png",
+      "image_sha256": "ab1bf78a5a881cdb4d80baebd68c6efd19fd1aeb7dd422bc8aa2df634c0f24dd",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Wrong title page; replace with supplied 1586 page from Google Books 1xNCFO3RMKQC. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "DELLA\nNVOVA GEOMETRIA\nDI FRANC. PATRICI\nLIBRI XV.\nNe’ quali con mirabile ordine, e con dimostra-\nzioni à marauiglia più facili, e più forti del\nle vsate si vede che le Matematiche\nper via Regia, e più piana che da\ngli antichi fatto nō si è, si\npossono trattare.\nAL SERENISSIMO CARLO EMANVELE\nDVCA DI SAVOIA &c.\nNIL DIFFICILE VOLENTI.\n\nIN FERRARA,\nPer Vittorio Baldini Stampator Ducale. 1586.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "1QQS64": {
       "status": "matched",
@@ -660,10 +707,12 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "5J1UUA": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "5J1UUA_tp_1.jpeg",
       "image_sha256": "1b6de3678ba33165faea1210502d5202bb945e0dcbb2b0df7265a3eb4b1d78a2",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Semantic-review follow-up: inspected leaf prints the title once; removed the accidentally repeated title/byline/dedication block from the import. Original import remains in research_inputs.json.",
+      "transcription": "L'ARITHMETIQVE\nENTIERE ET ABREGEE\nDE P. FORCADEL, LECTEVR DV\nROY EZ MATHEMATIQVES.\nReueue & augmentee par le mesme Forcadel.\nAV ROY DE POLOGNE ESLEY,\nfils & frere de Roys de France.\n\nA PARIS,\nDe l'Imprimerie de Hierosme de Marnef, & Guillaume\nCauellar, au mont S. Hilaire, à l'en-\nseigne du Pelican.\n1573.",
+      "transcription_method": "Visual removal of a duplicated imported title block; printed wording and imprint retained; not a diplomatic proofread."
     },
     "5V691B": {
       "status": "matched",
@@ -762,10 +811,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Amsterdam_1652": {
-      "status": "conflicting",
-      "image_filename": "Amsterdam_1652_tp.png",
-      "image_sha256": "d431213bc1d6a4bd9b3026a258fc7c94410bc00e1bc8d01277db1b70980aaa27",
-      "notes": "Image is Aristides Quintilianus De musica, volumen II, within the Meibom collection. Imported transcription instead gives the general Antiquae musicae auctores septem title. A volume-component title does not verify the general title."
+      "status": "corrected",
+      "image_filename": "Amsterdam_1652.png",
+      "image_sha256": "46269c12c8065f40425dc050a4912380844dacd7dba0760f6a8ddbcfd2d7c559",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Correct title page supplied from existing facsimile. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "ANTIQVÆ\nMVSICÆ\nAVCTORES\nSEPTEM.\nGRÆCE ET LATINE.\nMARCVS MEIBOMIVS\nRestituit ac Notis explicavit.\nVOLVMEN I.\nNE EXTRA OLEAS\n\nAMSTELODAMI,\nApud Ludovicum Elzevirium,\nCIƆ IƆC LII.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Amsterdam_1660": {
       "status": "matched",
@@ -918,10 +970,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Bamberg_1677": {
-      "status": "conflicting",
-      "image_filename": "Bamberg_1677_tp.jpeg",
-      "image_sha256": "3db624ac7b70e9e9a31b9c85730fafbcef91c2e7e9a94741e8cf50839a25bb53",
-      "notes": "Image is Schott Cursus mathematicus, Herbi(poli), 1661; imported transcription claims Bamberg, Martin Schönwetter, 1677. Same work, different printing/imprint; association rejected."
+      "status": "corrected",
+      "image_filename": "Bamberg_1677.png",
+      "image_sha256": "4d681aef5cf6e000c09074ef235d897ef73ee4c30043100ffb55d2210d897999",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Correct title page supplied from existing facsimile. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "P. GASPARIS SCHOTTI\nREGIS-CURIANI,\nE SOCIETATE JESU.\nOlim in Panormitano Siciliæ, nunc in Herbipolitano\nFranconiæ ejusdem SOCIETATIS JESU Gymnasio Mathe-\nseos Professoris\nCURSUS\nMATHEMATICUS,\nSive\nABSOLUTA OMNIUM MATHEMATICARUM\nDISCIPLINARUM.\nENCYCLOPÆDIA,\nIn LIBROS XXVIII. digesta,\nEoque Ordine disposita, ut quivis, vel mediocri præditus ingenio,\ntotam Mathesin à primis fundamentis proprio Marte\naddiscere possit.\nOpus desideratum diu, promissum à multis, à non paucis tentatum, à nullo\nnumeris omnibus absolutum.\nAccesserunt in fine\nTHEORESES MECHANICÆ\nNOVÆ\nAdditis INDICIBUS locupletissimis\n\nCum Privilegio Sacræ Cæsareæ Majestatis.\nBAMBERGÆ,\nSumpt. JOH. MARTINI SCHÖNWETTERI,\nBibliopolæ Francofurtensis.\nM. DC. LXXVII.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Basel_1533": {
       "status": "matched",
@@ -1045,9 +1100,10 @@
     },
     "Cambridge_1703": {
       "status": "matched",
-      "image_filename": "Cambridge_1703_tp.png",
-      "image_sha256": "71401939adea235cdcee3d7d1946ec49951f4eea766e5bc75aac1f59da038e6e",
-      "notes": "Title identity and Whiston additions agree; bottom of the image is cropped, so the imported 1703 imprint is not visually verified."
+      "image_filename": "Cambridge_1703.png",
+      "image_sha256": "fe5720f90b7f889391d18014c94b1fbf8eeaea1913894cb0efbd03cfee732783",
+      "notes": "Author-supplied complete title leaf inspected 22 November 2026; confirms Cambridge, academic press, Corn. Crownfield, MDCCIII. Supersedes cropped local witness. Development attachment only; no new image redistribution permission. Printed wording agrees with current transcription; whitespace/normalization is not a diplomatic proofread.",
+      "withhold_local_image": true
     },
     "Cologne_1556": {
       "status": "matched",
@@ -1086,10 +1142,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Cologne_1612": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "Cologne_1612_tp.png",
       "image_sha256": "37683ade6434a7da95fc43a4525afb8cce71fc5d129543e14a932dbfe1e55e6a",
-      "notes": "Image and imported imprint read M.D.CXI (1611), while bibliographic item year is 1612. Copy/year identity remains uncertain."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Retranscribe and use 1612. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "EVCLIDIS\nELEMENTORVM\nLIBRI XV.\nQVIBVS, CVM AD OM-\nNEM MATHEMATICAE SCIEN-\nTIAE PARTEM, TVM AD QVAMLI-\nbet Geometriæ tractationem\nfacilis comparatur\naditus.\n\nCOLONIAE\nApud Gosuinum Cholinum\nM. D. C XII.\nCum Gratia & Priuilegio.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Cologne_1627": {
       "status": "matched",
@@ -1164,10 +1223,26 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "EW54CX": {
-      "status": "matched",
-      "image_filename": "ew54cx_tp_sntjkc.png",
-      "image_sha256": "3ac86854dc0e38310cb53cdc25402b54d2236ff926ed12476e874c24d830dac8",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "status": "corrected",
+      "image_filename": "",
+      "image_sha256": "",
+      "witness": {
+        "source_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "facsimile_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "image_url": "https://cdn.philasearch.com/A09454/E02483/0248300042b.jpg",
+        "leaf_reference": "Reiss & Sohn auction 230, lot 383, title-leaf photograph 0248300042b.jpg",
+        "image_sha256": "356dba11cdef9a08dc1dd310e59e3cfbe02fd36e1a003d64865d6ff6d11a8b02",
+        "edition_identity": "Printed Soli Deo Gloria / Extract der Geometriae vnnd Perspectiuae and M. D. XCIX agree with Pfinzing 1599 metadata/USTC 694066; author and printing place are catalogue attribution, not printed on this selected title. Auction colophon photograph separately confirms Nürnberg / Valentin Fuhrmann.",
+        "rights_statement": "No matching-copy reuse licence established for auction photograph; not redistributed in release.",
+        "rights_metadata_url": "https://www.reiss-sohn.de/de/lose/9454-A230-383/",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "transcription": "SOLI DEO\nGLORIA.\nEIn schöner kurtzer Ex-\ntract der Geometriae vnnd Perspectiuae / wie\ndie Perspectiua ohne Geometria nicht sein kan / Hernacher\nwie die Perspectiua in jhren Wercken auff\ndrey Weg zuuerstehen.\nWelches alles den Alten AVTHO-\nRIBVS zu ehren / damit derselben nicht vergessen wer-\nde / inn diesen Extract von newem allen Liebhabern dieser Kunst zum\nbesten verfast ist. Dieweil sie zu jhren zeiten sehr darüber bemühet\ngewesen / biß sie jhre Intent so weit an Tag geben / vnnd\nvielen Kunstliebhabenden zu nutz im Truck\nkommen lassen.\n\nM. D. XCIX.",
+      "transcription_method": "Direct visual title/imprint transcription of the exact inspected leaf; long s and typographic spacing normalized. Manuscript additions, stamps, separate frontispieces and colophons excluded. Title of Ceulen retains printed FVNDAMEMTA [sic].",
+      "withhold_local_image": true,
+      "notes": "Printed Soli Deo Gloria / Extract der Geometriae vnnd Perspectiuae and M. D. XCIX agree with Pfinzing 1599 metadata/USTC 694066; author and printing place are catalogue attribution, not printed on this selected title. Auction colophon photograph separately confirms Nürnberg / Valentin Fuhrmann. Superseded conflict and search evidence retained in scripts/inputs/source_queue_followup.json.",
+      "withhold_historical_classifications": true
     },
     "F2WVY3": {
       "status": "matched",
@@ -1200,10 +1275,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Frankfurt_1654": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "Frankfurt_1654_tp.jpeg",
       "image_sha256": "da4ae9dd62ac705ab75c70463abb9e4592fa117760fb4d4f6eaa59e9d9086f8a",
-      "notes": "Image is the title of Euclidis posteriores libri IX, whereas imported title identifies Elementorum libri XV and combines two volumes. Component title does not verify that imported primary-title text."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Retranscribe. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "EUCLIDIS\nPOSTERIORES\nLIBRI IX.\nAccessit liber XVI. De Solidorum Regulari-\num cujuslibet intra quodlibet comparatione.\nOMNES PERSPICUIS DEMONSTRA-\ntionibus, accuratisq[ue] scholiis illustrati: nunc quarto\nediti, ac multarum rerum accessione post primam\neditionem locupletati.\nAuctore\nCHRISTOPHORO CLAVIO\nBambergensi è Societate JESU.\n\nFRANCOFURTI,\nSumtibus hæredum IONÆ ROSÆ,\nAnno M. DC. LIV.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Frankfurt_1674": {
       "status": "matched",
@@ -1226,10 +1304,14 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "GDIHEX": {
-      "status": "conflicting",
-      "image_filename": "gdihex_tp_3zf37r.png",
-      "image_sha256": "fe4f8a1808207cc1dc9f3e1a9c9cb610b77ea764202162f423a618670ef43398",
-      "notes": "Both local image and imported transcription are a modern edition of Sabbattini edited by Elena Povoledo (Carlo Bestetti, Rome), not the historical 1638 title page. Neither is valid title-page evidence for the retained item."
+      "status": "corrected",
+      "image_filename": "GDIHEX.png",
+      "image_sha256": "94d0ffb9c5379e31baf1217b57a2ec4af58ca09f68b7dfb42243d6fa6fb92029",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Correct title page supplied from Google Books GOyf4I_SRC4C. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Imported feature strings and historical semantic assignments describe the superseded work/page and are withheld pending fresh classification.",
+      "transcription": "PRATICA\nDI FABRICAR SCENE,\nE MACHINE NE’ TEATRI\nDI NICOLA SABBATTINI\nDA PESARO\nGià Architetto del Serenissimo Duca Francesco Maria Feltrio della Rouere\nVltimo Signore di Pesaro.\nRistampata di nouo coll’Aggiunta del\nSecondo Libro.\nAll’Illustriss. e Reuerendiss. Sig. Monsig.\nHONORATO VISCONTI\nArciuescouo di Larissa della Prouincia di Romagna,\n& Essarcato di Rauenna Presidente.\nCON PRIVILEGIO.\n\nIn RAVENNA, Per Pietro de’ Paoli, e Gio. Battista Giouannelli\nStampatori Camerali 1638. Con licenza de’ Superiori.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_historical_classifications": true,
+      "withhold_local_image": true
     },
     "GGD02E": {
       "status": "matched",
@@ -1378,10 +1460,25 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Leiden_1615": {
-      "status": "matched",
-      "image_filename": "Leiden_1615_tp.png",
-      "image_sha256": "6603a4575b8a7bd2f14c7fa1c9083661b1090050d170ce99b1b6dbc574414298",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "status": "corrected",
+      "image_filename": "",
+      "image_sha256": "",
+      "witness": {
+        "source_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+        "facsimile_url": "https://archive.org/details/bub_gb_QdKVWNHxlF0C/page/n4/mode/2up",
+        "image_url": "https://archive.org/download/bub_gb_QdKVWNHxlF0C/bub_gb_QdKVWNHxlF0C_jp2.zip/bub_gb_QdKVWNHxlF0C_jp2/bub_gb_QdKVWNHxlF0C_0004.jp2",
+        "leaf_reference": "Exact JP2 ZIP member bub_gb_QdKVWNHxlF0C_jp2/bub_gb_QdKVWNHxlF0C_0004.jp2 (scan leaf 4, not an assumed page-label mapping)",
+        "image_sha256": "d318e8d3fe0a3e0557af6645c814bc16ea52c8ce63e2d8797941ca9e33ab3fa5",
+        "edition_identity": "Independent Rome copy prints the same Ceulen title, translation initials, Marcus imprint and 1615 date as the local Leiden-library copy. Frozen bibliographic item has no publisher assignment. Imported Georgius/Marcße wording is unsupported on the identified title; corrected to the selected Marcus leaf, without asserting equivalence of hypothetical issues.",
+        "rights_statement": "IA metadata records Public Domain Mark 1.0; fetched corroborating image not redistributed in this pass.",
+        "rights_metadata_url": "https://archive.org/metadata/bub_gb_QdKVWNHxlF0C",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "transcription": "FVNDAMEMTA\nARITHMETICA\nET\nGEOMETRICA\ncum eorundem usu\nIn varij problematis, Geometricis, partim solo linearum, ductu,\npartim per numeros irrationales, & tabulas sinuum,\n& Algebram solutis.\nAVTHORE\nLVDOLPHO A CEVLEN\nHildesheimensi.\nE vernaculo in Latinum translata\nA\nWIL. SN. R. F.\n\nLVGDVNI BATAVORVM,\nApud IACOBVM MARCVM Bibliopolam,\nAnno CIƆ IƆ CXV.",
+      "transcription_method": "Direct visual title/imprint transcription of the exact inspected leaf; long s and typographic spacing normalized. Manuscript additions, stamps, separate frontispieces and colophons excluded. Title of Ceulen retains printed FVNDAMEMTA [sic].",
+      "withhold_local_image": true,
+      "notes": "Independent Rome copy prints the same Ceulen title, translation initials, Marcus imprint and 1615 date as the local Leiden-library copy. Frozen bibliographic item has no publisher assignment. Imported Georgius/Marcße wording is unsupported on the identified title; corrected to the selected Marcus leaf, without asserting equivalence of hypothetical issues. Superseded conflict and search evidence retained in scripts/inputs/source_queue_followup.json."
     },
     "Leiden_1617": {
       "status": "matched",
@@ -1456,10 +1553,25 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "London_1661": {
-      "status": "matched",
-      "image_filename": "London_1661_tp.png",
-      "image_sha256": "49a8ec699390a07cb50ccce66bc13ef43895b43bf187db49fe91c431ad0d6694",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "status": "corrected",
+      "image_filename": "",
+      "image_sha256": "",
+      "witness": {
+        "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+        "facsimile_url": "https://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/page/n0/mode/2up",
+        "image_url": "https://archive.org/download/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2.zip/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0000.jp2",
+        "leaf_reference": "Exact JP2 ZIP member bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0000.jp2 (scan leaf 0, not an assumed page-label mapping)",
+        "image_sha256": "42e4a8ea80808292495916d4b7b8c4545c9386bd263bad788bb96027cac57cdf",
+        "edition_identity": "Second IA microfilm actually prints Richard Tomlins / Sun and Bible in Pie-corner / M DC LXI, agreeing with both frozen publisher metadata and imported text. Rejected first microfilm and local image print George Sawbridge and remain distinct witnesses.",
+        "rights_statement": "Historical public-domain text; scan metadata does not supply a copy-specific reuse licence. Fetched microfilm leaf not redistributed.",
+        "rights_metadata_url": "https://archive.org/metadata/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661",
+        "review_date": "2026-11-21",
+        "redistributed": false
+      },
+      "transcription": "EUCLID’S ELEMENTS OF Geometry. In XV. Books: With a supplement of divers PROPOSITIONS and COROLLARIES. To which is added, a Treatise of REGULAR SOLIDS, By CAMPANE and FLUSSAS. LIKEWISE Euclid’s DATA: And MARINUS his Pref-ace thereunto annexed. Also a Treatise of the Divisions of Superficies, ascribed to Machomet Bagdedine, but published by Commandine, at the request of John Dee of London; whose Preface to the said Treatise declares it to be the Worke of EUCLIDE, the Author of these ELEMENTS. Published by the Care and Industry of JOHN LEEKE and GEORGE SERLE, Students in the MATHEMATICKS.\n\nLONDON: Printed, by R. & W. LEYBOURN, for RICHARD TOMLINS at the Sun and Bible in Pie-corner, M DC LXI.",
+      "transcription_method": "Direct visual title/imprint transcription of the exact inspected leaf; long s and typographic spacing normalized. Manuscript additions, stamps, separate frontispieces and colophons excluded. Title of Ceulen retains printed FVNDAMEMTA [sic].",
+      "withhold_local_image": true,
+      "notes": "Second IA microfilm actually prints Richard Tomlins / Sun and Bible in Pie-corner / M DC LXI, agreeing with both frozen publisher metadata and imported text. Rejected first microfilm and local image print George Sawbridge and remain distinct witnesses. Superseded conflict and search evidence retained in scripts/inputs/source_queue_followup.json."
     },
     "London_1678": {
       "status": "matched",
@@ -1558,10 +1670,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Lyon_1674": {
-      "status": "conflicting",
-      "image_filename": "Lyon_1674_tp.jpeg",
-      "image_sha256": "fc31a613201069f13d825abdee349a0dd7725d95e3ec94c8019c6e3363a51efd",
-      "notes": "Image is tomus tertius; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf."
+      "status": "corrected",
+      "image_filename": "Lyon_1674.png",
+      "image_sha256": "c451c94876b3075fedf0bdfdcdeb02526127c3ece95ec629a45c07ccfc59a2af",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from Google Books DRK0jeu5uesC. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "R. P. CLAVDII FRANCISCI\nMILLIET\nDECHALES\nCAMBERIENSIS\nE SOCIETATE IESV.\nCVRSVS\nSEV MVNDVS MATHEMATICVS\nTOMVS PRIMVS\nCOMPLECTENS EVCLIDIS LIBROS OCTO, ARITHMETICAM;\nTheodosij sphærica, Trigonometriam, Geometriam practicam, Mechanicam, Staticam, Geogra-\nphiam vniuersalem, Tractatum de Magnete, Architecturam Ciuilem, & Artem tignariam.\nNVNC PRIMVM IN LVCEM PRODIT.\n\nLVGDVNI,\nEx Officina ANISSONIANA.\nM. DC. LXXIV.\nCVM PRIVILEGIO REGIS.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Lyon_1675": {
       "status": "matched",
@@ -1570,10 +1685,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Lyon_1690": {
-      "status": "conflicting",
-      "image_filename": "Lyon_1690_tp.png",
-      "image_sha256": "ae430a54a25f2e3bf2fa7d5830c43a866ce7fbc0037c5d3028cfbe2eae9814d4",
-      "notes": "Image is tomus secundus; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf."
+      "status": "corrected",
+      "image_filename": "Lyon_1690.png",
+      "image_sha256": "207568a897ba5e2bd8f8015cacefbe678a81c162368363431fec98463159a132",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from Google Books iFVFAAAAcAAJ. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "R. P. CLAUDII FRANCISCI\nMILLIET\nDECHALES\nCAMBERIENSIS\nE SOCIETATE JESU\nCURSUS\nSEU\nMUNDUS MATHEMATICUS.\nTOMUS PRIMUS\nCOMPLECTENS TRACT. DE PROGRESSU MATHESEOS ET DE\nIllustribus Mathematicis, Euclidis Libros XIV, Theodosii sphærica, Sectiones Conicas, Arithmeticam,\nTrigonometriam, Algebram, & refutationem Hypotheseon Cartesianarum.\nEditio altera ex Manuscriptis Authoris aucta & emendata, operâ & studio\nR. P. AMATI VARCIN ejusdem Societatis.\nAnnisone\nche fiorisce.\n\nLUGDUNI,\nApud ANISSONIOS, JOAN. POSUEL & CLAUD. RIGAUD.\nM. DC. LXXXX.\nCUM PRIVILEGIO REGIS.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "Lübeck_and_Frankfurt_1699": {
       "status": "matched",
@@ -1810,10 +1928,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "MorisS-21-5": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "MorisS-21-5_tp.png",
       "image_sha256": "12d40d2e7e186818ed168e70911b458c97670bbaeff4b1121aa39910ae2bd216",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Own-leaf transcription repair during final classification; see scripts/inputs/parallel_review_integration_2026-11-22.json.",
+      "transcription": "QVESTIONS\nHARMONIQVES.\n\nDans lesquelles sont contenues plu-\nsieurs choses remarquables pour\nla Physique, pour la Morale,\n& pour les autres sciences.\n\nA PARIS\nChez IACQVES VILLERY, ruë Clopin\nà l'Escu de France, & au coin de la ruë\nDauphine aux trois Perruques.\n\nM. DC. XXXIIII.\n\nAVEC PRIVILEGE DV ROY."
     },
     "MorisS-21-7": {
       "status": "matched",
@@ -1828,10 +1947,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "MorisS-21-9": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "MorisS-21-9_tp.png",
       "image_sha256": "e1b63279682980180925193ff872c0d7c1bbab87b06b87ce46fc91072dfd5ddb",
-      "notes": "Printed title-page date and transcription are 1639; retained item year is 1638. Work matches but printing/date association remains unresolved."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Use 1639 throughout. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "MorisS-22-2": {
       "status": "matched",
@@ -1906,10 +2026,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "MorisS-25-8": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "MorisS-25-8_tp.png",
       "image_sha256": "0296b0b9ca6745e331e98cc01eff9bf8ced33bd8dcdd677083d15be7c25f22f9",
-      "notes": "Printed title-page date and transcription are 1658; retained item year is 1659. Work matches but printing/date association remains unresolved."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Retain discrepancy: printed before later publication. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "MorisS-26-1": {
       "status": "matched",
@@ -2224,10 +2345,14 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Paris_1565a": {
-      "status": "conflicting",
+      "status": "corrected",
       "image_filename": "Paris_1565a_tp.png",
       "image_sha256": "fc3ba5598bacf6487b40028311f66c242f211f6ae3e321eaba4959959d338249",
-      "notes": "Image reads Le premier livre d’Archimede des choses egallement pesantes; imported transcription instead names Le livre d’Archimede des pois qui aussi est dict des choses tombantes en l’humide. Different Archimedean work; image does not verify imported title."
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. Retranscribe. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Imported feature strings and historical semantic assignments describe the superseded work/page and are withheld pending fresh classification.",
+      "transcription": "LE\nPREMIER LIVRE\nD’ARCHIMEDE DES CHO-\nSES EGALLEMENT PESAN-\ntes, Traduict & commenté par Pierre\nForcadel de Bezies, lecteur ordi-\nnaire du Roy és Mathema-\ntiques, en l’vniuersité\nde Paris.\n\nA PARIS.\nChez Charles Perier, ruë S. Iean de Beauuais,\nau Bellerophon.\n1565.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_historical_classifications": true,
+      "withhold_local_image": true
     },
     "Paris_1566": {
       "status": "matched",
@@ -2596,10 +2721,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "Rome_1679": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "Rome_1679_tp.png",
       "image_sha256": "15ac541e53ae4e88b548b9d938e0502f8c4c73183c3ab16d7f296980edd70080",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Own-leaf transcription repair during final classification; see scripts/inputs/parallel_review_integration_2026-11-22.json.",
+      "transcription": "EVCLIDES\nRESTITVTVS\nDenuò limatus,\nSive\nPRISCAE GEOMETRIAE\nELEMENTA\nBrevius, & faciliùs contexta.\nIn quibus praecipuè\nPROPORTIONVM THEORIAE\nnova firmiorique Methodo\nproponuntur.\nEditio tertia, cui subsequuntur Apollonij Elementa conica, atque Archimedis opera breviori methodo demonstrata.\nA IO. ALPHONSO BORELLIO.\n\nROMAE,\nEx Typographia Mascardi, 1679.\nSuperiorum permissu."
     },
     "Rome_1680": {
       "status": "matched",
@@ -3018,10 +3144,13 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "ZQIHYL": {
-      "status": "conflicting",
-      "image_filename": "zqihyl_tp_xypfcl.png",
-      "image_sha256": "8fb382dbc95c48236ffca616c3ac3b3bba1300034b44ccb8c24fcd51eef39f51",
-      "notes": "Image is Epistola ad lectorem followed by main text, not a standalone title page. Printed preface date is 1529; retained item year 1531 cannot be verified from this leaf."
+      "status": "corrected",
+      "image_filename": "ZQIHYL.png",
+      "image_sha256": "3a53622d9e5a42b7396634ccde951d7d83b22588ecfadedd886f24af8896e3db",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from Google Books ggJlAAAAcAAJ. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance.",
+      "transcription": "IOACHIMI\nFORTII RINGEL-\nbergij Andouerpiani opera,\nquæ proxima pagina\nenumerantur.\nVIRTVTE DVCE\nCOMITE FORTVNA.\n\nAPVD GRYPHIVM\nLVGDVNI,\nANNO\nM. D. XXXI.",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_local_image": true
     },
     "ZYVGSH": {
       "status": "matched",
@@ -3030,10 +3159,12 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-1": {
-      "status": "conflicting",
+      "status": "missing_transcription",
       "image_filename": "bib-1_tp.jpg",
       "image_sha256": "56499235263f397b00cbdf74d64c3b8d4eaf2e88038658700f4b863693c33f1f",
-      "notes": "Image is page 3, an opening heading followed by the author’s prologue, rather than a separate title page. Imported heading matches, but title-page witness remains unestablished."
+      "notes": "Assistant reports no matching title-page image available. Wrong-work/dedication/opening-text image rejected; imported text remains withheld. This is unavailable evidence, not proof that the publication lacked a title page. Author supplied finding, 21 November 2026.",
+      "availability_outcome": "no_matching_title_page_image_available",
+      "withhold_local_image": true
     },
     "bib-10": {
       "status": "matched",
@@ -3138,10 +3269,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-119": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-119_tp.png",
       "image_sha256": "635a1ebf901015a05702e55919d90175c016868a181149274e363ac65cfa6995",
-      "notes": "Image and transcription date 1634, whereas retained item year is 1646. Work matches; printing association unresolved."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Use title-page information; change USTC ID to 1007141. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "bib-12": {
       "status": "matched",
@@ -3212,10 +3344,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-13": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-13_tp.JPEG",
       "image_sha256": "dd392e98d300619bc64da5bc23d350b17b8cc390fbbf4eebead1e3bb64dc6087",
-      "notes": "Image and imported transcription date 1575, whereas retained item year is 1565. Work matches; printing association unresolved."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Use title-page information and other metadata from USTC 23464; mixed editions. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "bib-130": {
       "status": "matched",
@@ -3446,10 +3579,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-171": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "bib-171_tp.png",
       "image_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Minimal own-leaf wording repair; see scripts/inputs/review_consistency_2026-11-22.json.",
+      "transcription": "Opera Ioannis Foenisecae Augn.\nhæc in se habent.\n\nQuadratum sapientiæ: continens in se septem\nartes liberales veterum.\nCirculos biblic. iiii. in quibus metaphysica\nmosaica.\nCommentaria horum.\nAd hœc / libri rubrica inferius\nsignati: necessarii sunt.\n\nGrammatica\nLogica\nRhetorica\nMonastica\nOeconomic\nPolitica\nAlcarithmus subalternus\nArithmetica\nGeometria\nPerspectiva subalterna\nMusica\nAstronomia\nGeographia\nPhysica\nMedicina subalterna\nMetaphysica\n\ndon. alex. gua. lasca. Poetc\nnouus\nboetius\nboetius\npetrus iacobi\nboetius ephemerides\nptolemeus Historiæ\ndioscorides\nbibliaum triplex\naa i."
     },
     "bib-172": {
       "status": "matched",
@@ -3524,10 +3658,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-190": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "bib-190_tp.png",
       "image_sha256": "a0ce43c6ceb59bf67af68fe0a52bfd3772c9182c9d6653e3e79e9ac60f246d1e",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Own-leaf transcription repair during final classification; see scripts/inputs/parallel_review_integration_2026-11-22.json.",
+      "transcription": "Body of Arithmetick, \nIn Four BOOKS, Viz : \n\nBook I. \nPart 1. Integers. \n2. Fractions. \n\nBook II. \n1. Geodeticals. \n2. Figurals. \n\nBook III. \n1. Decimals. \n2. Astronomicals. \n\nPart 3. \n3. Logarithmes. \n4. Coſicks. \n5. Surds. \n6. Algebra. \n\nBook IV. \n1. Ratio’s. \n2. Proportions disjunct. \n3. Proportions continued. \n4. Æquations, &c. \n\nWHEREIN THE \nWhole Nature of NUMBERS, with their Simple and Comparative \nElements in all the Parts of ARITHMETICK, are plainly Declared, \nand fully Handled. \n\nEvery Part Explain’d by \nNecessary Rules, Cases, Theorems, Questions, Observations, and \nVariety of Operations : Illustrated by sundry Tables, Diagrams, and very \nmany Examples. Together with divers Etymologies, Symbols, Characters, \nand Abbreviations for Artificial Terms, Words, Names, and Denominations : \nThe Whole digested into a succinct, and orderly Method; and delivered in \na familiar Style. \n\nTo every Part is added, \nExcellent RULES of PRACTICE; which makes it very Useful to \nMerchants, and all that would understand ACCOUNTS, or the Mathematical \nand Mechanical ARTS and SCIENCES. \n\nWITH \nMany Large and Exact TABLES of all Sorts of Coins, Weights, \nMeasures, &c. Ancient and Modern, in most Countries, reduced to our own: \nThe Best that have yet been extant. \n\nBy SAMUEL JEAKE, Merchant. \n\nNon partus Studiis agimur, &c.\n\nLONDON :  \nPrinted for Tho. Newborough, at the Golden Ball, in St. Paul’s Church-yard; and  \nJohn Nicholſon, at the King’s Arms, in Little-Britain.  \nMDCCI."
     },
     "bib-191": {
       "status": "matched",
@@ -3562,10 +3697,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-198": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-198_tp.jpg",
       "image_sha256": "79532b31147928544a3100957bb6f062e939e19777584c7d0f6c2b22eef2e615",
-      "notes": "Image and imported transcription read 1673; retained item year is 1671. Printing/date association unresolved."
+      "notes": "Source identity accepted following the author-supplied assistant finding: Change year to 1673. Superseded review retained in scripts/inputs/research_assistant_findings.json. This accepts identity and the documented date decision, not a new diplomatic proofread.",
+      "withhold_local_image": true
     },
     "bib-199": {
       "status": "matched",
@@ -3780,10 +3916,14 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-247": {
-      "status": "conflicting",
-      "image_filename": "bib-247_tp.JPEG",
-      "image_sha256": "cc2347607468c3fcbb7714db9b6283e656ffffb91cad65a4c1ebe97fa50ffaab",
-      "notes": "Image is a table explaining numerical symbols and abbreviations, not a title page. Imported transcription matches that table; title-page text not established."
+      "status": "corrected",
+      "image_filename": "bib-247.png",
+      "image_sha256": "6048cf641dc435faf98451ee5f0b2261219bd0e3ac493516329a067783c47971",
+      "notes": "Assistant finding incorporated by author request, 21 November 2026. New title page supplied from BEIC IE8024697. Selected printed text transcribed or checked against the image. See scripts/inputs/research_assistant_findings.json for the superseded discrepancy and image provenance. Imported feature strings and historical semantic assignments describe the superseded work/page and are withheld pending fresh classification. Printed prefatory verse accepted as selected opening-title witness; no imprint date on this leaf. Decorative header omitted; uncertain word marked [ol?]. No claim that this leaf itself names Borghi or dates the book. Exact BEIC leaf FL8024737 re-read: di replaces earlier [ol?], and el primo grado replaces ultimo grado. Prior reading retained in scripts/inputs/source_queue_followup.json#/items/bib-247.",
+      "transcription": "Chi de arte mathematiche ha piacere\nChe tengon di certeça el primo grado\nAvanti che di quelle tenti el vado\nVogli la presente opera vedere\nPer questa lui potra certo sapere\nSe error sara nel calculo notado\nPer questa esser potra certificado\nA formar conti di tute maniere\nA merchadanti mostra vtilitade\nFara la presente opera e a fatori\nDara in far conti gran facilitade\nPer questa vederan tutti li errori\nE de i quaterni soi la veritade\nDanari acquisterano e grandi honori\nIn la patria e de fuori\nSapran far le rason de tutte gente\nPer le figure che son qui depente",
+      "transcription_method": "Visual transcription of the selected printed title leaf; long s and typographic spacing normalized; printed line breaks retained where legible; square brackets mark expanded abbreviations or uncertain readings; manuscript annotations and library marks excluded.",
+      "withhold_historical_classifications": true,
+      "withhold_local_image": true
     },
     "bib-25": {
       "status": "matched",
@@ -3810,10 +3950,10 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-253": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-253_tp.png",
       "image_sha256": "75599867767546acf2f885958b9e54d0ee933bd565265a6ed46e84b2b9dda94f",
-      "notes": "Image and transcription imprint read 1585, while retained item year is 1583 (also the starting year of ephemerides coverage). Printing/date association requires bibliographic resolution."
+      "notes": "Use 1585 throughout current item dating by author instruction, 22 November 2026; former date 1583 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
     },
     "bib-254": {
       "status": "matched",
@@ -3900,10 +4040,10 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-269": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-269_tp.png",
       "image_sha256": "b5153d51ac5f885dc4c0a224bb1eff641790396edd767211ffd4a99119e2f655",
-      "notes": "Local image and imported transcription show 1625; retained item year is 1652. Work matches, printing/date association unresolved."
+      "notes": "Use 1625 throughout current item dating by author instruction, 22 November 2026; former date 1625 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
     },
     "bib-27": {
       "status": "matched",
@@ -3930,10 +4070,10 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-273": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-273_tp.png",
       "image_sha256": "ed49e0887bbd4a5f7dad3662c678bd95bd9f0a0999fe1a2f4c13bbbb946d0488",
-      "notes": "Local image and imported transcription show 1684; retained item year is 1685. Work matches, printing/date association unresolved."
+      "notes": "Author accepts printed date 1684 and publication/item date 1685. Keep 1685 item dating and 1684 on the leaf; printing/publication explanation is the accepted assistant assessment, not independently reconstructed issue history."
     },
     "bib-274": {
       "status": "matched",
@@ -4088,10 +4228,11 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-47": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "bib-47_tp.png",
       "image_sha256": "45d35b0402e4016378ec9dba9c20238fe0cce42bc20a44bae7134add0cc6098a",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages. Author-approved date transcription repair; see scripts/inputs/final_author_decisions_2026-11-22.json.",
+      "transcription": "Vsage.\nET DESCRIPTION\nDE L’HOLOMETRE.\n\nPOUR SCAVOIR MESVRER\ntoutes choses qui sont soubs l’estanduë de\nl’œil: Tant en longueur & largeur, qu’en hau­\nteur & profondeur. Inuenté par Abel Foulon\nVallet de chambre du Roy.\n\nNecessaire a ceus qui veulent promptement,\n& sans aucune subiection d’Arithmetique,\nsçauoir la distance des places, Arpanter ter­\nre, & faire Cartes topographiques.\n\nPar commandement & Priuilege du Roy.\n\nA PARIS.\n1561.\n\nChez Pierre Beguin, à l’enseigne du Trophée\nrue saint Iaques, deuant les Mathurins.\n\nOn fait les Instrumens chez maistre Pierre le compasfier,\nrue de la vieille drapperie, à l’enseigne saincte Geneuiefue."
     },
     "bib-48": {
       "status": "matched",
@@ -4112,10 +4253,10 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-50": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-50_tp.png",
       "image_sha256": "ebb8142774413b9bf634e2409a752ff57b573d6766159f4cdfdd73dc88394858",
-      "notes": "Image and imported transcription date 1577; retained item year is 1570. Work matches but printing/date association unresolved."
+      "notes": "Use 1577 throughout current item dating by author instruction, 22 November 2026; former date 1570 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
     },
     "bib-51": {
       "status": "matched",
@@ -4400,16 +4541,18 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "bib-99": {
-      "status": "conflicting",
+      "status": "matched",
       "image_filename": "bib-99_tp.png",
       "image_sha256": "41f2f6f940258b5f81cd498968b8cf8ae3e671946d76fac2dda9dc5d00bf7b92",
-      "notes": "Image and imported transcription date 1697; retained item year is 1679. Work matches but printing/date association unresolved."
+      "notes": "Use 1697 throughout current item dating by author instruction, 22 November 2026; former date 1697 retained in provenance. Previously inspected work/leaf match is accepted following this date/identity resolution; not a fresh diplomatic proofread."
     },
     "ustc-27": {
-      "status": "matched",
+      "status": "corrected",
       "image_filename": "ustc-27_tp.jpeg",
       "image_sha256": "f7b5befdef69336dec62bc9fa6a14a39842d240ed04bbd784425981b54d0d385",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Re-inspected the shared title of ustc-27/ustc-52: Saradin, Paris, 1632. Corrected clear OCR errors and supplied the printed method attribution to the Sieur de la Fontaine; the latter is not a dedication. Duplicate merged; no new image redistributed. Detailed comparison: scripts/inputs/duplicate_review.json#/cases/ustc-27.",
+      "transcription": "ARITHMETIQVE MEMORIALLE.\nPar le moyen de laquelle on peut resoudre en son esprit toutes reigles qui concernent le negoce & trafic de toutes sortes de marchandises, sans vser d'aucuns chiffres ny gettons.\nEn suite de laquelle est vne succincte disposition de la briefue Arithmetique auec les gettons, qui est grandement necessaire à toutes sortes de personnes, pour resoudre toutes reigles, auec plus de facilité & grande briefueté, que par les formes ordinaires de l'Arithmetique auec la plume.\nLe tout prouenant de l'inuention du Sieur de la FONTAINE, l'vn des Gardes de Monseigneur le Duc de Longueuille, Gouuerneur & Lieutenant general pour le Roy en la prouince de Normandie.\n\nA PARIS, Chez FRANÇOIS SARADIN, ruë de la vieille Draperie, deuant le Palais.\nM. DC. XXXII.",
+      "transcription_method": "Visual source-based correction from the matching Gallica title; long s and line breaks normalized; ownership stamps and handwriting excluded; not a diplomatic transcription."
     },
     "ustc-28": {
       "status": "matched",
@@ -4591,7 +4734,7 @@
       "status": "matched",
       "image_filename": "ustc-59_tp.jpeg",
       "image_sha256": "e87560a109e453deb9f6316ca9849e80958f2a28645ca9872a56da7d4fc970b2",
-      "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
+      "notes": "Author corrects item USTC association from 6001925 to 6017044 and confirms duplicate of ustc-33, 22 November 2026. Identical Pacard 1618 title leaf; merged into ustc-33 with alias/source histories preserved. Prior conflict and unsuccessful Daniel search retained in scripts/inputs/globes_merge_2026-11-22.json. No error in the separate Daniel catalogue entry is asserted."
     },
     "ustc-60": {
       "status": "matched",
@@ -4606,16 +4749,19 @@
       "notes": "Visually compared title identity, distinctive advertised contents/attribution and available imprint against the imported transcription. This is an identity/imprint check, not a diplomatic proofread or a reconstruction of unseen pages."
     },
     "136K7I": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "status": "corrected",
+      "image_filename": "136k7i_tp_n64j9d.jpg",
+      "image_sha256": "8fa94c5e1ff9b0c9158043559c744f0de27fe242f67f5ab83d90a982c4da18b4",
+      "transcription": "Invention nouvelle\nEN\nL'ALGEBRE,\nPAR\nALBERT GIRARD\nMATHEMATICIEN.\nTant pour la ſolution des equations, que pour recognoiſtre le\nnombre des ſolutions qu'elles reçoivent, avec pluſieurs\nchoſes qui ſont neceſſaires à la perfection\nde ceſte divine ſcience.\n\nA AMSTERDAM.\nChez Guillaume Ianſſon Blaeuw.\nM. DC. XXIX.",
+      "transcription_method": "Human assistant transcription imported verbatim from elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb; title/work, available substantive wording and dated imprint checked visually against the exact committed image. Original long s, line breaks and abbreviations retained. Not exhaustive diplomatic proofreading.",
+      "withhold_local_image": true,
+      "notes": "Previously missing title text recovered from the exact author-requested assistant commit. Girard, Amsterdam, Blaeuw, 1629. ProQuest image retained in development review only; no new release image permission. Full rows, hashes, original status and translation provenance: scripts/inputs/upstream_assistant_commit_675d6cd.json#/item_outcomes/136K7I."
     },
     "2BRI1Z": {
       "status": "matched",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      "image_filename": "2BRI1Z_getty_page4.jpg",
+      "image_sha256": "f5d5e9bef7737876b047a3741c28ff5381af41204dbfd2c993fd7281dde54ac0",
+      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations. Exact already-inspected own-witness digest aligned from semantic_review.json; see semantic_witness_alignment_2026-11-22.json. No physical-copy identity upgrade inferred."
     },
     "4ZSED7": {
       "status": "matched",
@@ -4624,154 +4770,254 @@
       "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
     },
     "5ZF83O": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "status": "corrected",
+      "image_filename": "5zf83o_tp_msb2yg.jpg",
+      "image_sha256": "273711c744f5bf3ad74e82fa40cf150e3c6b708c60bf0e44e90d8588ebea3ff6",
+      "transcription": "TABLES\nDES SINVS TAN-\nGENTES & SECANTES,\nSELON LE RAID DE\n100000 PARTIES.\nAvec la Trigonometrie tant plane que Sphe-\nriqꝫ, Contenant ſuccinctement pluſieurs\nOperations non veuës auparavant, & or-\nnée de quelques autres Tables ne-\nceſſaires a la practique.\nLe tout reveu, corrigé, & augmenté d'une Ap-\npendice à la fin, par l'Autheur meſme, où ſe\nvoit une nouvelle & tresfacile Invention des\nReciproques, leſquels avec les Conſorts, com-\nprenent brievement une bonne partie de la\nTrigonometrie Spherique, incogneuë juſques\nà preſent.\nPar ALBERT GIRARD, Mathem.\n\nA LA HAYE,\nChez IACOB ELZEVIR, 1627.\nAvec Privilege.",
+      "transcription_method": "Human assistant transcription imported verbatim from elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb; title/work, available substantive wording and dated imprint checked visually against the exact committed image. Original long s, line breaks and abbreviations retained. Not exhaustive diplomatic proofreading.",
+      "withhold_local_image": true,
+      "notes": "Previously missing title text recovered from the exact author-requested assistant commit. Girard, The Hague, Elzevir, 1627; the second printed 1627 title, not a substituted 1626/1629 edition. ProQuest image retained in development review only; no new release image permission. Full rows, hashes, original status and translation provenance: scripts/inputs/upstream_assistant_commit_675d6cd.json#/item_outcomes/5ZF83O."
     },
     "66HH5T": {
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "70Q8M8": {
-      "status": "missing_transcription",
+      "status": "absent",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Author reports that this book has no title page, 22 November 2026."
     },
     "77RUJE": {
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "Barcelona_1698": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Barcelona_1698. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Beijing_1607": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1607. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Beijing_1607",
+        "transcription_sha256": "88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Beijing_1611": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1611. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Beijing_1611",
+        "transcription_sha256": "88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Beijing_1629": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Beijing_1629. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Beijing_1629",
+        "transcription_sha256": "589afc9b50ba0e99b066fe93390eb5e1eb3fe6291bfa84b72b527291c195d5a7",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Brussels_1701": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Brussels_1701. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Brussels_1701",
+        "transcription_sha256": "d7d69561020e8230ff53a9f5efe920e497ee3b902b83dd1d28456700ab425dbc",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "DDUZGF": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "status": "corrected",
+      "image_filename": "DDUZGF.png",
+      "image_sha256": "3ae096520a31a0e312a6b9fcaa3b415098ac44d5e83d26b36080ee8369f844ea",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. Printed heading only; no printed imprint or date. Manuscript annotations excluded; item dating remains bibliographic metadata.",
+      "transcription": "Arithmetica boetij.",
+      "transcription_method": "Visual transcription of the supplied printed title leaf; long s and spacing normalized, manuscript additions and library marks excluded; bracketed letters expand printed abbreviations. No unseen imprint supplied.",
+      "withhold_local_image": true,
+      "withhold_historical_classifications": true
     },
     "E7J0Y4": {
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "FA6MQ0": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/FA6MQ0. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Florence_1690": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Florence_1690. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "transcription": "ELEMENTI PIANI, E SOLIDI D’EVCLIDE AGL’-ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI.\n\nIN FIRENZE, Da Cesare, e Francesco Bindi. 1690.\nPer il Carlieri all’Insegna di S. Luigi. Con Licenza de’ Superiori.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Florence_1690",
+        "transcription_sha256": "c5d2a84e0162846bb24f000e56c5447df37b23198128a248dd301a4e1d7cce31",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Frankfurt_1506": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "Imported title is only a question-mark placeholder, not a usable transcription. No title-page analysis exported."
+      "status": "corrected",
+      "image_filename": "Frankfurt_1506.png",
+      "image_sha256": "ac91e73178334f0ea537dbca1a299a9f871bff78f9c8580aef4e4cad0d166d55",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. Printed title block accepted; handwritten 1506 is excluded from transcription and is not a printed imprint. Supersedes the imported question-mark placeholder and unrelated Euclid suspicion.",
+      "transcription": "Algorithmus Mercatorum\nvariis propositionib[us] eorunde[m]\ncontractibus inseruientibus\nmultum decoratus. per Magis-\ntrum Ambrosium Lacher de\nMerspurg. Mathematicum in\nStudio nouo Fra[n]kfordiano.",
+      "transcription_method": "Visual transcription of the supplied printed title leaf; long s and spacing normalized, manuscript additions and library marks excluded; bracketed letters expand printed abbreviations. No unseen imprint supplied.",
+      "withhold_local_image": true,
+      "withhold_historical_classifications": true
     },
     "HFRLRC": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "status": "corrected",
+      "image_filename": "HFRLRC.png",
+      "image_sha256": "92a6d07bb5583cb704eb6a4d5f6cba9ea0a8994eb424d48d94fc1fecc881da11",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. ",
+      "transcription": "Onderwijsinge\nIn de\nPERSPECTIVE\nCONSTE,\nDoor\nHENRICVS HONDIVS.\n\nIN\n’s Graven-Haghe, 1622.\nMen vintse mede te koop tot Rotterdam op’t Steyger,\nby Ian van Waesbergen de Ionge.",
+      "transcription_method": "Visual transcription of the supplied printed title leaf; long s and spacing normalized, manuscript additions and library marks excluded; bracketed letters expand printed abbreviations. No unseen imprint supplied.",
+      "withhold_local_image": true,
+      "withhold_historical_classifications": true
     },
     "Hardy-4": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Hardy-4. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Hardy-5": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Hardy-5. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Hardy-6": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Hardy-6. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Kiel_Hamburg_and_Leipzig_1697": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Kiel_Hamburg_and_Leipzig_1697. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Kiel_Hamburg_and_Leipzig_1697",
+        "transcription_sha256": "3a40e0b74d57f6ee166b590ae488eba183ca6c7ff51d21f8c80928d628442350",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Lausanne_1683": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lausanne_1683. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lausanne_1683",
+        "transcription_sha256": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Leiden_1607": {
-      "status": "no_local_image",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "status": "matched",
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "facsimile_url": "https://www.e-rara.ch/zut/content/pageview/3282391",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3282391/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391",
+        "image_sha256": "2942b450c1031e4636184275b428b45e89952b8f5f0a5333127566fab454bfd2",
+        "image_format": "JPEG",
+        "holding_institution": "ETH-Bibliothek Zürich",
+        "shelfmark": "Rar 5386: 1",
+        "edition_identity": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zut/content/titleinfo/3282384",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "notes": "Dou, six books; title, advertised operations, translator/surveyor, Leiden, Orlers and 1607 all agree. Minor typography not exhaustively proofread. Remote witness visually inspected; no image redistributed. Physical-copy origin of the original import remains unknown."
     },
     "Leipzig_1607": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Leipzig_1607. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "London_1703": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/London_1703. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/London_1703",
+        "transcription_sha256": "4243e3a05f6f6b3b150510e040fe4c3facfc39cf83d8e46aecdfe652578f9da6",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Lyon_1646": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1646. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lyon_1646",
+        "transcription_sha256": "63dc80b811d615ab7605912dd8a3032ff0761d0519a099470a63c3ff22f9d9e8",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Lyon_1660": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1660. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lyon_1660",
+        "transcription_sha256": "4fdb1f22a76bc7a1c7476829577fe0d67104e7df27399450778b4903538f58de",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "MM0YD0": {
       "status": "matched",
@@ -4783,175 +5029,292 @@
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-15-2. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-18-3": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-18-3. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-21-4": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-21-4. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-25-4": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-25-4. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-3-1": {
-      "status": "no_local_image",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "status": "corrected",
+      "witness": {
+        "source_url": "https://archive.org/details/abregdesprecep00bill",
+        "facsimile_url": "https://archive.org/details/abregdesprecep00bill/page/n3/mode/1up",
+        "image_url": "https://archive.org/download/abregdesprecep00bill/abregdesprecep00bill_jp2.zip/abregdesprecep00bill_jp2/abregdesprecep00bill_0003.jp2",
+        "leaf_reference": "JP2 scan leaf 3",
+        "image_sha256": "f8eb56ea2ee56468afc0c18d2970e0696f28f3ec774210c29e2dc02493f61bba",
+        "image_format": "JPEG2000",
+        "holding_institution": "Thomas Fisher Rare Book Library, University of Toronto",
+        "shelfmark": "",
+        "edition_identity": "Billy, Abrégé des préceptes d’algèbre; Reims, François Bernard, 1637 agree. Imported catalogue-style abbreviation expanded from title leaf, including explicit Jesuit affiliation. Long s and line breaks normalized; handwriting/device lettering excluded.",
+        "rights_statement": "unknown",
+        "rights_url": "",
+        "rights_metadata_url": "https://archive.org/metadata/abregdesprecep00bill",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "notes": "Billy, Abrégé des préceptes d’algèbre; Reims, François Bernard, 1637 agree. Imported catalogue-style abbreviation expanded from title leaf, including explicit Jesuit affiliation. Long s and line breaks normalized; handwriting/device lettering excluded. Remote witness visually inspected; no image redistributed. Physical-copy origin of the original import remains unknown.",
+      "transcription": "ABREGE DES PRECEPTES D'ALGEBRE.\nPar le P. IACQVES DE BILLY de la Compagnie de IESVS.\n\nA REIMS, Chez FRANÇOIS BERNARD, Imprimeur de Monseigneur l'Archeuesque, au Grifon d'or.\nM. DC. XXXVII.\nAvec Privilege.",
+      "transcription_method": "Visual source-based expansion of an abbreviated import; long s and line breaks normalized; manuscript additions and device lettering excluded; not a diplomatic transcription."
     },
     "MorisS-7-1": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-7-1. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-8-2": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-8-2. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "MorisS-8-3": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/MorisS-8-3. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "N000JX": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/N000JX. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Naples_1702": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Naples_1702. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Naples_1702",
+        "transcription_sha256": "c6b8ce78354495a06388ab0ef57f9ed9d2b6aaef8df5e9487968b02765ef4e9c",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "OT231L": {
-      "status": "missing_transcription",
+      "status": "absent",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Author reports that this book has no title page, 22 November 2026."
     },
     "Oxford_1705": {
-      "status": "no_local_image",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "status": "corrected",
+      "witness": {
+        "source_url": "https://archive.org/details/b30452806",
+        "facsimile_url": "https://archive.org/details/b30452806/page/n7/mode/1up",
+        "image_url": "https://archive.org/download/b30452806/b30452806_jp2.zip/b30452806_jp2/b30452806_0007.jp2",
+        "leaf_reference": "JP2 scan leaf 7",
+        "image_sha256": "eae1a86715746a1fe2072e33ed014e4b7c5ba8fa0124e6558dae8254f0bddaab",
+        "image_format": "JPEG2000",
+        "holding_institution": "Wellcome Library",
+        "shelfmark": "",
+        "edition_identity": "Scarburgh, full primary title after the half-title: Oxford, Theater, 1705 agree. Catalogue-style ellipsis expanded from inspected leaf; reading also agrees with already inspected F2WVY3. Candidate duplicate documented without changing membership. Leaf 5 is only the half-title; leaf 7 establishes the full title/imprint.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://archive.org/metadata/b30452806",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "notes": "Scarburgh, full primary title after the half-title: Oxford, Theater, 1705 agree. Catalogue-style ellipsis expanded from inspected leaf; reading also agrees with already inspected F2WVY3. Candidate duplicate documented without changing membership. Leaf 5 is only the half-title; leaf 7 establishes the full title/imprint. Remote witness visually inspected; no image redistributed. Physical-copy origin of the original import remains unknown.",
+      "transcription": "THE\nENGLISH EUCLIDE,\nBEING\nThe First SIX ELEMENTS\nOF\nGEOMETRY,\nTranslated out of the GREEK,\nWITH\nAnnotations and useful Supplements.\nBy EDMUND SCARBURGH M. A.\nChaplain to his Grace the Duke of BUCKINGHAMSHIRE L.d Privy Seal,\nPrebendary of SARUM:\nAnd Rector of UPWEY in the County of DORSETT.\n\nOXFORD,\nPrinted at the THEATER. 1705.",
+      "transcription_method": "Visual source-based expansion of an abbreviated import; long s and line breaks normalized; manuscript additions and device lettering excluded; not a diplomatic transcription."
     },
     "Paris_1521": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1521. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Paris_1534": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1534. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Paris_1534a": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1534a. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Paris_1545": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1545. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1545",
+        "transcription_sha256": "893efdafa8ceb03aee508d8d2f0a0196b4b42d90715472a5b3688a2d96cb48c3",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1552": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1552. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1552",
+        "transcription_sha256": "7ea5fc20304f72d89ddfff3295074964ccb2e2678eaee21892af4f963ad80689",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1602": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1602. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1602",
+        "transcription_sha256": "8c1fb9a9c78a95f2748e01892c6f41f71db2382bdcb1fca133f75fe01dd0436c",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1626a": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1626a. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1626a",
+        "transcription_sha256": "a89546fd2cc3e2edfe28316f58d646917cb3a4b856943cfdfd19df700d06bf6e",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1626b": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1626b. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Paris_1630": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1630. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1630",
+        "transcription_sha256": "332ac9b686ebf9aa8afeeab42a26c436ecf8e8eb288bc3cf95fee26dd55f307e",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1682": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1682. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1682",
+        "transcription_sha256": "de86b2a4563550cdde1666cd712e233e070fc981bd473862f16c78b66d077b51",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Paris_1695": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1695. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Rome_1629": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rome_1629. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rome_1629",
+        "transcription_sha256": "e95e36332a0447a452e55611e4b3bb7426497eaf72b9d8c50d03e614b2655701",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Rouen_1649": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_1649. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rouen_1649",
+        "transcription_sha256": "0196be380bc79869ab3964ab2ef640b3f31aef8e603fa6594633200a51e51660",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Rouen_and_Paris_1677": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1677. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rouen_and_Paris_1677",
+        "transcription_sha256": "2c214614a29259d1a282c5ab2df6ab2b7a0a918b282fed2e2bce5f67ed2660a2",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Rouen_and_Paris_1685": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1685. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "transcription": "LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.\n\nImprimez à Roüen, & se vendent A PARIS, Chez\nJ. JOMBERT, prês des Augustins, à l’Image Notre Dame. M. DC. LXXXV.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rouen_and_Paris_1685",
+        "transcription_sha256": "66e66ddd8a03e436ee98e7e7d7f119b4ef1690da91abfbe6cb9f7353b82ee681",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Strasbourg_1529": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Strasbourg_1529. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Strasbourg_1599": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Strasbourg_1599. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Strasbourg_1599",
+        "transcription_sha256": "b99830882322bc9114228710e795ee9acdc545d283b2b42e36f773535a9b90de",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "UOH868": {
       "status": "missing_transcription",
@@ -4963,19 +5326,37 @@
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "VQDBOK": {
-      "status": "missing_transcription",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "status": "corrected",
+      "image_filename": "VQDBOK.png",
+      "image_sha256": "0d19012bda0247bb6320983e4f194131223786f122a96a93e62732f9fe90e9ce",
+      "notes": "Author-supplied matching title leaf visually inspected, 22 November 2026. Source URL supplied by author; attachment is the inspected evidence. No new image redistribution permission. ",
+      "transcription": "EXAMEN\nDV LIVRE DES\nRECREATIONS\nMATHEMATIQVES:\nET DE SES PROBLEMES\nen Geometrie, Mechanique, Opti-\nque, & Catoptrique.\nOù sont aussi discutees & restablies plusieurs\nexperiences Physiques y proposees.\nPar CLAVDE MYDORGE, Escuyer Sieur de la\nMaillarde, Conseiller du Roy, & Tresorier\ngeneral de France en Picardie.\n\nA ROVEN,\nChez CHARLES OSMONT, en la grant ruë\ndes Carmes.\nM. DC. XXXIX.",
+      "transcription_method": "Visual transcription of the supplied printed title leaf; long s and spacing normalized, manuscript additions and library marks excluded; bracketed letters expand printed abbreviations. No unseen imprint supplied.",
+      "withhold_local_image": true,
+      "withhold_historical_classifications": true
     },
     "Valencia_1673": {
-      "status": "no_local_image",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "status": "matched",
+      "witness": {
+        "source_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC",
+        "facsimile_url": "https://archive.org/details/bub_gb_VYbU8cK4QRQC/page/n0/mode/1up",
+        "image_url": "https://archive.org/download/bub_gb_VYbU8cK4QRQC/bub_gb_VYbU8cK4QRQC_jp2.zip/bub_gb_VYbU8cK4QRQC_jp2/bub_gb_VYbU8cK4QRQC_0000.jp2",
+        "leaf_reference": "JP2 scan leaf 0",
+        "image_sha256": "af2dad6b30e5878dcade5f950b72cea1dc7cd6d49b8ed1def0ea9a1a7ce00979",
+        "image_format": "JPEG2000",
+        "holding_institution": "Biblioteca Nazionale Centrale di Roma",
+        "shelfmark": "",
+        "edition_identity": "Zaragoza, Euclides novo-antiquus; SECUNDA EDITIO, Valentiae, Villagrasa and M.DC.LXXIII agree. Attribution, institutional credentials and dedication agree. Ownership marks excluded; not a diplomatic proofread.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://archive.org/metadata/bub_gb_VYbU8cK4QRQC",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "notes": "Zaragoza, Euclides novo-antiquus; SECUNDA EDITIO, Valentiae, Villagrasa and M.DC.LXXIII agree. Attribution, institutional credentials and dedication agree. Ownership marks excluded; not a diplomatic proofread. Remote witness visually inspected; no image redistributed. Physical-copy origin of the original import remains unknown."
     },
     "Venice_1491": {
       "status": "matched",
@@ -4987,121 +5368,151 @@
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Venice_1498. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "Venice_1641": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Venice_1641. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Venice_1641",
+        "transcription_sha256": "6c2e07c2d0c02c704398ccf3c62be40ffa8c9b11260e083b4f68610db47124f9",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "Venice_1647": {
       "status": "matched",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      "image_filename": "Venice_1647_frontispiece.png",
+      "image_sha256": "40c8112b85a54142db7ba1751f2c638d4fb4211b2b308acaf6f66144fcb25279",
+      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations. Exact already-inspected own-witness digest aligned from semantic_review.json; see semantic_witness_alignment_2026-11-22.json. No physical-copy identity upgrade inferred."
     },
     "Vicenza_1491": {
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "Imported title is only a question-mark placeholder, not a usable transcription. No title-page analysis exported."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "WNYVAP": {
       "status": "matched",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      "image_filename": "WNYVAP_ia_page7.jpg",
+      "image_sha256": "6d5b363176e8a7afe4f0bb22ee299c1b198143afc678e73c308dedabd7119995",
+      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations. Exact already-inspected own-witness digest aligned from semantic_review.json; see semantic_witness_alignment_2026-11-22.json. No physical-copy identity upgrade inferred."
     },
     "Wittenberg_1661": {
-      "status": "no_local_image",
+      "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Wittenberg_1661. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Wittenberg_1661",
+        "transcription_sha256": "4ffa3683061f51cc6bba89cc6ec0acd8724d45bcffee4b4b692eb17e81205c84",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "XHZ2XV": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/XHZ2XV. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "ZNLALU": {
       "status": "missing_transcription",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Assistant search completed: no available facsimile, as reported by author on 22 November 2026. No matching title-page witness available; this does not establish absence of a historical title page."
     },
     "bib-14": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-14. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-170": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-170. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-174": {
-      "status": "missing_transcription",
+      "status": "absent",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable imported transcription; no title-page analysis exported. Access links remain leads, not verified witnesses."
+      "notes": "Author reports that this book has no title page, 22 November 2026. Supersedes the earlier permission to analyse an unavailable handwritten substitute."
     },
     "bib-184": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-184. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-220": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-220. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-232": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-232. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-263": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-263. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-268": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-268. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-3": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-3. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-30": {
-      "status": "no_local_image",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "status": "corrected",
+      "witness": {
+        "source_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "facsimile_url": "https://www.e-rara.ch/zuz/content/pageview/3220277",
+        "image_url": "https://www.e-rara.ch/i3f/v20/3220277/full/1000,/0/default.jpg",
+        "leaf_reference": "https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277",
+        "image_sha256": "b66b8dafe89efab31c065f45649b35337d35dcb2f636fc10f9b87c113bf3e704",
+        "image_format": "JPEG",
+        "holding_institution": "Zentralbibliothek Zürich",
+        "shelfmark": "Rx 159",
+        "edition_identity": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded.",
+        "rights_statement": "Public Domain Mark 1.0",
+        "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_metadata_url": "https://www.e-rara.ch/zuz/content/titleinfo/3220270",
+        "redistributed": false,
+        "review_date": "2026-11-21"
+      },
+      "notes": "Ardüser, XII books; engraved primary title, Zürich, Bodmer and 1627 agree. Imported text truncated after audience; expanded from inspected leaf, with normalized line breaks, long s and typographic variants; manuscript notes and device motto excluded. Remote witness visually inspected; no image redistributed. Physical-copy origin of the original import remains unknown.",
+      "transcription": "GEOMETRIAE, THEORICAE ET PRACTICAE.\nXII. Bücher, Inn welchen die Geometrischen Fundament Euclidis, vnnd der selben gebrauch, auff das kürtzest vnnd leichtest, als in einem Handbuch beschrieben werden.\nAllen Baw vnd Kriegs verständigen, Feldmessern, vnd andern Kunstliebenden zu nutz vnd wolgefallen in Truck geben.\nDurch Johann Ardüsser, der Loblichen Statt Zürich bestelten Ingenieur.\n\nGetruckt zu Zürich, bey Johann Jacob Bodmer, 1627.",
+      "transcription_method": "Visual source-based expansion of an abbreviated import; long s and line breaks normalized; manuscript additions and device lettering excluded; not a diplomatic transcription."
     },
     "bib-37": {
       "status": "no_local_image",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified."
+      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/bib-37. Outcome remains unverified; access failures/empty results do not prove absence."
     },
     "bib-90": {
       "status": "matched",
-      "image_filename": "",
-      "image_sha256": "",
-      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations."
+      "image_filename": "bib-90_tp.png",
+      "image_sha256": "daf1ca56eab833e95d3498cac03ec905a55bbb2ff584f53b3dcc224472b4ee84",
+      "notes": "Individually inspected and transcribed source; see source_evidence.json for copy identification, method and limitations. Exact already-inspected own-witness digest aligned from semantic_review.json; see semantic_witness_alignment_2026-11-22.json. No physical-copy identity upgrade inferred."
     },
     "s.l_1650": {
       "status": "absent",

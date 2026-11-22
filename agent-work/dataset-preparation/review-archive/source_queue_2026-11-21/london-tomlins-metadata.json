@@ -1,0 +1,4677 @@
+{"alternate_locations":{"servers":[{"server":"dn721809.ca.archive.org","dir":"/0/items/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661"}],"workable":[{"server":"dn721809.ca.archive.org","dir":"/0/items/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661"}]},"created":1795294892,"d1":"ia601507.us.archive.org","d2":"ia801507.us.archive.org","dir":"/30/items/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661","files":[{"name":"__ia_thumb.jpg","source":"original","mtime":"1775983846","size":"24654","md5":"d6a68f8dc79c921ad823c1aeeb33c806","crc32":"6b70219b","sha1":"6f7bd1f9b2178e7c31efed735c4ac84a370225d6","format":"Item Tile","rotation":"0"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661.pdf","source":"derivative","pdf_module_version":"0.0.23","format":"Text PDF","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_page_numbers.json","mtime":"1701605135","size":"415792815","md5":"8befdeb81dece128663fcff529c9701e","crc32":"79417cf1","sha1":"c17216c7d36c788d40898b948f9f976a062ba354"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_archive.torrent","source":"metadata","btih":"547362e3a0695533ab75981b729499d7ab50c2a4","mtime":"1775983946","size":"37937","md5":"e3e83cc3377c79a850f45d28463fb93a","crc32":"66f45237","sha1":"d4efa30c28f19806bd698eb7069d79d5d2d27376","format":"Archive BitTorrent"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_chocr.html.gz","source":"derivative","ocr":"tesseract 5.3.0-6-g76ae","ocr_parameters":"lang-enm;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu","ocr_module_version":"0.0.21","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.9536","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"chOCR","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2.zip","mtime":"1701583828","size":"25042077","md5":"d0e3baad71e32f04ed4d6a46de480e9e","crc32":"f21229e5","sha1":"a6eb32563914add9114723c657bcf8b041bd0577"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_daisy.zip","source":"derivative","hocr_epub_module_version":"0.0.1","hocr_epub_hocr_version":"1.1.66","format":"Daisy","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","mtime":"1775983908","size":"780301","md5":"d9a07d863b56381b37f1045eadb302a0","crc32":"6978b021","sha1":"74809e72101925bc470dd2f45389ec9553809626","filecount":"9"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_djvu.txt","source":"derivative","format":"DjVuTXT","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_djvu.xml","mtime":"1701590036","size":"1648380","md5":"1c47df9b353f7409650a60aabfea3887","crc32":"d14247fa","sha1":"5c105c912a253b6b0504620df97618f6912484c6"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_djvu.xml","source":"derivative","format":"Djvu XML","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","mtime":"1701586237","size":"25200103","md5":"76847f3167d6ed2e9eda1b22f70d9260","crc32":"96ab4942","sha1":"4d1b4c07b49b368ab9819a5d9f5a1c2607ff2c7d"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_files.xml","source":"original","format":"Metadata","md5":"76dd57915b7e9602b0235305c4691a08","summation":"md5"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_frame-md.json","source":"original","mtime":"1701571514","size":"224","md5":"5ba4b5c9d34a38c87a78e777e9195a07","crc32":"7dc62081","sha1":"3c1d2eb6654368600f752dc79ce540bb7200d204","format":"JSON"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.2.0","hocr_char_to_word_hocr_version":"1.1.45","ocr_parameters":"lang-enm;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu","ocr_module_version":"0.0.21","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.9536","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","format":"hOCR","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_chocr.html.gz","mtime":"1701585961","size":"47290150","md5":"dc4ade77419dfed66c6895ce97fdbb9f","crc32":"5dabd5e4","sha1":"e46301b8e2f837d6579a96e601271e3fc2251eff"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","mtime":"1701586527","size":"8010","md5":"5ae9dac5290481c73eba3258cd961253","crc32":"70a75ff8","sha1":"c5d56823e764e00c61170267d969c9b35befab2f"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"9739","word_conf_11_20":"4862","word_conf_21_30":"6543","word_conf_31_40":"8461","word_conf_41_50":"10017","word_conf_51_60":"11127","word_conf_61_70":"14500","word_conf_71_80":"21441","word_conf_81_90":"46677","word_conf_91_100":"175157","format":"OCR Search Text","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","mtime":"1701589964","size":"519064","md5":"a98e9810f922c35f35fd0effecb062ef","crc32":"5565aa05","sha1":"b856ce87c82bfbcf40e1de64bc21587391cb555d"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_itemimage.png","source":"original","mtime":"1701571509","size":"4687615","md5":"695bc9d816cfbf290caf16eb330eea37","crc32":"12495724","sha1":"4db8b624418697832a247971c14c9775ef7877b1","format":"Item Image"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_jp2.zip","source":"original","mtime":"1701571477","size":"2691830500","md5":"7c833d51ec1316cf6a82ddaf71da8d88","crc32":"a282e9a9","sha1":"f0be7e546f4aff70e54799d57e0be09b25ee8ea9","preview-image":"n0","format":"Single Page Processed JP2 ZIP","filecount":"667"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_meta.sqlite","source":"original","mtime":"1701571753","size":"45056","md5":"0ef83efa08acae4417c59220d71c5ed1","crc32":"96ffa3f2","sha1":"698bcd2e9ba20f28ac9fd2bc8929f71b851a0f01","format":"Metadata"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_meta.xml","source":"original","mtime":"1775983945","size":"3201","md5":"8f798407f913e9ec517a52b5e9902f02","crc32":"e7d505a1","sha1":"bd262509ebd00a0a0125144ddace323de01369ef","format":"Metadata"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.3","hocr_pagenumber_hocr_version":"1.1.54","hocr_pagenumber_confidence":"30","format":"Page Numbers JSON","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_hocr.html","mtime":"1701592928","size":"113905","md5":"d99c99372501358aaff629d675c41216","crc32":"5c85cd6d","sha1":"63253c40f21e250630248602c202fee0c3662395"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_rotations.json","source":"original","mtime":"1701571501","size":"61770","md5":"d1e1a904db8b13488d4feca736afb347","crc32":"be8d760a","sha1":"cdddcbc8245c5a5f0763657fcf344f7554be16c0","format":"JSON"},{"name":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_scandata.xml","source":"derivative","format":"Scandata","original":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_djvu.xml","mtime":"1701592928","size":"223781","md5":"30d0a90404ae37286a3a0575143f50f6","crc32":"f8935982","sha1":"8659a9ffc0fc8567a0b65b4d96306d086fb64ca0"},{"name":"header\/header_0000.jp2","source":"original","mtime":"1701571525","size":"5140448","md5":"36da9b3bfdf34ef848529b045dde6df1","crc32":"63bef052","sha1":"400453f4da0af1d1cdba79b32ca9f5549c363973","format":"JPEG 2000"},{"name":"header\/header_0001.jp2","source":"original","mtime":"1701571519","size":"1926715","md5":"d3f5834d68d62cedab38899f363c12fb","crc32":"379a850f","sha1":"158ffaf8dcf63c03aa76beb6b634d3e05e46a856","format":"JPEG 2000"}],"files_count":21,"frame-md":{"header": {"right_to_left": null, "frame_start": 1, "frame_end": 1}, "issue": {"right_to_left": null, "frame_start": 470, "frame_cover": 470, "frame_end": 808, "cover_reverse_handedness": false, "split_start_frame": false}},"item_last_updated":1775983946,"item_size":3220376706,"metadata":{"identifier":"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661","adaptive_ocr":"true","auditor":"associate-russelpamela-maglasang@archive.org","betterpdf":"true","boxid":"IA40310611","canister":"IA40310611-04","collection":["pub_early-english-books-1641-1700","bim_microfilm","microfilm"],"collection-catalog-number":"E3398A","contrast_max":"151","contrast_min":"34","contributor":"Internet Archive","copies":"2","creator":"Euclid.","date":"1661","derive_version":"0.0.23","description":"Euclid's elements of geometry. 1661..<br />Digitized from <a href=\"https://archive.org/details/sim_raw_scan_IA40310611-04/page/n183\" rel=\"ugc nofollow\">IA40310611-04</a>.<br />Previous issue: <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_an-essay-towards-a-gener_1697\" rel=\"ugc nofollow\">bim_early-english-books-1641-1700_an-essay-towards-a-gener_1697</a>.<br />Next issue: <a href=\"https://archive.org/details/bim_early-english-books-1641-1700_exceeding-joyfull-newes-_1642_0\" rel=\"ugc nofollow\">bim_early-english-books-1641-1700_exceeding-joyfull-newes-_1642_0</a>.","language":"Middle English","mediatype":"texts","metadata_operator":"associate-jannine-ompad@archive.org","next_item":"bim_early-english-books-1641-1700_exceeding-joyfull-newes-_1642_0","notes":"Lacking pages 353-442. Best copy available for photographing.","ppi":"800","previous_item":"bim_early-english-books-1641-1700_an-essay-towards-a-gener_1697","pub_type":"Books","scanner":"microfilm04.cebu.archive.org","scanningcenter":"cebu","sim_pubid":"99012","software_version":"nextStar 4.5.0.20626","source":["IA40310611-04","microfilm"],"subject":["Books","microfilm"],"title":"Euclid's elements of geometry.  1661","uploader":"merlijn+microfilmderiver@archive.org","publicdate":"2023-12-03 02:47:25","addeddate":"2023-12-03 02:47:25","identifier-access":"http://archive.org/details/bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661","identifier-ark":"ark:/13960/s2hpjjrs26n","imagecount":"667","ocr":"tesseract 5.3.0-6-g76ae","ocr_parameters":"-l enm","ocr_module_version":"0.0.21","ocr_detected_script":"Latin","ocr_detected_script_conf":"0.9536","ocr_detected_lang":"en","ocr_detected_lang_conf":"1.0000","page_number_confidence":"30","page_number_module_version":"1.0.3","pdf_module_version":"0.0.23","foldoutcount":"0"},"page_numbers":{
+    "identifier": "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 30,
+    "pages": [
+        {
+            "leafNum": 0,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 1,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 4,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 5,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 6,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 7,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 8,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 9,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 10,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 11,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 12,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 13,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 14,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 15,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 16,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 17,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 18,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 19,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 20,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 21,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 22,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 23,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 24,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 25,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 26,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 27,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 28,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 29,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 30,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 31,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 32,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 33,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 34,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 35,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 36,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 37,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 38,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 39,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 40,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 41,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 42,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 43,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 44,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 45,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 46,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 47,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 48,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 49,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 50,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 51,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 52,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 53,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 54,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 55,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 56,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 57,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 58,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 59,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 60,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 61,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 62,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 63,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 64,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 65,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 66,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 67,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 68,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 69,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 70,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 71,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 72,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 73,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 74,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 75,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 76,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 77,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 78,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 79,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 80,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 81,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 82,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 83,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 84,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 85,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 86,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 87,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 88,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 89,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 90,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 91,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 92,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 93,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 94,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 95,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 96,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 97,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 98,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 99,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 100,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 101,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 102,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 103,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 104,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 105,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 106,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 107,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 108,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 109,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 110,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 111,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 112,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 113,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 114,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 115,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 116,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 117,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 118,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 119,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 120,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 121,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 122,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 123,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 124,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 125,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 126,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 127,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 128,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 129,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 130,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 131,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 132,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 133,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 134,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 135,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 136,
+            "confidence": 61,
+            "pageNumber": "77",
+            "pageProb": 51,
+            "wordConf": 93
+        },
+        {
+            "leafNum": 137,
+            "confidence": null,
+            "pageNumber": "78",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 138,
+            "confidence": null,
+            "pageNumber": "79",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 139,
+            "confidence": null,
+            "pageNumber": "80",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 140,
+            "confidence": null,
+            "pageNumber": "81",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 141,
+            "confidence": null,
+            "pageNumber": "82",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 142,
+            "confidence": null,
+            "pageNumber": "83",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 143,
+            "confidence": null,
+            "pageNumber": "84",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 144,
+            "confidence": null,
+            "pageNumber": "85",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 145,
+            "confidence": 75,
+            "pageNumber": "86",
+            "pageProb": 65,
+            "wordConf": 51
+        },
+        {
+            "leafNum": 146,
+            "confidence": null,
+            "pageNumber": "87",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 147,
+            "confidence": null,
+            "pageNumber": "88",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 148,
+            "confidence": null,
+            "pageNumber": "89",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 149,
+            "confidence": null,
+            "pageNumber": "90",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 150,
+            "confidence": null,
+            "pageNumber": "91",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 151,
+            "confidence": null,
+            "pageNumber": "92",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 152,
+            "confidence": null,
+            "pageNumber": "93",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 153,
+            "confidence": null,
+            "pageNumber": "94",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 154,
+            "confidence": null,
+            "pageNumber": "95",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 155,
+            "confidence": null,
+            "pageNumber": "96",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 156,
+            "confidence": null,
+            "pageNumber": "97",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 157,
+            "confidence": null,
+            "pageNumber": "98",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 158,
+            "confidence": null,
+            "pageNumber": "99",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 159,
+            "confidence": null,
+            "pageNumber": "100",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 160,
+            "confidence": null,
+            "pageNumber": "101",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 161,
+            "confidence": null,
+            "pageNumber": "102",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 162,
+            "confidence": null,
+            "pageNumber": "103",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 163,
+            "confidence": null,
+            "pageNumber": "104",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 164,
+            "confidence": null,
+            "pageNumber": "105",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 165,
+            "confidence": null,
+            "pageNumber": "106",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 166,
+            "confidence": null,
+            "pageNumber": "107",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 167,
+            "confidence": null,
+            "pageNumber": "108",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 168,
+            "confidence": null,
+            "pageNumber": "109",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 169,
+            "confidence": null,
+            "pageNumber": "110",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 170,
+            "confidence": null,
+            "pageNumber": "111",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 171,
+            "confidence": null,
+            "pageNumber": "112",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 172,
+            "confidence": null,
+            "pageNumber": "113",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 173,
+            "confidence": null,
+            "pageNumber": "114",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 174,
+            "confidence": null,
+            "pageNumber": "115",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 175,
+            "confidence": 68,
+            "pageNumber": "116",
+            "pageProb": 58,
+            "wordConf": 66
+        },
+        {
+            "leafNum": 176,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 177,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 178,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 179,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 180,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 181,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 182,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 183,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 184,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 185,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 186,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 187,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 188,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 189,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 190,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 191,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 192,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 193,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 194,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 195,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 196,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 197,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 198,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 199,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 200,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 201,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 202,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 203,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 204,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 205,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 206,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 207,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 208,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 209,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 210,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 211,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 212,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 213,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 214,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 215,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 216,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 217,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 218,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 219,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 220,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 221,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 222,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 223,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 224,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 225,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 226,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 227,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 228,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 229,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 230,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 231,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 232,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 233,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 234,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 235,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 236,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 237,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 238,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 239,
+            "confidence": 76,
+            "pageNumber": "154",
+            "pageProb": 66,
+            "wordConf": 42
+        },
+        {
+            "leafNum": 240,
+            "confidence": null,
+            "pageNumber": "155",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 241,
+            "confidence": null,
+            "pageNumber": "156",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 242,
+            "confidence": null,
+            "pageNumber": "157",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 243,
+            "confidence": null,
+            "pageNumber": "158",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 244,
+            "confidence": null,
+            "pageNumber": "159",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 245,
+            "confidence": 63,
+            "pageNumber": "160",
+            "pageProb": 53,
+            "wordConf": 48
+        },
+        {
+            "leafNum": 246,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 247,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 248,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 249,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 250,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 251,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 252,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 253,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 254,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 255,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 256,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 257,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 258,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 259,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 260,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 261,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 262,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 263,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 264,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 265,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 266,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 267,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 268,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 269,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 270,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 271,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 272,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 273,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 274,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 275,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 276,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 277,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 278,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 279,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 280,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 281,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 282,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 283,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 284,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 285,
+            "confidence": 67,
+            "pageNumber": "196",
+            "pageProb": 57,
+            "wordConf": 95
+        },
+        {
+            "leafNum": 286,
+            "confidence": null,
+            "pageNumber": "197",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 287,
+            "confidence": 68,
+            "pageNumber": "198",
+            "pageProb": 58,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 288,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 289,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 290,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 291,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 292,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 293,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 294,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 295,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 296,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 297,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 298,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 299,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 300,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 301,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 302,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 303,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 304,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 305,
+            "confidence": 62,
+            "pageNumber": "182",
+            "pageProb": 52,
+            "wordConf": 22
+        },
+        {
+            "leafNum": 306,
+            "confidence": null,
+            "pageNumber": "183",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 307,
+            "confidence": null,
+            "pageNumber": "184",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 308,
+            "confidence": null,
+            "pageNumber": "185",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 309,
+            "confidence": 71,
+            "pageNumber": "186",
+            "pageProb": 61,
+            "wordConf": 94
+        },
+        {
+            "leafNum": 310,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 311,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 312,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 313,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 314,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 315,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 316,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 317,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 318,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 319,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 320,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 321,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 322,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 323,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 324,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 325,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 326,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 327,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 328,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 329,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 330,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 331,
+            "confidence": 64,
+            "pageNumber": "206",
+            "pageProb": 54,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 332,
+            "confidence": null,
+            "pageNumber": "207",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 333,
+            "confidence": 66,
+            "pageNumber": "208",
+            "pageProb": 56,
+            "wordConf": 81
+        },
+        {
+            "leafNum": 334,
+            "confidence": null,
+            "pageNumber": "209",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 335,
+            "confidence": null,
+            "pageNumber": "210",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 336,
+            "confidence": null,
+            "pageNumber": "211",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 337,
+            "confidence": 79,
+            "pageNumber": "212",
+            "pageProb": 69,
+            "wordConf": 79
+        },
+        {
+            "leafNum": 338,
+            "confidence": null,
+            "pageNumber": "213",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 339,
+            "confidence": null,
+            "pageNumber": "214",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 340,
+            "confidence": null,
+            "pageNumber": "215",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 341,
+            "confidence": null,
+            "pageNumber": "216",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 342,
+            "confidence": null,
+            "pageNumber": "217",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 343,
+            "confidence": null,
+            "pageNumber": "218",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 344,
+            "confidence": null,
+            "pageNumber": "219",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 345,
+            "confidence": 65,
+            "pageNumber": "220",
+            "pageProb": 55,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 346,
+            "confidence": null,
+            "pageNumber": "221",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 347,
+            "confidence": null,
+            "pageNumber": "222",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 348,
+            "confidence": null,
+            "pageNumber": "223",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 349,
+            "confidence": null,
+            "pageNumber": "224",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 350,
+            "confidence": null,
+            "pageNumber": "225",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 351,
+            "confidence": null,
+            "pageNumber": "226",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 352,
+            "confidence": null,
+            "pageNumber": "227",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 353,
+            "confidence": 82,
+            "pageNumber": "228",
+            "pageProb": 72,
+            "wordConf": 94
+        },
+        {
+            "leafNum": 354,
+            "confidence": null,
+            "pageNumber": "229",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 355,
+            "confidence": 65,
+            "pageNumber": "230",
+            "pageProb": 55,
+            "wordConf": 61
+        },
+        {
+            "leafNum": 356,
+            "confidence": null,
+            "pageNumber": "231",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 357,
+            "confidence": null,
+            "pageNumber": "232",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 358,
+            "confidence": null,
+            "pageNumber": "233",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 359,
+            "confidence": null,
+            "pageNumber": "234",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 360,
+            "confidence": null,
+            "pageNumber": "235",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 361,
+            "confidence": 63,
+            "pageNumber": "236",
+            "pageProb": 53,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 362,
+            "confidence": null,
+            "pageNumber": "237",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 363,
+            "confidence": null,
+            "pageNumber": "238",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 364,
+            "confidence": null,
+            "pageNumber": "239",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 365,
+            "confidence": null,
+            "pageNumber": "240",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 366,
+            "confidence": null,
+            "pageNumber": "241",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 367,
+            "confidence": 72,
+            "pageNumber": "242",
+            "pageProb": 62,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 368,
+            "confidence": null,
+            "pageNumber": "243",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 369,
+            "confidence": null,
+            "pageNumber": "244",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 370,
+            "confidence": 61,
+            "pageNumber": "245",
+            "pageProb": 51,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 371,
+            "confidence": null,
+            "pageNumber": "246",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 372,
+            "confidence": 63,
+            "pageNumber": "247",
+            "pageProb": 53,
+            "wordConf": 92
+        },
+        {
+            "leafNum": 373,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 374,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 375,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 376,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 377,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 378,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 379,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 380,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 381,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 382,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 383,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 384,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 385,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 386,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 387,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 388,
+            "confidence": 62,
+            "pageNumber": "259",
+            "pageProb": 52,
+            "wordConf": 41
+        },
+        {
+            "leafNum": 389,
+            "confidence": 67,
+            "pageNumber": "260",
+            "pageProb": 57,
+            "wordConf": 52
+        },
+        {
+            "leafNum": 390,
+            "confidence": null,
+            "pageNumber": "261",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 391,
+            "confidence": null,
+            "pageNumber": "262",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 392,
+            "confidence": null,
+            "pageNumber": "263",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 393,
+            "confidence": 86,
+            "pageNumber": "264",
+            "pageProb": 76,
+            "wordConf": 72
+        },
+        {
+            "leafNum": 394,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 395,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 396,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 397,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 398,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 399,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 400,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 401,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 402,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 403,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 404,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 405,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 406,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 407,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 408,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 409,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 410,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 411,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 412,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 413,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 414,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 415,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 416,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 417,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 418,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 419,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 420,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 421,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 422,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 423,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 424,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 425,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 426,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 427,
+            "confidence": 65,
+            "pageNumber": "292",
+            "pageProb": 55,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 428,
+            "confidence": null,
+            "pageNumber": "293",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 429,
+            "confidence": 82,
+            "pageNumber": "294",
+            "pageProb": 72,
+            "wordConf": 93
+        },
+        {
+            "leafNum": 430,
+            "confidence": null,
+            "pageNumber": "295",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 431,
+            "confidence": null,
+            "pageNumber": "296",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 432,
+            "confidence": null,
+            "pageNumber": "297",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 433,
+            "confidence": null,
+            "pageNumber": "298",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 434,
+            "confidence": null,
+            "pageNumber": "299",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 435,
+            "confidence": null,
+            "pageNumber": "300",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 436,
+            "confidence": null,
+            "pageNumber": "301",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 437,
+            "confidence": null,
+            "pageNumber": "302",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 438,
+            "confidence": null,
+            "pageNumber": "303",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 439,
+            "confidence": 81,
+            "pageNumber": "304",
+            "pageProb": 71,
+            "wordConf": 91
+        },
+        {
+            "leafNum": 440,
+            "confidence": null,
+            "pageNumber": "305",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 441,
+            "confidence": 65,
+            "pageNumber": "306",
+            "pageProb": 55,
+            "wordConf": 94
+        },
+        {
+            "leafNum": 442,
+            "confidence": null,
+            "pageNumber": "307",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 443,
+            "confidence": null,
+            "pageNumber": "308",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 444,
+            "confidence": null,
+            "pageNumber": "309",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 445,
+            "confidence": null,
+            "pageNumber": "310",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 446,
+            "confidence": null,
+            "pageNumber": "311",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 447,
+            "confidence": null,
+            "pageNumber": "312",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 448,
+            "confidence": null,
+            "pageNumber": "313",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 449,
+            "confidence": 83,
+            "pageNumber": "314",
+            "pageProb": 73,
+            "wordConf": 40
+        },
+        {
+            "leafNum": 450,
+            "confidence": null,
+            "pageNumber": "315",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 451,
+            "confidence": null,
+            "pageNumber": "316",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 452,
+            "confidence": null,
+            "pageNumber": "317",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 453,
+            "confidence": null,
+            "pageNumber": "318",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 454,
+            "confidence": null,
+            "pageNumber": "319",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 455,
+            "confidence": null,
+            "pageNumber": "320",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 456,
+            "confidence": null,
+            "pageNumber": "321",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 457,
+            "confidence": 80,
+            "pageNumber": "322",
+            "pageProb": 70,
+            "wordConf": 89
+        },
+        {
+            "leafNum": 458,
+            "confidence": null,
+            "pageNumber": "323",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 459,
+            "confidence": 84,
+            "pageNumber": "324",
+            "pageProb": 74,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 460,
+            "confidence": null,
+            "pageNumber": "325",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 461,
+            "confidence": null,
+            "pageNumber": "326",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 462,
+            "confidence": null,
+            "pageNumber": "327",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 463,
+            "confidence": null,
+            "pageNumber": "328",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 464,
+            "confidence": null,
+            "pageNumber": "329",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 465,
+            "confidence": null,
+            "pageNumber": "330",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 466,
+            "confidence": null,
+            "pageNumber": "331",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 467,
+            "confidence": null,
+            "pageNumber": "332",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 468,
+            "confidence": 61,
+            "pageNumber": "333",
+            "pageProb": 51,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 469,
+            "confidence": 81,
+            "pageNumber": "334",
+            "pageProb": 71,
+            "wordConf": 84
+        },
+        {
+            "leafNum": 470,
+            "confidence": null,
+            "pageNumber": "335",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 471,
+            "confidence": 72,
+            "pageNumber": "336",
+            "pageProb": 62,
+            "wordConf": 81
+        },
+        {
+            "leafNum": 472,
+            "confidence": null,
+            "pageNumber": "337",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 473,
+            "confidence": null,
+            "pageNumber": "338",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 474,
+            "confidence": null,
+            "pageNumber": "339",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 475,
+            "confidence": null,
+            "pageNumber": "340",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 476,
+            "confidence": null,
+            "pageNumber": "341",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 477,
+            "confidence": null,
+            "pageNumber": "342",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 478,
+            "confidence": null,
+            "pageNumber": "343",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 479,
+            "confidence": null,
+            "pageNumber": "344",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 480,
+            "confidence": null,
+            "pageNumber": "345",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 481,
+            "confidence": null,
+            "pageNumber": "346",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 482,
+            "confidence": 62,
+            "pageNumber": "347",
+            "pageProb": 52,
+            "wordConf": 82
+        },
+        {
+            "leafNum": 483,
+            "confidence": null,
+            "pageNumber": "348",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 484,
+            "confidence": 60,
+            "pageNumber": "349",
+            "pageProb": 50,
+            "wordConf": 74
+        },
+        {
+            "leafNum": 485,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 486,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 487,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 488,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 489,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 490,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 491,
+            "confidence": 82,
+            "pageNumber": "144",
+            "pageProb": 72,
+            "wordConf": 26
+        },
+        {
+            "leafNum": 492,
+            "confidence": null,
+            "pageNumber": "145",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 493,
+            "confidence": null,
+            "pageNumber": "146",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 494,
+            "confidence": null,
+            "pageNumber": "147",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 495,
+            "confidence": 85,
+            "pageNumber": "448",
+            "pageProb": 75,
+            "wordConf": 77
+        },
+        {
+            "leafNum": 496,
+            "confidence": null,
+            "pageNumber": "449",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 497,
+            "confidence": 77,
+            "pageNumber": "450",
+            "pageProb": 67,
+            "wordConf": 90
+        },
+        {
+            "leafNum": 498,
+            "confidence": null,
+            "pageNumber": "451",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 499,
+            "confidence": 64,
+            "pageNumber": "452",
+            "pageProb": 54,
+            "wordConf": 92
+        },
+        {
+            "leafNum": 500,
+            "confidence": 65,
+            "pageNumber": "453",
+            "pageProb": 55,
+            "wordConf": 64
+        },
+        {
+            "leafNum": 501,
+            "confidence": null,
+            "pageNumber": "454",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 502,
+            "confidence": null,
+            "pageNumber": "455",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 503,
+            "confidence": null,
+            "pageNumber": "456",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 504,
+            "confidence": null,
+            "pageNumber": "457",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 505,
+            "confidence": null,
+            "pageNumber": "458",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 506,
+            "confidence": null,
+            "pageNumber": "459",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 507,
+            "confidence": null,
+            "pageNumber": "460",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 508,
+            "confidence": null,
+            "pageNumber": "461",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 509,
+            "confidence": 78,
+            "pageNumber": "462",
+            "pageProb": 68,
+            "wordConf": 45
+        },
+        {
+            "leafNum": 510,
+            "confidence": null,
+            "pageNumber": "463",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 511,
+            "confidence": null,
+            "pageNumber": "464",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 512,
+            "confidence": null,
+            "pageNumber": "465",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 513,
+            "confidence": 76,
+            "pageNumber": "466",
+            "pageProb": 66,
+            "wordConf": 65
+        },
+        {
+            "leafNum": 514,
+            "confidence": null,
+            "pageNumber": "467",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 515,
+            "confidence": 61,
+            "pageNumber": "468",
+            "pageProb": 51,
+            "wordConf": 86
+        },
+        {
+            "leafNum": 516,
+            "confidence": null,
+            "pageNumber": "469",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 517,
+            "confidence": null,
+            "pageNumber": "470",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 518,
+            "confidence": null,
+            "pageNumber": "471",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 519,
+            "confidence": null,
+            "pageNumber": "472",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 520,
+            "confidence": null,
+            "pageNumber": "473",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 521,
+            "confidence": 71,
+            "pageNumber": "474",
+            "pageProb": 61,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 522,
+            "confidence": null,
+            "pageNumber": "475",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 523,
+            "confidence": null,
+            "pageNumber": "476",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 524,
+            "confidence": null,
+            "pageNumber": "477",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 525,
+            "confidence": null,
+            "pageNumber": "478",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 526,
+            "confidence": null,
+            "pageNumber": "479",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 527,
+            "confidence": 62,
+            "pageNumber": "480",
+            "pageProb": 52,
+            "wordConf": 95
+        },
+        {
+            "leafNum": 528,
+            "confidence": null,
+            "pageNumber": "481",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 529,
+            "confidence": 61,
+            "pageNumber": "482",
+            "pageProb": 51,
+            "wordConf": 82
+        },
+        {
+            "leafNum": 530,
+            "confidence": null,
+            "pageNumber": "483",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 531,
+            "confidence": 77,
+            "pageNumber": "484",
+            "pageProb": 67,
+            "wordConf": 37
+        },
+        {
+            "leafNum": 532,
+            "confidence": null,
+            "pageNumber": "485",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 533,
+            "confidence": null,
+            "pageNumber": "486",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 534,
+            "confidence": null,
+            "pageNumber": "487",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 535,
+            "confidence": null,
+            "pageNumber": "488",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 536,
+            "confidence": null,
+            "pageNumber": "489",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 537,
+            "confidence": null,
+            "pageNumber": "490",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 538,
+            "confidence": null,
+            "pageNumber": "491",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 539,
+            "confidence": null,
+            "pageNumber": "492",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 540,
+            "confidence": 62,
+            "pageNumber": "493",
+            "pageProb": 52,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 541,
+            "confidence": 76,
+            "pageNumber": "494",
+            "pageProb": 66,
+            "wordConf": 71
+        },
+        {
+            "leafNum": 542,
+            "confidence": null,
+            "pageNumber": "495",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 543,
+            "confidence": 70,
+            "pageNumber": "496",
+            "pageProb": 60,
+            "wordConf": 96
+        },
+        {
+            "leafNum": 544,
+            "confidence": null,
+            "pageNumber": "497",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 545,
+            "confidence": null,
+            "pageNumber": "498",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 546,
+            "confidence": null,
+            "pageNumber": "499",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 547,
+            "confidence": 68,
+            "pageNumber": "500",
+            "pageProb": 58,
+            "wordConf": 59
+        },
+        {
+            "leafNum": 548,
+            "confidence": null,
+            "pageNumber": "501",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 549,
+            "confidence": null,
+            "pageNumber": "502",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 550,
+            "confidence": null,
+            "pageNumber": "503",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 551,
+            "confidence": 83,
+            "pageNumber": "504",
+            "pageProb": 73,
+            "wordConf": 65
+        },
+        {
+            "leafNum": 552,
+            "confidence": null,
+            "pageNumber": "505",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 553,
+            "confidence": null,
+            "pageNumber": "506",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 554,
+            "confidence": null,
+            "pageNumber": "507",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 555,
+            "confidence": null,
+            "pageNumber": "508",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 556,
+            "confidence": null,
+            "pageNumber": "509",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 557,
+            "confidence": 78,
+            "pageNumber": "510",
+            "pageProb": 68,
+            "wordConf": 90
+        },
+        {
+            "leafNum": 558,
+            "confidence": null,
+            "pageNumber": "511",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 559,
+            "confidence": null,
+            "pageNumber": "512",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 560,
+            "confidence": null,
+            "pageNumber": "513",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 561,
+            "confidence": 76,
+            "pageNumber": "514",
+            "pageProb": 66,
+            "wordConf": 93
+        },
+        {
+            "leafNum": 562,
+            "confidence": null,
+            "pageNumber": "515",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 563,
+            "confidence": null,
+            "pageNumber": "516",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 564,
+            "confidence": null,
+            "pageNumber": "517",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 565,
+            "confidence": null,
+            "pageNumber": "518",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 566,
+            "confidence": null,
+            "pageNumber": "519",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 567,
+            "confidence": null,
+            "pageNumber": "520",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 568,
+            "confidence": null,
+            "pageNumber": "521",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 569,
+            "confidence": null,
+            "pageNumber": "522",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 570,
+            "confidence": null,
+            "pageNumber": "523",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 571,
+            "confidence": null,
+            "pageNumber": "524",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 572,
+            "confidence": 77,
+            "pageNumber": "525",
+            "pageProb": 67,
+            "wordConf": 88
+        },
+        {
+            "leafNum": 573,
+            "confidence": 70,
+            "pageNumber": "526",
+            "pageProb": 60,
+            "wordConf": 90
+        },
+        {
+            "leafNum": 574,
+            "confidence": null,
+            "pageNumber": "527",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 575,
+            "confidence": null,
+            "pageNumber": "528",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 576,
+            "confidence": null,
+            "pageNumber": "529",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 577,
+            "confidence": 66,
+            "pageNumber": "530",
+            "pageProb": 56,
+            "wordConf": 91
+        },
+        {
+            "leafNum": 578,
+            "confidence": null,
+            "pageNumber": "531",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 579,
+            "confidence": null,
+            "pageNumber": "532",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 580,
+            "confidence": null,
+            "pageNumber": "533",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 581,
+            "confidence": 63,
+            "pageNumber": "534",
+            "pageProb": 53,
+            "wordConf": 93
+        },
+        {
+            "leafNum": 582,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 583,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 584,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 585,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 586,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 587,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 588,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 589,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 590,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 591,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 592,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 593,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 594,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 595,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 596,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 597,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 598,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 599,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 600,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 601,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 602,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 603,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 604,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 605,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 606,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 607,
+            "confidence": 80,
+            "pageNumber": "558",
+            "pageProb": 70,
+            "wordConf": 92
+        },
+        {
+            "leafNum": 608,
+            "confidence": null,
+            "pageNumber": "559",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 609,
+            "confidence": null,
+            "pageNumber": "560",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 610,
+            "confidence": null,
+            "pageNumber": "561",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 611,
+            "confidence": 66,
+            "pageNumber": "562",
+            "pageProb": 56,
+            "wordConf": 92
+        },
+        {
+            "leafNum": 612,
+            "confidence": null,
+            "pageNumber": "563",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 613,
+            "confidence": null,
+            "pageNumber": "564",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 614,
+            "confidence": null,
+            "pageNumber": "565",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 615,
+            "confidence": null,
+            "pageNumber": "566",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 616,
+            "confidence": 68,
+            "pageNumber": "567",
+            "pageProb": 58,
+            "wordConf": 36
+        },
+        {
+            "leafNum": 617,
+            "confidence": 78,
+            "pageNumber": "568",
+            "pageProb": 68,
+            "wordConf": 92
+        },
+        {
+            "leafNum": 618,
+            "confidence": null,
+            "pageNumber": "569",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 619,
+            "confidence": null,
+            "pageNumber": "570",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 620,
+            "confidence": null,
+            "pageNumber": "571",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 621,
+            "confidence": null,
+            "pageNumber": "572",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 622,
+            "confidence": null,
+            "pageNumber": "573",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 623,
+            "confidence": null,
+            "pageNumber": "574",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 624,
+            "confidence": null,
+            "pageNumber": "575",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 625,
+            "confidence": 80,
+            "pageNumber": "576",
+            "pageProb": 70,
+            "wordConf": 94
+        },
+        {
+            "leafNum": 626,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 627,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 628,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 629,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 630,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 631,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 632,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 633,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 634,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 635,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 636,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 637,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 638,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 639,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 640,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 641,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 642,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 643,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 644,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 645,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 646,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 647,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 648,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 649,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 650,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 651,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 652,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 653,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 654,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 655,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 656,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 657,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 658,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 659,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 660,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 661,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 662,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 663,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 664,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 665,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 666,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"rotations":{"issue": {"mean": -0.5465545758564437, "std": 0.6661177939289513, "lh_mean": -0.7724647639344262, "lh_std": 0.592383700881223, "rh_mean": -0.3228448116883117, "rh_std": 0.6595598274767346}, "pages": {"bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0000.jp2": 0.011658, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0001.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0002.jp2": 1.087296, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0003.jp2": -3.098901, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0004.jp2": -0.113051, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0005.jp2": -0.534485, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0006.jp2": 1.428683, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0007.jp2": -1.90524, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0008.jp2": 0.672594, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0009.jp2": -1.889161, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0010.jp2": -0.566103, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0011.jp2": -0.918852, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0012.jp2": -0.142011, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0013.jp2": -0.837368, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0014.jp2": -0.648598, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0015.jp2": -0.101795, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0016.jp2": -0.969049, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0017.jp2": -0.100993, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0018.jp2": -1.996105, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0019.jp2": -0.40361, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0020.jp2": -0.873811, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0021.jp2": -0.430638, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0022.jp2": 0.252357, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0023.jp2": -0.590639, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0024.jp2": 0.421877, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0025.jp2": -1.517938, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0026.jp2": -0.580079, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0027.jp2": -1.036735, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0028.jp2": -0.497934, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0029.jp2": -0.74984, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0030.jp2": -0.583664, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0031.jp2": -0.038858, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0032.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0033.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0034.jp2": -0.454832, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0035.jp2": -0.427661, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0036.jp2": -0.085296, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0037.jp2": -1.627221, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0038.jp2": -0.221993, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0039.jp2": -1.660885, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0040.jp2": -0.486712, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0041.jp2": -0.653974, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0042.jp2": -0.954832, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0043.jp2": -0.75262, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0044.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0045.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0046.jp2": 1.541957, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0047.jp2": -1.501442, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0048.jp2": 0.363733, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0049.jp2": -1.824803, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0050.jp2": 0.274823, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0051.jp2": -1.510304, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0052.jp2": -0.022926, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0053.jp2": -0.375661, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0054.jp2": 0.314024, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0055.jp2": -1.303394, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0056.jp2": -0.433981, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0057.jp2": -0.805481, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0058.jp2": 1.246004, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0059.jp2": -1.370949, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0060.jp2": 1.75767, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0061.jp2": -1.197066, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0062.jp2": -0.037742, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0063.jp2": -0.720697, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0064.jp2": 0.655225, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0065.jp2": -1.046995, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0066.jp2": 0.061803, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0067.jp2": -1.25186, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0068.jp2": 0.076317, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0069.jp2": -0.320573, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0070.jp2": -0.807256, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0071.jp2": -0.288816, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0072.jp2": -0.047331, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0073.jp2": -0.356163, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0074.jp2": -0.548356, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0075.jp2": -0.3472, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0076.jp2": 0.508824, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0077.jp2": -1.385175, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0078.jp2": 0.233875, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0079.jp2": -1.356191, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0080.jp2": -0.237744, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0081.jp2": -1.155939, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0082.jp2": -0.880125, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0083.jp2": -0.705615, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0084.jp2": 0.483679, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0085.jp2": -1.081357, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0086.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0087.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0088.jp2": 0.222642, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0089.jp2": -1.407422, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0090.jp2": 0.115089, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0091.jp2": -0.812414, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0092.jp2": 0.070193, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0093.jp2": -0.544468, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0094.jp2": -0.52601, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0095.jp2": -0.658172, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0096.jp2": 0.375141, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0097.jp2": -1.490671, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0098.jp2": -0.245177, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0099.jp2": -0.551534, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0100.jp2": 0.605875, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0101.jp2": -1.297466, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0102.jp2": 0.065692, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0103.jp2": -1.388941, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0104.jp2": -0.316453, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0105.jp2": -0.521335, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0106.jp2": 0.381391, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0107.jp2": -1.259461, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0108.jp2": -0.788214, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0109.jp2": -0.402152, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0110.jp2": 0.086, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0111.jp2": -1.562728, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0112.jp2": -0.180621, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0113.jp2": -0.796296, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0114.jp2": -0.593204, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0115.jp2": -0.809596, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0116.jp2": -0.378683, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0117.jp2": -0.84202, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0118.jp2": -0.530949, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0119.jp2": -0.778718, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0120.jp2": -0.37674, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0121.jp2": -0.828375, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0122.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0123.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0124.jp2": -0.88884, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0125.jp2": -0.251907, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0126.jp2": 0.340178, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0127.jp2": -0.727822, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0128.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0129.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0130.jp2": -0.665189, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0131.jp2": -0.670248, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0132.jp2": 1.459315, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0133.jp2": -1.285537, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0134.jp2": 0.686627, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0135.jp2": -0.969556, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0136.jp2": 0.556492, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0137.jp2": -0.829761, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0138.jp2": 0.146698, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0139.jp2": -0.66922, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0140.jp2": -0.685184, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0141.jp2": 0.189482, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0142.jp2": -0.430263, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0143.jp2": -0.141855, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0144.jp2": 0.048818, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0145.jp2": -1.194541, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0146.jp2": 0.350228, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0147.jp2": -0.57355, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0148.jp2": 0.453018, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0149.jp2": -0.342339, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0150.jp2": -0.47918, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0151.jp2": -0.383089, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0152.jp2": -0.355485, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0153.jp2": 0.007163, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0154.jp2": -0.195253, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0155.jp2": -0.242123, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0156.jp2": -0.040297, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0157.jp2": -1.059879, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0158.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0159.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0160.jp2": 0.194826, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0161.jp2": -0.613963, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0162.jp2": -0.523141, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0163.jp2": -0.664772, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0164.jp2": -0.209925, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0165.jp2": -0.809641, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0166.jp2": 0.267257, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0167.jp2": -0.301357, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0168.jp2": 0.283915, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0169.jp2": -1.022274, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0170.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0171.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0172.jp2": 0.234608, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0173.jp2": -0.977995, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0174.jp2": 0.372834, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0175.jp2": -0.460026, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0176.jp2": 0.52433, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0177.jp2": -1.572609, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0178.jp2": 0.222746, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0179.jp2": -0.195155, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0180.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0181.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0182.jp2": 0.083304, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0183.jp2": -0.836838, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0184.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0185.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0186.jp2": -0.986079, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0187.jp2": -0.4167, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0188.jp2": 0.210182, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0189.jp2": -0.460441, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0190.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0191.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0192.jp2": 0.101728, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0193.jp2": -0.264644, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0194.jp2": 0.101408, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0195.jp2": -1.227284, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0196.jp2": -0.473597, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0197.jp2": -0.404616, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0198.jp2": -0.379893, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0199.jp2": -0.504671, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0200.jp2": -0.772953, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0201.jp2": -0.102495, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0202.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0203.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0204.jp2": -0.02927, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0205.jp2": -1.661085, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0206.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0207.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0208.jp2": 0.568028, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0209.jp2": -1.412106, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0210.jp2": -0.171727, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0211.jp2": -0.584581, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0212.jp2": -0.246451, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0213.jp2": -0.56905, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0214.jp2": -0.819314, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0215.jp2": -0.148974, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0216.jp2": 0.069309, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0217.jp2": -1.761838, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0218.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0219.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0220.jp2": 0.070493, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0221.jp2": -0.54866, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0222.jp2": -0.60354, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0223.jp2": 0.035249, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0224.jp2": -0.945972, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0225.jp2": 0.295806, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0226.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0227.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0228.jp2": 0.320525, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0229.jp2": -0.641589, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0230.jp2": -0.760226, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0231.jp2": -1.178527, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0232.jp2": 0.207668, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0233.jp2": -1.213895, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0234.jp2": -0.401268, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0235.jp2": -1.338679, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0236.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0237.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0238.jp2": -0.411845, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0239.jp2": -0.568852, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0240.jp2": -1.269377, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0241.jp2": -0.086698, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0242.jp2": -0.510477, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0243.jp2": -0.377385, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0244.jp2": -0.908342, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0245.jp2": 0.261442, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0246.jp2": 0.02422, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0247.jp2": -1.593481, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0248.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0249.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0250.jp2": -0.728145, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0251.jp2": -0.690915, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0252.jp2": -1.297179, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0253.jp2": 0.782017, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0254.jp2": -2.185115, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0255.jp2": 0.194607, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0256.jp2": 0.441089, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0257.jp2": -1.430528, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0258.jp2": 0.021169, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0259.jp2": -0.956066, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0260.jp2": -1.371585, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0261.jp2": 0.185111, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0262.jp2": -1.848572, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0263.jp2": 0.019575, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0264.jp2": -0.356098, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0265.jp2": -0.91966, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0266.jp2": -0.521236, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0267.jp2": -1.048207, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0268.jp2": -0.955058, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0269.jp2": -0.882621, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0270.jp2": -1.090903, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0271.jp2": -0.110974, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0272.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0273.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0274.jp2": 0.286739, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0275.jp2": -1.275737, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0276.jp2": -1.115414, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0277.jp2": -0.824142, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0278.jp2": -0.948753, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0279.jp2": 0.209611, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0280.jp2": -1.036455, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0281.jp2": 0.293129, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0282.jp2": -0.503055, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0283.jp2": -0.964247, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0284.jp2": -0.315536, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0285.jp2": -0.775055, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0286.jp2": 0.076105, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0287.jp2": -0.868805, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0288.jp2": -0.95859, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0289.jp2": 0.004971, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0290.jp2": 0.115881, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0291.jp2": -0.673028, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0292.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0293.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0294.jp2": -0.137991, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0295.jp2": -1.1401, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0296.jp2": -0.054121, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0297.jp2": -1.409299, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0298.jp2": 0.498655, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0299.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0300.jp2": -0.203112, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0301.jp2": -1.437744, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0302.jp2": -0.045954, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0303.jp2": -0.985205, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0304.jp2": 0.305984, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0305.jp2": -1.189003, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0306.jp2": 0.251895, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0307.jp2": -1.267726, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0308.jp2": 0.068592, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0309.jp2": -0.881639, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0310.jp2": 0.275935, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0311.jp2": -1.492472, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0312.jp2": -0.984235, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0313.jp2": -0.605334, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0314.jp2": -0.050758, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0315.jp2": -1.396157, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0316.jp2": 0.231316, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0317.jp2": -1.366504, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0318.jp2": 1.271503, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0319.jp2": -1.386063, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0320.jp2": -0.372549, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0321.jp2": -0.062546, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0322.jp2": -0.229188, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0323.jp2": -1.293708, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0324.jp2": 0.164421, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0325.jp2": -1.278951, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0326.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0327.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0328.jp2": 0.761032, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0329.jp2": -1.561781, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0330.jp2": 0.639682, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0331.jp2": -1.986596, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0332.jp2": 0.122203, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0333.jp2": -1.241567, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0334.jp2": 0.443326, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0335.jp2": -1.145554, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0336.jp2": -0.194344, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0337.jp2": -0.739442, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0338.jp2": -0.13698, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0339.jp2": -0.692823, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0340.jp2": -1.243243, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0341.jp2": 0.052592, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0342.jp2": -0.749871, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0343.jp2": -0.208098, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0344.jp2": -0.375465, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0345.jp2": -0.720441, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0346.jp2": 0.033241, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0347.jp2": -1.157737, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0348.jp2": 0.000585, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0349.jp2": -0.637995, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0350.jp2": 0.226645, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0351.jp2": -0.637353, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0352.jp2": -0.168526, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0353.jp2": -0.62389, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0354.jp2": 0.287016, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0355.jp2": -0.721621, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0356.jp2": -0.68073, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0357.jp2": -0.037366, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0358.jp2": 0.10279, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0359.jp2": -0.752894, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0360.jp2": -0.897424, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0361.jp2": -0.481233, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0362.jp2": -0.200383, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0363.jp2": -0.823131, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0364.jp2": -0.740093, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0365.jp2": -0.513183, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0366.jp2": -0.449536, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0367.jp2": -0.802904, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0368.jp2": -0.987324, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0369.jp2": -0.688785, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0370.jp2": -0.545169, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0371.jp2": -0.126942, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0372.jp2": -1.07834, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0373.jp2": -0.466415, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0374.jp2": -1.118551, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0375.jp2": -0.459339, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0376.jp2": -0.801166, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0377.jp2": -0.487689, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0378.jp2": -0.812558, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0379.jp2": -0.625188, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0380.jp2": -0.680018, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0381.jp2": -0.66398, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0382.jp2": 0.387305, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0383.jp2": -1.124724, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0384.jp2": -0.071141, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0385.jp2": -1.6359, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0386.jp2": -0.974347, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0387.jp2": -0.152564, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0388.jp2": -1.352195, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0389.jp2": -0.176403, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0390.jp2": -0.958946, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0391.jp2": -1.395253, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0392.jp2": 0.00437, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0393.jp2": -0.297848, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0394.jp2": -0.644678, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0395.jp2": -1.528794, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0396.jp2": -1.600125, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0397.jp2": -0.702771, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0398.jp2": -0.74933, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0399.jp2": -0.821102, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0400.jp2": -1.576151, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0401.jp2": -0.204667, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0402.jp2": -0.607734, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0403.jp2": -1.560294, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0404.jp2": -1.519811, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0405.jp2": -0.591377, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0406.jp2": -0.521331, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0407.jp2": -1.518291, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0408.jp2": -1.274412, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0409.jp2": -1.147971, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0410.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0411.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0412.jp2": -0.530896, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0413.jp2": -0.562244, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0414.jp2": -1.706553, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0415.jp2": -0.112699, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0416.jp2": 0.451932, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0417.jp2": -2.031824, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0418.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0419.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0420.jp2": -1.306819, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0421.jp2": -0.871802, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0422.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0423.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0424.jp2": -1.039837, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0425.jp2": -0.637287, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0426.jp2": -1.066849, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0427.jp2": -0.483952, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0428.jp2": -0.506089, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0429.jp2": -0.214576, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0430.jp2": -1.465321, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0431.jp2": -0.138951, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0432.jp2": -1.025354, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0433.jp2": 0.091728, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0434.jp2": -0.838385, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0435.jp2": -0.577404, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0436.jp2": -0.501936, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0437.jp2": -0.308228, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0438.jp2": 0.022878, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0439.jp2": -1.298431, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0440.jp2": -0.338487, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0441.jp2": -0.252054, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0442.jp2": -0.068336, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0443.jp2": -0.398182, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0444.jp2": -1.252411, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0445.jp2": -0.468866, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0446.jp2": -0.443804, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0447.jp2": -0.460208, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0448.jp2": -1.185488, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0449.jp2": -1.44975, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0450.jp2": -0.636964, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0451.jp2": -1.052253, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0452.jp2": -0.549691, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0453.jp2": -1.651385, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0454.jp2": -0.585399, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0455.jp2": -0.415903, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0456.jp2": -0.920401, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0457.jp2": -0.640684, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0458.jp2": -0.811416, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0459.jp2": -0.912899, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0460.jp2": -0.472099, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0461.jp2": -0.788395, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0462.jp2": -0.416882, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0463.jp2": -0.155589, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0464.jp2": -0.400852, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0465.jp2": -1.285892, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0466.jp2": 0.00952, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0467.jp2": -1.27462, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0468.jp2": -1.159243, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0469.jp2": 0.217016, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0470.jp2": -0.265773, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0471.jp2": -0.692479, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0472.jp2": -1.304505, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0473.jp2": -0.267446, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0474.jp2": -0.796075, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0475.jp2": -0.982241, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0476.jp2": 0.055999, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0477.jp2": -1.001288, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0478.jp2": 0.38302, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0479.jp2": -0.591924, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0480.jp2": -0.0766, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0481.jp2": -1.041149, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0482.jp2": 0.100632, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0483.jp2": -1.466827, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0484.jp2": 0.342254, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0485.jp2": -0.815833, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0486.jp2": 0.370914, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0487.jp2": -0.922958, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0488.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0489.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0490.jp2": -0.310033, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0491.jp2": -0.191739, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0492.jp2": 0.230915, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0493.jp2": -1.166453, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0494.jp2": 0.053269, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0495.jp2": -0.856971, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0496.jp2": -0.75276, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0497.jp2": -0.394321, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0498.jp2": -1.282221, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0499.jp2": -0.88363, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0500.jp2": -1.24095, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0501.jp2": 0.312799, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0502.jp2": 0.091817, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0503.jp2": -1.271618, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0504.jp2": -0.756872, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0505.jp2": -0.576024, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0506.jp2": -0.570669, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0507.jp2": 0.398002, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0508.jp2": -1.3193, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0509.jp2": -0.951189, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0510.jp2": -0.019303, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0511.jp2": -0.571978, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0512.jp2": -1.063291, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0513.jp2": -0.742199, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0514.jp2": -0.954465, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0515.jp2": -0.494129, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0516.jp2": -0.522993, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0517.jp2": -0.412039, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0518.jp2": 0.197334, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0519.jp2": -1.054598, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0520.jp2": 0.258451, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0521.jp2": -1.52146, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0522.jp2": -0.970928, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0523.jp2": -0.056466, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0524.jp2": -0.876442, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0525.jp2": 0.120622, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0526.jp2": 0.12558, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0527.jp2": -1.624084, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0528.jp2": 0.600219, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0529.jp2": -1.076088, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0530.jp2": -1.896904, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0531.jp2": -0.227928, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0532.jp2": -0.086408, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0533.jp2": -0.230668, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0534.jp2": 0.117425, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0535.jp2": -0.655492, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0536.jp2": 0.471889, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0537.jp2": -1.174358, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0538.jp2": -0.568347, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0539.jp2": 0.039728, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0540.jp2": -0.379104, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0541.jp2": -0.596453, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0542.jp2": -0.751072, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0543.jp2": -0.688095, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0544.jp2": -0.090639, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0545.jp2": -0.955204, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0546.jp2": -0.597216, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0547.jp2": -0.589605, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0548.jp2": 0.176719, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0549.jp2": -1.486819, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0550.jp2": 0.377205, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0551.jp2": -1.126776, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0552.jp2": -0.013983, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0553.jp2": -0.713973, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0554.jp2": -0.217402, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0555.jp2": -0.168513, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0556.jp2": -0.405045, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0557.jp2": -0.591978, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0558.jp2": -0.296226, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0559.jp2": -1.243209, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0560.jp2": -0.43746, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0561.jp2": -0.849983, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0562.jp2": 0.204962, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0563.jp2": -1.028021, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0564.jp2": -0.233809, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0565.jp2": -0.568453, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0566.jp2": -0.057284, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0567.jp2": -1.29928, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0568.jp2": -0.845135, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0569.jp2": -1.325861, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0570.jp2": -0.937193, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0571.jp2": -0.543895, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0572.jp2": -0.311177, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0573.jp2": -0.146878, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0574.jp2": -0.140776, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0575.jp2": -0.574009, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0576.jp2": -0.017843, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0577.jp2": -0.384751, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0578.jp2": -1.136201, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0579.jp2": 0.104749, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0580.jp2": -0.417904, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0581.jp2": -0.47734, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0582.jp2": 0.340861, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0583.jp2": -1.636503, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0584.jp2": 1.03962, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0585.jp2": -2.508182, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0586.jp2": -0.62494, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0587.jp2": -0.028007, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0588.jp2": -0.754887, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0589.jp2": 0.282256, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0590.jp2": 1.237581, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0591.jp2": -2.608264, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0592.jp2": 0.459942, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0593.jp2": -2.00325, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0594.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0595.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0596.jp2": -1.166883, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0597.jp2": 0.297582, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0598.jp2": -0.841238, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0599.jp2": 0.094736, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0600.jp2": 0.100603, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0601.jp2": -1.990874, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0602.jp2": -1.118144, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0603.jp2": -0.754738, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0604.jp2": -0.779828, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0605.jp2": -0.192474, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0606.jp2": -1.258435, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0607.jp2": -0.065001, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0608.jp2": 0.855557, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0609.jp2": -1.372495, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0610.jp2": -1.000033, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0611.jp2": -0.173957, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0612.jp2": -1.418147, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0613.jp2": -0.352624, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0614.jp2": -0.938862, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0615.jp2": 0.135802, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0616.jp2": -0.915684, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0617.jp2": 0.526074, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0618.jp2": -0.401002, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0619.jp2": -0.807493, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0620.jp2": -0.138656, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0621.jp2": -0.446616, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0622.jp2": -0.172536, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0623.jp2": -0.921205, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0624.jp2": -0.380997, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0625.jp2": -1.041319, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0626.jp2": -1.274778, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0627.jp2": -1.031655, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0628.jp2": -0.706762, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0629.jp2": -1.754279, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0630.jp2": -0.511907, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0631.jp2": -0.945742, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0632.jp2": -0.700977, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0633.jp2": -0.79927, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0634.jp2": -0.229823, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0635.jp2": -1.915864, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0636.jp2": 0.152496, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0637.jp2": -1.627661, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0638.jp2": -0.166567, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0639.jp2": -1.161494, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0640.jp2": -1.583671, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0641.jp2": -0.727707, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0642.jp2": -0.993404, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0643.jp2": -0.20351, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0644.jp2": 0.521139, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0645.jp2": -1.324837, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0646.jp2": -0.026406, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0647.jp2": -1.629655, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0648.jp2": -0.430139, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0649.jp2": -0.243163, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0650.jp2": -0.836833, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0651.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0652.jp2": -0.456501, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0653.jp2": -1.017454, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0654.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0655.jp2": null, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0656.jp2": 0.630554, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0657.jp2": -1.147265, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0658.jp2": -0.307987, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0659.jp2": -1.164596, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0660.jp2": 0.197662, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0661.jp2": -1.152612, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0662.jp2": -3.052315, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0663.jp2": 1.745847, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0664.jp2": -1.199451, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0665.jp2": -0.559418, "bim_early-english-books-1641-1700_euclids-elements-of-geo_euclid_1661_0666.jp2": null}},"server":"ia801507.us.archive.org","uniq":1949170292,"workable_servers":["ia801507.us.archive.org","ia601507.us.archive.org"]}

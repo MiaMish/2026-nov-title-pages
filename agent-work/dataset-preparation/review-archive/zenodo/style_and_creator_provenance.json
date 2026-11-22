@@ -1,0 +1,31 @@
+{
+  "reference_url": "https://zenodo.org/records/21346098",
+  "retrieval_date": "2026-11-22",
+  "public_response_sha256": "3c836effc6364bbc3d6a9a88627554039644d0d88fcc619e7d10df87b07d2b8d",
+  "previous_style_fields": {
+    "title": "Dataset of Dotted Lines in Early Modern Editions of Euclid's Elements and Related Works",
+    "creators": [
+      {
+        "name": "MiaMish",
+        "affiliation": null
+      }
+    ],
+    "contributors": null,
+    "version": "v1.0.0",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "keywords": [
+      "Euclid",
+      "Elements",
+      "history of mathematics",
+      "early modern",
+      "mathematical diagrams",
+      "book history",
+      "digital humanities",
+      "history of science",
+      "visual culture"
+    ]
+  },
+  "author_override": "Author explicitly selects creator form Joskowicz, Mia; omit affiliation and ORCID as in reference record. Version style v1.0.0."
+}

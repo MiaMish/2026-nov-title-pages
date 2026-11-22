@@ -1,6 +1,6 @@
 {
   "historical_predicates_checked": 30856,
-  "published_predicates_checked": 28804,
+  "published_predicates_checked": 29146,
   "historical_predicate_mismatches": 0,
   "own_item_disagreements": [
     {
@@ -238,6 +238,6 @@
       "own_item_value": "no"
     }
   ],
-  "evidence_links": 4004,
+  "evidence_links": 4060,
   "evidence_meaning": "Recovered-rule lexical triggers in uniquely aligned literal transcription spans, with the original field restriction preserved; not a documented human semantic review or proof of source-copy identity."
 }

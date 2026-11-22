@@ -57,7 +57,9 @@ person_2642ad4a63559af4,Nasir al-Din al-Tusi,Literal frozen bibliographic name; 
 person_26e0ec5dfeefdaaa,Andreas Arzet,Literal frozen bibliographic name; authority disambiguation not established.
 person_26e292d5f7f55341,Emanuel Maignan,Literal frozen bibliographic name; authority disambiguation not established.
 person_26fbd638bb6fa40f,Valentin Mennher,Literal frozen bibliographic name; authority disambiguation not established.
+person_2730781fa53bc88c,Psellus,Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred.
 person_276703ec8cf74408,Heinrich Hofmann,Literal frozen bibliographic name; authority disambiguation not established.
+person_27901eb71c91f5b6,Petrus Cazraeus,Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred.
 person_2880b8b1c3eee73f,Josephus Justus Scaliger,Literal frozen bibliographic name; authority disambiguation not established.
 person_29073e96a2d1f29d,François Viète,Literal frozen bibliographic name; authority disambiguation not established.
 person_292c6d118b9f9034,Sébastien Le Clerc,Literal frozen bibliographic name; authority disambiguation not established.
@@ -69,6 +71,7 @@ person_2f2e8619e424264d,Robert Recorde,Literal frozen bibliographic name; author
 person_2f9eb7c03ae61e61,Gemma Frisius,Literal frozen bibliographic name; authority disambiguation not established.
 person_30d390ec47f99eef,Simon Stevin,Literal frozen bibliographic name; authority disambiguation not established.
 person_30e16945f18109df,Jacques Chauvet,Literal frozen bibliographic name; authority disambiguation not established.
+person_317bef4f11c7be8b,Sieur de la Fontaine,Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred.
 person_327998a455f84737,John Hawkins,Literal frozen bibliographic name; authority disambiguation not established.
 person_33354f9676466418,Giuseppe Malombra,Literal frozen bibliographic name; authority disambiguation not established.
 person_33bcb8b4f58dfc85,Lorenzo Forestani,Literal frozen bibliographic name; authority disambiguation not established.
@@ -163,9 +166,9 @@ person_6578f6c507362c01,Augustin Hirschvogel,Literal frozen bibliographic name; 
 person_6665c73dc9835634,Wolfgang Schmid,Literal frozen bibliographic name; authority disambiguation not established.
 person_6781c40d25940b6a,Marin Mersenne (?),Literal frozen bibliographic name; authority disambiguation not established.
 person_69beecb2fb940126,Jacques de Billy,Literal frozen bibliographic name; authority disambiguation not established.
+person_6a7afa9c97a0ea97,Robert Hues,Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred.
 person_6b4034040d02b135,Simon Grynaeus,Literal frozen bibliographic name; authority disambiguation not established.
 person_6b8d44f4ac882f1c,Edmund Wingate,Literal frozen bibliographic name; authority disambiguation not established.
-person_6c3eb2f096fb1093,Benjamin Bramer,Literal frozen bibliographic name; authority disambiguation not established.
 person_6d8e08c37218e10c,Jacobo Kresa,Literal frozen bibliographic name; authority disambiguation not established.
 person_6ea7af957667ac19,Johann Lanz,Literal frozen bibliographic name; authority disambiguation not established.
 person_707c883347963fa9,Levinus Hulsius,Literal frozen bibliographic name; authority disambiguation not established.
@@ -212,7 +215,6 @@ person_8897745856e39b92,Denis Henrion,Literal frozen bibliographic name; authori
 person_89ce163c31151f91,Alain Manesson Mallet,Literal frozen bibliographic name; authority disambiguation not established.
 person_89d4030197cbf384,Giovanni Camillo Glorioso,Literal frozen bibliographic name; authority disambiguation not established.
 person_8a757943870a554f,Jean Baptiste Morin,Literal frozen bibliographic name; authority disambiguation not established.
-person_8be255b473e729c5,Jean Merliers,Literal frozen bibliographic name; authority disambiguation not established.
 person_8cb2a7fa0894f478,Wenzel Jamnitzer,Literal frozen bibliographic name; authority disambiguation not established.
 person_8e51434ce9ef498b,Pierre Gautruche,Literal frozen bibliographic name; authority disambiguation not established.
 person_92b540e4caacb9ee,Jourdain de Séverac,Literal frozen bibliographic name; authority disambiguation not established.
@@ -289,6 +291,7 @@ person_c4b85caadedb0c6d,Guarino Guarini,Literal frozen bibliographic name; autho
 person_c4c4019e4cb20a6a,Jacques Rohault,Literal frozen bibliographic name; authority disambiguation not established.
 person_c5a69d414cf43249,Angelo Caiani,Literal frozen bibliographic name; authority disambiguation not established.
 person_c7150cfdafac37af,Gerrit Janszoon Vos,Literal frozen bibliographic name; authority disambiguation not established.
+person_c734767310210b4e,Boethius,Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred.
 person_c83614db19de1b3b,Sebastian Curtius,Literal frozen bibliographic name; authority disambiguation not established.
 person_c920467364bc7489,Pietro Mengoli,Literal frozen bibliographic name; authority disambiguation not established.
 person_ca1ff0c9662dda94,Francesco Maurolico,Literal frozen bibliographic name; authority disambiguation not established.
@@ -322,6 +325,7 @@ person_dbda45d5ecc59e24,Didier Dounot,Literal frozen bibliographic name; authori
 person_dc0ec55ca22e5b24,Giovanni Scala,Literal frozen bibliographic name; authority disambiguation not established.
 person_dc1c8b60cead8846,Erhard Ratdolt,Literal frozen bibliographic name; authority disambiguation not established.
 person_dcbb7896f61fc399,Edmund Scarburgh,Literal frozen bibliographic name; authority disambiguation not established.
+person_de8e5b4d2bbeb318,Jean de Merliers,Literal source-corrected bibliographic name; authority disambiguation not established.
 person_deafe00293d38b49,Henry Phillippes,Literal frozen bibliographic name; authority disambiguation not established.
 person_df8c27694379d2fa,Jacques Lefèvre d'Étaples,Literal frozen bibliographic name; authority disambiguation not established.
 person_e0775d93cde364d4,Vincenzio Viviani,Literal frozen bibliographic name; authority disambiguation not established.

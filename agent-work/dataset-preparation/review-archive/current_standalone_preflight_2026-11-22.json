@@ -1,0 +1,7 @@
+{
+  "status": "working preflight; substantive author decisions pending, not final release validation",
+  "standalone_without_review_or_original_checkout": true,
+  "byte_identical_rebuild": true,
+  "files": 913,
+  "validation": "Skipped repeat validation during byte-difference diagnosis"
+}

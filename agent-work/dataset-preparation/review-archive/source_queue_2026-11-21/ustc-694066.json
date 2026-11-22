@@ -1,0 +1,526 @@
+{
+  "errors": {},
+  "auth": {
+    "user": null
+  },
+  "ziggy": {
+    "url": "https://www.ustc.ac.uk",
+    "port": null,
+    "defaults": [],
+    "routes": {
+      "ignition.healthCheck": {
+        "uri": "_ignition/health-check",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "ignition.executeSolution": {
+        "uri": "_ignition/execute-solution",
+        "methods": [
+          "POST"
+        ]
+      },
+      "ignition.shareReport": {
+        "uri": "_ignition/share-report",
+        "methods": [
+          "POST"
+        ]
+      },
+      "ignition.scripts": {
+        "uri": "_ignition/scripts/{script}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "script"
+        ]
+      },
+      "ignition.styles": {
+        "uri": "_ignition/styles/{style}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "style"
+        ]
+      },
+      "nova.api.": {
+        "uri": "nova-api/{resource}/{resourceId}/attach-morphed/{relatedResource}",
+        "methods": [
+          "POST"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId",
+          "relatedResource"
+        ]
+      },
+      "nova.api.start-nova-impersonation": {
+        "uri": "nova-api/impersonate",
+        "methods": [
+          "POST"
+        ]
+      },
+      "nova.api.stop-nova-impersonation": {
+        "uri": "nova-api/impersonate",
+        "methods": [
+          "DELETE"
+        ]
+      },
+      "nova.pages.login": {
+        "uri": "cicero/login",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "nova.login": {
+        "uri": "cicero/login",
+        "methods": [
+          "POST"
+        ]
+      },
+      "nova.logout": {
+        "uri": "cicero/logout",
+        "methods": [
+          "POST"
+        ]
+      },
+      "nova.pages.password.email": {
+        "uri": "cicero/password/reset",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "nova.password.email": {
+        "uri": "cicero/password/email",
+        "methods": [
+          "POST"
+        ]
+      },
+      "nova.pages.password.reset": {
+        "uri": "cicero/password/reset/{token}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "token"
+        ]
+      },
+      "nova.password.reset": {
+        "uri": "cicero/password/reset",
+        "methods": [
+          "POST"
+        ]
+      },
+      "nova.pages.403": {
+        "uri": "cicero/403",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "nova.pages.404": {
+        "uri": "cicero/404",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "nova.pages.home": {
+        "uri": "cicero",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "nova.pages.dashboard": {
+        "uri": "cicero/dashboard",
+        "methods": [
+          "GET",
+          "HEAD",
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE",
+          "OPTIONS"
+        ]
+      },
+      "nova.pages.dashboard.custom": {
+        "uri": "cicero/dashboards/{name}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "name"
+        ]
+      },
+      "nova.pages.index": {
+        "uri": "cicero/resources/{resource}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource"
+        ]
+      },
+      "nova.pages.create": {
+        "uri": "cicero/resources/{resource}/new",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource"
+        ]
+      },
+      "nova.pages.detail": {
+        "uri": "cicero/resources/{resource}/{resourceId}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId"
+        ]
+      },
+      "nova.pages.edit": {
+        "uri": "cicero/resources/{resource}/{resourceId}/edit",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId"
+        ]
+      },
+      "nova.pages.replicate": {
+        "uri": "cicero/resources/{resource}/{resourceId}/replicate",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId"
+        ]
+      },
+      "nova.pages.lens": {
+        "uri": "cicero/resources/{resource}/lens/{lens}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "lens"
+        ]
+      },
+      "nova.pages.attach": {
+        "uri": "cicero/resources/{resource}/{resourceId}/attach/{relatedResource}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId",
+          "relatedResource"
+        ]
+      },
+      "nova.pages.edit-attached": {
+        "uri": "cicero/resources/{resource}/{resourceId}/edit-attached/{relatedResource}/{relatedResourceId}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "resource",
+          "resourceId",
+          "relatedResource",
+          "relatedResourceId"
+        ]
+      },
+      "home": {
+        "uri": "/",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "about": {
+        "uri": "about",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "conference": {
+        "uri": "conference",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "contact": {
+        "uri": "contact",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "explore": {
+        "uri": "explore",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "news": {
+        "uri": "news",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "post": {
+        "uri": "news/{slug}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "slug"
+        ]
+      },
+      "search": {
+        "uri": "search",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "teaching": {
+        "uri": "teaching",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "team": {
+        "uri": "team",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "login": {
+        "uri": "login",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "password.request": {
+        "uri": "forgot-password",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "password.email": {
+        "uri": "forgot-password",
+        "methods": [
+          "POST"
+        ]
+      },
+      "password.reset": {
+        "uri": "reset-password/{token}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "token"
+        ]
+      },
+      "password.update": {
+        "uri": "reset-password",
+        "methods": [
+          "POST"
+        ]
+      },
+      "verification.notice": {
+        "uri": "verify-email",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "verification.verify": {
+        "uri": "verify-email/{id}/{hash}",
+        "methods": [
+          "GET",
+          "HEAD"
+        ],
+        "parameters": [
+          "id",
+          "hash"
+        ]
+      },
+      "verification.send": {
+        "uri": "email/verification-notification",
+        "methods": [
+          "POST"
+        ]
+      },
+      "password.confirm": {
+        "uri": "confirm-password",
+        "methods": [
+          "GET",
+          "HEAD"
+        ]
+      },
+      "logout": {
+        "uri": "logout",
+        "methods": [
+          "POST"
+        ]
+      }
+    }
+  },
+  "edition": {
+    "id": 432168,
+    "status": "Publish",
+    "status_detail": null,
+    "type": "Book",
+    "sn": "694066",
+    "heading": null,
+    "author_role_1": "Principal Author",
+    "author_name_1": "Pfinzing, Paul",
+    "author_role_2": null,
+    "author_name_2": null,
+    "author_role_3": null,
+    "author_name_3": null,
+    "author_role_4": null,
+    "author_name_4": "",
+    "author_role_5": "",
+    "author_name_5": "",
+    "author_role_6": "",
+    "author_name_6": "",
+    "author_role_7": "",
+    "author_name_7": "",
+    "author_role_8": "",
+    "author_name_8": "",
+    "std_title": "Soli deo gloria. Ein schoener kurtzer extract der geometriae unnd perspectiuae wie die perspectiua ohne geometria nicht sein kan hernacher wie die perspectiua in ihren wercken auff drey weg zuverstehen. Welches alles den alten authoribus zu ehren damit derselben nicht vergessen werde inn diesen extract von newem allen liebhabern dieser kunst zum besten verfast ist",
+    "std_imprint": "[Nürnberg, durch Valentin Fuhrmann], 1599",
+    "std_colophon": null,
+    "country": "Germany",
+    "region": "Holy Roman Empire",
+    "place": "Nürnberg",
+    "printer_name_1": "Fuhrmann, Valentin",
+    "printer_name_2": null,
+    "printer_name_3": null,
+    "printer_name_4": null,
+    "year": "1599",
+    "format": "2°",
+    "pagination": "pp. [1] 15 [1] 13",
+    "signatures": null,
+    "fingerprint_LOC": null,
+    "fingerprint_STCN": null,
+    "classification_1": "Mathematics",
+    "classification_2": "Art and Architecture",
+    "classification_3": null,
+    "classification_4": null,
+    "language_1": "German",
+    "language_2": null,
+    "language_3": null,
+    "language_4": null,
+    "female_author": 0,
+    "female_printer": 0,
+    "created_by": "",
+    "updated_by": "",
+    "created_at": null,
+    "updated_at": "2023-10-25T08:03:59.000000Z"
+  },
+  "notes": [],
+  "copies": [
+    {
+      "id": 3733753,
+      "shelfmark": "JH.Ma.f.5",
+      "name": "Staatsbibliothek",
+      "city": "Bamberg",
+      "country": "Germany",
+      "icon": "country-flags/de.png"
+    },
+    {
+      "id": 6837995,
+      "shelfmark": null,
+      "name": "Universitätsbibliothek",
+      "city": "Bamberg",
+      "country": "Germany",
+      "icon": "country-flags/de.png"
+    },
+    {
+      "id": 3518135,
+      "shelfmark": "",
+      "name": "Universitätsbibliothek",
+      "city": "Jena",
+      "country": "Germany",
+      "icon": "country-flags/de.png"
+    },
+    {
+      "id": 3518137,
+      "shelfmark": "",
+      "name": "Bayerische Staatsbibliothek",
+      "city": "München",
+      "country": "Germany",
+      "icon": "country-flags/de.png"
+    },
+    {
+      "id": 3518134,
+      "shelfmark": "",
+      "name": "Herzog August Bibliothek",
+      "city": "Wolfenbüttel",
+      "country": "Germany",
+      "icon": "country-flags/de.png"
+    },
+    {
+      "id": 3518136,
+      "shelfmark": "",
+      "name": "Országos Széchényi Könyvtár (National Széchényi Library)",
+      "city": "Budapest",
+      "country": "Hungary",
+      "icon": "country-flags/hu.png"
+    }
+  ],
+  "references": [
+    {
+      "id": 506902,
+      "ustc_edition_sn": "694066",
+      "ustc_reference_code": "VD 16",
+      "title": "Verzeichnis der Drucke des 16. Jahrhunderts",
+      "detail": "P 2375",
+      "link": "http://gateway-bayern.de/VD16+P+2375"
+    }
+  ],
+  "contemp": [],
+  "digitisations": [
+    {
+      "ustc_edition_sn": "694066",
+      "provider": "Bavarian Library Network (BVB)",
+      "url": "http://bvbm1.bib-bvb.de/webclient/DeliveryManager?pid=162690&amp;custom_att_2=simple_viewer"
+    }
+  ],
+  "pageName": "Edition",
+  "canEdit": false
+}

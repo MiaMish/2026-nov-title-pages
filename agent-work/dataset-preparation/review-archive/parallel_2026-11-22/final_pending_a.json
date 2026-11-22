@@ -1,0 +1,400 @@
+{
+  "items": {
+    "bib-155": {
+      "item_id": "bib-155",
+      "year": "1503",
+      "languages": "Latin",
+      "source_comparison_status": "matched",
+      "witness": {
+        "source_url": "https://www.google.com/books/edition/Margarita_philosophica/VVEqTJwyCbUC",
+        "facsimile_url": "https://www.google.com/books/edition/Margarita_philosophica/VVEqTJwyCbUC",
+        "image_filename": "bib-155_tp.png",
+        "image_sha256": "fb73a36cdb09c89c432e6f070eed0e38a166557b539bda15015c71a6ef3fa81f",
+        "review_reference": "scripts/inputs/source_comparison.json#/items/bib-155",
+        "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "7d12d8a3ab1815e79458defeea5fe850969604319cb20f4b13f9bac5f41a13ba",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit Euclid name in printed woodcut figure label beside liberal-arts diagram.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          },
+          "subtype": "iconographic_label",
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "euclid_relation": {
+          "value": "foundational_reference",
+          "rationale": "Author confirms printed EUCLIDES label in liberal-arts allegory qualifies as a foundational authority reference; no Euclidean work or textual component is inferred.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          },
+          "subtype": "iconographic_label",
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Whole coloured woodcut/title leaf visually read, including arts/philosophy names and authorities; no advertised Euclidean book, proofs, correction, translation, method, practical task, reader group, benefit or contributor credential. Labelled fathers not contributor affiliations.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": "fb73a36cdb09c89c432e6f070eed0e38a166557b539bda15015c71a6ef3fa81f",
+        "notes": "Both methods assessed from this own leaf; no historical marker or representative inheritance."
+      },
+      "review_date": "2026-11-22"
+    },
+    "ustc-49": {
+      "item_id": "ustc-49",
+      "year": "1630",
+      "languages": "French",
+      "source_comparison_status": "corrected",
+      "witness": {
+        "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k5823709j",
+        "facsimile_url": "https://gallica.bnf.fr/ark:/12148/bpt6k5823709j",
+        "image_filename": "ustc-49_tp.jpeg",
+        "image_sha256": "40e0eb6d198948cd153965b82305ac402e4c327fd883de427172c3fc318035c7",
+        "review_reference": "scripts/inputs/source_comparison.json#/items/ustc-49",
+        "visual_method": "Whole selected leaf read directly in this session; contact display and full transcription used together, with individual enlargement when needed. Own-file SHA-256 checked.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "1c8e5506046ce65781ae3e25d99ef13989dbfcb33f7eec8dae3de7b23fb65eff",
+      "decisions": {
+        "euclid_named": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "euclid_relation": {
+          "value": "none",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit made French.",
+          "evidence": {
+            "wording": "MIS EN FRANCOIS",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 51,
+            "end_offset": 66
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit commentary.",
+          "evidence": {
+            "wording": "COMMENTEZ",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 68,
+            "end_offset": 77
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit added Poristic/Exegetic examples.",
+          "evidence": {
+            "wording": "augmentez des exemples",
+            "locator": "Visually read on identified image; no unique literal transcription alignment.",
+            "alignment_status": "image_only"
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole identified leaf read under approved-2; no qualifying wording for this category. Own complete title leaf read including lower imprint and diagram; no printed date on this leaf, established identity retained. No Euclid, philological procedure, proof, ease, task, readers or office; Augustine bookseller location not contributor order.",
+          "evidence": {
+            "locator": "Whole legible selected printed title leaf inspected, 22 November 2026; handwriting, device text and incidental motto languages excluded."
+          }
+        },
+        "algebraic_content": {
+          "value": "uncertain",
+          "rationale": "Author retains uncertainty for version1: technical Viète Zetetiques/Poristic/Exegetic/Analytic terms and treatment in numbers or lines may denote algebraic content/procedure, but this own leaf does not settle the narrow explicit-algebra reading. No certainty inferred from external knowledge of Viète.",
+          "evidence": {
+            "wording": "ZETETIQVES",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 20,
+            "end_offset": 30
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        },
+        "symbolic_method": {
+          "value": "uncertain",
+          "rationale": "Author retains uncertainty for version1: technical Viète Zetetiques/Poristic/Exegetic/Analytic terms and treatment in numbers or lines may denote algebraic content/procedure, but this own leaf does not settle the narrow explicit-algebra reading. No certainty inferred from external knowledge of Viète.",
+          "evidence": {
+            "wording": "traité en Nombres\nou en Lignes",
+            "locator": "Printed wording on this item’s own inspected title leaf.",
+            "start_offset": 198,
+            "end_offset": 228
+          },
+          "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": "40e0eb6d198948cd153965b82305ac402e4c327fd883de427172c3fc318035c7",
+        "notes": "Both methods assessed from this own leaf; no historical marker or representative inheritance."
+      },
+      "review_date": "2026-11-22"
+    }
+  }
+}

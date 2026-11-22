@@ -107,37 +107,37 @@
       "item_id": "144JC3",
       "feature": "base_content",
       "phrase": "DELLA NVOVA GEOMETRIA DI FRANC. PATRICI LIBRI XV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "144JC3",
       "feature": "content_description",
       "phrase": "Ne’ quali con mirabile ordine, e con dimostra- zioni à marauiglia più facili, e più forti del le vſate si vede che le Matematiche per via Regia, e più piana che da gli antichi fatto non si è, si possono trattare",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "144JC3",
       "feature": "date_in_imprint",
       "phrase": "1587",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "144JC3",
       "feature": "dedicatee_name",
       "phrase": "SERENISSIMO CARLO EMANVELE DVCA DI SAVOIA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "144JC3",
       "feature": "location_in_imprint",
       "phrase": "FERRARA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "144JC3",
       "feature": "publisher_in_imprint",
       "phrase": "Vittorio Baldini Stampator Ducale",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "1QQS64",
@@ -587,19 +587,19 @@
       "item_id": "5J1UUA",
       "feature": "action_verbs",
       "phrase": "Reueue",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
       "feature": "action_verbs",
       "phrase": "augmentee",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
       "feature": "base_content",
       "phrase": "L'ARITHMETIQVE ENTIERE ET ABREGEE",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
@@ -611,25 +611,25 @@
       "item_id": "5J1UUA",
       "feature": "dedicatee_name",
       "phrase": "ROY DE POLOGNE ESLEY",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
       "feature": "edition_details",
       "phrase": "Reueue & augmentee par le mesme Forcadel",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
       "feature": "editor_description",
       "phrase": "LECTEVR DV ROY EZ MATHEMATIQVES",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
       "feature": "editor_name",
       "phrase": "P. FORCADEL",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "5J1UUA",
@@ -1280,54 +1280,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ABSZLW",
-      "feature": "action_verbs",
-      "phrase": "beschrieben",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "action_verbs",
-      "phrase": "erzehlet",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "action_verbs",
-      "phrase": "geziert",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXX",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "enriched_with",
-      "phrase": "vielen Kupfferstücken",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "enriched_with",
-      "phrase": "einem noht-wendigen Register",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "location_in_imprint",
-      "phrase": "Amsterdam",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ABSZLW",
-      "feature": "publisher_in_imprint",
-      "phrase": "Johan Janson",
-      "alignment": "no_title_text"
-    },
-    {
       "item_id": "AVXGNJ",
       "feature": "action_verbs",
       "phrase": "Getruckt",
@@ -1961,67 +1913,67 @@
       "item_id": "Amsterdam_1652",
       "feature": "action_verbs",
       "phrase": "Restiuit",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "action_verbs",
       "phrase": "explicavit",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "date_in_imprint",
       "phrase": "M DC LII",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "destination_language",
       "phrase": "GRÆCE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "destination_language",
       "phrase": "LATINE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "editor_name",
       "phrase": "MARCVS MEIBOMIVS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "enriched_with",
       "phrase": "Notis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "location_in_imprint",
       "phrase": "AMSTELODAMI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "origin_language",
       "phrase": "GRÆCE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "origin_language",
       "phrase": "LATINE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1652",
       "feature": "publisher_in_imprint",
       "phrase": "Apud Ludovicum Elzevirium",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Amsterdam_1660",
@@ -4205,85 +4157,85 @@
       "item_id": "Bamberg_1677",
       "feature": "action_verbs",
       "phrase": "digesta",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "action_verbs",
       "phrase": "disposita",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "action_verbs",
       "phrase": "Additis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "action_verbs",
       "phrase": "Accesserunt",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "audience",
       "phrase": "quivis, vel mediocri præditus ingenio",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "bound_with",
       "phrase": "THEORESES MECHANICÆ NOVÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "bound_with_minimal",
       "phrase": "THEORESES MECHANICÆ NOVÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "date_in_imprint",
       "phrase": "M. DC. LXXVII",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "editor_description",
       "phrase": "REGIS -CURIANI, E SOCIETATE JESU",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "editor_name",
       "phrase": "P. GASPARIS SCHOTTI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "enriched_with",
       "phrase": "Additis INDICIBUS locupletissimis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "institutions",
       "phrase": "ejusdem SOCIETATIS IESU Gymnasio Matheseos",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "location_in_imprint",
       "phrase": "BAMBERGÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Bamberg_1677",
       "feature": "publisher_in_imprint",
       "phrase": "JOH. MARTINI SCHÖNWETTERI, Bibliopolæ Franco-furtensis",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Barcelona_1698",
@@ -7235,13 +7187,13 @@
       "item_id": "Cologne_1591",
       "feature": "action_verbs",
       "phrase": "Accessit",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "action_verbs",
       "phrase": "editi",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
@@ -7259,13 +7211,13 @@
       "item_id": "Cologne_1591",
       "feature": "action_verbs",
       "phrase": "illustrati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "action_verbs",
       "phrase": "locupletati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
@@ -7277,31 +7229,31 @@
       "item_id": "Cologne_1591",
       "feature": "base_content",
       "phrase": "EVCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "bound_with",
       "phrase": "de SOLIDORVM REGVLARIVM",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "bound_with",
       "phrase": "XVI",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "bound_with_minimal",
       "phrase": "SOLIDORVM REGVLARIVM",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "content_description",
       "phrase": "Omnes perspicuis DEMONSTRATIONIBVS, accuratisque SCHOLIIS illustrati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
@@ -7319,19 +7271,19 @@
       "item_id": "Cologne_1591",
       "feature": "edition_details",
       "phrase": "Nunc tertiò editi, ac multarum rerum accessione locupletati",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "editor_description",
       "phrase": "è Societate IESV",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "editor_name",
       "phrase": "CHRISTOPHORO CLAVIO BAMBERGENSI",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
@@ -7343,19 +7295,19 @@
       "item_id": "Cologne_1591",
       "feature": "elements_designation",
       "phrase": "EVCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "enriched_with",
       "phrase": "ac multarum rerum accessione locupletati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
       "feature": "institutions",
       "phrase": "Societate IESV",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1591",
@@ -7373,7 +7325,7 @@
       "item_id": "Cologne_1591",
       "feature": "references_to_euclid",
       "phrase": "EVCLIDIS",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1600",
@@ -7745,61 +7697,61 @@
       "item_id": "Cologne_1607a",
       "feature": "institutions",
       "phrase": "SOCIETATIS IESV BIBLIO-THECAE SELECTÆ",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1607a",
       "feature": "location_in_imprint",
       "phrase": "Ioannem Gym-nicum sub Monocerote",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1607a",
       "feature": "publisher_in_imprint",
       "phrase": "Ioannem Gym-nicum",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "base_content",
       "phrase": "EVCLIDIS ELEMENTORVM LIBRI XV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "content_description",
       "phrase": "QVIBVS, CVM AD OMNEM MATHEMATICAE SCIENTIAE PARTEM, TVM AD QVAMLIbet Geometriæ tractationem facilis comparatur aditus",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "date_in_imprint",
       "phrase": "M. D. CXII",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "elements_designation",
       "phrase": "EVCLIDIS ELEMENTORVM LIBRI XV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "location_in_imprint",
       "phrase": "COLONIAE Apud Gosuinum Cholinum",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "references_to_euclid",
       "phrase": "EVCLIDIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1612",
       "feature": "references_to_euclid",
       "phrase": "EVCLIDIS ELEMENTORVM",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cologne_1627",
@@ -8654,144 +8606,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "EW54CX",
-      "feature": "action_verbs",
-      "phrase": "Gedruckt",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "EW54CX",
-      "feature": "action_verbs",
-      "phrase": "verfasset",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "EW54CX",
-      "feature": "editor_description",
-      "phrase": "Kissingensem Francum",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "EW54CX",
-      "feature": "editor_name",
-      "phrase": "M. PAULUM NICANDRUM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "EW54CX",
-      "feature": "printing_privilege",
-      "phrase": "Cum Gratia & Priuilegio Elect. Sax",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "action_verbs",
-      "phrase": "Translated",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "base_content",
-      "phrase": "THE ENGLISH EUCLIDE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "content_description",
-      "phrase": "OF GEOMETRY",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "date_in_imprint",
-      "phrase": "1705",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "destination_language",
-      "phrase": "ENGLISH",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "edition_details",
-      "phrase": "Translated out of the GREEK",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "editor_description",
-      "phrase": "Chaplain to his Grace the Duke of BUCKINGHAMSHIRE L.d Privy Seal",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "editor_description",
-      "phrase": "Prebendary of SARUM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "editor_description",
-      "phrase": "Rector of UPWEY in the County of DORSETT",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "editor_name",
-      "phrase": "EDMUND SCARBURGH M. A",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "elements_designation",
-      "phrase": "THE ENGLISH EUCLIDE, BEING The First SIX ELEMENTS OF GEOMETRY",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "enriched_with",
-      "phrase": "Annotations and useful Supplements",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "institutions",
-      "phrase": "SARUM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "institutions",
-      "phrase": "UPWEY",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "location_in_imprint",
-      "phrase": "OXFORD",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "origin_language",
-      "phrase": "GREEK",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "publisher_in_imprint",
-      "phrase": "the THEATER",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "F2WVY3",
-      "feature": "references_to_euclid",
-      "phrase": "EUCLIDE",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "FA6MQ0",
       "feature": "action_verbs",
       "phrase": "CONTAINING",
@@ -9161,13 +8975,13 @@
       "item_id": "Florence_1690",
       "feature": "action_verbs",
       "phrase": "distesa",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "action_verbs",
       "phrase": "pubblicata",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
@@ -9179,19 +8993,19 @@
       "item_id": "Florence_1690",
       "feature": "base_content",
       "phrase": "QVINTO LIBRO DEGLI ELEMENTI D’EVCLIDE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "content_description",
       "phrase": "OVVERO SCIENZA VNIVERSALE DELLE PROPORZIONI SPIEGATA COLLA DOTTRINA DEL GALILEO",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "date_in_imprint",
       "phrase": "1690",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Florence_1690",
@@ -9203,19 +9017,19 @@
       "item_id": "Florence_1690",
       "feature": "edition_details",
       "phrase": "Con nuov’ordine distesa, e pubblicata da Vincenzio Viviani ultimo suo Discepolo",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "editor_name",
       "phrase": "Vincenzio Viviani",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "educational_authorities_references",
       "phrase": "GALILEO",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
@@ -9227,7 +9041,7 @@
       "item_id": "Florence_1690",
       "feature": "elements_designation",
       "phrase": "QVINTO LIBRO DEGLI ELEMENTI D’EVCLIDE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
@@ -9239,7 +9053,7 @@
       "item_id": "Florence_1690",
       "feature": "location_in_imprint",
       "phrase": "IN FIRENZE",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Florence_1690",
@@ -9251,25 +9065,25 @@
       "item_id": "Florence_1690",
       "feature": "publisher_in_imprint",
       "phrase": "Per Cesare, e Francesco Bindi",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Florence_1690",
       "feature": "references_to_euclid",
       "phrase": "D’EVCLIDE",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Florence_1690",
       "feature": "references_to_euclid",
       "phrase": "DEGLI ELEMENTI D’EVCLIDE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "action_verbs",
       "phrase": "Accessit",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
@@ -9281,7 +9095,7 @@
       "item_id": "Frankfurt_1607",
       "feature": "action_verbs",
       "phrase": "locupletati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
@@ -9293,19 +9107,19 @@
       "item_id": "Frankfurt_1607",
       "feature": "base_content",
       "phrase": "EVCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "bound_with",
       "phrase": "liber XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "bound_with_minimal",
       "phrase": "De Solidorum Regularium",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
@@ -9323,13 +9137,13 @@
       "item_id": "Frankfurt_1607",
       "feature": "editor_description",
       "phrase": "Bambergensi è Societate IESV",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "editor_name",
       "phrase": "CHRISTOPHORO CLAVIO",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
@@ -9341,19 +9155,19 @@
       "item_id": "Frankfurt_1607",
       "feature": "elements_designation",
       "phrase": "EVCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "enriched_with",
       "phrase": "OMNES PERSPICVIS DEMONSTRAtionibus, accuratísque scholiis illustrati",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
       "feature": "institutions",
       "phrase": "Societate IESV",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1607",
@@ -9371,175 +9185,175 @@
       "item_id": "Frankfurt_1607",
       "feature": "references_to_euclid",
       "phrase": "EVCLIDIS",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "action_verbs",
       "phrase": "Accessit",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "action_verbs",
       "phrase": "editi",
-      "alignment": "no_title_text"
+      "alignment": "ambiguous"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "action_verbs",
       "phrase": "locupletati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "action_verbs",
       "phrase": "illustrati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "base_content",
       "phrase": "EUCLIDIS ELEMENTORUM LIBRI XV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "base_content",
       "phrase": "EUCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "bound_with",
       "phrase": "Accessit liber XVI. De Solidorum Regularium",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "bound_with_minimal",
       "phrase": "De Solidorum Regularium",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "content_description",
       "phrase": "OMNES PERSPICVIS DEMONSTRATIONIbus accuratisque scholiis illustrati",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "content_description",
       "phrase": "OMNES PERSPICUIS DEMONSTRAtionibus, accuratisque scholiis illustrati",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "date_in_imprint",
       "phrase": "M.DC.LIV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "edition_details",
       "phrase": "nunc quartò editi",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "edition_details",
       "phrase": "post primam editionem locupletati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "editor_description",
       "phrase": "Bambergensi è Societate IESV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "editor_description",
       "phrase": "Bambergensi è Societate IESU",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "editor_name",
       "phrase": "CHRISTOPHORO CLAVIO",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "elements_designation",
       "phrase": "EUCLIDIS ELEMENTORUM LIBRI XV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "elements_designation",
       "phrase": "EUCLIDIS POSTERIORES LIBRI IX",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "enriched_with",
       "phrase": "ac multarum rerum accessione",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "enriched_with",
       "phrase": "post primam editionem locupletati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "enriched_with",
       "phrase": "scholiis illustrati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "institutions",
       "phrase": "Societate IESV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "institutions",
       "phrase": "Societate IESU",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "location_in_imprint",
       "phrase": "FRANCOFVRTI",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "location_in_imprint",
       "phrase": "FRANCOFURTI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "publisher_in_imprint",
       "phrase": "Sumptibus hæredum JONÆ ROSÆ",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "publisher_in_imprint",
       "phrase": "Sumtibus hæredum IONÆ ROSÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1654",
       "feature": "references_to_euclid",
       "phrase": "EUCLIDIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Frankfurt_1674",
@@ -9761,115 +9575,79 @@
       "item_id": "GDC2CP",
       "feature": "action_verbs",
       "phrase": "ILLVSTRATA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "base_content",
       "phrase": "ARCHIMEDIS OPERA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "content_description",
       "phrase": "QVAE EXTANT",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "date_in_imprint",
       "phrase": "CIƆ IƆC XV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "editor_description",
       "phrase": "à FLVRANTIA, Ceno- manum, è Regiâ Turma aurea Cubiculi, sanctiori- busque regni Consiliis & à literarum pietatiqueq́ue studiis Christianissimi Gallorum & Nauarræ Regis LVDOVICI XIII. semper Augusti",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "GDC2CP",
       "feature": "editor_name",
       "phrase": "DAVIDEM RIVALTUM",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "GDC2CP",
       "feature": "enriched_with",
       "phrase": "NOVIS DEMONSTRATIONIBVS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "enriched_with",
       "phrase": "COMMENTARIISQVE ILLVSTRATA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "institutions",
       "phrase": "Regiâ Turma aurea Cubiculi",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "GDC2CP",
       "feature": "institutions",
       "phrase": "Nauarræ Regis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "location_in_imprint",
       "phrase": "PARISIIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "location_in_imprint",
       "phrase": "via Iacobæa, ad insigne Fontis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GDC2CP",
       "feature": "publisher_in_imprint",
       "phrase": "Apud CLAVDIVM MORELLVM",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "action_verbs",
-      "phrase": "aggiunti",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "base_content",
-      "phrase": "PRATICA DI FABRICAR SCENE E MACHINE NE' TEATRI",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "editor_name",
-      "phrase": "ELENA POVOLEDO",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "enriched_with",
-      "phrase": "documenti inediti",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "enriched_with",
-      "phrase": "disegni originali",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "GDIHEX",
-      "feature": "institutions",
-      "phrase": "EDIZIONI D'ARTE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "GGD02E",
@@ -11384,36 +11162,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "JTRIRS",
-      "feature": "audience",
-      "phrase": "A PITTORI, SCVLTORI, ET ARCHITETTI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "JTRIRS",
-      "feature": "base_content",
-      "phrase": "LA PRATICA DELLA PERSPETTIVA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "JTRIRS",
-      "feature": "editor_description",
-      "phrase": "MONSIGNOR",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "JTRIRS",
-      "feature": "editor_description",
-      "phrase": "ELETTO PATRIARCA D'AQVILEIA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "JTRIRS",
-      "feature": "editor_name",
-      "phrase": "DANIEL BARBARO",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "JTZKPV",
       "feature": "action_verbs",
       "phrase": "versus",
@@ -11532,54 +11280,6 @@
       "feature": "publisher_in_imprint",
       "phrase": "Ioannem Keerbergium",
       "alignment": "aligned"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "base_content",
-      "phrase": "Teutscher Eu- CLIDES",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "content_description",
-      "phrase": "Das ist, seiner GEOMETRIAE Erster Theil Von derselben Elementen",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "description_of_euclid",
-      "phrase": "Teutscher Eu- CLIDES",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "editor_description",
-      "phrase": "PROFESSORIS MATHEMATICI in der Universität Jehna",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "editor_name",
-      "phrase": "HEINRICI HOFMANNI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "elements_designation",
-      "phrase": "Teutscher Eu- CLIDES",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "institutions",
-      "phrase": "Universität Jehna",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Jena_1628",
-      "feature": "references_to_euclid",
-      "phrase": "Eu- CLIDES",
-      "alignment": "unmatched"
     },
     {
       "item_id": "K7DERJ",
@@ -12311,25 +12011,25 @@
       "item_id": "Leiden_1615",
       "feature": "action_verbs",
       "phrase": "translatae",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Leiden_1615",
       "feature": "base_content",
       "phrase": "FUNDAMENTA ARITHMETICA ET GEOMETRICA",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Leiden_1615",
       "feature": "content_description",
       "phrase": "cum communi usu In variis problematis, Geometricis, partim solo linearum ductu, partim per numeros irrationales, & tabulas sinuum, & Algebram solutis",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Leiden_1615",
       "feature": "date_in_imprint",
       "phrase": "cIo Io cxv",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Leiden_1615",
@@ -12359,7 +12059,7 @@
       "item_id": "Leiden_1615",
       "feature": "publisher_in_imprint",
       "phrase": "Georgius Abrahami A Marcße",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Leiden_1617",
@@ -15293,199 +14993,199 @@
       "item_id": "Lyon_1674",
       "feature": "action_verbs",
       "phrase": "COMPLECTENS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "action_verbs",
       "phrase": "PRODIT",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "base_content",
       "phrase": "EV- CLIDIS LIBROS OCTO",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "ARITHMETICAM",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Theodosij sphærica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Trigonometriam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Geometriam practicam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Mechanicam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Staticam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Geographiam vniuersalem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Tractatum de Magnete",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Architecturam Ciuilem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with",
       "phrase": "Artem tignariam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "ARITHMETICAM",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Theodosij sphærica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Trigonometriam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Geometriam practicam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Mechanicam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Staticam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Geographiam vniuersalem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Tractatum de Magnete",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Architecturam Ciuilem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "bound_with_minimal",
       "phrase": "Artem tignariam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "date_in_imprint",
       "phrase": "M. DC. LXXIV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "edition_details",
       "phrase": "TOMVS PRIMVS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "editor_description",
       "phrase": "R. P",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "editor_description",
       "phrase": "CAMBERIENSIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "editor_description",
       "phrase": "È SOCIETATE IESV",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "editor_name",
       "phrase": "CLAVDII FRANCISCI MILLIET DECHALES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "elements_designation",
       "phrase": "EV- CLIDIS LIBROS OCTO",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "institutions",
       "phrase": "SOCIETATE IESV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "publisher_in_imprint",
       "phrase": "Ex Oicina ANISSONIANA",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1674",
       "feature": "references_to_euclid",
       "phrase": "EV- CLIDIS",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1675",
@@ -15569,163 +15269,163 @@
       "item_id": "Lyon_1690",
       "feature": "action_verbs",
       "phrase": "COMPLECTENS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "action_verbs",
       "phrase": "aucta",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "action_verbs",
       "phrase": "emen-data",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "base_content",
       "phrase": "Euclidis Libros XIV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "Theodosii sphærica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "Sectiones Conicas",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "Arith-meticam",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "Trigonometriam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "Algebram",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with",
       "phrase": "refutationem Hyptheseon Cartesianarum",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "Theodosii sphærica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "Sectiones Conicas",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "Arith-meticam",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "Trigonometriam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "Algebram",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "bound_with_minimal",
       "phrase": "refutationem Hyptheseon Cartesianarum",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "date_in_imprint",
       "phrase": "M. DC. LXXXX",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "edition_details",
       "phrase": "Editio altera ex Manuscriptis Authoris aucta & emen-data",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "edition_details",
       "phrase": "operâ & studio R.P. AMATI VARCIN ejusdem Societatis",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "editor_description",
       "phrase": "CAMBERENSIS È SOCIETATE JESU CURSUS SEU MUNDUS MATHEMATICUS",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "editor_name",
       "phrase": "R. P. CLAUDII FRANCISCI MILLIET DECHALES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "elements_designation",
       "phrase": "Euclidis Libros XIV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "institutions",
       "phrase": "SOCIETATE JESU",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "location_in_imprint",
       "phrase": "LUGDUNI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "location_in_imprint",
       "phrase": "Apud ANISSONIOS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "publisher_in_imprint",
       "phrase": "JOAN. POSUEL & CLAUD. RIGAUD",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lyon_1690",
       "feature": "references_to_euclid",
       "phrase": "Euclidis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Lübeck_and_Frankfurt_1699",
@@ -16970,96 +16670,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "MorisS-14-1",
-      "feature": "action_verbs",
-      "phrase": "mises en lumière",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "audience",
-      "phrase": "aux apprentif",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "audience",
-      "phrase": "aux plus doctes practiciens des Mathematiques",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "base_content",
-      "phrase": "TABLES DES SINVS TANGENTES & SECANTES, SELON LE RAID DE 100000 PARTIES",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "bound_with",
-      "phrase": "un traité succinct de la Tri- gonometire tant des triangles plans, que Spheriques",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "bound_with_minimal",
-      "phrase": "Trigonometire",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXVI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "editor_name",
-      "phrase": "ALBERT GIRARD Samieloïs",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "location_in_imprint",
-      "phrase": "A LA HAYE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-1",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez IACOB ELZEVIR",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-3",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXIX",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-3",
-      "feature": "editor_description",
-      "phrase": "MATHEMATICIEN",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-3",
-      "feature": "editor_name",
-      "phrase": "ALBERT GIRARD",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-3",
-      "feature": "location_in_imprint",
-      "phrase": "AMSTERDAM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-14-3",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez Guillaume Iansson Blaeuw",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "MorisS-15-1",
       "feature": "action_verbs",
       "phrase": "publiée",
@@ -17105,162 +16715,6 @@
       "item_id": "MorisS-15-1",
       "feature": "publisher_in_imprint",
       "phrase": "Robert Sara",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "action_verbs",
-      "phrase": "reueuë",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "action_verbs",
-      "phrase": "corrigée",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "action_verbs",
-      "phrase": "augmentée",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "audience",
-      "phrase": "EN FAVEVR DE LA NOBLESSE Françoiſe",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "base_content",
-      "phrase": "De l’Arithmetique militaire",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "De l’Arithmetique militaire",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "Conſtruction des tables des Sinus, Tou- chantes & Couppantes",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "Doctrine des triangles Rectilignes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "Pratique de diuers Problemes Geometriques",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "Dimenſion des lignes droictes, Su- perficies & Corps",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "Pratique du Compas de proportions",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "de la Conſtruction des Fortereſſes, ſeruans d’explication & augmentation és deux & troiſieſmes Liures des Fortifications de Monſieur Errard",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with",
-      "phrase": "vn traicté entier, co[n]tenant vne brieue inſtru- ction pour conſtruire les fortifications pratiquées aux pays bas",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "bound_with_minimal",
-      "phrase": "Fortifications de Monſieur Errard",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "content_description",
-      "phrase": "Construction des tables des Sinus, Tou‑chantes & Couppantes ; Doctrine des triangles Rectilignes ; Pratique de diuers Problemes Geometriques ; Dimenſion des lignes droictes, Su‑perficies & Corps ; Pratique du Compas de proportions ; & de la Conſtruction des Fortereſſes, ſeruans d’explication & augmentation",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "date_in_imprint",
-      "phrase": "DC. XXIII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "destination_language",
-      "phrase": "Françoiſe",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "edition_details",
-      "phrase": "SECONDE EDITION, reueuë, corrigée & augmentée en diuers en‑droicts, & meſme d’vn traicté entier, co[n]tenant vne brieue inſtru‑ ction pour conſtruire les fortifications pratiquées aux pays bas",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "editor_description",
-      "phrase": "Mathematicien",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "editor_name",
-      "phrase": "D. Henrion",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "educational_authorities_references",
-      "phrase": "Monſieur Errard",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "enriched_with",
-      "phrase": "d’explication & augmentation",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "enriched_with",
-      "phrase": "vne brieue instruction",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "location_in_imprint",
-      "phrase": "en l’Iſle du Palais aux fleurs Royalles",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-16-1",
-      "feature": "publisher_in_imprint",
-      "phrase": "Fleury Bourriquant",
       "alignment": "aligned"
     },
     {
@@ -18050,36 +17504,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "MorisS-21-10",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XLIV",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-21-10",
-      "feature": "editor_name",
-      "phrase": "F. M. MERSENNI M",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-21-10",
-      "feature": "location_in_imprint",
-      "phrase": "PARISIIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-21-10",
-      "feature": "location_in_imprint",
-      "phrase": "Apud ANTONIVM BERTIER, viâ Iacobæâ, sub signo Fortuna",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-21-10",
-      "feature": "publisher_in_imprint",
-      "phrase": "ANTONIVM BERTIER",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "MorisS-21-11",
       "feature": "date_in_imprint",
       "phrase": "M. DC. XLIV",
@@ -18275,73 +17699,73 @@
       "item_id": "MorisS-21-5",
       "feature": "institutions",
       "phrase": "l'Escu de France",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-5",
       "feature": "location_in_imprint",
       "phrase": "Chez IACQVES VILLERY, ruë Clopin à l'Escu de France, & au coin de la ruë Dauphine aux trois Perruques",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-5",
       "feature": "publisher_in_imprint",
       "phrase": "IACQVES VILLERY",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "action_verbs",
       "phrase": "Composées",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "audience",
       "phrase": "Vtiles aux Predicateurs, aux Theologiens, aux Astrologues, aux Medecins & aux Philosophes",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "base_content",
       "phrase": "LES PRELVDES DE L’HARMONIE VNIVERSELLE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "content_description",
       "phrase": "OV QVESTIONS CVRIEVSES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "date_in_imprint",
       "phrase": "M. DC. XXXIV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "editor_name",
       "phrase": "L. P. M. M",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "location_in_imprint",
       "phrase": "Chez HENRY GVÉNON, ruë S. Iacques, prés les Iacobins, à l’image S. Bernard",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-6",
       "feature": "publisher_in_imprint",
       "phrase": "HENRY GVÉNON",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-7",
@@ -18431,55 +17855,55 @@
       "item_id": "MorisS-21-9",
       "feature": "action_verbs",
       "phrase": "Traduit",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "base_content",
       "phrase": "LES NOVVELLES PENSEES DE GALILEI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "content_description",
       "phrase": "la proportion des Mou- uemens, tant Naturels, que Violents, & de  tout ce qu’il y a de plus subtil dans les Me- chaniques & dans la Phisique",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "date_in_imprint",
       "phrase": "DC. XXXIX",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "destination_language",
       "phrase": "en François",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "location_in_imprint",
       "phrase": "Chez PIERRE ROCOLET, Imp. & Libr. ordi- naire du Roy, au Palais, en la gallerie des Pri- sonniers, aux Armes du Roy & de la Ville",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "origin_language",
       "phrase": "d’Italien",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-21-9",
       "feature": "publisher_in_imprint",
       "phrase": "PIERRE ROCOLET, Imp. & Libr. ordi- naire du Roy",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-22-2",
@@ -19010,96 +18434,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "MorisS-24-1",
-      "feature": "action_verbs",
-      "phrase": "abbrégé",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "action_verbs",
-      "phrase": "reduite",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "audience",
-      "phrase": "aux Peintres, Architectes, Graveurs, Sculpteurs, & à tous autres qui se servent du dessein en leurs ouvrages",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with",
-      "phrase": "L’Optique, par la vision directe",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with",
-      "phrase": "La Catoptrique, par la reflexion des miroirs   plats, Cylindriques & Coniques",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with",
-      "phrase": "La Dioptrique, par la refraction des Crystaux",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with_minimal",
-      "phrase": "L’Optique",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with_minimal",
-      "phrase": "La Catoptrique",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "bound_with_minimal",
-      "phrase": "La Dioptrique",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXXVIII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "editor_description",
-      "phrase": "Parisien de l’Ordre des Minimes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "editor_name",
-      "phrase": "F. IEAN FRANÇOIS NICERON",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "institutions",
-      "phrase": "l’Ordre des Minimes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS, Chez PIERRE BILLAINE, ruë S. Iacques, à la Bonne Foy, deuant S. Yues",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-1",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez PIERRE BILLAINE",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "MorisS-24-2",
       "feature": "action_verbs",
       "phrase": "Augmentée",
@@ -19190,66 +18524,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "MorisS-24-3",
-      "feature": "audience",
-      "phrase": "Pictoribus, Architectis, Statuariis, Sculptoribus, Caelatoribus, & quibuscumque aliis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "base_content",
-      "phrase": "THAVMATVRGVS OPTICVS, SEV ADMIRANDA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "content_description",
-      "phrase": "OPTICES, per radium directum: CATOPTRICES, per reflexum è politis corporibus, planis, cylindricis, conicis, polyedris, polygonis & aliis: DIOPTRICES, per refractionem in diaphanis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XLVI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "dedicatee_name",
-      "phrase": "EMINentissimum CARDINALEM MAZARINVM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "editor_description",
-      "phrase": "PARISINI, EX ORD. MINIM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "editor_name",
-      "phrase": "IOANNIS FRANCISCI NICERONIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "institutions",
-      "phrase": "ORD. MINIM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "location_in_imprint",
-      "phrase": "via Iacobaea sub Insigni Colum narum Herculis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "MorisS-24-3",
-      "feature": "publisher_in_imprint",
-      "phrase": "FRANCISCI LANGLOIS, alias dicti CHARTRES",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "MorisS-25-3",
       "feature": "base_content",
       "phrase": "TRAITÉ DV TRIANGLE ARITHMETIQVE",
@@ -19301,19 +18575,19 @@
       "item_id": "MorisS-25-8",
       "feature": "date_in_imprint",
       "phrase": "M. DC. LVIII",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-25-8",
       "feature": "institutions",
       "phrase": "Cathedrale du Liege",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-25-8",
       "feature": "location_in_imprint",
       "phrase": "A PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-26-1",
@@ -19607,13 +18881,13 @@
       "item_id": "MorisS-3-1",
       "feature": "action_verbs",
       "phrase": "Abrégé",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-3-1",
       "feature": "date_in_imprint",
       "phrase": "1637",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-3-1",
@@ -19625,7 +18899,7 @@
       "item_id": "MorisS-3-1",
       "feature": "editor_name",
       "phrase": "Jacques de Billy",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-3-1",
@@ -20003,37 +19277,37 @@
       "item_id": "MorisS-4-2",
       "feature": "date_in_imprint",
       "phrase": "M. DC. XLIII",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-4-2",
       "feature": "editor_description",
       "phrase": "Graveur en Taille",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "MorisS-4-2",
       "feature": "editor_name",
       "phrase": "A. BOSSE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-4-2",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-4-2",
       "feature": "location_in_imprint",
       "phrase": "ruë de la Harpe, à la Roze Rouge",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-4-2",
       "feature": "publisher_in_imprint",
       "phrase": "l’Imprimerie de PIERRE DES-HAYES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "MorisS-4-3",
@@ -21899,121 +21173,121 @@
       "item_id": "Paris_1500",
       "feature": "action_verbs",
       "phrase": "adiecta",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "action_verbs",
       "phrase": "illustratus",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "base_content",
       "phrase": "Geometria Euclidis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with",
       "phrase": "De Sphe ra Johannis de Sa- cro bosco",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with",
       "phrase": "Anuli Astronomici Iacobi Lefranc",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with_minimal",
       "phrase": "Anuli Astronomici",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with_minimal",
       "phrase": "De Sphe ra Johannis de Sa- cro bosco",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with_minimal",
       "phrase": "Nouo commentario nuper coito adutilitate studii philosophici",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "bound_with_minimal",
       "phrase": "Lili expositione Anuli Astro- nomici Iacobi Lefranc",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "editor_description",
       "phrase": "Academie illustratus",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "editor_description",
       "phrase": "expositione Anuli Astronomici",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "editor_name",
       "phrase": "Lili",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "educational_authorities_references",
       "phrase": "Johannis de Sacro Bosco",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "educational_authorities_references",
       "phrase": "Iacobi Lefranc",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "elements_designation",
       "phrase": "Geometria Euclidis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "enriched_with",
       "phrase": "cum additione",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "enriched_with",
       "phrase": "adiecta",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "enriched_with",
       "phrase": "Nouo commentario nuper coito",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Paris_1500",
       "feature": "institutions",
       "phrase": "Academie",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1500",
       "feature": "references_to_euclid",
       "phrase": "Euclidis",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Paris_1507",
@@ -24216,114 +23490,6 @@
       "feature": "references_to_euclid",
       "phrase": "D’EVCLIDE",
       "alignment": "aligned"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "action_verbs",
-      "phrase": "TRADVICT",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "action_verbs",
-      "phrase": "COMMENté",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "action_verbs",
-      "phrase": "intitulé",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "base_content",
-      "phrase": "Liure d’Euclide",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "bound_with",
-      "phrase": "LE LIVRE D’ARCHIMEDE DES POIS",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "bound_with_minimal",
-      "phrase": "LE LIVRE D’ARCHIMEDE DES POIS",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "content_description",
-      "phrase": "du leger & du pesant",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "date_in_imprint",
-      "phrase": "1565",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "edition_details",
-      "phrase": "TRADVICT ET COMMENté",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "editor_description",
-      "phrase": "lecteur ordinaire du Roy es Mathematiques en l’Vniuersité de Paris",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "editor_name",
-      "phrase": "Pierre Forcadel de Bezies",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "elements_designation",
-      "phrase": "Liure d’Euclide",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "enriched_with",
-      "phrase": "traduict & commenté",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "institutions",
-      "phrase": "l’Vniuersité de Paris",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "location_in_imprint",
-      "phrase": "la rue S. Iean de Beauuais, au Bellerophon",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez Charles Perier",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Paris_1565a",
-      "feature": "references_to_euclid",
-      "phrase": "Liure d’Euclide",
-      "alignment": "no_title_text"
     },
     {
       "item_id": "Paris_1566",
@@ -29810,30 +28976,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "Rome_1593",
-      "feature": "date_in_imprint",
-      "phrase": "M. D. XCIII",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Rome_1593",
-      "feature": "institutions",
-      "phrase": "SOCIETATIS IESV BIBLIO-THECA",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Rome_1593",
-      "feature": "location_in_imprint",
-      "phrase": "ROMÆ",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "Rome_1593",
-      "feature": "publisher_in_imprint",
-      "phrase": "Ex Typographia APOSTOLICA VATICANA",
-      "alignment": "no_title_text"
-    },
-    {
       "item_id": "Rome_1594",
       "feature": "action_verbs",
       "phrase": "تحرير",
@@ -30347,7 +29489,7 @@
       "item_id": "Rome_1679",
       "feature": "action_verbs",
       "phrase": "RESTITUTUS",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rome_1679",
@@ -30359,7 +29501,7 @@
       "item_id": "Rome_1679",
       "feature": "base_content",
       "phrase": "EVCLIDES RESTITUTUS Denuo PRISCAE GEOMETRIAE ELEMENTA",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rome_1679",
@@ -30371,7 +29513,7 @@
       "item_id": "Rome_1679",
       "feature": "bound_with",
       "phrase": "Archimedis opera breviore methodo demonstrata",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rome_1679",
@@ -30389,7 +29531,7 @@
       "item_id": "Rome_1679",
       "feature": "content_description",
       "phrase": "Brevius, & luculentiùs contexta",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rome_1679",
@@ -30413,7 +29555,7 @@
       "item_id": "Rome_1679",
       "feature": "elements_designation",
       "phrase": "EVCLIDES RESTITUTUS Denuo PRISCAE GEOMETRIAE ELEMENTA",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rome_1679",
@@ -31583,7 +30725,7 @@
       "item_id": "Rouen_and_Paris_1685",
       "feature": "base_content",
       "phrase": "LES QUINZE LIVRES DES ELEMENS GEOMETRIQUES D’EUCLIDE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
@@ -31613,19 +30755,19 @@
       "item_id": "Rouen_and_Paris_1685",
       "feature": "date_in_imprint",
       "phrase": "M. DC. LXXXV",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "editor_description",
       "phrase": "le Sieur",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "editor_name",
       "phrase": "HENRION",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
@@ -31637,19 +30779,19 @@
       "item_id": "Rouen_and_Paris_1685",
       "feature": "elements_designation",
       "phrase": "LES QUINZE LIVRES DES ELEMENS GEOMETRIQUES D’EUCLIDE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "enriched_with",
       "phrase": "Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "location_in_imprint",
       "phrase": "Roüen",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
@@ -31661,19 +30803,19 @@
       "item_id": "Rouen_and_Paris_1685",
       "feature": "location_in_imprint",
       "phrase": "Chez J. JOMBERT, prês des Augustins, à l’Image Notre-Dame",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "publisher_in_imprint",
       "phrase": "J. JOMBERT",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "Rouen_and_Paris_1685",
       "feature": "references_to_euclid",
       "phrase": "EUCLIDE",
-      "alignment": "ambiguous"
+      "alignment": "aligned"
     },
     {
       "item_id": "S105XB",
@@ -34646,84 +33788,6 @@
       "alignment": "no_title_text"
     },
     {
-      "item_id": "Venice_1498",
-      "feature": "action_verbs",
-      "phrase": "Interprete",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "base_content",
-      "phrase": "Euclidis quartus decimus elementorum",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "bound_with",
-      "phrase": "Nicephori logica",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "bound_with",
-      "phrase": "Georgij valle libellus de argumentis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "bound_with_minimal",
-      "phrase": "Nicephori logica",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "bound_with_minimal",
-      "phrase": "Georgij valle libellus de argumentis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "editor_name",
-      "phrase": "Georgio Valla Placentino",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "educational_authorities_references",
-      "phrase": "Nicephori",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "educational_authorities_references",
-      "phrase": "Hypsiclis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "elements_designation",
-      "phrase": "Euclidis quartus decimus elementorum",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "enriched_with",
-      "phrase": "Hypsiclis interpretatio",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "references_to_euclid",
-      "phrase": "Euclidis",
-      "alignment": "ambiguous"
-    },
-    {
-      "item_id": "Venice_1498",
-      "feature": "references_to_euclid",
-      "phrase": "euclidis",
-      "alignment": "ambiguous"
-    },
-    {
       "item_id": "Venice_1498a",
       "feature": "base_content",
       "phrase": "Euclidis quartus decimus elementorum",
@@ -37592,66 +36656,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "YQDZSW",
-      "feature": "action_verbs",
-      "phrase": "Traduict",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "action_verbs",
-      "phrase": "commenté",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "base_content",
-      "phrase": "LE PREMIER LIVRE D'ARCHIMEDE DES CHOSES EGALEMENT PESANTES",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "date_in_imprint",
-      "phrase": "1565",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "editor_description",
-      "phrase": "lecteur ordi- naire du Roy és Mathema- tiques, en l'vniuerfité de Paris",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "editor_name",
-      "phrase": "Pierre Forcadel de Bezies",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "institutions",
-      "phrase": "l'vniuerfité de Paris",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "ambiguous"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "location_in_imprint",
-      "phrase": "Chez Charles Perier, rue S. Iean de Beauuais, au Bellerophon",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "YQDZSW",
-      "feature": "publisher_in_imprint",
-      "phrase": "Charles Perier",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "YSF4K5",
       "feature": "audience",
       "phrase": "Philosophis iuxtà ac Mathematicis",
@@ -38045,7 +37049,7 @@
       "item_id": "ZQIHYL",
       "feature": "editor_name",
       "phrase": "IOACHIMI FORTII RINGEL- bergij Andouerpsiani",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ZYVGSH",
@@ -38339,79 +37343,79 @@
       "item_id": "bib-102",
       "feature": "base_content",
       "phrase": "Teutscher EuCLIDES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "content_description",
       "phrase": "Geometrische Beschreibung",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "date_in_imprint",
       "phrase": "1652",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-102",
       "feature": "description_of_euclid",
       "phrase": "Teutscher EuCLIDES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "destination_language",
       "phrase": "Teutscher",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "editor_description",
       "phrase": "PRO- FESSORIS MATHEMA- TICI in der Univer- sitet Jena",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-102",
       "feature": "editor_name",
       "phrase": "HEINRICI HOFMANNI",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "elements_designation",
       "phrase": "ELEMENTEN",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "institutions",
       "phrase": "Univer- sitet Jena",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-102",
       "feature": "location_in_imprint",
       "phrase": "Jena",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-102",
       "feature": "location_in_imprint",
       "phrase": "Erffurth",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-102",
       "feature": "publisher_in_imprint",
       "phrase": "Johann Birckners / Buchhändlers daselbst",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-102",
       "feature": "references_to_euclid",
       "phrase": "Eu- CLIDES",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-103",
@@ -39347,67 +38351,67 @@
       "item_id": "bib-119",
       "feature": "action_verbs",
       "phrase": "verrijckt",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "audience",
       "phrase": "den Landmeters en Ingenieurs",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "content_description",
       "phrase": "Beneffens de Stock-rekenninghe ofte Rabdologia J. Nepperi, cortelick en duydelick",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "date_in_imprint",
       "phrase": "1634",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "edition_details",
       "phrase": "nieu verrijckt met een nieuwe inventie",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "editor_description",
       "phrase": "Med. D. & Ma- thes. Profess. ordin. binnen Franeker",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-119",
       "feature": "editor_name",
       "phrase": "Adrianum Metium",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "educational_authorities_references",
       "phrase": "J. Nepperi",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "enriched_with",
       "phrase": "nieu verrijckt met een nieuwe inventie om alle ronde vatten hare wanhgheden af te pegelen",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "location_in_imprint",
       "phrase": "Amsterdam",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-119",
       "feature": "publisher_in_imprint",
       "phrase": "Henderick Laurentz, Boeckverkooper op’t Water, int Schrijf-boeck",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-12",
@@ -40163,55 +39167,55 @@
       "item_id": "bib-13",
       "feature": "action_verbs",
       "phrase": "DESCRIPTE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "action_verbs",
       "phrase": "DEMONSTREE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "date_in_imprint",
       "phrase": "1575",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "dedicatee_name",
       "phrase": "MONSEIGNEVR MON- sieur le Febure Sieur de Caumartin, Conseillier du Roy, & General de ses finances en la charge d’outre Seine & Yone",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-13",
       "feature": "editor_description",
       "phrase": "PROFESSEVR DV ROY és Mathematiques",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "editor_name",
       "phrase": "IEAN DE MERLIERS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "ambiguous"
     },
     {
       "item_id": "bib-13",
       "feature": "location_in_imprint",
       "phrase": "Chez Gilles Gorbin, à l’enseigne de l’Esperance, deuant le college de Cambray",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-13",
       "feature": "publisher_in_imprint",
       "phrase": "Chez Gilles Gorbin",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-130",
@@ -43685,37 +42689,37 @@
       "item_id": "bib-179",
       "feature": "action_verbs",
       "phrase": "fecit",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-179",
       "feature": "base_content",
       "phrase": "ARITHMETICA",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-179",
       "feature": "content_description",
       "phrase": "Met een Tafel van Interest, van een op’t hondert, ende van 4. tot 8. tot in 9. hondert Interest op Interest",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-179",
       "feature": "editor_description",
       "phrase": "DIEPPOIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-179",
       "feature": "editor_name",
       "phrase": "IAN BELOT",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-179",
       "feature": "educational_authorities_references",
       "phrase": "Aristote",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-18",
@@ -44609,7 +43613,7 @@
       "item_id": "bib-190",
       "feature": "date_in_imprint",
       "phrase": "MDCCL",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-190",
@@ -45005,103 +44009,103 @@
       "item_id": "bib-198",
       "feature": "action_verbs",
       "phrase": "composed",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "action_verbs",
       "phrase": "enlarged",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "action_verbs",
       "phrase": "revised",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "action_verbs",
       "phrase": "improved",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "base_content",
       "phrase": "Mr. Wingate’s Arithmetick",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "content_description",
       "phrase": "Containing A PLAIN AND FAMILIAR METHOD, For attaining the KNOWLEDGE and PRACTICE Of COMMON ARITHMETICK",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "date_in_imprint",
       "phrase": "1673",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "edition_details",
       "phrase": "The Sixth Edition",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "editor_description",
       "phrase": "Teacher of the Mathematicks, at the Sign of the Globe in Shandois-street in Covent-Garden",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "editor_name",
       "phrase": "JOHN KERSEY",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "educational_authorities_references",
       "phrase": "Edmund Wingate",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "educational_authorities_references",
       "phrase": "Boetius",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "location_in_imprint",
       "phrase": "LONDON",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "location_in_imprint",
       "phrase": "Cross-Keys Court in Little Britain",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "publisher_in_imprint",
       "phrase": "T. R",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "publisher_in_imprint",
       "phrase": "R. S",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-198",
       "feature": "publisher_in_imprint",
       "phrase": "J. Williams",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-199",
@@ -47831,121 +46835,121 @@
       "item_id": "bib-253",
       "feature": "action_verbs",
       "phrase": "accommodatae",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "action_verbs",
       "phrase": "accesserunt",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "base_content",
       "phrase": "EPHEMERIDES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with",
       "phrase": "Schematæ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with",
       "phrase": "praedictiones annuæ mundi",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with",
       "phrase": "Eclipsi- um luminarium",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with_minimal",
       "phrase": "Schematæ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with_minimal",
       "phrase": "praedictiones annuæ mundi",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "bound_with_minimal",
       "phrase": "Eclipsi um luminarium",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-253",
       "feature": "content_description",
       "phrase": "Secundum Antuerpiae longitudinem ex tabulis Prutenicis supputatae ab anno 1583. usque ad annum 1606",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "date_in_imprint",
       "phrase": "M. D. LXXXV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "edition_details",
       "phrase": "Et ad S. D. N. Gregorii XIII. anni refor- mationem accuratissime accommodatae",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-253",
       "feature": "editor_description",
       "phrase": "Florentino Sacrae Theologiae Doctore",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "editor_name",
       "phrase": "FRANCISCO IVNCTINO",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "enriched_with",
       "phrase": "Schematæ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "enriched_with",
       "phrase": "praedictiones annuæ mundi",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "enriched_with",
       "phrase": "Eclipsi- um luminarium",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-253",
       "feature": "location_in_imprint",
       "phrase": "off. Q. Philip. Tinghi, Florent. Apud Simphorianum Beraud",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "publisher_in_imprint",
       "phrase": "Stephanum Michaelem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-253",
       "feature": "publisher_in_imprint",
       "phrase": "Ioh. Gregorii a Werdenstein",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-254",
@@ -49022,72 +48026,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-269",
-      "feature": "action_verbs",
-      "phrase": "Recueüe",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "action_verbs",
-      "phrase": "corrigee",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "action_verbs",
-      "phrase": "augmentée",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "base_content",
-      "phrase": "L'ARITHMETIQVE",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "date_in_imprint",
-      "phrase": "xxv",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "edition_details",
-      "phrase": "Recueüe, corrigee & augmentée de plusieurs traictez et annotations",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "editor_description",
-      "phrase": "Samielois Mathematicien",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "editor_name",
-      "phrase": "ALBERT GIRARD",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "enriched_with",
-      "phrase": "plusieurs traictez et annotations",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "location_in_imprint",
-      "phrase": "LEIDE",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "bib-269",
-      "feature": "publisher_in_imprint",
-      "phrase": "l’Imprimerie des ELZEVIERS",
-      "alignment": "no_title_text"
-    },
-    {
       "item_id": "bib-27",
       "feature": "action_verbs",
       "phrase": "TRADOTTA",
@@ -49331,67 +48269,67 @@
       "item_id": "bib-273",
       "feature": "action_verbs",
       "phrase": "enrichi de plus de quatre cens Planches gravées en Taille-douce",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "date_in_imprint",
       "phrase": "1684",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "dedicatee_name",
       "phrase": "AU ROY",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "edition_details",
       "phrase": "Dernière Edition",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "editor_description",
       "phrase": "Maistre de Mathématiques des Pages de la petite Ecurie de Sa Majesté, cy-devant Ingenieur & Sergent Major d’Artillerie en Portugal",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "editor_name",
       "phrase": "ALLAIN MANESSON MALLET",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "enriched_with",
       "phrase": "plus de quatre cens Planches gravées en Taille-douce",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "institutions",
       "phrase": "la petite Ecurie de Sa Majesté",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "location_in_imprint",
       "phrase": "AMSTERDAM",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "location_in_imprint",
       "phrase": "Chez JAN & GILLIS JANSON à WAESBERGUE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-273",
       "feature": "publisher_in_imprint",
       "phrase": "Chez JAN & GILLIS JANSON à WAESBERGUE, & Compagnie",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-274",
@@ -50213,7 +49151,7 @@
       "item_id": "bib-30",
       "feature": "audience",
       "phrase": "Allen Baw- und Kriegs verstendigen, Feldmessern",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-30",
@@ -50225,7 +49163,7 @@
       "item_id": "bib-30",
       "feature": "content_description",
       "phrase": "Inn welchen die Geometrischen Fundament Euclidis, unnd der selben gebrauch, auff das kürtzest, unnd leichtest, als in einem Handbuch beschriben werden",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-30",
@@ -50243,13 +49181,13 @@
       "item_id": "bib-30",
       "feature": "location_in_imprint",
       "phrase": "Zürich",
-      "alignment": "aligned"
+      "alignment": "ambiguous"
     },
     {
       "item_id": "bib-30",
       "feature": "publisher_in_imprint",
       "phrase": "Johann Jakob Bodmer",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-30",
@@ -51161,7 +50099,7 @@
       "item_id": "bib-47",
       "feature": "date_in_imprint",
       "phrase": "1562",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-47",
@@ -51320,184 +50258,118 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-5",
-      "feature": "base_content",
-      "phrase": "LA PRATIQVE VNIVER- SELLE DE GEOMETRIE DE IAC- QVES CHAVVET CHAMPENOIS",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "content_description",
-      "phrase": "contenant l’explication de son Cosmomètre & de tous instrumens Geome- triques, auec les figures & démonstrations trè- utiles & necessaires pour l’intelligence d’iceux",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "date_in_imprint",
-      "phrase": "1585",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "dedicatee_name",
-      "phrase": "Messire Anne d’Anglu- re",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "editor_description",
-      "phrase": "Pro- fesseur & Lecteur ordinaire és Mathematiques, en l’Vniuersité de Paris",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "editor_name",
-      "phrase": "IAC- QVES CHAVVET CHAMPENOIS",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "enriched_with",
-      "phrase": "l’explication de son Cosmomètre & de tous instrumens Geome- triques, auec les figures & démonstrations trè- utiles & necessaires",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "institutions",
-      "phrase": "l’Vniuersité de Paris",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "ambiguous"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "location_in_imprint",
-      "phrase": "au mont S. Hilaire, à l’enseigne du Chaudron",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-5",
-      "feature": "publisher_in_imprint",
-      "phrase": "Henry Thierry",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-50",
       "feature": "action_verbs",
       "phrase": "explicato",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "action_verbs",
       "phrase": "Accessit",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "base_content",
       "phrase": "DE HOLOMETRI FABRICA ET VSU INSTRV MENTO GEO METRICO",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "bound_with",
       "phrase": "Federici Delphini, clariss. olim apud Patavinos Mathe matici, secundus disputatio de Aestu Maris, & mo tu octauæ sphaeræ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "bound_with_minimal",
       "phrase": "secundus disputatio de Aestu Maris, & mo tu octauæ sphaeræ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "content_description",
       "phrase": "vt ad omnis generis dimensiones inue stigandas, & regiones describendas utilissi mum simul & facillimum esse queat",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "date_in_imprint",
       "phrase": "1577",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "dedicatee_name",
       "phrase": "Generosum & Magnificum D. D. Ioannem Oſ molsky de Prawiedunky Po lonum",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "edition_details",
       "phrase": "Olim ab Abele Fullonio apud Henricum I I. Galliæ regem inuento",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "edition_details",
       "phrase": "nunc verò Io. Nicol. Stupani Philosophi & Medici opera, sermone la tino ita explicato",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "editor_description",
       "phrase": "Philosophi & Medici",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "editor_name",
       "phrase": "Io. Nicol. Stupani",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "educational_authorities_references",
       "phrase": "Abele Fullonio",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "educational_authorities_references",
       "phrase": "Federici Delphini",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "enriched_with",
       "phrase": "sermone latino ita explicato",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-50",
       "feature": "institutions",
       "phrase": "Patavinos Mathematici",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-50",
       "feature": "location_in_imprint",
       "phrase": "BASILEAE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-50",
       "feature": "origin_language",
       "phrase": "latino",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-50",
       "feature": "publisher_in_imprint",
       "phrase": "PER PETRVM PERNAM",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-51",
@@ -52244,42 +51116,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-65",
-      "feature": "bound_with",
-      "phrase": "Πρόχειρον, seu Ad usum Mathematici Canonis Methodica",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-65",
-      "feature": "bound_with_minimal",
-      "phrase": "Πρόχειρον",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-65",
-      "feature": "date_in_imprint",
-      "phrase": "1593",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-65",
-      "feature": "editor_name",
-      "phrase": "Francisci Vietæ",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-65",
-      "feature": "location_in_imprint",
-      "phrase": "Apud Iamettivm Mettayer",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-65",
-      "feature": "publisher_in_imprint",
-      "phrase": "Typographum Regium",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-66",
       "feature": "action_verbs",
       "phrase": "restitutæ",
@@ -52823,90 +51659,6 @@
       "item_id": "bib-74",
       "feature": "publisher_in_imprint",
       "phrase": "J. Thornton",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "action_verbs",
-      "phrase": "beschrieben",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "action_verbs",
-      "phrase": "vermehrt",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "audience",
-      "phrase": "Allen",
-      "alignment": "ambiguous"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "base_content",
-      "phrase": "GEOMETRIÆ  Theoricæ et Practicæ Oder Von dem Feldmassen 14. Bücher",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "content_description",
-      "phrase": "In welchen die Fundament Euclidis und derselbigen gebrauch/im abmassen und visieren aller Längen/ Flächen und Cörper",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "date_in_imprint",
-      "phrase": "MDCXLVI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "edition_details",
-      "phrase": "jetz von newem umb zwen Bücher vermehrt",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "editor_description",
-      "phrase": "Hauptmann",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "editor_name",
-      "phrase": "Joh. Ardüsser",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "elements_designation",
-      "phrase": "GEOMETRIÆ Theoricæ et Practicæ Oder Von dem Feldmassen 14. Bücher",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "enriched_with",
-      "phrase": "mit dem Feld-Wein-Trer und Gwichtrübten begriffen",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "location_in_imprint",
-      "phrase": "Zürich",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "publisher_in_imprint",
-      "phrase": "Bey Johann Jacob Bodmer",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-75",
-      "feature": "references_to_euclid",
-      "phrase": "Euclidis",
       "alignment": "aligned"
     },
     {
@@ -54665,127 +53417,127 @@
       "item_id": "bib-99",
       "feature": "action_verbs",
       "phrase": "aufgesetzt",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "action_verbs",
       "phrase": "zusammen getragen",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "audience",
       "phrase": "jedermanns",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "GEOMETRIÆ THEORETICÆ, der Erdmeß‑Kunst",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "ARCHITECTURÆ CIVILIS, der Bürgerli- chen Bau=Kunst",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "ARCHITECTURÆ MILITARIS, der Forti- fication oder Kriegs=Bau=Kunst",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "ARTIS TORMENTARIÆ, der Artillerie oder Büchsen=Meisteren",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "PYROTECHNIÆ DAMNOSÆ, des Ernst= Feuer=Wercks",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with",
       "phrase": "PYROTECHNIÆ JUCUNDÆ, des Lust= Feuer=Wercks",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "GEOMETRIÆ THEORETICÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "ARCHITECTURÆ CIVILIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "ARCHITECTURÆ MILITARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "ARTIS TORMENTARIÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "PYROTECHNIÆ DAMNOSÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "bound_with_minimal",
       "phrase": "PYROTECHNIÆ JUCUNDÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "date_in_imprint",
       "phrase": "1697",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "editor_description",
       "phrase": "Majorn",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "editor_name",
       "phrase": "Joh. Sebastian Grubern",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "enriched_with",
       "phrase": "mit gehörigen Figuren",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "location_in_imprint",
       "phrase": "Nürnberg",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "bib-99",
       "feature": "publisher_in_imprint",
       "phrase": "verlegts Christoph Riegel",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-10",
@@ -55223,55 +53975,55 @@
       "item_id": "ustc-15",
       "feature": "audience",
       "phrase": "à tous Architectes, Ingenieurs, Maçons, Arpenteurs, Laigners & autres Geometres",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "date_in_imprint",
       "phrase": "M. DC. XXXIV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "editor_description",
       "phrase": "LECTEVR ORDINAIRE DV ROY",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "editor_name",
       "phrase": "SIEVR BOVLENGER",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "location_in_imprint",
       "phrase": "A PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "location_in_imprint",
       "phrase": "Chez l'Autheur, ruë de la Tissierne, joignant la Reale, proche la porte de Montmartre",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "location_in_imprint",
       "phrase": "chez PHILIBERT CHARPENTIER, ruë Charierte, prés le Puy Certain",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "publisher_in_imprint",
       "phrase": "Chez l'Autheur",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-15",
       "feature": "publisher_in_imprint",
       "phrase": "chez PHILIBERT CHARPENTIER",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-16",
@@ -55463,7 +54215,7 @@
       "item_id": "ustc-19",
       "feature": "date_in_imprint",
       "phrase": "M. DC X L V",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-19",
@@ -55730,54 +54482,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ustc-23",
-      "feature": "audience",
-      "phrase": "ceux qui ſe deſlectent en la pra- etique des diuiines Mathematiques",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXVI",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "editor_description",
-      "phrase": "Mathematicien",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "editor_name",
-      "phrase": "D. HENRION",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "location_in_imprint",
-      "phrase": "Chez SAMVEL THIBOVST, au Palais, en la Gallerie des Priſonniers",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "publisher_in_imprint",
-      "phrase": "I. Bourriquant",
-      "alignment": "no_title_text"
-    },
-    {
-      "item_id": "ustc-23",
-      "feature": "publisher_in_imprint",
-      "phrase": "SAMVEL THIBOVST",
-      "alignment": "no_title_text"
-    },
-    {
       "item_id": "ustc-24",
       "feature": "date_in_imprint",
       "phrase": "DC. XXXIIII",
@@ -55841,91 +54545,91 @@
       "item_id": "ustc-26",
       "feature": "action_verbs",
       "phrase": "reueuë",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "action_verbs",
       "phrase": "corrigée",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "action_verbs",
       "phrase": "augmentée",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "audience",
       "phrase": "EN FAVEVR DE LA NOBLESSE FRANÇOISE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "base_content",
       "phrase": "MEMOIRES MATHEMATIQVES",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "content_description",
       "phrase": "De l’Arithmetique militaire ; Conſtruction des tables des Sinus, chanzes & Coupantes ; Doctrine des triangles Recitilignes ; Pratique de diuers problemes Geometriques ; Dimeſon des lignes droites, perficies & Corps ; Pratique du Compas de proportion ; ȣ de la Conſtruction des Fortereſses, ſeruant d’application & augmentacion eſ deux & troisſiemes Liures des Fortifications de Monſieur Errard",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "date_in_imprint",
       "phrase": "DC. XXIII",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "edition_details",
       "phrase": "SECONDE EDITION, reueuë, corrigée & augmentée en diuers en droicts ; & meſme d'vn traicté entier, contenant vne briefve inconſtr tion pour conſtruire les fortifications pées aux pays bas",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "editor_description",
       "phrase": "Mathematicien",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "editor_name",
       "phrase": "D. HENRION",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "location_in_imprint",
       "phrase": "l'Isle du Palais aux fleurs Royalles",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-26",
       "feature": "publisher_in_imprint",
       "phrase": "FLEVR Y BOVR YQYA NT",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-27",
       "feature": "audience",
       "phrase": "ä toutes ſortes de perſonnes",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-27",
       "feature": "base_content",
       "phrase": "ARITHMETIQVE MEMORIALE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-27",
@@ -55937,13 +54641,13 @@
       "item_id": "ustc-27",
       "feature": "content_description",
       "phrase": "En suite de laquelle eſt vne fucincte dioſpofition de la brieſue Arithmetique auec les gettrons, qui eſt",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-27",
       "feature": "date_in_imprint",
       "phrase": "M. D C. XXX II",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-27",
@@ -55961,7 +54665,7 @@
       "item_id": "ustc-27",
       "feature": "publisher_in_imprint",
       "phrase": "Chez FRANÇOIS SARADIN, rueé de la vieille Draperie, deuant le Palais",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-28",
@@ -56156,90 +54860,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ustc-31",
-      "feature": "action_verbs",
-      "phrase": "Divisée",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "action_verbs",
-      "phrase": "Recueillie",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "action_verbs",
-      "phrase": "traduite",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "base_content",
-      "phrase": "L'ARITHMETIQVE DE NICOLAS TARTAGLIA BRESCIAN",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "date_in_imprint",
-      "phrase": "M. D. C. XIII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "destination_language",
-      "phrase": "en François",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "edition_details",
-      "phrase": "Recueillie & traduite d'Italien en François",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "editor_name",
-      "phrase": "GVILLAUME GOSSELIN de Caen",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "enriched_with",
-      "phrase": "toutes les démonstrations Mathematiques",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "enriched_with",
-      "phrase": "plu- fieurs inuetions dudic GOSSELIN",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "location_in_imprint",
-      "phrase": "ruë Sainct Iacques, au Compas d’or",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "origin_language",
-      "phrase": "d'Italien",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-31",
-      "feature": "publisher_in_imprint",
-      "phrase": "ADRIAN PERIER",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "ustc-32",
       "feature": "action_verbs",
       "phrase": "Diuisée",
@@ -56414,72 +55034,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ustc-34",
-      "feature": "audience",
-      "phrase": "à tous Architećtes, Ingenieurs, Maçons, Arpenteurs, Langiers & aàtres Geometres",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "base_content",
-      "phrase": "LA GEOMETRIE PRACTIQVE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "content_description",
-      "phrase": "NOVVELLE METHODE DE TOISER ET Arpenter toutes sortes de grandeurs, sans qu’il soit besoin d’vser de fractions ny de redućtions, ny mesme d’aucune diuisìon: enco- re que l’on se serue de la mesure ordinaire & de ses parties: Et par ce moyen expediant plus d’opérations en vne heure, que l’on n’a- uoit de coustume par cy-deuant de faire en huict",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXXIV",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "editor_description",
-      "phrase": "LECTEVR ORDINAIRE DV ROY. OV",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "editor_name",
-      "phrase": "SIEVR BOVLENGER",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "location_in_imprint",
-      "phrase": "Chez l’Autheur, rue de la Iussienne, ioignant la Reale, proche la porte de Montmartre",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "location_in_imprint",
-      "phrase": "chez Philibert Charpentier, ruë Chartiere, prés le Puy Certain",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez l’Autheur",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-34",
-      "feature": "publisher_in_imprint",
-      "phrase": "chez Philibert Charpentier",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "ustc-35",
       "feature": "audience",
       "phrase": "a tous Archite&es, Ingenieurs, Maçons, Arpenteurs, & autres Geometres",
@@ -56609,54 +55163,6 @@
       "item_id": "ustc-36",
       "feature": "publisher_in_imprint",
       "phrase": "Chez MANASSEZ DE PREAVLX, deuant le portail des Libraires",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "action_verbs",
-      "phrase": "adiouſté",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "date_in_imprint",
-      "phrase": "DC. XXVI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "editor_description",
-      "phrase": "Gentil-homme Anglois",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "editor_name",
-      "phrase": "EDMOND VVINGATE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "enriched_with",
-      "phrase": "ce que nous auons adiouſté",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "location_in_imprint",
-      "phrase": "en l'Iſle du Palais, ruë de Harlay, aux deux Viperes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-38",
-      "feature": "publisher_in_imprint",
-      "phrase": "MELCHIOR MONDIERE",
       "alignment": "aligned"
     },
     {
@@ -57350,54 +55856,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ustc-5",
-      "feature": "action_verbs",
-      "phrase": "Composées",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "audience",
-      "phrase": "chacun",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "base_content",
-      "phrase": "LES QVESTIONS THEOLOGIQVES. PHYSIQVES, MORALES, ET  MATHEMATIQVES",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXXIV",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "editor_name",
-      "phrase": "Le. P. Mersenne",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "location_in_imprint",
-      "phrase": "ruë sainct Iacques, prés les Iacobins, à l'ima- ge sainct Bernard",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-5",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez HENRY GVENON",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "ustc-50",
       "feature": "date_in_imprint",
       "phrase": "DC. XXVI",
@@ -57432,42 +55890,6 @@
       "feature": "publisher_in_imprint",
       "phrase": "August. Dice. Par",
       "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "audience",
-      "phrase": "à toutes sortes de personnes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "content_description",
-      "phrase": "Par le moyen de laquelle on peut resou- dre en son esprit toutes reigles qui con- cernent le negoce & trafic de toutes sortes de marchandises, sans user d'au- cuns chiffres ny gettons",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "content_description",
-      "phrase": "En suite de laquelle est une succincte disposition de  la bresve Arithmetique avec les gettrons, qui est  grandement necessaire à toutes sortes de personnes,  pour resoudre toutes reigles, avec plus de facilité  & grande briefveté, que par les formes ordina-  res de l'Arithmetique avec la plume",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XXXII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "location_in_imprint",
-      "phrase": "Paris, Chez FRANÇOIS SARADIN, rué de la vieiIie Draperie, deuant le Palais",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-52",
-      "feature": "publisher_in_imprint",
-      "phrase": "FRANÇOIS SARADIN",
-      "alignment": "aligned"
     },
     {
       "item_id": "ustc-53",
@@ -57914,84 +56336,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "ustc-59",
-      "feature": "action_verbs",
-      "phrase": "Traduict",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "action_verbs",
-      "phrase": "Augmenté",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "base_content",
-      "phrase": "TRAICTE DES GLOBES, ET DE LEVR VSAGE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XVIII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "edition_details",
-      "phrase": "Augmenté de plusieurs nottes & operations du compas de proportion",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "editor_description",
-      "phrase": "Mathematicien",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "editor_name",
-      "phrase": "D. HENRION",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "educational_authorities_references",
-      "phrase": "ROBERT HVES",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "enriched_with",
-      "phrase": "Augmenté de plusieurs nottes & operations du compas de proportion",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "location_in_imprint",
-      "phrase": "Chez ABRAHAM PACARD, ruë saint Jacques, au sacrifice d'Abraham",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "origin_language",
-      "phrase": "Latin",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "ustc-59",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez ABRAHAM PACARD",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "ustc-6",
       "feature": "audience",
       "phrase": "des nouueaux etudians és Mathematiques",
@@ -58217,139 +56561,139 @@
       "item_id": "ustc-8",
       "feature": "action_verbs",
       "phrase": "COMPOSEE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "action_verbs",
       "phrase": "augmenté",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "base_content",
       "phrase": "Elemens d'Euclide",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "bound_with",
       "phrase": "Vn Traicté des mesures Geometriques, des hauteurs accessibles, ou inaccessibles. Co de toutes choses plienes ou profondes, selon leur longueur, largeur, & profondeur",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "bound_with",
       "phrase": "PLUS L'Art de mesurer toutes superficies Rectilignes tiré des Elemens d'Euclide",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "bound_with_minimal",
       "phrase": "Vn Traicté des mesures Geometriques, des hauteurs accessibles, ou inaccessibles",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "bound_with_minimal",
       "phrase": "L'Art de mesurer toutes superficies Rectilignes",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "date_in_imprint",
       "phrase": "M. DCV X",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "ustc-8",
       "feature": "edition_details",
       "phrase": "augmenté par iceluy de quelques Annotations",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_description",
       "phrase": "NOBLE PHILOSOPHE",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_description",
       "phrase": "iadis Chanoine de Noyon",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_description",
       "phrase": "tres-excellent Mathematicien",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_description",
       "phrase": "Lecteur & Professeur du Roy és Mathematiques",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_name",
       "phrase": "M. Charles de Bouïelles",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_name",
       "phrase": "M. Iean Pierre de Melmes",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "editor_name",
       "phrase": "M. Iean des Meliers d'Amiens",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "elements_designation",
       "phrase": "Elemens d'Euclide",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "enriched_with",
       "phrase": "augmenté par iceluy de quelques Annotations",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "enriched_with",
       "phrase": "Avec Tables des chapitres contenus es faits liures",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "location_in_imprint",
       "phrase": "PARIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "location_in_imprint",
       "phrase": "au mont S. Hilaire, à l'enseigne du Pelican",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "publisher_in_imprint",
       "phrase": "Denise Cavellat",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-8",
       "feature": "references_to_euclid",
       "phrase": "Elemens d'Euclide",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "ustc-9",
@@ -58409,7 +56753,7 @@
       "item_id": "ustc-9",
       "feature": "publisher_in_imprint",
       "phrase": "Chez MATTHIEV MONDIERE",
-      "alignment": "aligned"
+      "alignment": "unmatched"
     }
   ]
 }

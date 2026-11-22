@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the published Zenodo record when its DOI is available."
+type: dataset
+title: "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education"
+authors:
+  - family-names: Joskowicz
+    given-names: Mia
+version: v1.0.0
+license: CC-BY-4.0
+keywords:
+  - Euclid
+  - title pages
+  - early modern mathematics
+  - mathematical education
+  - book history

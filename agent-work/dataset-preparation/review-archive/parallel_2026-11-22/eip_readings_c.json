@@ -1,0 +1,1285 @@
+{
+  "method": "Independent complete author-verified EiP title-text review, without image inspection or classification inheritance.",
+  "items": {
+    "Rome_1629": {
+      "item_id": "Rome_1629",
+      "year": "1629",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "e95e36332a0447a452e55611e4b3bb7426497eaf72b9d8c50d03e614b2655701",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named in verified title text.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary advertised work.",
+          "evidence": {
+            "wording": "EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM",
+            "start_offset": 0,
+            "end_offset": 44,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Abridged Clavius commentaries explicitly advertised as source/exposition.",
+          "evidence": {
+            "wording": "Ex maioribus CLAVII Commentariis",
+            "start_offset": 70,
+            "end_offset": 102,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "brevity": {
+          "value": "yes",
+          "rationale": "Explicit contraction of larger Clavius commentaries.",
+          "evidence": {
+            "wording": "contracti",
+            "start_offset": 125,
+            "end_offset": 134,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered Euclidean coverage: first six books with part of XI explicitly stated.",
+          "evidence": {
+            "wording": "Sex primi",
+            "start_offset": 9,
+            "end_offset": 18,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Exposition expressly adapted into a more convenient form, a facilitation claim.",
+          "evidence": {
+            "wording": "in commodiorem formam",
+            "start_offset": 103,
+            "end_offset": 124,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Contributor explicitly affiliated with Society of Jesus.",
+          "evidence": {
+            "wording": "è Societate IESV",
+            "start_offset": 200,
+            "end_offset": 216,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Grienberger explicitly Jesuit in verified text.",
+          "evidence": {
+            "wording": "CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV",
+            "start_offset": 160,
+            "end_offset": 216,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          },
+          "mention_roles": [
+            {
+              "role": "advertised compiler/contributor",
+              "person_wording": "CHRISTOPHORI GRIENBERGERI OENOHALLENSIS",
+              "affiliation_wording": "è Societate IESV",
+              "scope": "Explicit verified text only; no affiliation inferred for Clavius."
+            }
+          ]
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Clavius not independently assigned Jesuit affiliation from biography. Opusculum primum not additional Euclidean selection; publisher permission not author credential.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rome_1629.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "e95e36332a0447a452e55611e4b3bb7426497eaf72b9d8c50d03e614b2655701",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    },
+    "Rouen_1649": {
+      "item_id": "Rouen_1649",
+      "year": "1649",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "0196be380bc79869ab3964ab2ef640b3f31aef8e603fa6594633200a51e51660",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "D’EVCLIDE",
+            "start_offset": 31,
+            "end_offset": 40,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "DES ELEMENTS D’EVCLIDE",
+            "start_offset": 18,
+            "end_offset": 40,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit Latin-to-French translation.",
+          "evidence": {
+            "wording": "Traduicts de Latin en François",
+            "start_offset": 42,
+            "end_offset": 72,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit corrected edition.",
+          "evidence": {
+            "wording": "corrigée",
+            "start_offset": 132,
+            "end_offset": 140,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit substantial augmentation.",
+          "evidence": {
+            "wording": "de beaucoup augmentée",
+            "start_offset": 144,
+            "end_offset": 165,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Fifteen books not selected subset. Review not identifiable philological procedure. Mathematician without office/institution no institutional credential; translation action not paired bilingual presentation.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_1649.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "0196be380bc79869ab3964ab2ef640b3f31aef8e603fa6594633200a51e51660",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    },
+    "Rouen_and_Paris_1677": {
+      "item_id": "Rouen_and_Paris_1677",
+      "year": "1677",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "2c214614a29259d1a282c5ab2df6ab2b7a0a918b282fed2e2bce5f67ed2660a2",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "d’Euclide",
+            "start_offset": 43,
+            "end_offset": 52,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Elements primary work.",
+          "evidence": {
+            "wording": "des elemens geometriques d’Euclide",
+            "start_offset": 18,
+            "end_offset": 52,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit translation action.",
+          "evidence": {
+            "wording": "Traduits",
+            "start_offset": 54,
+            "end_offset": 62,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit commentary.",
+          "evidence": {
+            "wording": "commentez",
+            "start_offset": 66,
+            "end_offset": 75,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit added figures and Euclid Data.",
+          "evidence": {
+            "wording": "augmentée de plusieurs figures, et du Livre des Donnez",
+            "start_offset": 134,
+            "end_offset": 188,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Rouen_and_Paris_1677.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "2c214614a29259d1a282c5ab2df6ab2b7a0a918b282fed2e2bce5f67ed2660a2",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    },
+    "Strasbourg_1599": {
+      "item_id": "Strasbourg_1599",
+      "year": "1599",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "b99830882322bc9114228710e795ee9acdc545d283b2b42e36f773535a9b90de",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 28,
+            "end_offset": 36,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Book I primary work.",
+          "evidence": {
+            "wording": "EVCLIDIS ELE-\nMENTVM primum",
+            "start_offset": 28,
+            "end_offset": 55,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Parallel Greek/Latin title display qualifies under author rule; subtype=title_display, no whole-book bilingual promise.",
+          "evidence": {
+            "wording": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum.",
+            "start_offset": 0,
+            "end_offset": 56,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered Euclidean coverage: first book.",
+          "evidence": {
+            "wording": "MENTVM primum",
+            "start_offset": 42,
+            "end_offset": 55,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "yes",
+          "rationale": "Verified title explicitly for Strasbourg academy, an intended academic user group.",
+          "evidence": {
+            "wording": "PRO ACADEMIA ARgentinensi",
+            "start_offset": 57,
+            "end_offset": 82,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "institutional_audience": {
+          "value": "yes",
+          "rationale": "Author explicitly verifies this institutional-use wording; intended institution Strasbourg academy.",
+          "evidence": {
+            "wording": "PRO ACADEMIA ARgentinensi",
+            "start_offset": 57,
+            "end_offset": 82,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Institutional-use statement accepted from author-verified text despite absence of local image. Academy publisher typography not contributor affiliation; no named contributor or translation action supplied.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Strasbourg_1599.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "b99830882322bc9114228710e795ee9acdc545d283b2b42e36f773535a9b90de",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    },
+    "Venice_1641": {
+      "item_id": "Venice_1641",
+      "year": "1641",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "6c2e07c2d0c02c704398ccf3c62be40ffa8c9b11260e083b4f68610db47124f9",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "EVCLIDIS ELEMENTORVM",
+            "start_offset": 0,
+            "end_offset": 20,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered Euclidean coverage: six books.",
+          "evidence": {
+            "wording": "Libri VI",
+            "start_offset": 21,
+            "end_offset": 29,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Explicit address to Giovanni Libiola.",
+          "evidence": {
+            "wording": "Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam",
+            "start_offset": 30,
+            "end_offset": 75,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. Philosopher/physician belongs dedicatee, not named contributor credential or audience. Six books not separate brevity promise. No proof, translation or method inferred.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Venice_1641.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "6c2e07c2d0c02c704398ccf3c62be40ffa8c9b11260e083b4f68610db47124f9",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    },
+    "Wittenberg_1661": {
+      "item_id": "Wittenberg_1661",
+      "year": "1661",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "review_reference": "review/parallel_2026-11-22/eip_batch_c.json",
+        "text_scope": "Complete retained title transcription expressly verified by author as EiP corpus title text.",
+        "no_new_image_redistribution": true
+      },
+      "transcription_sha256": "4ffa3683061f51cc6bba89cc6ec0acd8724d45bcffee4b4b692eb17e81205c84",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EUCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Elements primary work.",
+          "evidence": {
+            "wording": "EUCLIDIS ELEMENTORUM",
+            "start_offset": 0,
+            "end_offset": 20,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit more corrected/emended edition.",
+          "evidence": {
+            "wording": "Correctior & Emendatior",
+            "start_offset": 208,
+            "end_offset": 231,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Explicit demonstrations.",
+          "evidence": {
+            "wording": "demonstrationibus",
+            "start_offset": 59,
+            "end_offset": 76,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "brevity": {
+          "value": "yes",
+          "rationale": "Explicit concise demonstrations.",
+          "evidence": {
+            "wording": "Succinctis",
+            "start_offset": 33,
+            "end_offset": 43,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered Euclidean coverage: thirteen books.",
+          "evidence": {
+            "wording": "LIBRI XIII",
+            "start_offset": 21,
+            "end_offset": 31,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Perspicuis split across line explicitly claims clear demonstrations.",
+          "evidence": {
+            "wording": "per-\nspicuis demonstrationibus",
+            "start_offset": 46,
+            "end_offset": 76,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Rhodius explicitly public professor at Wittenberg academy.",
+          "evidence": {
+            "wording": "Professore publico in Academia Leucorea",
+            "start_offset": 142,
+            "end_offset": 181,
+            "locator": "Exact author-verified EiP title text; no visual/image claim."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified EiP title text read independently; no qualifying wording under this category. No method inheritance from Rhodius other printings. Emendation without identifiable collation/variant procedure not philological method; college affiliation not intended institutional readership.",
+          "evidence": {
+            "locator": "Complete author-verified EiP title transcription, sources/transcriptions/Wittenberg_1661.txt; no image inspected."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "4ffa3683061f51cc6bba89cc6ec0acd8724d45bcffee4b4b692eb17e81205c84",
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both active method categories independently assessed against complete author-verified title text; no image claim or historical lexical inheritance."
+      },
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "review_date": "2026-11-22",
+      "review_agent": "parallel_c",
+      "review_status": "complete"
+    }
+  }
+}

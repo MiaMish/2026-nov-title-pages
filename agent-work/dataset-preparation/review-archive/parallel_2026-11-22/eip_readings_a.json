@@ -1,0 +1,1500 @@
+{
+  "items": {
+    "Brussels_1701": {
+      "item_id": "Brussels_1701",
+      "year": "1701",
+      "languages": "Spanish",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Brussels_1701.txt",
+        "text_sha256": "d7d69561020e8230ff53a9f5efe920e497ee3b902b83dd1d28456700ab425dbc",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "d7d69561020e8230ff53a9f5efe920e497ee3b902b83dd1d28456700ab425dbc",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit Euclid name.",
+          "evidence": {
+            "wording": "EUCLIDES MEGARENSE",
+            "start_offset": 91,
+            "end_offset": 109,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary adapted work.",
+          "evidence": {
+            "wording": "DE LOS ELEMENTOS GEOMETRICOS",
+            "start_offset": 40,
+            "end_offset": 68,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Expressly enlarged with new demonstrations.",
+          "evidence": {
+            "wording": "Amplificado de nuevas Demonstraciones",
+            "start_offset": 111,
+            "end_offset": 148,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Explicit new demonstrations.",
+          "evidence": {
+            "wording": "nuevas Demonstraciones",
+            "start_offset": 126,
+            "end_offset": 148,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Explicit selected numbered coverage: first six plusXI/XII.",
+          "evidence": {
+            "wording": "LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE",
+            "start_offset": 0,
+            "end_offset": 38,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Medrano explicitly royal/military academy director, alongside military office.",
+          "evidence": {
+            "wording": "Director de la Academia Real y Militar de los Payses-Bajos",
+            "start_offset": 221,
+            "end_offset": 279,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Explicit addressed dedicatee marquis of Bedmar/Assentar.",
+          "evidence": {
+            "wording": "Dirije Al Exmo. Señor Marques de BEDMAR",
+            "start_offset": 287,
+            "end_offset": 326,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt"
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Academy director office not intended academy users; no institutional-audience formula. No linguistic transfer, commentary, ease, restoration/correction, algebra or symbolic language in this own verified text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Brussels_1701.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "d7d69561020e8230ff53a9f5efe920e497ee3b902b83dd1d28456700ab425dbc",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "Kiel_Hamburg_and_Leipzig_1697": {
+      "item_id": "Kiel_Hamburg_and_Leipzig_1697",
+      "year": "1697",
+      "languages": "German",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt",
+        "text_sha256": "3a40e0b74d57f6ee166b590ae488eba183ca6c7ff51d21f8c80928d628442350",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "3a40e0b74d57f6ee166b590ae488eba183ca6c7ff51d21f8c80928d628442350",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "start_offset": 125,
+            "end_offset": 133,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid primary presented work.",
+          "evidence": {
+            "wording": "EUCLIDES",
+            "start_offset": 125,
+            "end_offset": 133,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Explicit proofs, advertised usable in other languages.",
+          "evidence": {
+            "wording": "Beweise",
+            "start_offset": 249,
+            "end_offset": 256,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Explicit first six numbered books.",
+          "evidence": {
+            "wording": "VI. erste Bücher",
+            "start_offset": 142,
+            "end_offset": 158,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Explicit Holstein university law/mathematics professorship.",
+          "evidence": {
+            "wording": "Holst. Universität Codic. und Mathematum Prof.",
+            "start_offset": 43,
+            "end_offset": 89,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. German-language presentation label does not explicitly claim translation; proofs usable in other unspecified languages not paired bilingual presentation. Special arrangement no explicit ease, correction or restoration, textual-critical procedure or intended institution.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "yes",
+          "rationale": "Algebraic signs expressly advertised within the adapted work, not inferred from biography.",
+          "evidence": {
+            "wording": "Algebraischen Zeichen",
+            "start_offset": 184,
+            "end_offset": 205,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          }
+        },
+        "symbolic_method": {
+          "value": "yes",
+          "rationale": "First six Euclidean books expressly arranged with algebraic signs so proofs usable in other languages; subtype mathematical-sign/proof presentation.",
+          "evidence": {
+            "wording": "Mit Algebraischen Zeichen",
+            "start_offset": 180,
+            "end_offset": 205,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Kiel_Hamburg_and_Leipzig_1697.txt"
+          },
+          "subtype": "mathematical_signs_in_proofs"
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "3a40e0b74d57f6ee166b590ae488eba183ca6c7ff51d21f8c80928d628442350",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "Lausanne_1683": {
+      "item_id": "Lausanne_1683",
+      "year": "1683",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Lausanne_1683.txt",
+        "text_sha256": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "D’EUCLIDE",
+            "start_offset": 12,
+            "end_offset": 21,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "LES ELEMENS D’EUCLIDE",
+            "start_offset": 0,
+            "end_offset": 21,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanation.",
+          "evidence": {
+            "wording": "EXPLIQVEZ",
+            "start_offset": 22,
+            "end_offset": 31,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt"
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Explicit very easy new manner.",
+          "evidence": {
+            "wording": "tres facile",
+            "start_offset": 57,
+            "end_offset": 68,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt"
+          }
+        },
+        "general_benefit": {
+          "value": "yes",
+          "rationale": "Claims general mathematical utility of each proposition, without specific professional operation.",
+          "evidence": {
+            "wording": "L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques",
+            "start_offset": 75,
+            "end_offset": 146,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt"
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lausanne_1683.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "London_1703": {
+      "item_id": "London_1703",
+      "year": "1703",
+      "languages": "English",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/London_1703.txt",
+        "text_sha256": "4243e3a05f6f6b3b150510e040fe4c3facfc39cf83d8e46aecdfe652578f9da6",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "4243e3a05f6f6b3b150510e040fe4c3facfc39cf83d8e46aecdfe652578f9da6",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "OF EUCLID",
+            "start_offset": 13,
+            "end_offset": 22,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "THE ELEMENTS OF EUCLID",
+            "start_offset": 0,
+            "end_offset": 22,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit transfer from French; English destination evident in wording of own title, not source direction inferred externally.",
+          "evidence": {
+            "wording": "Done out of FRENCH",
+            "start_offset": 203,
+            "end_offset": 221,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanation.",
+          "evidence": {
+            "wording": "Explained",
+            "start_offset": 24,
+            "end_offset": 33,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit correction.",
+          "evidence": {
+            "wording": "Corrected",
+            "start_offset": 223,
+            "end_offset": 232,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit enlargement and copper-plate/portrait illustration.",
+          "evidence": {
+            "wording": "Augmented",
+            "start_offset": 237,
+            "end_offset": 246,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Explicit demonstrations.",
+          "evidence": {
+            "wording": "Demonstrated",
+            "start_offset": 38,
+            "end_offset": 50,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Explicit easiest method.",
+          "evidence": {
+            "wording": "most Easy Method",
+            "start_offset": 64,
+            "end_offset": 80,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "general_benefit": {
+          "value": "yes",
+          "rationale": "Explicit general mathematical use of propositions, no named professional operation.",
+          "evidence": {
+            "wording": "Uses of each PROPOSI-TION In all the Parts of the MATHEMATICKS",
+            "start_offset": 91,
+            "end_offset": 153,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Source author expressly Jesuit affiliation.",
+          "evidence": {
+            "wording": "a Jesuite",
+            "start_offset": 192,
+            "end_offset": 201,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Dechales explicitly identified Jesuit source author.",
+          "evidence": {
+            "wording": "a Jesuite",
+            "start_offset": 192,
+            "end_offset": 201,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/London_1703.txt"
+          },
+          "mention_roles": [
+            {
+              "person_identification": "Claude Francois Milliet D’Chales",
+              "role": "advertised source author",
+              "affiliation_wording": "a Jesuite",
+              "scope": "Own verified printed attribution only; Jesuit presence not intended readership or teaching setting."
+            }
+          ]
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Reeve Williams Philomath no institution; globemaker belongs publisher imprint and not work application. No selected Euclidean books, brevity, audience, restoration or algebraic/textual method; new easy method not explicit signs.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/London_1703.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "4243e3a05f6f6b3b150510e040fe4c3facfc39cf83d8e46aecdfe652578f9da6",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "Lyon_1646": {
+      "item_id": "Lyon_1646",
+      "year": "1646",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Lyon_1646.txt",
+        "text_sha256": "63dc80b811d615ab7605912dd8a3032ff0761d0519a099470a63c3ff22f9d9e8",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "63dc80b811d615ab7605912dd8a3032ff0761d0519a099470a63c3ff22f9d9e8",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "D’EVCLIDE MEGARIEN",
+            "start_offset": 44,
+            "end_offset": 62,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "DES ELEMENTS GEOMETRIQVES D’EVCLIDE",
+            "start_offset": 18,
+            "end_offset": 53,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit Greek to French transfer.",
+          "evidence": {
+            "wording": "Traduits de Grec en François",
+            "start_offset": 64,
+            "end_offset": 92,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Explicit correction of other translations’ errors.",
+          "evidence": {
+            "wording": "correction des erreurs commises és autres traductions",
+            "start_offset": 153,
+            "end_offset": 206,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit enlargement with figures/demonstrations.",
+          "evidence": {
+            "wording": "augmentez de plusieurs figures & demonstrations",
+            "start_offset": 96,
+            "end_offset": 143,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Explicit demonstrations.",
+          "evidence": {
+            "wording": "demonstrations",
+            "start_offset": 129,
+            "end_offset": 143,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Explicit dedication to cardinal of Lyon.",
+          "evidence": {
+            "wording": "Dediez à MONSEIGNEVR",
+            "start_offset": 208,
+            "end_offset": 228,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt"
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author expressly confirms own EiP wording; full fifteen-book coverage not a limited selected subset. Correction of other translations without identified collation/comparison procedure does not establish philological method. Generic professor no institution; cardinal is dedicatee not contributor credential. No symbolic language/algebra.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1646.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "63dc80b811d615ab7605912dd8a3032ff0761d0519a099470a63c3ff22f9d9e8",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "Lyon_1660": {
+      "item_id": "Lyon_1660",
+      "year": "1660",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Lyon_1660.txt",
+        "text_sha256": "4fdb1f22a76bc7a1c7476829577fe0d67104e7df27399450778b4903538f58de",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "4fdb1f22a76bc7a1c7476829577fe0d67104e7df27399450778b4903538f58de",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary adapted work.",
+          "evidence": {
+            "wording": "EVCLIDIS ELEMENTORVM",
+            "start_offset": 0,
+            "end_offset": 20,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Explicit eight numbered Euclidean books.",
+          "evidence": {
+            "wording": "Libri octo",
+            "start_offset": 21,
+            "end_offset": 31,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Explicit adapted for easier comprehension.",
+          "evidence": {
+            "wording": "Ad faciliorem captum accommodati",
+            "start_offset": 33,
+            "end_offset": 65,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Named contributor Society membership explicit.",
+          "evidence": {
+            "wording": "Societ. IESV",
+            "start_offset": 126,
+            "end_offset": 138,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Dechales explicitly Society of Jesus.",
+          "evidence": {
+            "wording": "Societ. IESV",
+            "start_offset": 126,
+            "end_offset": 138,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt"
+          },
+          "mention_roles": [
+            {
+              "person_identification": "Claudius Franciscus Milliet Dechales",
+              "role": "advertised author/adapter",
+              "affiliation_wording": "Societ. IESV",
+              "scope": "Own verified printed affiliation only; no intended audience or teaching setting inferred."
+            }
+          ]
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Adapted comprehension no independent commentary/explanation term or proof promise. P. alone no separate other-order credential. No transfer, additions, correction, restoration, symbolic language or textual-critical operation. Privilege only licensing.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Lyon_1660.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "4fdb1f22a76bc7a1c7476829577fe0d67104e7df27399450778b4903538f58de",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    },
+    "Naples_1702": {
+      "item_id": "Naples_1702",
+      "year": "1702",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Naples_1702.txt",
+        "text_sha256": "c6b8ce78354495a06388ab0ef57f9ed9d2b6aaef8df5e9487968b02765ef4e9c",
+        "visual_method": "No image inspected. Author confirms EiP title transcription verified; entire own item text assessed independently.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "c6b8ce78354495a06388ab0ef57f9ed9d2b6aaef8df5e9487968b02765ef4e9c",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Explicit name.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt"
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements primary work.",
+          "evidence": {
+            "wording": "EVCLIDIS ELEMENTA",
+            "start_offset": 0,
+            "end_offset": 17,
+            "locator": "Own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt"
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole author-verified own EiP title text read under approved-2; no qualifying wording. Ex Traditione Federici Commandini credits transmitted presentation without explicit linguistic-transfer wording; translation no under already-settled matching wording threshold, applied independently. No institution, selected books, commentary, proofs, ease, audience, additions/correction, restoration, algebraic/symbolic language or textual-critical procedure in sparse own text.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Naples_1702.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "text_sha256": "c6b8ce78354495a06388ab0ef57f9ed9d2b6aaef8df5e9487968b02765ef4e9c",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from whole own author-verified text, using broadened symbolic-language definition; no related-edition inheritance or image-inspection claim."
+      },
+      "review_date": "2026-11-22"
+    }
+  }
+}

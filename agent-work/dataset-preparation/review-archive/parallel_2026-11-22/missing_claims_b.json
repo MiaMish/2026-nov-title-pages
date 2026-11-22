@@ -1,0 +1,233 @@
+{
+  "manuscript_path": "writing/working-draft/main.tex",
+  "manuscript_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
+  "inventory_compared": "dataset/scripts/reconcile_manuscript_numbers.py",
+  "scope": "Read-only missing-claim inventory; no external historical fact checking, no manuscript modification. Captures empirical comparisons and case counts/ranges not adequately computed in existing inventory.",
+  "items": [
+    {
+      "line": 61,
+      "existing_claim": "Dasypodius' text was published in multiple editions between 1564-1599",
+      "counting_unit": "distinct cited edition / date range",
+      "population": "explicit Dasypodius cited subset",
+      "candidate_calculation": "Crosswalk citation keys to canonical item IDs; min/max year_start and retained member list.",
+      "gap_or_decision": "Range not inventoried; label selected known witnesses rather than all publishing history.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 61,
+      "existing_claim": "Dasypodius' affiliation as a professor in Schola Argentoratensis is mentioned in Dasypodius' three versions from 1564. Three other versions from include the phrases",
+      "counting_unit": "distinct own title leaf",
+      "population": "three1564 leaves plus dasypodius1566/dasypodius1570a/dasypodius1599 cited leaves",
+      "candidate_calculation": "Crosswalk six keys; evaluate tp_institutional_credential vs tp_institutional_audience and exact evidence for each, maintaining separate roles.",
+      "gap_or_decision": "Concrete3+3 claim absent; 1566 printed Schola rather than Academia wording must be quoted accurately.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 76,
+      "existing_claim": "it was translated dozens of times and printed in more than two hundred editions.",
+      "counting_unit": "historical editions / translation events",
+      "population": "catalogue population cited to wardhaugh-etal2020",
+      "candidate_calculation": "Keep catalogue attribution or replace with explicitly defined retained representative count; tp_translation counts advertised claims, not historical translation events.",
+      "gap_or_decision": "Outside current dataset reproduction if kept as catalogue history; do not silently substitute dataset counts.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 103,
+      "existing_claim": "The adaptations are edited by \\todo{fill} individuals",
+      "counting_unit": "persons",
+      "population": "current comparison representatives, separately Elements and total",
+      "candidate_calculation": "Only literal adapter_profile_id counts presently reproducible without authority enrichment; record exact field coverage, or request author qualitative replacement.",
+      "gap_or_decision": "Adapter/person placeholders missing from inventory; line369 literal-profile alternative is not person identity count.",
+      "rendering": "placeholder"
+    },
+    {
+      "line": 369,
+      "existing_claim": "the English editions of Billingsley, Rudd and Leeke and Serle published in London in the years 1570, 1651 and 1661 correspondingly explicitly advertise their inclusion of John Dee's preface.",
+      "counting_unit": "distinct cited item with named preface claim",
+      "population": "London1570/1651/1661 selected witnesses",
+      "candidate_calculation": "Crosswalk three cited editions; verify own transcriptions name Dee and preface as included; count3distinct canonical items with year/place table.",
+      "gap_or_decision": "Named three-edition local lineage claim absent; no genealogy inference needed.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 373,
+      "existing_claim": "No less than twelve editions published in five cities across Europe announce on their title pages they follow Clavius' translation in some way or another.",
+      "counting_unit": "distinct cited item / distinct printing city",
+      "population": "explicit Clavius citation list",
+      "candidate_calculation": "Existing named_reference_citations crosswalk deduped IDs; union printing_place place_id; separately own-leaf Clavius role and advertised relationship.",
+      "gap_or_decision": "Existing row counts cited IDs only; missing five-city result and relationship-qualified numerator.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 373,
+      "existing_claim": "Commandino is also mentioned in seven title pages published in four cities, including London, with the latest reference in the examined corpus to his translation dating as late as 1679.",
+      "counting_unit": "distinct item / city / max year",
+      "population": "explicit Commandino citation list, or explicitly defined whole-corpus named-mention set",
+      "candidate_calculation": "Crosswalk cited IDs; count distinct IDs and place_id; max year_start. If corpus-wide claim retained, search named Commandino references with own-leaf roles, including Oxford1701 candidate.",
+      "gap_or_decision": "Existing count-only row omits four cities/latest1679; distinguish cited subset from whole examined corpus maximum.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 419,
+      "existing_claim": "in the 1550s and 1560s Scheubel was identified as a professor of mathematics at Tübingen in both of his Latin and German editions",
+      "counting_unit": "two cited leaves / date range",
+      "population": "scheubel1550/scheubel1555",
+      "candidate_calculation": "Crosswalk keys, own-leaf credential evidence, language labels and dates.",
+      "gap_or_decision": "Case claim dates/paired languages absent; prose1560s may exceed cited1550/1555 dates.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 421,
+      "existing_claim": "The Spanish translators in particular include references to administrative, military, maritime and commercial institutions.",
+      "counting_unit": "own-leaf credential prevalence or defined case set",
+      "population": "Elements by bibliographic language",
+      "candidate_calculation": "Either retain qualitative Spanish examples only, or compare tp_institutional_credential yes/(yes+no) by language with institutional subtype evidence.",
+      "gap_or_decision": "Spanish prominence empirical comparative claim lacks defined comparison; current category lacks subtype counts.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 436,
+      "existing_claim": "His Latin translation of Euclid's \\emph{Elements} appeared in at least nine editions between 1574 and 1655 in Rome, Frankfurt, and Graz, and in every case his Jesuit identity was emphasised on the title page.",
+      "counting_unit": "distinct cited item / dates / cities / affiliation coverage",
+      "population": "explicit Clavius10citation-key subset",
+      "candidate_calculation": "Dedupe IDs, min/max year_start, union city labels, count tp_jesuit_affiliation=yes among cited accepted leaves with Clavius-specific role evidence.",
+      "gap_or_decision": "Existing named-list row omits range/city completeness and every-case numerator; Cologne citation already conflicts with named city list.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 440,
+      "existing_claim": "Latin 16/139 = 11.5%; French 5/53 = 9.4%; English 3/20 = 15.0%; Dutch 0/21; German 0/13; Italian 0/12.",
+      "counting_unit": "representative own title leaf, grouped language",
+      "population": "Elements comparison representatives",
+      "candidate_calculation": "For each individual bibliographic language, group membership includes multilingually labeled items; historic jesuit_marked yes/(yes+no) separately from reviewed tp_jesuit_affiliation yes/(yes+no), listing uncertain/missing.",
+      "gap_or_decision": "Entire six-language numerical series absent from inventory. Explicit named-Jesuit reviewed definition differs from historical lexical institutional references.",
+      "rendering": "commented"
+    },
+    {
+      "line": 451,
+      "existing_claim": "explicit reference of the Jesuit Order is rarer in vernacular translations. The greater tendency of Latin editions to include a reference to the Jesuits is highlighted when comparing them to vernacular editions published in the same years and cities.",
+      "counting_unit": "stratified own-leaf rates / matched year-city cells",
+      "population": "Elements Latin and vernacular groups in shared year_start+printing place_id cells",
+      "candidate_calculation": "Define Latin-only vs any vernacular/multilingual assignment; construct shared year-city strata, then report both group numerators/assessed denominators or narrow to named matched witnesses.",
+      "gap_or_decision": "Same-years/cities control absent from inventory; aggregate language rates cannot establish it.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 451,
+      "existing_claim": "when Dechales' French translation was published in Lausanne in 1683 it did not include any mention of the Jesuit Order.",
+      "counting_unit": "case-level absence / contrasted item sets",
+      "population": "exact Lausanne1683 vs named French/Latin/English Dechales leaves",
+      "candidate_calculation": "Crosswalk Lausanne item and cited comparison set; own-leaf affiliation no vs yes evidence; preserve complete-leaf coverage.",
+      "gap_or_decision": "Specific zero/contrast absent; causal religious/political explanation is an inference separate from the measured omission.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 485,
+      "existing_claim": "\\(+46.1\\) pp",
+      "counting_unit": "percentage-point difference",
+      "population": "Jesuit-marked vs other Elements metadata assessed populations",
+      "candidate_calculation": "For books1-6,11-12 and line486 Duodecimo: difference100*(yes_J/known_J - yes_other/known_other).",
+      "gap_or_decision": "Inventory computes separate metadata rates, but lacks explicit difference row for both metadata-table differences.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 506,
+      "existing_claim": "These patterns are particularly visible in Latin and French translations",
+      "counting_unit": "language-specific reviewed category rates",
+      "population": "Elements by bibliographic language with explicit transfer subset if calling translations",
+      "candidate_calculation": "Compare tp_restoration_claim and tp_philological_method separately by language; each feature yes/(yes+no), uncertainty and missing separately.",
+      "gap_or_decision": "Generic category rows at544 do not test language-specific concentration.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 506,
+      "existing_claim": "the restorative ideal remained present but gradually lost its centrality amid growing demands for other ideals, such as accessibility, clarity, and innovation.",
+      "counting_unit": "period-specific reviewed rates",
+      "population": "Elements comparison representatives by predefined year bins",
+      "candidate_calculation": "Compare tp_restoration_claim and tp_philological_method with tp_ease,tp_brevity,tp_addition by25/50-year bins using category-specific assessed denominators.",
+      "gap_or_decision": "Directional temporal trend missing; no automatic causal inference from raw counts.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 512,
+      "existing_claim": "the tenth book of Euclid's \\emph{Elements} in only 62 propositions",
+      "counting_unit": "advertised propositions in one leaf",
+      "population": "Le Tenneur Paris1640 identified witness",
+      "candidate_calculation": "Extract exact62-proposition title wording from own transcription/evidence; single case numerator62, no corpus denominator and no inferred original proposition total.",
+      "gap_or_decision": "Case-specific number repeated514 absent from inventory; approved selection category records qualitative claim but not62 count.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 523,
+      "existing_claim": "Le Mardelé's French editions (1622–1646)",
+      "counting_unit": "dated cited series",
+      "population": "explicit1622/1632/1645/1646 cited witnesses",
+      "candidate_calculation": "Crosswalk canonical IDs, min/max year and own-leaf augmentation wording per witness; list unsupported/unavailable separately.",
+      "gap_or_decision": "Case-series range and recurrence missing; line326 contains1645vs1622 citation mismatch.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 525,
+      "existing_claim": "A recurring emphasis across regions and languages, especially as the seventeenth century progresses, was brevity, clarity and intelligibility.",
+      "counting_unit": "period-language reviewed rates",
+      "population": "Elements comparison population",
+      "candidate_calculation": "tp_brevity,tp_ease yes/(yes+no) by fixed period and language groups; do not use generic commentary/explanation as ease.",
+      "gap_or_decision": "Temporal and cross-language empirical comparison absent.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 527,
+      "existing_claim": "Dechales' editions (1677–1700) claimed to present `l'usage de chaque proposition,'",
+      "counting_unit": "case-series date range / advertised use",
+      "population": "explicit Dechales witnesses1677–1700",
+      "candidate_calculation": "Crosswalk series IDs; verify own-leaf wording recurrence/date endpoints. Keep general mathematical benefit distinct from concrete tp_practical_application.",
+      "gap_or_decision": "Missing date-range/case recurrence; title use of each proposition across math fields does not alone establish concrete practical application.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 531,
+      "existing_claim": "Hérigone's \\emph{Cours de mathématique} (1634-1644)",
+      "counting_unit": "case-series date range and method claim",
+      "population": "identified Herigone Cours title leaves",
+      "candidate_calculation": "Crosswalk relevant1634/1644 leaves; own symbolic-method evidence for each; avoid edition/volume inheritance.",
+      "gap_or_decision": "Range absent; single1644 title supports its own method wording only.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 531,
+      "existing_claim": "Reyher's 1699 German editions claimed to present Book II with proofs",
+      "counting_unit": "case-specific book coverage / multiple edition count",
+      "population": "exact Reyher1699 cited/identified witness set",
+      "candidate_calculation": "Crosswalk1699records; own title evidence BookII algebraic proofs; report distinct retained item count and tp_symbolic_method values.",
+      "gap_or_decision": "BookII and plural editions absent; numbered Euclidean coverage distinct from source-catalogue duplicates.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 533,
+      "existing_claim": "In some cases, both tendencies coexist within the same edition.",
+      "counting_unit": "joint category cooccurrence",
+      "population": "Elements assessed for both relevant categories",
+      "candidate_calculation": "Define restorative tendency tp_restoration_claim or tp_philological_method, adaptive tendency explicitly chosen tp_addition/demonstration/symbolic_method; joint complete-case denominator; or retain named examples only.",
+      "gap_or_decision": "Overlap claim not computed by independent category totals; current23scheme does not code generic ancient-and-contemporary authorities as philological method.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 544,
+      "existing_claim": "Latin editions often retained stronger ties to restoration of ancient sources, while vernacular editions, particularly in the later seventeenth century, more frequently emphasised brevity, clarity, and practical application.",
+      "counting_unit": "language-period stratified reviewed rates",
+      "population": "Elements Latin/vernacular groups with predefined late17c period",
+      "candidate_calculation": "Compare each tp_restoration_claim,tp_philological_method,tp_brevity,tp_ease,tp_practical_application within language-period cells, yes/(yes+no), explicitly separating multilingual items and uncertain/missing.",
+      "gap_or_decision": "Inventory generic whole-group rows at544 do not support comparative language/time statement.",
+      "rendering": "rendered"
+    },
+    {
+      "line": 562,
+      "existing_claim": "the mapping of more than two hundred title pages",
+      "counting_unit": "reviewed title-leaf count",
+      "population": "final retained Elements analysis population",
+      "candidate_calculation": "Count accepted matched/corrected own leaves with completed semantic records in frozen Elements membership; distinguish all retained representatives.",
+      "gap_or_decision": "Repeated corpus-size claim needs its own location row/cross-reference to56/80, not necessarily new calculation.",
+      "rendering": "rendered"
+    }
+  ]
+}

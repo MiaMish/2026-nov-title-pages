@@ -1,5 +1,7 @@
 # Title-page paper working guide
 
+Current dataset-number reconciliation is in [`dataset-reconciliation/`](dataset-reconciliation/README.md), separate from the Zenodo dataset. It contains the claim-by-claim table, calculation evidence and reproducible scripts. The active manuscript is `working-draft/main.tex`; these calculations leave it unchanged.
+
 This study already has three complementary foundations for a paper: an October 2025 manuscript with a literature review and close readings, a June 2026 presentation with speaker notes and expanded comparisons, and a substantial repository report with supporting data and figures. The main revision task is to bring their arguments and evidence together while reconciling different corpus versions.
 
 This inventory was prepared on 14 November 2026. It describes the supplied documents and retained repository evidence; it does not independently verify their historical claims or bibliography.

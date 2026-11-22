@@ -2,6 +2,7 @@
 
 TABLES = {
     "items": "item_id short_title year_start year_end ustc_id bibliographic_category format languages elements_books reprint_of notes",
+    "item_aliases": "alias_id item_id source_reference notes",
     "title_pages": "item_id title_page_status source_comparison_status holding_institution shelfmark source_url facsimile_url image_path transcription_path transcription_source transcription_method image_examined has_illustration image_rights_statement image_rights_url image_redistribution_status rights_basis rights_checked_date transcription_rights_statement notes",
     "title_page_sources": "source_id item_id source_url facsimile_url shelfmark volume source_image_filename image_rights_statement image_rights_url image_redistribution_status rights_basis rights_checked_date notes",
     "segments": "segment_id item_id segment_order category_id text start_offset end_offset review_status source_reference notes",
@@ -19,6 +20,7 @@ TABLES = {
 TABLES = {name: columns.split() for name, columns in TABLES.items()}
 
 PRIMARY = {
+    "item_aliases": ["alias_id"],
     "items": ["item_id"], "title_pages": ["item_id"],
     "title_page_sources": ["source_id"], "segments": ["segment_id"],
     "annotations": ["annotation_id"], "classification_scheme": ["category_id"],
@@ -47,12 +49,13 @@ for table, columns in TABLES.items():
     FOREIGN[table] = links
 
 DESCRIPTIONS = {
+    "item_aliases": "Former item identifiers merged by a documented author decision; resolve to retained canonical items.",
     "items": "Included bibliographic items; item is a neutral research unit.",
     "title_pages": "One title-page record per item; selected image and transcription access.",
     "title_page_sources": "All retained source-copy references and their individual image rights.",
     "segments": "Selected extracted textual features, not a reconstructed reading sequence.",
-    "annotations": "Item-level interpretations and explicit analysis memberships.",
-    "annotation_evidence": "Annotation-to-segment links identifying reproducible recovered-rule lexical triggers; not newly reviewed semantic interpretations.",
+    "annotations": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
+    "annotation_evidence": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
     "classification_scheme": "Segmentation, semantic, historical and analysis-membership definitions.",
     "persons": "Literal bibliographic name identities; authority disambiguation is incomplete.",
     "person_links": "External person authority and reference links.",
@@ -64,15 +67,16 @@ DESCRIPTIONS = {
 }
 
 FIELD_NOTES = {
-    "source_comparison_status": "matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json.",
+    "alias_id": "Historical item identifier retained as an alias after a documented duplicate merge; not an additional item.",
+    "source_comparison_status": "matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; author_verified_text: EiP text verified by the author without a local image inspection; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json.",
     "title_page_status": "printed or handwritten_substitute where established by source inspection/author decision; absent for an established missing title page; unverified otherwise. Unavailable text does not establish absence.",
     "item_id": "Stable item key, preserved verbatim from the research inputs.",
-    "short_title": "Identifying title from frozen bibliographic metadata; empty where absent.",
+    "short_title": "Identifying title from frozen metadata or an explicit source-based correction in scripts/inputs/metadata_corrections.json; empty where still unknown.",
     "year_start": "First publication year, with explicitly documented author-selected single-year decisions applied.",
     "year_end": "Last publication year; equals year_start for a single year, including author-resolved slash dates.",
     "ustc_id": "USTC identifier stored as text; dash-only placeholders become missing.",
-    "bibliographic_category": "Research categorization: Elements or other mathematical book.",
-    "format": "Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 18=Octodecimo.",
+    "bibliographic_category": "Research categorization: Elements, other mathematical book, or nonmathematical historical witness retained outside release analyses.",
+    "format": "Normalized bibliographical format; 2=Folio, 4=Quarto, 6=Sexto, 8=Octavo, 12=Duodecimo, 16=Sextodecimo, 18=Octodecimo.",
     "languages": "Comma-separated normalized bibliographic language names; not title-page language-transfer claims.",
     "elements_books": "Book coverage as retained in frozen Elements metadata, without silently revising it.",
     "reprint_of": "Related included item ID from the explicit source reprint_of field, or an unambiguous two-member reprint cluster documented in notes; reciprocal and forward-date links do not imply chronological direction. Blank does not establish independence.",
@@ -102,12 +106,12 @@ FIELD_NOTES = {
     "text": "Literal substring of the distributed transcription. Historical joined phrases are split and only uniquely aligned spans are exported; semantic category remains unverified unless separately reviewed.",
     "start_offset": "Zero-based inclusive Unicode code-point offset in the distributed transcription; always supplied for exported spans.",
     "end_offset": "Zero-based exclusive offset in that transcription; Python Unicode code-point indexing.",
-    "review_status": "retained_unverified or unreviewed, until a documented human review supports reviewed.",
+    "review_status": "retained_unverified for historical interpretations; unreviewed for unassessed/imported associations; reviewed for a documented source reading, with reviewer, evidence and approval scope in source_reference. Not a claim of independent second-reader agreement.",
     "source_reference": "Package-relative source snapshot reference, with a JSON Pointer after # where applicable.",
     "annotation_id": "Deterministic identifier for an item/category decision.",
     "value": "Category-specific value; explicit no differs from missing annotation or unknown.",
-    "method": "How a decision was obtained: retained_matrix, derived_union, frozen_membership, author_curation, corpus_metadata, or recovered_heuristic.",
-    "category_group": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, or analysis_membership.",
+    "method": "How a decision was obtained: historical import/replay, explicit membership/author curation, source_reading_approved_scheme, source_reading, or catalogue_subject_provenance. Catalogue subject provenance is not visual title-page review.",
+    "category_group": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership.",
     "label": "Human-readable category name.",
     "definition": "Meaning and scope of the category or region.",
     "applies_to": "segment for segmentation categories; item for annotations.",
@@ -119,7 +123,7 @@ FIELD_NOTES = {
     "identification_note": "Identification basis and limits, where necessary.",
     "link_type": "Named authority or reference service, such as VIAF or Wikipedia.",
     "url": "External authority/reference URL.",
-    "relationship_type": "adapter for imported author/editor associations; printing_place for imported places.",
+    "relationship_type": "adapter for imported author/editor associations, or a source-supported source_author, editor, author_presenter or method_originator role; printing_place for places. Role wording and evidence distinguish attested roles from unreviewed associations.",
     "name_as_recorded": "Name token retained from the bibliographic author/editor field.",
     "role_as_recorded": "Explicit historical role wording, only when supported; not inferred from a metadata association.",
     "adapter_profile_id": "Literal joint author/editor grouping identifier; not an established textual genealogy.",
@@ -133,10 +137,10 @@ FIELD_NOTES = {
 }
 
 ENUMS = {
-    "source_comparison_status": ["matched", "corrected", "conflicting", "no_local_image", "missing_transcription", "absent"],
+    "source_comparison_status": ["matched", "corrected", "author_verified_text", "conflicting", "no_local_image", "missing_transcription", "absent"],
     "title_page_status": ["printed", "handwritten_substitute", "absent", "unverified"],
-    "bibliographic_category": ["Elements", "other mathematical book"],
-    "format": ["Folio", "Quarto", "Sexto", "Octavo", "Duodecimo", "Octodecimo"],
+    "bibliographic_category": ["Elements", "other mathematical book", "nonmathematical historical witness"],
+    "format": ["Folio", "Quarto", "Sexto", "Octavo", "Duodecimo", "Sextodecimo", "Octodecimo"],
     "image_examined": ["yes", "no", "unknown"],
     "has_illustration": ["yes", "no", "unknown"],
     "image_redistribution_status": ["permitted", "not_permitted", "unclear"],

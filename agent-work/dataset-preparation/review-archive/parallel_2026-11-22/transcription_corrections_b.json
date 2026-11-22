@@ -1,0 +1,10 @@
+{
+  "items": {
+    "bib-190": {
+      "old_sha256": "d5ef562d4de47976ff4c74928b61c007417f4462087fb2273a11924ebbaf7068",
+      "exact_new_text": "Body of Arithmetick, \nIn Four BOOKS, Viz : \n\nBook I. \nPart 1. Integers. \n2. Fractions. \n\nBook II. \n1. Geodeticals. \n2. Figurals. \n\nBook III. \n1. Decimals. \n2. Astronomicals. \n\nPart 3. \n3. Logarithmes. \n4. Coſicks. \n5. Surds. \n6. Algebra. \n\nBook IV. \n1. Ratio’s. \n2. Proportions disjunct. \n3. Proportions continued. \n4. Æquations, &c. \n\nWHEREIN THE \nWhole Nature of NUMBERS, with their Simple and Comparative \nElements in all the Parts of ARITHMETICK, are plainly Declared, \nand fully Handled. \n\nEvery Part Explain’d by \nNecessary Rules, Cases, Theorems, Questions, Observations, and \nVariety of Operations : Illustrated by sundry Tables, Diagrams, and very \nmany Examples. Together with divers Etymologies, Symbols, Characters, \nand Abbreviations for Artificial Terms, Words, Names, and Denominations : \nThe Whole digested into a succinct, and orderly Method; and delivered in \na familiar Style. \n\nTo every Part is added, \nExcellent RULES of PRACTICE; which makes it very Useful to \nMerchants, and all that would understand ACCOUNTS, or the Mathematical \nand Mechanical ARTS and SCIENCES. \n\nWITH \nMany Large and Exact TABLES of all Sorts of Coins, Weights, \nMeasures, &c. Ancient and Modern, in most Countries, reduced to our own: \nThe Best that have yet been extant. \n\nBy SAMUEL JEAKE, Merchant. \n\nNon partus Studiis agimur, &c.\n\nLONDON :  \nPrinted for Tho. Newborough, at the Golden Ball, in St. Paul’s Church-yard; and  \nJohn Nicholſon, at the King’s Arms, in Little-Britain.  \nMDCCI.\n",
+      "witness_sha256": "a0ce43c6ceb59bf67af68fe0a52bfd3772c9182c9d6653e3e79e9ac60f246d1e",
+      "reason": "Own imprint clearly MDCCI=1701; retained item year agrees. Imported transcription MDCCL erroneous."
+    }
+  }
+}

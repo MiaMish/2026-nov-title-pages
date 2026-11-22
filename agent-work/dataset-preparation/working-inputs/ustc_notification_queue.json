@@ -1,0 +1,20 @@
+{
+  "status": "draft only; do not send without explicit instruction",
+  "cases": [
+    {
+      "ustc_ids": [
+        "6014616"
+      ],
+      "issue": "Author-selected 1610 date versus catalogue 1605; existing notification draft retained.",
+      "evidence_reference": "scripts/inputs/research_assistant_completion_2026-11-22.json#/items/ustc-8"
+    },
+    {
+      "ustc_ids": [
+        "812217",
+        "812223"
+      ],
+      "issue": "Author reports duplicate Barbaro records; selected printed title explicitly dated 1568, prior item metadata 1569. Request catalogue review of duplicate identities/date.",
+      "evidence_reference": "scripts/inputs/bounded_duplicate_author_resolutions_2026-11-22.json#/decisions/JTRIRS"
+    }
+  ]
+}

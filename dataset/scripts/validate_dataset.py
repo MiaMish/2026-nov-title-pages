@@ -76,11 +76,39 @@ def main():
         require(not row["year_start"] or int(row["year_start"]) <= int(row["year_end"]), "Invalid year range: " + row["item_id"])
         require(row["year_start"] and 1482 <= int(row["year_start"]) <= int(row["year_end"]) <= 1705, "Item outside finalized date scope: " + row["item_id"])
         require(not row["reprint_of"] or row["reprint_of"] != row["item_id"], "Self-reprint relationship")
-    require(len(data["items"]) == 845, "Finalized item population changed")
+    merges = json.loads((ROOT / "scripts/inputs/item_merges.json").read_text())
+    expected_populations = merges["expected_populations"]
+    require(len(data["items"]) == expected_populations["items"], "Curated item population changed")
+    aliases = {r["alias_id"]: r["item_id"] for r in data["item_aliases"]}
+    require(aliases == {r["alias_id"]: r["item_id"] for r in merges["merges"]}, "Alias table differs from author merge decisions")
+    require(not set(aliases) & indexes["items"]["item_id"], "Merged alias still counted as an item")
     require(indexes["persons"]["person_id"] == indexes["item_persons"]["person_id"], "Unused person records remain")
     require(indexes["places"]["place_id"] == indexes["item_places"]["place_id"], "Unused place records remain")
     require(not ({"Firenze", "Louvain"} & indexes["places"]["preferred_name"]), "Unnormalized place identities remain")
     items = {r["item_id"]: r for r in data["items"]}
+    curation = json.loads((ROOT / "scripts/inputs/curation.json").read_text())
+    for key, decision in curation["date_decisions"].items():
+        require(items[key]["year_start"] == items[key]["year_end"] == str(decision["year"]), "Curated date not applied: " + key)
+    for key, decision in curation["item_decisions"].items():
+        for field in ["ustc_id", "elements_books", "bibliographic_category"]:
+            if field in decision:
+                require(items[key][field] == decision[field], "Curated metadata not applied: " + key + "/" + field)
+        if "languages" in decision:
+            require(items[key]["languages"] == ", ".join(decision["languages"]), "Curated languages not applied: " + key)
+        if "city" in decision.get("metadata", {}):
+            actual_places = {r["place_as_recorded"] for r in data["item_places"] if r["item_id"] == key}
+            require(actual_places == {decision["metadata"]["city"]}, "Corrected printing place not applied: " + key)
+    ustc_review = json.loads((ROOT / "scripts/inputs/ustc_verification.json").read_text())
+    for key, decision in ustc_review["items"].items():
+        require(key in items, "USTC review refers to an absent item: " + key)
+        sn = decision["ustc_id"]
+        require(sn.isdigit() and items[key]["ustc_id"] == sn, "Verified USTC identifier not applied: " + key)
+        record = ustc_review["records"][sn]
+        require(record["year"] == items[key]["year_start"], "Verified USTC year differs: " + key)
+        require(decision["source_url"] == record["url"] == "https://www.ustc.ac.uk/editions/" + sn, "USTC source URL differs: " + key)
+    for key, citation in ustc_review["citations"].items():
+        if citation["status"] == "verified":
+            require(ustc_review["items"][citation["item_id"]]["ustc_id"] == citation["ustc_id"], "Citation/item USTC identifiers differ: " + key)
     for key, year in [("London_1680–81", "1680"), ("Mainz_1611_1612", "1611"), ("bib-248", "1491")]:
         require(items[key]["year_start"] == items[key]["year_end"] == year, "Author-selected date not applied: " + key)
         require("Source date" in items[key]["notes"], "Source-date note missing: " + key)
@@ -88,6 +116,24 @@ def main():
     for key in ["RH6KEE", "1QQS64"]:
         require(items[key]["bibliographic_category"] == "other mathematical book", "Stevin author decision not applied")
     require(items["Alcala_1637"]["languages"] == "Spanish", "Carducci author decision not applied")
+    metadata_corrections = json.loads((ROOT / "scripts/inputs/metadata_corrections.json").read_text())["items"]
+    catalogue = json.loads((ROOT / "scripts/inputs/catalogue_metadata_snapshot.json").read_text())["records"]
+    catalogue_formats = {"2°": "Folio", "4°": "Quarto", "8°": "Octavo", "12°": "Duodecimo", "16°": "Sextodecimo", "18°": "Octodecimo"}
+    for key, correction in metadata_corrections.items():
+        if "short_title" in correction:
+            require(items[key]["short_title"] == correction["short_title"], "Source-based short title not applied")
+        if "format" in correction:
+            require(items[key]["format"] == correction["format"], "Catalogue format not applied")
+            if correction.get("format_source") == "live_assistant_catalogue":
+                finding = json.loads((ROOT / "scripts/inputs/research_assistant_findings.json").read_text())["items"][key]["catalogue"]
+                record = finding["edition"]
+                require(record["sn"] == items[key]["ustc_id"] and record["year"] == items[key]["year_start"], "Assistant-selected catalogue identity differs")
+                require(catalogue_formats[record["format"]] == correction["format"], "Assistant-selected catalogue format differs")
+                continue
+            records = catalogue[items[key]["ustc_id"]]
+            formats = {r["format"] for r in records}
+            require(len(formats) == 1 and catalogue_formats.get(next(iter(formats))) == correction["format"], "Ambiguous or unsupported catalogue format")
+            require({r["year"] for r in records} == {items[key]["year_start"]}, "Catalogue-format year differs")
     for row in data["annotations"]:
         category = schemes[row["category_id"]]
         require(category["applies_to"] == "item", "Annotation uses segment-only category")
@@ -100,7 +146,8 @@ def main():
                 source_cache[source] = json.loads(local_path(source).read_text())
             node = source_cache[source]
             for token in pointer.lstrip("/").split("/"):
-                node = node[token.replace("~1", "/").replace("~0", "~")]
+                token = token.replace("~1", "/").replace("~0", "~")
+                node = node[int(token)] if isinstance(node, list) else node[token]
     for row in data["segments"]:
         require(schemes[row["category_id"]]["applies_to"] == "segment", "Segment uses item-only category")
         require(row["start_offset"] != "" and row["end_offset"] != "", "Unaligned extraction exported as a segment")
@@ -125,6 +172,11 @@ def main():
         annotation = annotations[row["annotation_id"]]
         key, cid = annotation["item_id"], annotation["category_id"]
         require(segment["item_id"] == key, "Evidence crosses items")
+        if cid.startswith("tp_"):
+            require(annotation["value"] in {"yes", "primary_work", "named_component", "foundational_reference", "polemical_reference"}, "Reviewed evidence linked to a non-positive decision")
+            require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Reviewed evidence differs from documented decision")
+            require(annotation["review_status"] == segment["review_status"] == "reviewed", "Reviewed evidence lacks review status")
+            continue
         require(annotation["value"] == "yes", "Positive trigger linked to non-positive annotation")
         candidates = [rules[cid]] if cid in rules else [rules[c] for c in ["inst_jesuit", "jesuit_religious"]] if cid == "jesuit_marked" else []
         field = inverse_features[segment["category_id"]]
@@ -144,15 +196,90 @@ def main():
     case_rows = list(csv.DictReader((recovered_dir / "euclid_reference_cases.csv").open()))
     require(len(case_rows) == 78 and all(eight_way(row) == row["euclid_outside_elements_route"] for row in case_rows), "Historical eight-way heuristic not reproduced")
     types = [r for r in data["annotations"] if r["category_id"] == "euclid_reference_type"]
-    require(len(types) == sum(bool(title_pages[row["classification_key"]]["transcription_path"]) for row in case_rows), "Recovered types exported without title-page text or missing for text-bearing items")
+    comparisons = json.loads((ROOT / "scripts/inputs/source_comparison.json").read_text())["items"]
+    require(len(types) == sum(bool(title_pages.get(row["classification_key"], {}).get("transcription_path")) and not comparisons[row["classification_key"]].get("withhold_historical_classifications") for row in case_rows), "Recovered types exported outside eligible title-page evidence")
     items_by_key = {r["item_id"]: r for r in data["items"]}
     require(all(items_by_key[r["item_id"]]["bibliographic_category"] == "other mathematical book" for r in types), "Recovered outside-Elements types applied to Elements item")
     used_media = set()
     comparison = json.loads((ROOT / "scripts/inputs/source_comparison.json").read_text())
-    require(set(comparison["items"]) == set(title_pages), "Incomplete source-comparison inventory")
+    curation = json.loads((ROOT / "scripts/inputs/curation.json").read_text())
+    excluded = set(curation.get("excluded_items", {}))
+    require(not excluded & set(items), "Author-excluded item still retained")
+    require(set(comparison["items"]) == set(title_pages) | set(aliases) | excluded, "Incomplete source-comparison inventory including historical aliases and exclusions")
+    upstream = json.loads((ROOT / "scripts/inputs/upstream_assistant_commit_675d6cd.json").read_text())
+    require(hashlib.sha256((ROOT / "scripts/inputs/research_inputs.json").read_bytes()).hexdigest() == upstream["frozen_input_sha256"], "Frozen selected input changed during upstream import")
+    from build_dataset import ident
+    copies = {r["source_id"]: r for r in data["title_page_sources"]}
+    for change in upstream["source_copy_changes"]:
+        before, after = change["before"], change["after"]
+        original = next(r for r in snapshot["source_copies"] if r == before) if before is not None else after
+        sid = ident("source", original)
+        if after is None:
+            require(sid not in copies, "Withdrawn upstream source-copy association still exported")
+            continue
+        require(sid in copies, "Committed source-copy update missing")
+        for exported, source in [("item_id", "key"), ("facsimile_url", "scan"), ("source_image_filename", "title_page_img"), ("image_rights_statement", "copyright")]:
+            require(copies[sid][exported] == after[source], "Committed source-copy field differs: " + sid + "/" + exported)
+    changed_texts = upstream["files"]["ocrflow/store/items_metadata/paratext_transcriptions.csv"]["changes"]
+    for change in changed_texts:
+        row = change["after"]
+        text = "\n\n".join(row[f] for f in ["title", "imprint"] if row[f].strip()) + "\n"
+        require(local_path(title_pages[row["key"]]["transcription_path"]).read_text() == text, "Committed assistant transcription differs")
+        require(not title_pages[row["key"]]["image_path"], "Uncleared ProQuest image added to release media")
+    semantic = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
+    approved_categories = {c["category_id"]: c for c in json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())["categories"]}
+    reviewed_annotations = [a for a in data["annotations"] if a["category_id"].startswith("tp_")]
+    reviewed_by_item_category = {(a['item_id'],a['category_id']):a for a in reviewed_annotations}
+    require(len(reviewed_by_item_category)==len(reviewed_annotations), 'Duplicate reviewed item/category assignment')
+    require(len(reviewed_annotations) == sum(len(item["decisions"]) for item in semantic["items"].values()), "Unexpected source-reviewed assignments outside recorded reviews")
+    for key, item in semantic["items"].items():
+        require(comparison["items"][key]["status"] in {"matched", "corrected", "author_verified_text"}, "Reviewed semantics lack verified source")
+        require(set(item["decisions"]) == set(approved_categories), "Incomplete approved-scheme review: " + key)
+        require(hashlib.sha256(local_path(title_pages[key]["transcription_path"]).read_bytes()).hexdigest() == item["transcription_sha256"], "Reviewed semantics use stale text")
+        reviewed_text = local_path(title_pages[key]["transcription_path"]).read_text()
+        for cid, decision in item["decisions"].items():
+            require(decision["value"] in approved_categories[cid]["allowed_values"], "Invalid reviewed semantic value: " + key + "/" + cid)
+            require(bool(decision.get("rationale")), "Semantic review lacks rationale")
+            evidence = decision.get("evidence", {})
+            if decision["value"] not in {"no", "none", "unassessed"}:
+                require(bool(evidence.get("wording")), "Positive or uncertain semantics lack supporting wording")
+            if decision["value"] in {"no", "none"}:
+                require(bool(evidence.get("locator")), "Negative semantics lack inspected scope")
+            if "start_offset" in evidence:
+                require(reviewed_text[evidence["start_offset"]:evidence["end_offset"]] == evidence["wording"], "Reviewed wording offsets changed: " + key + "/" + cid)
+            match = reviewed_by_item_category.get((key,'tp_'+cid))
+            require(match is not None and match['value'] == decision['value'], "Approved semantic decision not exported")
+            if approved_categories[cid].get("provisional"):
+                require(decision["value"] == "unassessed", "Provisional method category assessed contrary to author decision")
+            if cid in {"philological_method", "symbolic_method"} and decision["value"] != "unassessed":
+                method_review = item.get("method_review", {})
+                require(method_review.get("scheme_version") == "approved-2", "Activated method lacks versioned item review: " + key)
+                require(method_review.get("image_sha256") == item["witness"]["image_sha256"], "Method review witness differs: " + key)
+    role_reviews = json.loads((ROOT / "scripts/inputs/item_reviews.json").read_text())["items"]
+    for key, review in role_reviews.items():
+        require(comparison["items"][key]["status"] in {"matched", "corrected"}, "Reviewed role lacks matching witness")
+        for index, role in enumerate(review["roles"]):
+            reference = "scripts/inputs/item_reviews.json#/items/" + key + "/roles/" + str(index)
+            matches = [r for r in data["item_persons"] if r["source_reference"] == reference]
+            require(len(matches) == 1 and matches[0]["role_as_recorded"] == role["role_as_recorded"], "Advertised role differs from review")
+            require(segments[matches[0]["evidence_segment_id"]]["text"] == role["role_as_recorded"], "Advertised role evidence differs")
     for row in data["title_pages"]:
         review = comparison["items"][row["item_id"]]
         require(row["source_comparison_status"] == review["status"], "Source-comparison outcome differs from review record")
+        if review.get("withhold_historical_classifications"):
+            require(not any(a["item_id"] == row["item_id"] and a["method"] in {"retained_matrix", "derived_union", "recovered_heuristic"} for a in data["annotations"]), "Superseded title's historical classifications exported")
+        if "witness" in review:
+            witness = review["witness"]
+            for field in ["source_url", "facsimile_url", "image_url", "leaf_reference", "image_sha256", "edition_identity", "rights_statement", "rights_metadata_url", "review_date"]:
+                require(bool(witness.get(field)), "Incomplete remote-witness record: " + row["item_id"] + "/" + field)
+            require(len(witness["image_sha256"]) == 64 and all(c in "0123456789abcdef" for c in witness["image_sha256"]), "Invalid remote image digest")
+            require(row["image_examined"] == "yes", "Remote inspection not exported")
+            require(witness["facsimile_url"] == row["facsimile_url"], "Exported facsimile differs from inspected witness")
+            require(witness["redistributed"] is False, "Remote fetched image unexpectedly redistributed")
+            if row["image_path"]:
+                curated = json.loads((ROOT / "scripts/inputs/source_evidence.json").read_text())["items"][row["item_id"]]
+                require(curated.get("image_path") == row["image_path"] and bool(curated.get("image_sha256")), "Bundled image lacks separate copy-specific curation")
+                require(curated["image_sha256"] == hashlib.sha256(local_path(row["image_path"]).read_bytes()).hexdigest(), "Bundled curated image changed")
         if review["status"] in {"conflicting", "missing_transcription", "absent"}:
             require(not row["transcription_path"] and not row["image_path"], "Unresolved or absent title-page evidence exported")
         if "transcription" in review:
@@ -175,16 +302,60 @@ def main():
         require(path.is_file(), "Missing asset: " + asset["path"])
         require(asset["hash"] == "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest(), "Asset hash mismatch: " + asset["path"])
     memberships = {(r["item_id"], r["category_id"]): r["value"] for r in data["annotations"]}
-    for category, expected in [("in_comparison_1482_1705", 812), ("in_geography_1482_1705", 291), ("in_elements_representatives_1482_1705", 260)]:
+    for category, expected in expected_populations.items():
+        if category == "items":
+            continue
         actual = sum(memberships.get((key, category)) == "yes" for key in indexes["items"]["item_id"])
         require(actual == expected, category + ": population changed")
+    freeze_path = ROOT / "scripts/inputs/release_population_freeze.json"
+    if freeze_path.exists():
+        frozen = json.loads(freeze_path.read_text())
+        require(set(frozen["retained_item_ids"]) == set(items), "Frozen retained item membership changed")
+        for category, frozen_ids in frozen["memberships"].items():
+            actual_ids = {key for key in items if memberships.get((key, category)) == "yes"}
+            require(actual_ids == set(frozen_ids), "Frozen analysis membership changed: " + category)
     for key, row in items.items():
         expected = memberships[(key, "in_comparison_1482_1705")] == "yes" and row["bibliographic_category"] == "Elements"
         require((memberships[(key, "in_elements_representatives_1482_1705")] == "yes") == expected, "Elements membership differs from item category")
+        if curation["item_decisions"].get(key, {}).get("exclude_from_analyses"):
+            require(all(memberships[(key, scope)] == "no" for scope in expected_populations if scope != "items"), "Analysis-excluded witness still counted: " + key)
+    semantic = json.loads((ROOT / 'scripts/inputs/semantic_review.json').read_text())['items']
+    approved = {c['category_id']:c for c in json.loads((ROOT / 'scripts/inputs/approved_classification_scheme.json').read_text())['categories']}
+    source_evidence = json.loads((ROOT / 'scripts/inputs/source_evidence.json').read_text())['items']
+    for key, review in semantic.items():
+        require(key in items and comparison['items'][key]['status'] in {'matched','corrected','author_verified_text'}, 'Review lacks an eligible canonical source: ' + key)
+        require(set(review['decisions']) == set(approved), 'Review lacks all23 decisions: ' + key)
+        text = local_path(title_pages[key]['transcription_path']).read_text()
+        require(hashlib.sha256(text.encode()).hexdigest() == review['transcription_sha256'], 'Reviewed text digest differs: ' + key)
+        source = comparison['items'][key]
+        digests = {source.get('image_sha256'),source.get('witness',{}).get('image_sha256'),source_evidence.get(key,{}).get('image_sha256')} - {None,''}
+        if source['status'] == 'author_verified_text':
+            verification = source['text_verification']
+            require('origin_eip_csv' in snapshot['corpus_memberships'].get(key,[]), 'Author EiP text policy applied outside EiP membership: ' + key)
+            require(verification['transcription_sha256'] == review['transcription_sha256'] and verification['complete_selected_title_text'], 'Author-verified text digest or scope differs: ' + key)
+            require(review['witness'].get('image_sha256') is None and review['witness'].get('image_inspected') is False, 'Text-only review claims image verification: ' + key)
+            require(title_pages[key]['image_examined']=='no' and not title_pages[key]['image_path'], 'Text-only verification exports an examined or redistributed image: ' + key)
+        else:
+            require(review['witness']['image_sha256'] in digests, 'Review image differs from accepted own witnesses: ' + key)
+        for cid, decision in review['decisions'].items():
+            value = decision['value']; evidence = decision.get('evidence',{})
+            require(value in approved[cid]['allowed_values'] and decision.get('rationale'), 'Invalid or unexplained semantic decision: ' + key + '/' + cid)
+            require(memberships.get((key,'tp_'+cid)) == value, 'Export differs from semantic reading: ' + key + '/' + cid)
+            require(evidence.get('locator') if value in {'no','none'} else evidence.get('wording') or value=='unassessed', 'Semantic evidence missing: ' + key + '/' + cid)
+            if 'start_offset' in evidence:
+                require(text[evidence['start_offset']:evidence['end_offset']] == evidence['wording'], 'Semantic evidence span differs: ' + key + '/' + cid)
+    if (ROOT / 'scripts/inputs/release_freeze.json').exists():
+        release = json.loads((ROOT / 'scripts/inputs/release_freeze.json').read_text())
+        require(package['version']==release['version'], 'Package version differs from frozen release')
+        for name, expected_digest in release['input_sha256'].items():
+            require(hashlib.sha256((ROOT/'scripts/inputs'/name).read_bytes()).hexdigest()==expected_digest, 'Frozen release input changed: ' + name)
+        eligible = {k for k,p in title_pages.items() if p['source_comparison_status'] in {'matched','corrected','author_verified_text'}}
+        require(set(semantic)==eligible, 'Frozen release has pending eligible leaf reviews')
+        require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
     require(memberships[("1QQS64", "in_geography_1482_1705")] == "no", "Stevin remains in Elements geography")
     require(not any("bibliography_keys" in TABLES[t] or "translation_en" in TABLES[t] for t in TABLES), "Excluded columns reintroduced")
     require(package["licenses"][0]["name"] == "CC-BY-4.0" and package["x-code-license"]["name"] == "MIT", "Licence split differs from author instruction")
-    print("Validated 14 CSV schemas, keys, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.")
+    print("Validated " + str(len(TABLES)) + " CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,92 @@
+{
+  "items": {
+    "MorisS-23-1": {
+      "wording": "discutées & restablies plusieurs experiences Physiques",
+      "problem": "Restablies targets physical experiments in Mydorge’s Examen, not an ancient mathematical text. Does restoration_claim include this re-establishment?",
+      "proposed": "Propose restoration_claim=no and correction=yes if re-establishing previously proposed experiments qualifies repair; alternatively both no without an explicit error claim. Institutional credential clearly yes.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/MorisS-23-1_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "MorisS-4-1": {
+      "wording": "LA PRATIQVE DV TRAIT A PREVVES ... Pour la Coupe des Pierres en l’Architecture",
+      "problem": "Does technical trait à preuves advertise mathematical demonstration, or a checking/proving construction method in stonecutting?",
+      "proposed": "Practical_application clearly yes; propose demonstration=uncertain pending author interpretation rather than translating preuves mechanically as mathematical proofs.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/MorisS-4-1_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Paris_1644c": {
+      "wording": "Studio & Operâ F. M. MERSENNI M.",
+      "problem": "Credential printed only as abbreviations F. and final M.; could stand for Frater Marin Mersenne Minim, but leaf does not spell order.",
+      "proposed": "Demonstration=yes from refractionum demonstratarum; brevity=yes from synopsis. Recommend other_religious_credential=yes if author accepts final M. as explicit Minim abbreviation; otherwise no without expanding by biography.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Paris_1644c_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Paris_1644": {
+      "wording": "Demonstrez par Notes, d’vne Methode tres-brieve & intelligible. Auec les principalles parties des Mathematiques, expliquées succinctement sans Notes.",
+      "problem": "Notes may mean symbolic notation (contrasted with remaining mathematics explained without Notes), rather than annotations.",
+      "proposed": "Propose symbolic_method=yes: method explicitly attaches Notes to demonstrations, contrast sans Notes supports notation. Ask author whether Notes counts as symbolic signs here.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Paris_1644_tp.jpeg",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Paris_1685": {
+      "wording": "Les plus belles propositions d’Archimede & l’Analyse.",
+      "problem": "Analyse is separately advertised content but not explicitly algebra or symbolic procedure on this leaf.",
+      "proposed": "Propose algebraic_content=uncertain for version 1 unless author accepts Analyse as algebra here; symbolic_method=no because no application link. Euclid foundational_reference=yes; explicit Oratory priest credential.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/paris_1685_tp_b24cd2.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Venice_1509": {
+      "wording": "Figuras centum et vndetriginta que in alijs codicibus inuerse et deformate erant: ad rectam symmetriam concinnauit",
+      "problem": "Correction of 129 figures explicitly refers to other codices, but does this state an identifiable textual-comparison procedure, or only geometric repair with source criticism?",
+      "proposed": "Propose philological_method=no: no explicit collation, copy comparison or variant-reading operation; figure correction geometric. Other categories clear: translation, correction, addition, commentary, ease yes.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Venice_1509_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-12": {
+      "wording": "EUCLIDES [label beneath portrait, upper left of engraved frame]",
+      "problem": "Euclid named only in engraved author portrait label, not main title wording. Is this within printed title-leaf name category, or treated as excluded device lettering?",
+      "proposed": "Propose euclid_named=yes and euclid_relation=foundational_reference: portrait explicitly presents Euclid among mathematical exemplars. Main body independently advertises additions and correction omitted from retained transcription.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-12_tp_1.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-137": {
+      "wording": "In tyronum usum pro Collegiis privatis adornata",
+      "problem": "Collegia privata may mean private classes/lecture groups rather than named institutional colleges; novice readership clear.",
+      "proposed": "Propose institutional_audience=no because private instruction groups not institutional membership; audience=yes for tyrones. Ask whether author includes pro Collegiis privatis within institutional audience.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-137_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-162": {
+      "wording": "ANALYSE DES INFINIMENT PETITS, Pour l’intelligence des lignes courbes.",
+      "problem": "Here Analyse is not separately listed general content: infinitesimal analysis explicitly targeted at understanding curved lines. Does this count algebraic/symbolic procedure under active method definition?",
+      "proposed": "Propose symbolic_method=yes and algebraic_content=yes for explicit infinitesimal analysis applied to curves; if calculus excluded from algebraic scope, both no. Ask author for category scope rather than importing historical work contents.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-162_tp.jpg",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-276": {
+      "wording": "Scholiis, & Figuris, quæ in græco codice omnes desiderabantur, aucti",
+      "problem": "Figures/scholia supplied that were missing in Greek codex; no explicit collation of multiple witnesses. Closely related to Venice1509 codices boundary.",
+      "proposed": "Propose philological_method=no unless author treats explicit identification/repair of omissions in Greek codex as sufficient source-based procedure. Translation/correction/addition/commentary clear.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-276_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-68": {
+      "wording": "AD ANGVLARIVM SECTIONVM ANALYTICEN. THEOREMATA. ΚΑΘΟΛΙΚΩΤΕΡΑ.",
+      "problem": "Analyticen explicitly names angle-section analysis but not algebraic signs/procedure; Vieta name alone cannot transfer known algebraic identity.",
+      "proposed": "Propose algebraic_content=uncertain and symbolic_method=uncertain for version 1 unless author recognizes this phrase as explicit algebraic analysis applied to angular sections. Demonstration=yes clear from Anderson confirmations.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-68_tp.png",
+      "status": "resolved_applied",
+      "resolution_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    }
+  }
+}

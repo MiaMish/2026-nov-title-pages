@@ -1,0 +1,3 @@
+
+# Preserve scientific CSV bytes and reproducible checksums across Git configurations.
+*.csv -text

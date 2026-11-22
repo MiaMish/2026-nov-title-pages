@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-21",
+  "source_commit": "675d6cda51e876cf9610a685c7adf9a9f9e2a6bb",
+  "status": "passed",
+  "checks": [
+    "build_dataset.py",
+    "validate_dataset.py (including exact committed texts, stable revised source-copy IDs, removed association and frozen-input digest)",
+    "validate_review.py",
+    "audit_metadata.py",
+    "audit_semantic_coverage.py",
+    "reproduce_paper_numbers.py",
+    "repository scripts/check_base_keys.py"
+  ],
+  "standalone": {
+    "method": "Copied dataset to isolated temporary directory; rebuilt and ran dataset/review validators; compared generated outputs with current workspace. No source checkout or network needed.",
+    "outputs_compared": 19,
+    "byte_identical": true,
+    "output_sha256": {
+      "data/item_aliases.csv": "0999003f49f3c20576529fc7a12d29316e40c477aa97cd37e90cb194ec5391db",
+      "data/segments.csv": "900211e64d03376a62ea821261c4af8e5f93539cf903d94c7f02a47cd6057e9f",
+      "data/place_regions.csv": "de4808ffef78f65b221100af16227e7fe3154d84e4aa332e0a77571b7f5e12bc",
+      "data/regions.csv": "ef9d89e73c6599e59385e96f03f7d8b0744a2d321be320bb380755c82974f431",
+      "data/item_places.csv": "a8898a7910975c0967d37153a1573be3a6a64271044afd728359c03091bd1d50",
+      "data/title_page_sources.csv": "33f874d80935dd5ef1bada19f814c3369714f382876e6846d3db0cdcec5359dd",
+      "data/classification_scheme.csv": "d1d023f845d7132de82dbd8aed1481266597d2279fc3879515ec50a7d3336369",
+      "data/places.csv": "a36f44489ead35637fdc43badd6597dca065215b9b38c9985b5e3f22785f135d",
+      "data/annotation_evidence.csv": "c437669ff50497c040da909a08a12a61a044f4bcf6e05e9dcb962fb37a2e2b33",
+      "data/persons.csv": "605e10393a4264fdb2e1485b913fca700169ee5e5737c49b6d3be302587f5d59",
+      "data/title_pages.csv": "434db0f513227667ab0cf1c61de3e4bd861306a639238bb51e7dcfb619e4556e",
+      "data/annotations.csv": "b6796f0e3abb6203ad60b5202150978264c09f71d23d9c241b1dae3205a89972",
+      "data/items.csv": "77725754f0e2e13fcc7f2354060c6e805c0097f8d7657a94012177c7729481c7",
+      "data/item_persons.csv": "a8701d9c365eaa7e51c69926fd5fe4e3d88b06f4270e5f00f4db42f296eb452b",
+      "data/person_links.csv": "ab9bf6d4f5987ced4dd6efec056538d89180410774679c7dce36c9a83ebec41e",
+      "CODEBOOK.md": "a86ff9d4beaf8bdf0d62bc79e1faef202ef1eecfe2f253c7ff00ff179321d7aa",
+      "datapackage.json": "af121150b159efe150008cd9474c38776eea08b1da141c0c61de9e9f317d45c3",
+      "scripts/inputs/segmentation_audit.json": "5f7d6bea1e0f7dcad5c2bb71086f0eb471a3bb6c2df27dc0bdc977cb6295f772",
+      "scripts/inputs/recovered/replay_audit.json": "19e1184c2a77f3a6f5995236487d7bb964deb4dca95a6c16e1c5750866049368"
+    }
+  },
+  "scope": {
+    "items": 842,
+    "comparison": 810,
+    "elements_representatives": 259,
+    "elements_geography": 288,
+    "transcriptions": 810,
+    "release_images": 25,
+    "missing_transcription_records": 17,
+    "remaining_original_assistant_missing_texts": 14
+  },
+  "limitations": "Research remains incomplete. No new semantic scheme assignments performed. Two ProQuest images are retained as development evidence only. 70Q8M8 source URL is a lead, not a recovered title leaf."
+}

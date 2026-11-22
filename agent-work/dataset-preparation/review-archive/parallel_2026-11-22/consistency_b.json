@@ -1,0 +1,129 @@
+{
+  "scope": "Bounded consistency QA against settled author decisions only; own images reinspected for listed changes. No master modifications.",
+  "items": {
+    "Venice_1569": {
+      "image_sha256": "9a062f17d6b39874996c727086fb29e4f4483e6369a0dbf94c28e9c75415cda8",
+      "transcription_sha256": "9e1b702338b563134726796b97b3bc39bda61e930d4bc5fc3843d958f555fbf7",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "philological_method": {
+          "value": "yes",
+          "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+          "evidence": {
+            "wording": "SECONDO LE DVE TRADOTTIONI",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 208,
+            "end_offset": 234
+          }
+        }
+      }
+    },
+    "Venice_1565": {
+      "image_sha256": "e97abad09663cb8e6fb69c2436c826b205fc8d57a2e0e6b5fc70010c565e59ec",
+      "transcription_sha256": "43cabbe3a6c8c1d5336a43db39d73548678caaeb818eebcd91783fcd51839f74",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "philological_method": {
+          "value": "yes",
+          "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+          "evidence": {
+            "wording": "SECONDO LE DVE TRADOTTIONI",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 200,
+            "end_offset": 226
+          }
+        }
+      }
+    },
+    "Venice_1586": {
+      "image_sha256": "4daea1ebe397d6bedf666631a9523cc1e7de17f30cd8d65c32a51bfe6d3ace4d",
+      "transcription_sha256": "e33f00d23f266f717461b0aab0af0c5bf19a1c89747543b11ec154d754e5d00b",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "philological_method": {
+          "value": "yes",
+          "rationale": "Author-approved two-translation basis explicitly advertised as procedure for restoring Euclid’s integrity. Exact own leaf confirms wording; no inherited printing reading.",
+          "evidence": {
+            "wording": "SECONDO LE DVE TRADOTTIONI",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 206,
+            "end_offset": 232
+          }
+        }
+      }
+    },
+    "Leipzig_1549": {
+      "image_sha256": "4106450bb800544581345931e5bb99e368c704f19557c81ab7d2f11a722b640b",
+      "transcription_sha256": "5442f4d3ef22ac85481e8f8b57bd4f9c56e7f2a51daff231d046e6e891dd261b",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+          "evidence": {
+            "wording": "Εuκλείδου στοιχείων βιβλία Eξ. EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI SEX",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 0,
+            "end_offset": 75
+          }
+        }
+      }
+    },
+    "Leipzig_1577": {
+      "image_sha256": "0da772e7c6a674545dd1fbba8cbedad4767edded3b9eac0ca228e0bcf89429f7",
+      "transcription_sha256": "dabd7bf4dbff3cf2445c62afc8f709e4af8316d64dac80f355b91579f0e67fb8",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+          "evidence": {
+            "wording": "Εuκλείδου στοιχείων βίβλια Eξ. EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI SEX",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 0,
+            "end_offset": 75
+          }
+        }
+      }
+    },
+    "London_1620": {
+      "image_sha256": "ee41e8038d90095bda1cb3318ba035c9d32b882152aac61c9d9462ce44deda0f",
+      "transcription_sha256": "5b5f5a9d0d74e1f76d1b7b0aba7b490098597fa347ecce199abd7fb495f0b33b",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+          "evidence": {
+            "wording": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ἕγ. ELEMENTORVM EVCLIDIS LIBRI TREDECIM.",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 0,
+            "end_offset": 67
+          }
+        }
+      }
+    },
+    "GDC2CP": {
+      "image_sha256": "c681d284555e62e9aad99577010e692659b80dde490a168b134cd976b10cb745",
+      "transcription_sha256": "40e064e8ac4f4c5c8292f9a84c0520c8403e16a7cacf15b11da52936a460a980",
+      "author_decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json",
+      "decisions": {
+        "bilingual_presentation": {
+          "value": "yes",
+          "rationale": "Author-approved parallel Greek/Latin complete work-title display; subtype title display only, without a full-book bilingual contents claim.",
+          "evidence": {
+            "wording": "ΑΡΧΙΜΗΔΟΥΣ\nΠΑΝΤΑ ΣΩΖΟΜΕΝΑ.\nARCHIMEDIS OPERA\nQVAE EXTANT.",
+            "locator": "Exact own identified title leaf visually reinspected 22 November 2026.",
+            "start_offset": 0,
+            "end_offset": 56
+          }
+        }
+      }
+    }
+  },
+  "no_change_notes": [
+    "No inconsistent negative named-Jesuit decisions found in completed master; bib259 Society names intended academy rather than any named person, so no remains appropriate.",
+    "Basel1533 Greek title with Latin added-preface statement is not parallel full title display. Embedded Greek terms/mottoes in Freigius/Kepler/others likewise not parallel full titles.",
+    "Master grew during root integration; final candidate scan covered 747 completed records."
+  ]
+}

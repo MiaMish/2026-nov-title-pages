@@ -1,0 +1,29 @@
+{
+  "version": "v1.0.0",
+  "date": "2026-11-22",
+  "status": "frozen_for_author_review",
+  "title": "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education",
+  "creator": [
+    {
+      "name": "Joskowicz, Mia"
+    }
+  ],
+  "publication_authorized": false,
+  "memberships_reference": "scripts/inputs/release_population_freeze.json",
+  "source_policy_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json",
+  "reviewed_source_counts": {
+    "image_inspected": 754,
+    "author_verified_eip_text": 24,
+    "full23_category_reviews": 778,
+    "outside_verified_text_scope": 44
+  },
+  "input_sha256": {
+    "curation.json": "af70e6df14aec4d2f48f95f4df7da675a813d7fe3b2452862ed1a280ffc9f96b",
+    "item_merges.json": "1f4e3949e5adc9be02656d819b44e81ac5ec2767261fe16d6c09b5acda85ea97",
+    "semantic_review.json": "1c32ff7aebf591c9950b9622742f10d11d75949aa111c812bd624d31dc584c36",
+    "approved_classification_scheme.json": "a822d966a97b8e2f6f05708df37c3afbeb78e2527b6f883dcbb1c35cb1b5175a",
+    "source_comparison.json": "27364c714266a2449bf42f7b77cd916482736454095f8f06b906731af5eb67e9"
+  },
+  "manuscript_source_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
+  "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications."
+}

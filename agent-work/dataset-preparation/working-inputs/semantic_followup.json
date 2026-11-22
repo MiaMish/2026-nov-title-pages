@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-21",
+  "purpose": "Case-specific follow-ups from direct corpus reading; no automatic classifications.",
+  "items": {
+    "Cambridge_1703": {
+      "status": "resolved; complete author-supplied leaf inspected and all 23 categories reviewed",
+      "reason": "Local title crop ends before the imprint. Title/Whiston wording agrees, but the exact 1703 printing and whole leaf are not visually established; do not assign whole-leaf negatives or inherit Tacquet edition decisions.",
+      "inspected_image_sha256": "71401939adea235cdcee3d7d1946ec49951f4eea766e5bc75aac1f59da038e6e",
+      "attempts": [
+        {
+          "url": "https://www.google.com/books/edition/Elementa_geometri%C3%A6_plan%C3%A6_ac_solid%C3%A6_Eu/9gHKKwQnFngC",
+          "result": "Recorded source could not be opened by web tool."
+        },
+        {
+          "query": "Tacquet Whiston 1703 archive.org; exact Google Books identifier 9gHKKwQnFngC",
+          "result": "No matching full leaf inspected. Dickinson institutional record and book images are a useful lead; its stated Crownfield/Wale imprint needs reconciliation with imported Crownfield-only wording."
+        }
+      ],
+      "lead_url": "https://archives.dickinson.edu/norris-city/cambridge",
+      "rights": "No new image fetched or redistributed; original copy rights remain unchanged.",
+      "resolution": "Complete attachment confirms Cambridge / Corn. Crownfield / MDCCIII. Earlier cropped-witness doubt superseded; no new redistribution permission.",
+      "resolution_reference": "scripts/inputs/release_decisions_2026-11-22.json#/Cambridge_1703"
+    },
+    "Basel_1546a": {
+      "status": "provisional-method positive-example lead",
+      "wording": "adiuti praesidio uetustissimorum manuscriptorum exemplarium",
+      "meaning": "Claims correction aided by very old manuscript exemplars; passage restoration and a St George monastery exemplar also specified.",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Philological method remains unassessed, excluded from counts, pending a separate definition/example review.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "Basel_1570": {
+      "status": "provisional-method positive-example lead",
+      "wording": "Cui exemplar aureum uenerandæque uetustatis fuit ex monasterio S. Georgij",
+      "meaning": "Names an old exemplar used for Glarean’s restoration; strength/scope of textual comparison requires later assessment.",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Philological method remains unassessed and excluded from counts.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "6PMNRZ": {
+      "status": "provisional-method positive-example lead",
+      "wording": "collatio huius editionis cum priore",
+      "meaning": "Edition comparison may support a positive example; distinguish advertised comparison from a sufficiently specified philological procedure.",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Philological method remains unassessed and excluded from counts.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "EW54CX": {
+      "status": "source conflict resolved; all 23 categories freshly reviewed",
+      "bibliographic_identity": "USTC 694066: Soli deo gloria; geometric/perspective extract, 1599",
+      "source_reference": "scripts/inputs/source_comparison.json#/items/EW54CX",
+      "ownership": "Dataset agent; do not transfer to human assistant’s original assignment.",
+      "resolution_reference": "scripts/inputs/source_queue_followup.json#/items/EW54CX",
+      "historical_reason": "Local image and imported transcription agree with each other but identify a different work from retained bibliographic item. No semantic coding; correct mathematical leaf remains to be located.",
+      "historical_wrong_leaf": "Paulus Nicandrus, Disce mori; Psalm 90 sermons; Leipzig Abraham Lamberg 1599",
+      "resolution": "Matching photographed 1599 geometry/perspective leaf accepted and freshly transcribed; superseded sermon classifications withheld. Current semantic decisions in semantic_review.json."
+    },
+    "Hardy-3": {
+      "status": "resolved; outside release analyses by author instruction",
+      "observed_title": "La civilité morale des enfans; Erasmus translated into French by Claude Hardy aged nine; Paris Jean Sara 1613",
+      "question": "Is this nonmathematical work retained as a documented Hardy contributor-portfolio comparison, or should it leave the mathematical comparison population? No source-backed original inclusion reason has yet been found.",
+      "action": "Preserve as nonmathematical historical witness; no analysis membership.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/Hardy-3",
+      "resolution_reference": "scripts/inputs/release_decisions_2026-11-22.json"
+    },
+    "Leiden_1615": {
+      "status": "source conflict resolved; all 23 categories freshly reviewed",
+      "expected_imported_imprint": "Excudebat Georgius Abrahami A Marcße",
+      "source_url": "https://www.google.com/books/edition/Fundamenta_arithmetica_et_geometrica_cum/RJoezKwHV3AC",
+      "source_reference": "scripts/inputs/source_comparison.json#/items/Leiden_1615",
+      "rights": "Existing witness rights unchanged; no image redistributed.",
+      "resolution_reference": "scripts/inputs/source_queue_followup.json#/items/Leiden_1615",
+      "historical_action": "Do not code this item or replace its imported imprint without establishing printing/issue identity. Original import preserved.",
+      "historical_inspected_imprint": "Apud Iacobum Marcum Bibliopolam",
+      "historical_observed_agreement": "Title/work and printed year agree; imprint differs.",
+      "action": "Use independently verified matching copy and current transcription; fresh own-leaf classification completed. Prior conflicting observations retained as history.",
+      "resolution": "Independent Rome witness agrees with local Iacobus Marcus leaf, 1615; unsupported imported imprint corrected."
+    },
+    "London_1661": {
+      "status": "source conflict resolved; all 23 categories freshly reviewed",
+      "expected_imported_imprint": "for Richard Tomlins, Sun and Bible in Pie-corner",
+      "source_url": "https://www.proquest.com/docview/2240865663",
+      "source_reference": "scripts/inputs/source_comparison.json#/items/London_1661",
+      "rights": "Existing witness rights unchanged; no image redistributed.",
+      "resolution_reference": "scripts/inputs/source_queue_followup.json#/items/London_1661",
+      "historical_action": "Do not code this item or replace its imported imprint without establishing printing/issue identity. Original import preserved.",
+      "historical_inspected_imprint": "for George Sawbridge, Bible upon Ludgate-hill",
+      "historical_observed_agreement": "Title/work and printed year agree; imprint differs.",
+      "action": "Use independently verified matching copy and current transcription; fresh own-leaf classification completed. Prior conflicting observations retained as history.",
+      "resolution": "Independent Tomlins leaf matches retained item/import; former Sawbridge witness rejected for this item."
+    },
+    "Kiel_and_Leipzig_1699": {
+      "status": "author-approved positive test case for symbolic-method definition review",
+      "wording": "Mit Algebraischen, oder aus der neuesten Löse-Kunst entlehneten Zeichen",
+      "meaning": "Explicit algebraic signs connected to proofs and their usability across languages; book II also algebraically proved.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/Kiel_and_Leipzig_1699",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "author_decision": {
+        "date": "2026-11-21",
+        "decision": "Use both as positive test cases",
+        "scope": "Approval of the two test cases only; no approval of corpus method assignments or published counts.",
+        "source": "Author reply to focused symbolic-method question in dataset chat."
+      },
+      "historical_policy_before_activation": "Symbolic method remains provisional and unassessed, with no published counts until the definition review is approved. Philological method remains provisional and unassessed as previously instructed.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "London_1680–81": {
+      "status": "author-approved positive test case for symbolic-method definition review",
+      "wording": "symbolically demonstrated",
+      "meaning": "Directly qualifies selected Euclidean books in the mathematical collection.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/London_1680–81",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "author_decision": {
+        "date": "2026-11-21",
+        "decision": "Use both as positive test cases",
+        "scope": "Approval of the two test cases only; no approval of corpus method assignments or published counts.",
+        "source": "Author reply to focused symbolic-method question in dataset chat."
+      },
+      "historical_policy_before_activation": "Symbolic method remains provisional and unassessed, with no published counts until the definition review is approved. Philological method remains provisional and unassessed as previously instructed.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "London_1620": {
+      "status": "provisional-method positive-example lead",
+      "wording": "SECVNDVM VETERA exemplaria restituti",
+      "meaning": "Old exemplars and correction of a named Latin version specified; assess what procedure the wording actually entails.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/London_1620",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Both narrow methods remain provisional and unassessed; no published counts. These are evidence leads for a later focused review, not new method assignments.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "Cologne_1607": {
+      "status": "provisional-method positive-example lead",
+      "wording": "AD EXEMPLARIA",
+      "meaning": "Named Clavius/other exemplars explicitly compared; narrower method to be assessed later.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/Cologne_1607",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Both narrow methods remain provisional and unassessed; no published counts. These are evidence leads for a later focused review, not new method assignments.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "Cologne_1627": {
+      "status": "provisional-method positive-example lead",
+      "wording": "AD EXEMPLARIA",
+      "meaning": "Comparison with Clavius/other exemplars repeated in own printing; narrower method deferred.",
+      "source_reference": "scripts/inputs/semantic_review.json#/items/Cologne_1627",
+      "policy": "Superseded by author activation under approved-2; current item-specific values in semantic_review.json, with missing reviews unassessed and explicit category denominators.",
+      "historical_policy_before_activation": "Both narrow methods remain provisional and unassessed; no published counts. These are evidence leads for a later focused review, not new method assignments.",
+      "activation_reference": "scripts/inputs/method_activation.json"
+    },
+    "MorisS-13-4": {
+      "status": "author question pending",
+      "wording": "Quibus ad totidem Epistolas R. P. Petri Cazræi Societatis IESV Respondetur.",
+      "question": "Affiliation of the answered correspondent, rather than the advertised author: include in contributor credential category or retain solely as reference?",
+      "proposed": "Exclude interlocutor-only credentials from contributor affiliation counts; preserve wording."
+    },
+    "MorisS-16-7": {
+      "status": "author question pending",
+      "wording": "SOMMAIRE DE L’ALGEBRE, TRES-NECESSAIRE pour faciliter l’interpretation du dixiesme Liure d’Euclide.",
+      "question": "Supporting algebra summary for interpreting Euclid X: symbolic/algebraic method yes, no, or uncertain?",
+      "proposed": "uncertain; no explicit algebraic operation stated"
+    }
+  },
+  "method_categories_status": "Both active by subsequent author instruction; earlier provisional/test-case decisions remain historical provenance."
+}

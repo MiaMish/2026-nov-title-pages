@@ -1,0 +1,133 @@
+item_id,category_id,value,supporting_wording,rationale,source_url,leaf_reference
+Venice_1491,euclid_named,no,,No Euclid in printed title wording.,https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up,sources/images/Venice_1491.png
+Venice_1491,euclid_relation,none,,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://archive.org/details/arithmeticageome00boet/page/n5/mode/2up,sources/images/Venice_1491.png
+4ZSED7,euclid_named,no,,No Euclid in printed title wording.,https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+4ZSED7,euclid_relation,none,,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+4ZSED7,general_benefit,yes,publicè interest.,Public benefit is claimed in a printed imperial quotation.,https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+4ZSED7,practical_application,no,"Artem Geometriae discere atque ex-
+ercere, publicè interest.","Public value of exercising geometry is stated, but no determinate task or application. Under the author-approved task requirement, code general benefit rather than practical application.",https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+4ZSED7,institutional_audience,no,,"The academy identifies Meurer’s office, not a recipient group.",https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+4ZSED7,institutional_credential,yes,"Mathematum Professoris publici
+in Academia Lipsiensi.",Meurer is advertised through his professorial office.,https://doi.org/10.11588/diglit.30520,sources/images/4ZSED7.jpg
+MM0YD0,euclid_named,no,,No Euclid in printed title wording.,https://doi.org/10.3931/e-rara-28475,sources/images/MM0YD0.jpg
+MM0YD0,euclid_relation,none,,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://doi.org/10.3931/e-rara-28475,sources/images/MM0YD0.jpg
+MM0YD0,practical_application,yes,"Pour la Coupe des Pierres
+en l'Architecture.","Stone cutting in architecture is an explicit task, not inferred from Bosse’s profession.",https://doi.org/10.3931/e-rara-28475,sources/images/MM0YD0.jpg
+MM0YD0,audience,no,,"Bosse’s engraver credential names the contributor, not intended readers.",https://doi.org/10.3931/e-rara-28475,sources/images/MM0YD0.jpg
+9D1KT8,euclid_named,no,,No Euclid in printed title wording.,https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,euclid_relation,none,,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,correction,yes,con somma diligenza Ricorretta,"Explicit corrected reprinting, rather than ristampata alone.",https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,practical_application,yes,"Pratica d'arithmetica, e geometria","Explicit practical arithmetic and geometry; task breadth retained, no inference to a specific trade.",https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,jesuit_affiliation,no,,Franciscan wording and Reverend Father do not establish Jesuit affiliation.,https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,other_religious_credential,yes,de'Minori Conuentuali di S: Francesco.,Explicit Franciscan order wording.,https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+9D1KT8,dedication,yes,"All’ Illustrissimo, e Clarissimo Sig. e Padron Colendissimo, IL SIG. SENATORE, MARCHESE FRANCESCO FERRONI",Printed dedication visible in image; omitted from imported transcription. No claim of financial support.,https://archive.org/details/bub_gb_vSAYyWVBK9YC,sources/images/9D1KT8.png
+Basel_1550,euclid_named,yes,EVCLIDIS,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,euclid_relation,primary_work,EVCLIDIS,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,translation,no,,Language pairing alone is not an explicit transfer action.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,bilingual_presentation,yes,Græci & Latini,Advertised Greek and Latin books.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,demonstration,yes,demonstrationibus propositionum,Proofs are advertised; novelty not inferred.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,selection,yes,SEX LIBRI PRIORES,Explicit six-book coverage; does not establish abridged propositions.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,general_benefit,yes,huius artis studiosorum emol-umentum,"General learning benefit, distinct from specified practical operation.",https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,practical_application,no,,No named external task; usum earum concerns use of propositions but does not specify an operation or application.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,audience,yes,huius artis studiosorum emol-umentum,Benefit explicitly addressed to students of the art.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,institutional_audience,no,,A professorial office is not a statement of institutional use.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,institutional_credential,yes,Academia Tubingensi Euclidis professore ordinario,Scheubel’s professorship.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Basel_1550,algebraic_content,yes,ALGEBRAE PORRO REGVLAE,Algebraic rules are advertised before the books.,https://dlc.mpg.de/resolver?field=MD_PI_DOI&identifier=10.48644/868450464,sources/images/Basel_1550.jpg
+Brussels_1689,euclid_named,yes,DE EVCLIDES,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,euclid_relation,primary_work,DE EVCLIDES,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,translation,yes,TRADVCIDOS,Explicit translation; source language not supplied.,https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,commentary_explanation,yes,EXPLICA-DOS,"Explicit explanation, no automatic ease claim.",https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,selection,yes,SELECTOS THEOREMAS DE ARCHIMEDES,Selection refers to Archimedean theorems; retain referent rather than assume shortened Elements.,https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,institutional_audience,no,,"College and navy occur as Kresa’s offices, not intended recipients.",https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,institutional_credential,yes,Cathedratico de Mathematicas en los Estudios Reales del Colegio Imperial de Madrid,Credential identifies Kresa’s appointment.,https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Brussels_1689,jesuit_affiliation,yes,COMPAñIA DE JESVS,Kresa’s affiliation is explicit.,https://dlc.mpg.de/image/868393843/7/,sources/images/Brussels_1689.jpg
+Cologne_1564,euclid_named,yes,EVCLIDIS,Explicitly named Euclid; generic geometry is not used as a substitute.,"https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",sources/images/Cologne_1564.jpg
+Cologne_1564,euclid_relation,primary_work,EVCLIDIS,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.","https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",sources/images/Cologne_1564.jpg
+Cologne_1564,translation,no,,No transfer action claimed; bilingualism alone does not suffice.,"https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",sources/images/Cologne_1564.jpg
+Cologne_1564,bilingual_presentation,yes,GRAECE ET LATINE,Explicit bilingual presentation.,"https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",sources/images/Cologne_1564.jpg
+Cologne_1564,ease,yes,facilis comparatur aditus.,Easy access is advertised; not evidence of actual teaching practice.,"https://www.digitale-sammlungen.de/en/view/bsb00035113?q=%28Euclidis+Elementa%29&page=10,11",sources/images/Cologne_1564.jpg
+D40ZCO,euclid_named,yes,Teutscher Euclides,Explicitly named Euclid; generic geometry is not used as a substitute.,https://www.e-rara.ch/zuz/content/zoom/13950271,sources/images/D40ZCO.jpg
+D40ZCO,euclid_relation,primary_work,Teutscher Euclides,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://www.e-rara.ch/zuz/content/zoom/13950271,sources/images/D40ZCO.jpg
+D40ZCO,translation,no,,Teutscher Euclides labels a vernacular presentation without an explicit translation action.,https://www.e-rara.ch/zuz/content/zoom/13950271,sources/images/D40ZCO.jpg
+D40ZCO,institutional_audience,no,,University office alone does not identify a student audience.,https://www.e-rara.ch/zuz/content/zoom/13950271,sources/images/D40ZCO.jpg
+D40ZCO,institutional_credential,yes,Professoris Mathematici in der Universitet Jehna,Hofmann’s mathematical professorship.,https://www.e-rara.ch/zuz/content/zoom/13950271,sources/images/D40ZCO.jpg
+Oxford_1705,euclid_named,yes,ENGLISH EUCLIDE,Explicitly named Euclid; generic geometry is not used as a substitute.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,euclid_relation,primary_work,ENGLISH EUCLIDE,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,translation,yes,Translated out of the GREEK,Explicit source Greek; target English is supplied by English Euclide.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,commentary_explanation,yes,Annotations,Annotations explicitly advertised.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,addition,yes,useful Supplements,Supplementary material explicitly advertised.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,jesuit_affiliation,no,,Ecclesiastical offices do not identify a Jesuit.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,other_religious_credential,yes,Chaplain to his Grace the Duke of BUCKINGHAMSHIRE,Contributor’s ecclesiastical office; denomination not inferred from title.,https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+Oxford_1705,dedication,no,,"The duke is named within a chaplaincy credential, not an express dedication.",https://archive.org/details/b30452806,sources/images/F2WVY3.jpg
+GY5QLD,euclid_named,yes,Elementorum geometricorum Lib. XV.,Explicitly named Euclid; generic geometry is not used as a substitute.,https://digital.slub-dresden.de/werkansicht/dlf/19199/5,sources/images/GY5QLD.jpg
+GY5QLD,euclid_relation,primary_work,Elementorum geometricorum Lib. XV.,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://digital.slub-dresden.de/werkansicht/dlf/19199/5,sources/images/GY5QLD.jpg
+GY5QLD,translation,yes,latinitate donata,"Exposition rendered into Latin; the grammatical object is Theon’s exposition, not automatically every component.",https://digital.slub-dresden.de/werkansicht/dlf/19199/5,sources/images/GY5QLD.jpg
+GY5QLD,commentary_explanation,yes,Cum expositione Theonis,Commentator attribution distinct from editor identity.,https://digital.slub-dresden.de/werkansicht/dlf/19199/5,sources/images/GY5QLD.jpg
+GY5QLD,addition,yes,His adiecta,"Explicitly added works, not simply a subject list.",https://digital.slub-dresden.de/werkansicht/dlf/19199/5,sources/images/GY5QLD.jpg
+London_1678,euclid_named,yes,EUCLIDIS ELEMENTORUM,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,euclid_relation,primary_work,EUCLIDIS ELEMENTORUM,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,correction,yes,mendis typographicis nunc demum purgati,"Specifically typographical corrections, not philological restoration.",https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,demonstration,yes,breviter demonstrati,"Demonstrations are claimed, not necessarily new demonstrations.",https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,brevity,yes,breviter demonstrati,Brevity applies to demonstrations; all XV books still advertised.,https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,selection,no,,All XV books advertised; breviter alone does not establish selection or shortened text.,https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,institutional_audience,no,,A fellowship credential is not an intended institutional audience.,https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+London_1678,institutional_credential,yes,Coll. TRIN. Soc.,Barrow’s Trinity fellowship.,https://dlc.mpg.de/!image/880550171/7/-/,sources/images/London_1678.jpg
+Strasbourg_1570,euclid_named,yes,EVCLIDIS ELEMENTorum Liber primus.,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Strasbourg_1570,euclid_relation,primary_work,EVCLIDIS ELEMENTorum Liber primus.,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Strasbourg_1570,bilingual_presentation,yes,græcè & latinè,Two presentation languages without explicit transfer action.,https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Strasbourg_1570,selection,yes,ELEMENTorum Liber primus.,"One-book coverage, not evidence that its propositions are abridged.",https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Strasbourg_1570,audience,yes,in vsum Academiæ Argentinensis.,Collective institutional audience.,https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Strasbourg_1570,institutional_audience,yes,in vsum Academiæ Argentinensis.,The academy is explicitly the intended user.,https://dlc.mpg.de/image/868390879/5/,sources/images/Strasbourg_1570.jpg
+Venice_1569,euclid_named,yes,EVCLIDE MEGARENSE,Explicitly named Euclid; generic geometry is not used as a substitute.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,euclid_relation,primary_work,EVCLIDE MEGARENSE,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,translation,yes,SECONDO LE DVE TRADOTTIONI.,Two translations explicitly advertised; source and target not inferred from the phrase alone.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,commentary_explanation,yes,"AMPLA ESPO-
+SITIONE",Extended exposition.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,restoration_claim,yes,ALLA integrità ridotto,Return to integrity is an advertised restoration claim.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,ease,yes,con facilità,Understanding advertised as easy.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Venice_1569,audience,yes,OGNO MEDIOCRE ingegno,Expressly addresses readers of ordinary capacity; no social class inferred.,https://echo-old.mpiwg-berlin.mpg.de/ECHOdocuView?url=/mpiwg/online/permanent/library/RZ3VMY2U/pageimg&viewMode=auto&pn=7&mode=imagepath,sources/images/Venice_1569.jpg
+Paris_1578,euclid_named,yes,EVCLIDIS,Explicitly named Euclid; generic geometry is not used as a substitute.,,sources/images/Paris_1578.jpg
+Paris_1578,euclid_relation,primary_work,EVCLIDIS,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",,sources/images/Paris_1578.jpg
+Paris_1578,restoration_claim,yes,lapsibus temporis iniuria contractis restituta,Explicit restoration from faults contracted over time.,,sources/images/Paris_1578.jpg
+Paris_1578,addition,yes,Accessit decimussextus liber,Explicit added sixteenth book; further books also advertised.,,sources/images/Paris_1578.jpg
+Paris_1578,dedication,yes,"AD CAROLVM
+IX. CHRISTIANISSIMVM GALLIARVM REGEM.",Title-leaf address to Charles IX; no inference to actual subsidy.,,sources/images/Paris_1578.jpg
+Paris_1605,euclid_named,yes,D’EVCLIDE,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,euclid_relation,primary_work,D’EVCLIDE,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,translation,yes,TRADVITS,Explicit translation without source language in this phrase.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,commentary_explanation,yes,commentez,Explicit commentary.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,correction,yes,Reueus & corrigez,Explicit authorial revision and correction.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,practical_application,no,,Errard’s engineer credential alone does not state a task for the book.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1605,dedication,yes,Dediez à sa MAIESTÉ.,Express dedication to royal majesty.,https://dlc.mpg.de/!metadata/870649361/5/-/,sources/images/Paris_1605.jpg
+Paris_1654a,euclid_named,yes,D’EVCLIDE,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Paris_1654a,euclid_relation,primary_work,D’EVCLIDE,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Paris_1654a,commentary_explanation,yes,EXPLIQVEZ,Explanation explicitly claimed.,https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Paris_1654a,ease,no,,Expliqu ez/EXPLIQVEZ alone supplies no ease or clarity adjective.,https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Paris_1654a,jesuit_affiliation,yes,Compagnie de IESVS.,"Explicit affiliation, not inferred from R. P.",https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Paris_1654a,dedication,yes,DE MESMES.,Named in the express Dediés address; separate from contributor affiliation.,https://dlc.mpg.de/image/870752472/5/,sources/images/Paris_1654a.jpg
+Pesaro_1572,euclid_named,yes,EVCLIDIS,Explicitly named Euclid; generic geometry is not used as a substitute.,https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#,sources/images/Pesaro_1572.jpg
+Pesaro_1572,euclid_relation,primary_work,EVCLIDIS,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#,sources/images/Pesaro_1572.jpg
+Pesaro_1572,translation,yes,"IN
+LATINVM conuersi",Explicit target Latin; does not supply source language.,https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#,sources/images/Pesaro_1572.jpg
+Pesaro_1572,commentary_explanation,yes,Scholijs antiquis,Ancient scholia and Commandino’s commentary separately advertised.,https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#,sources/images/Pesaro_1572.jpg
+Pesaro_1572,restoration_claim,no,,Ancient scholia and translation do not alone claim restoration.,https://numelyo.bm-lyon.fr/f_view/BML:BML_00GOO0100137001102287104#,sources/images/Pesaro_1572.jpg
+Rome_1680,euclid_named,yes,EVCLIDE,Explicitly named Euclid; generic geometry is not used as a substitute.,https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Rome_1680,euclid_relation,primary_work,EVCLIDE,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Rome_1680,restoration_claim,yes,RESTITVTO,Restoration rhetoric is explicit.,https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Rome_1680,ease,yes,facilitati,Facilitation explicitly claimed.,https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Rome_1680,institutional_audience,no,,No express statement that the academy is the intended user.,https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Rome_1680,institutional_credential,yes,Lettore delle Matematiche nella Reale Accademia,Giordano’s lectureship is a credential.,https://dlc.mpg.de/!image/868387177/7/-/,sources/images/Rome_1680.jpg
+Leiden_1607,euclid_named,yes,EVCLIDIS,Explicitly named Euclid; generic geometry is not used as a substitute.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,euclid_relation,primary_work,EVCLIDIS,"Judged from printed title presentation, separately from bibliographic category. Not evidence of actual contents/readership.",https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,translation,yes,Overgheset,Explicit linguistic transfer.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,commentary_explanation,yes,"verclaert, ende uytgheleyt",Explicit explanation.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,selection,yes,De ses eerste Boucken,First six books explicitly limited.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,practical_application,yes,"’t samenvougen, aftrecken, ver-menichvuldigen, ende deelen",Specified operations on geometrical figures; task retained without inferring actual users.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+Leiden_1607,audience,yes,"van alle leergierige, liefhebbers",Explicit learners and lovers of the art.,https://www.e-rara.ch/zut/content/titleinfo/3282384,https://www.e-rara.ch/i3f/v20/3282384/canvas/3282391
+bib-30,euclid_named,yes,Fundament Euclidis,Explicitly named Euclid; generic geometry is not used as a substitute.,https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,euclid_relation,foundational_reference,Fundament Euclidis,A practical handbook describes Euclidean foundations; this is not a title naming the Elements as its primary text.,https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,brevity,yes,auff das kürtzest,Brief presentation in a handbook.,https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,selection,no,,XII Bücher describes this handbook’s organization; it is not automatically twelve selected books of the Elements.,https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,ease,yes,vnnd leichtest,Easy presentation is advertised.,https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,practical_application,yes,"Allen Baw vnd Kriegs verständigen, Feldmessern","Building, military and surveying users expressly addressed alongside practical geometry.",https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277
+bib-30,audience,yes,"Allen Baw vnd Kriegs verständigen, Feldmessern","Explicit occupational recipients, not merely the engineer author’s credentials.",https://www.e-rara.ch/zuz/content/titleinfo/3220270,https://www.e-rara.ch/i3f/v20/3220270/canvas/3220277

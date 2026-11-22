@@ -81,15 +81,33 @@ CLAIMS = {
 
 def build(args):
     snapshot = json.loads((ROOT / INPUT).read_text())
+    release_path = ROOT / "scripts/inputs/release_freeze.json"
+    release = json.loads(release_path.read_text()) if release_path.exists() else {}
+    version = release.get("version", "0.7.0")
+    release_status = release.get("status", "incomplete")
     curation = json.loads((ROOT / "scripts/inputs/curation.json").read_text())
     source_evidence = json.loads((ROOT / "scripts/inputs/source_evidence.json").read_text())
     comparison = json.loads((ROOT / "scripts/inputs/source_comparison.json").read_text())
+    upstream = json.loads((ROOT / "scripts/inputs/upstream_assistant_commit_675d6cd.json").read_text())
+    metadata_corrections = json.loads((ROOT / "scripts/inputs/metadata_corrections.json").read_text())["items"]
+    ustc_verification = json.loads((ROOT / "scripts/inputs/ustc_verification.json").read_text())["items"]
+    approved_scheme = json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())
+    semantic_review = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
+    item_reviews = json.loads((ROOT / "scripts/inputs/item_reviews.json").read_text())
+    catalogue_inclusions = json.loads((ROOT / "scripts/inputs/catalogue_inclusion_reviews.json").read_text())
+    merges = json.loads((ROOT / "scripts/inputs/item_merges.json").read_text())["merges"]
+    aliases = {entry["alias_id"]: entry["item_id"] for entry in merges}
+    exclusions = curation.get("excluded_items", {})
+    active_keys = set(snapshot["items"]) - set(aliases) - set(exclusions)
     recovered_path = "scripts/inputs/recovered/"
     recovered = json.loads((ROOT / recovered_path / "rules.json").read_text())
     recovered_types = json.loads((ROOT / recovered_path / "euclid_reference_types.json").read_text())
     representative_features = json.loads((ROOT / recovered_path / "representative_features.json").read_text())
     previous_assets = json.loads((ROOT / "datapackage.json").read_text()).get("x-assets", []) if (ROOT / "datapackage.json").exists() else []
     tables = {name: [] for name in TABLES}
+    for entry in merges:
+        tables["item_aliases"].append(dict(alias_id=entry["alias_id"], item_id=entry["item_id"],
+            source_reference="scripts/inputs/item_merges.json", notes=entry["reason"] + " " + entry["decision_source"]))
     scheme = tables["classification_scheme"]
     category_ids = set()
 
@@ -140,13 +158,25 @@ def build(args):
     bridge_types = ["Other Euclid/Elements reference", "Mixed mathematical system with Euclidean geometry", "Euclidean practical geometry / measurement", "Selected Euclidean book/proposition extract", "New/reformed Elements-like geometry", "Visual/spatial arts using Euclidean geometry", "Applied Euclid as encyclopedic program", "Euclidean corpus beyond the Elements"]
     category("euclid_reference_type", "historical_categorization", "Type of non-Elements Euclid reference", "Recovered provisional eight-way heuristic for the 78 comparison reference items; not a documented human-reviewed typology.", "enum", bridge_types, "Recovered historical keyword rules search the case-table metadata, subject labels and title-page evidence; later matches override earlier matches. See scripts/inputs/recovered/rules.json, eight_way command. Assignments are retained_unverified; do not substitute the report's overlapping bridge-route scheme.")
     category("elements_inclusion_basis", "historical_categorization", "Elements inclusion basis", "Documented rationale for including an item as Elements, including exceptions to published catalogues.", "text", rule="For items tagged origin_eip_csv in the imported corpus metadata, record included in 'Euclid in print' catalog. Otherwise require a separately documented inclusion rationale; absence of the tag is not proof of absence from the catalogue.")
+    for entry in approved_scheme["categories"]:
+        clarifications = entry.get("clarifications", [])
+        if isinstance(clarifications, str):
+            clarifications = [clarifications]
+        definition = entry["definition"] + " Exclusions: " + entry["exclusions"]
+        if clarifications:
+            definition += " Author clarifications: " + " ".join(clarifications)
+        category("tp_" + entry["category_id"], "source_reviewed", entry["label"], definition, "enum", entry["allowed_values"],
+                 entry.get("publication_policy", "Author-approved overlapping scheme; source-based item review in scripts/inputs/semantic_review.json. Missing assignments mean unassessed. No representative inheritance or keyword-only assignment."))
+    category("reviewed_wording", "segmentation", "Source-reviewed wording", "Exact supporting wording for an approved item-level semantic interpretation.", "text", rule="Only literal spans from an identified, inspected matching title leaf; interpretation recorded separately.")
+    category("contributor_role_wording", "segmentation", "Advertised contributor role wording", "Printed attribution or role wording; interpretation and limits recorded in item_reviews.json.", "text", rule="Visual reading of the identified title leaf, with exact transcription offsets; not external person authority disambiguation.")
+    category("research_inclusion_rationale", "source_reviewed", "Research inclusion rationale", "Source-backed reason for retaining a mathematical research item, distinct from a final Elements/other category judgment.", "text", rule="Item-specific title reading in scripts/inputs/item_reviews.json; no catalogue-exception inference from an absent tag.")
     scope_labels = {
         "comparison_1482_1705": "Comparison representatives, 1482–1705",
         "elements_representatives_1482_1705": "Elements representatives, 1482–1705",
         "geography_1482_1705": "Elements print-geography items, 1482–1705",
     }
     for scope, label in scope_labels.items():
-        category("in_" + scope, "analysis_membership", label, "Explicit membership in " + label.lower() + ".", rule="Start with the frozen selected membership and apply documented author item categorizations. Elements-only scopes exclude items corrected to other mathematical book. Period filtering uses the author-selected year where supplied, otherwise the first four-digit year; undated items are excluded.")
+        category("in_" + scope, "analysis_membership", label, "Explicit membership in " + label.lower() + ".", rule="Start with the frozen selected membership and apply documented duplicate merges and author item categorizations. Elements-only scopes require Elements categorization; explicit author analysis exclusions override every analysis membership. Period filtering uses the author-selected year where supplied, otherwise the first four-digit year; undated items are excluded.")
     for entry in scheme:
         cid = entry["category_id"]
         if cid in recovered["rules"]:
@@ -164,16 +194,24 @@ def build(args):
         tables["annotations"].append(dict(annotation_id=ident("ann", key, cid), item_id=key, category_id=cid,
                                           value=value, method=method, source_reference=reference, review_status=reviewed, notes=""))
 
-    format_map = {"2": "Folio", "4": "Quarto", "6": "Sexto", "8": "Octavo", "12": "Duodecimo", "18": "Octodecimo"}
+    format_map = {"2": "Folio", "4": "Quarto", "6": "Sexto", "8": "Octavo", "12": "Duodecimo", "16": "Sextodecimo", "18": "Octodecimo"}
     persons, places = {}, {}
     counts = defaultdict(int)
     for key, row in sorted(snapshot["items"].items()):
+        if key not in active_keys:
+            continue
+        # Bibliographic identity corrections are explicit overlays, never edits
+        # to the retained selected-input snapshot.
+        row = {**row, **curation["item_decisions"].get(key, {}).get("metadata", {})}
         dates = re.findall(r"\d{4}", row["year"])
         date_decision = curation["date_decisions"].get(key)
         if date_decision:
             dates = [str(date_decision["year"])]
         languages = list(dict.fromkeys(s.strip().capitalize() for s in row["language"].split(",") if s.strip()))
         notes = row["notes"].strip()
+        merged_aliases = [alias for alias, target in aliases.items() if target == key]
+        if merged_aliases:
+            notes += " Merged duplicate identifier(s): " + ", ".join(merged_aliases) + "; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved."
         representative = snapshot["representative_content"].get(key, {})
         is_elements = representative.get("is_metadata_elements_representative") == "True" if representative else key in snapshot["elements"]
         coverage = representative.get("elements_books", "") if is_elements and representative else snapshot["elements"].get(key, {}).get("elements_books", "")
@@ -186,30 +224,39 @@ def build(args):
             languages = decision["languages"]
         if decision.get("note"):
             notes = (notes + "\n" if notes else "") + decision["note"]
+        metadata_correction = metadata_corrections.get(key, {})
+        if metadata_correction:
+            notes = (notes + "\n" if notes else "") + metadata_correction["note"] + " Source: " + metadata_correction["source_reference"]
         if date_decision:
             notes = (notes + "\n" if notes else "") + date_decision["note"]
         elif len(dates) > 1:
             notes = (notes + "\n" if notes else "") + "Recorded date: " + row["year"] + "; the source does not distinguish a publication span from date alternatives."
-        related = snapshot["related_items"].get(key, "")
-        if not related:
+        related = decision.get("related_item", snapshot["related_items"].get(key, ""))
+        if not related and "related_item" not in decision:
             pairs = [(cid, members) for cid, members in snapshot["reprint_pairs"].items() if key in members]
             candidates = {member for _, members in pairs for member in members if member != key}
             if len(candidates) == 1:
                 related = next(iter(candidates))
                 notes = (notes + "\n" if notes else "") + "Related-item link from explicit two-member reprint cluster " + ", ".join(cid for cid, _ in pairs) + "; no chronological direction implied."
-        if related and related not in snapshot["items"]:
+        related = aliases.get(related, related)
+        if related == key:
+            related = ""
+            notes += " Former reciprocal reprint link resolved to this same publication after duplicate merge; removed as a self-link."
+        if related and related not in active_keys:
             notes = (notes + "\n" if notes else "") + "Source metadata records a related reprint item outside this dataset: " + related + "."
-        tables["items"].append(dict(item_id=key, short_title=clean(row["short_title"]), year_start=dates[0] if dates else "",
-                                    year_end=dates[-1] if dates else "", ustc_id=clean(row["ustc_id"]),
-                                    bibliographic_category="Elements" if is_elements else "other mathematical book",
-                                    format=format_map.get(row["format"], ""), languages=", ".join(languages),
-                                    elements_books=coverage, reprint_of=related if related in snapshot["items"] else "", notes=notes))
+        tables["items"].append(dict(item_id=key, short_title=metadata_correction.get("short_title", clean(row["short_title"])), year_start=dates[0] if dates else "",
+                                    year_end=dates[-1] if dates else "", ustc_id=decision.get("ustc_id", ustc_verification.get(key, {}).get("ustc_id", clean(row["ustc_id"]))),
+                                    bibliographic_category=decision.get("bibliographic_category", "Elements" if is_elements else "other mathematical book"),
+                                    format=metadata_correction.get("format", format_map.get(row["format"], "")), languages=", ".join(languages),
+                                    elements_books=coverage, reprint_of=related if related in active_keys else "", notes=notes))
         for scope, members in snapshot["scope"].items():
-            member = key in members
+            member = key in members or any(alias in members for alias in merged_aliases)
             if scope == "elements_representatives_1482_1705":
                 member = key in snapshot["scope"]["comparison_1482_1705"] and is_elements
             if scope == "geography_1482_1705":
                 member = member and is_elements
+            if decision.get("exclude_from_analyses"):
+                member = False
             reference = ref("scope", scope)
             method = "frozen_membership"
             if member != (key in members):
@@ -230,23 +277,42 @@ def build(args):
             annotation(key, "jesuit_marked", value, "derived_union", ref("ecology", key))
 
         raw_people = row["author_or_editor"].strip()
+        metadata_reference = "scripts/inputs/curation.json#/item_decisions/" + key if decision.get("metadata") else ref("items", key)
         profile = ident("profile", raw_people) if raw_people else ""
         for name in dict.fromkeys(s.strip() for s in re.split(r"\s*(?:,|;|\band\b|\bet\b|&)\s*", raw_people) if s.strip()):
             pid = ident("person", unicodedata.normalize("NFC", name))
-            persons[pid] = dict(person_id=pid, preferred_name=name, identification_note="Literal frozen bibliographic name; authority disambiguation not established.")
+            persons[pid] = dict(person_id=pid, preferred_name=name, identification_note="Literal source-corrected bibliographic name; authority disambiguation not established." if "author_or_editor" in decision.get("metadata", {}) else "Literal frozen bibliographic name; authority disambiguation not established.")
             tables["item_persons"].append(dict(item_id=key, person_id=pid, relationship_type="adapter", name_as_recorded=name,
                                                role_as_recorded="", adapter_profile_id=profile, adapter_profile_label=raw_people,
-                                               evidence_segment_id="", source_reference=ref("items", key), review_status="unreviewed", notes="Bibliographic author/editor association; exact historical role not inferred."))
+                                               evidence_segment_id="", source_reference=metadata_reference, review_status="unreviewed", notes="Bibliographic author/editor association; exact historical role not inferred."))
         for name in dict.fromkeys(s.strip() for s in row["city"].split(",") if s.strip()):
             canonical_name = curation["place_aliases"].get(name, name)
             pid = ident("place", unicodedata.normalize("NFC", canonical_name))
             places[pid] = dict(place_id=pid, preferred_name=canonical_name, identification_note="Frozen printing-place name with author-approved aliases normalized; historical region assignments not inferred.")
-            tables["item_places"].append(dict(item_id=key, place_id=pid, relationship_type="printing_place", place_as_recorded=name, source_reference=ref("items", key), notes=""))
+            tables["item_places"].append(dict(item_id=key, place_id=pid, relationship_type="printing_place", place_as_recorded=name, source_reference=metadata_reference, notes=""))
 
+    # Apply only the recorded commit deltas to copy rows in memory. Keep stable
+    # package source IDs for revised rows and preserve the frozen input bytes.
+    source_rows = [(row, ident("source", row), "") for row in snapshot["source_copies"]]
+    for change in upstream["source_copy_changes"]:
+        before, after = change["before"], change["after"]
+        if before is None:
+            source_rows.append((after, ident("source", after), change["source_reference"]))
+            continue
+        matches = [i for i, (row, _, _) in enumerate(source_rows) if row == before]
+        if len(matches) != 1:
+            raise ValueError("Upstream source delta does not uniquely match the frozen input: " + before["key"])
+        index = matches[0]
+        _, sid, _ = source_rows[index]
+        if after is None:
+            source_rows.pop(index)
+        else:
+            source_rows[index] = (after, sid, change["source_reference"])
     grouped_sources = defaultdict(list)
-    for row in snapshot["source_copies"]:
-        key = row["key"]
-        sid = ident("source", row)
+    for row, sid, upstream_reference in source_rows:
+        key = aliases.get(row["key"], row["key"])
+        if key not in active_keys:
+            continue
         if any(x[0]["source_id"] == sid for x in grouped_sources[key]):
             continue
         status, url, basis = rights(row["copyright"])
@@ -254,6 +320,10 @@ def build(args):
                         volume=row["volume"], source_image_filename=row["title_page_img"], image_rights_statement=row["copyright"],
                         image_rights_url=url, image_redistribution_status=status, rights_basis=basis,
                         rights_checked_date=snapshot["snapshot_date"], notes=row["note"])
+        if upstream_reference:
+            exported["notes"] += " Source-copy metadata revised from elements-dh commit " + upstream["commit"] + "; audit: " + upstream_reference + ". A recorded licence statement alone does not establish inspection or matching-copy permission."
+        if row["key"] in aliases:
+            exported["notes"] += " Source row imported under merged alias " + row["key"] + "; original source_id and copy metadata retained."
         exclusion = source_evidence.get("source_image_exclusions", {}).get(row["title_page_img"])
         if exclusion:
             exported["notes"] = (exported["notes"] + " " if exported["notes"] else "") + "Local image excluded: " + exclusion
@@ -265,6 +335,8 @@ def build(args):
 
     # Additive, copy-specific curation never overwrites the frozen snapshot.
     for key, decision in source_evidence["items"].items():
+        if key not in active_keys:
+            continue
         if "source_url" not in decision:
             continue
         sid = decision.get("source_id", ident("source", key, decision["source_url"]))
@@ -285,7 +357,7 @@ def build(args):
     segment_audit = []
     unavailable_text = set()
 
-    for key in sorted(snapshot["items"]):
+    for key in sorted(active_keys):
         decision = source_evidence["items"].get(key, {})
         review = comparison["items"][key]
         choices = sorted(grouped_sources[key], key=lambda pair: (
@@ -308,6 +380,8 @@ def build(args):
         if key in comparison.get("image_reassignments", {}):
             available = False
         if review["status"] in {"conflicting", "absent"}:
+            available = False
+        if review.get("withhold_local_image"):
             available = False
         tp = {field: "" for field in TABLES["title_pages"]}
         tp.update(item_id=key, title_page_status="unverified", image_examined="unknown", has_illustration="unknown", transcription_method="unknown",
@@ -363,10 +437,14 @@ def build(args):
             transcription = review["transcription"]
             has_title = bool(transcription.strip())
             tp["transcription_source"] = "scripts/inputs/source_comparison.json#/items/" + key
-            tp["transcription_method"] = "Imported transcription with documented source-based corrections; not a complete diplomatic proofread."
-        if review["status"] in {"matched", "corrected", "conflicting"} and (inspected or decision.get("transcription")):
+            tp["transcription_method"] = review.get("transcription_method", "Imported transcription with documented source-based corrections; not a complete diplomatic proofread.")
+        witness = review.get("witness")
+        if review["status"] in {"matched", "corrected", "conflicting"} and (inspected or decision.get("transcription") or witness):
             tp["image_examined"] = "yes"
-        if review["status"] in {"matched", "corrected"} and has_title:
+        if review["status"] == "author_verified_text":
+            tp["image_examined"] = "no"
+            tp["transcription_method"] = "EiP title-page text verified by author; selected volume explicit; no new local image examination."
+        if review["status"] in {"matched", "corrected", "author_verified_text"} and has_title:
             tp["title_page_status"] = decision.get("title_page_status", "printed")
         if review["status"] in {"conflicting", "missing_transcription", "absent"}:
             transcription = ""
@@ -375,6 +453,8 @@ def build(args):
         tp["notes"] += " Source comparison: " + review["notes"] + " Review record: scripts/inputs/source_comparison.json#/items/" + key + "."
         if inspected:
             tp["notes"] += " Inspected local image: " + inspected + "; SHA-256 " + review["image_sha256"] + "."
+        if witness:
+            tp["notes"] += " Inspected remote witness: " + witness["image_url"] + "; leaf: " + witness["leaf_reference"] + "; SHA-256 " + witness["image_sha256"] + ". Fetched witness bytes not redistributed; any separately bundled image has its own copy-specific curation."
         if key in comparison.get("image_reassignments", {}):
             tp["notes"] += " Corrected local image association; physical-copy origin and copy-specific redistribution permission are not established by this reassignment."
         if has_title:
@@ -388,7 +468,8 @@ def build(args):
         if not has_title:
             unavailable_text.add(key)
             tp["notes"] = (tp["notes"] + " " if tp["notes"] else "") + "No usable title transcription supplied; title-page segmentation and semantic classifications are unassessed."
-        for feature, value in snapshot["features"].get(key, {}).items():
+        historical_features = {} if review.get("withhold_historical_classifications") else snapshot["features"].get(key, {})
+        for feature, value in historical_features.items():
             if not value.strip():
                 continue
             for phrase in dict.fromkeys(p.strip() for p in value.split(" | ") if p.strip()):
@@ -406,7 +487,8 @@ def build(args):
         "method": "Split retained feature values at literal ' | ' separators; align uniquely after case, whitespace, compatibility-character and line-wrap hyphen normalization. Export the original transcription substring with exact offsets. Ambiguous and unmatched extractions are not exported as segments. No reading order or semantic review is inferred.",
         "phrases": segment_audit}, ensure_ascii=False, indent=2) + "\n")
     # An unavailable title is unassessed, rather than a negative observation.
-    tables["annotations"] = [row for row in tables["annotations"] if row["item_id"] not in unavailable_text or row["category_id"].startswith("in_") or row["category_id"] == "elements_inclusion_basis"]
+    unassessed = unavailable_text | {key for key in active_keys if comparison["items"][key].get("withhold_historical_classifications")}
+    tables["annotations"] = [row for row in tables["annotations"] if row["item_id"] not in unassessed or row["category_id"].startswith("in_") or row["category_id"] == "elements_inclusion_basis"]
     tables["persons"] = sorted(persons.values(), key=lambda r: r["person_id"])
     tables["places"] = sorted(places.values(), key=lambda r: r["place_id"])
     segment_index = defaultdict(list)
@@ -453,6 +535,63 @@ def build(args):
              "own_item_disagreements": item_disagreements, "evidence_links": len(evidence),
              "evidence_meaning": "Recovered-rule lexical triggers in uniquely aligned literal transcription spans, with the original field restriction preserved; not a documented human semantic review or proof of source-copy identity."}
     (ROOT / recovered_path / "replay_audit.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n")
+    # Approved source readings are additive and distinct from historical lexical
+    # decisions. Only assessed items are populated; missing means unassessed.
+    reviewed_evidence = set()
+    page_index = {row["item_id"]: row for row in tables["title_pages"]}
+    for key, reviewed in semantic_review["items"].items():
+        page = page_index[key]
+        if comparison["items"][key]["status"] not in {"matched", "corrected", "author_verified_text"}:
+            raise ValueError("Semantic review lacks an accepted witness: " + key)
+        text_path = ROOT / page["transcription_path"]
+        if hashlib.sha256(text_path.read_bytes()).hexdigest() != reviewed["transcription_sha256"]:
+            raise ValueError("Reviewed transcription changed: " + key)
+        text = text_path.read_text()
+        for cid, decision in reviewed["decisions"].items():
+            reference = "scripts/inputs/semantic_review.json#/items/" + key + "/decisions/" + cid
+            annotation(key, "tp_" + cid, decision["value"], "source_reading_approved_scheme", reference,
+                       "unreviewed" if decision["value"] == "unassessed" else "reviewed")
+            tables["annotations"][-1]["notes"] = decision["rationale"]
+            wording = decision.get("evidence", {})
+            if decision["value"] not in {"yes", "primary_work", "named_component", "foundational_reference", "polemical_reference"} or "start_offset" not in wording:
+                continue
+            start, end = wording["start_offset"], wording["end_offset"]
+            if text[start:end] != wording["wording"]:
+                raise ValueError("Reviewed evidence offset changed: " + key + "/" + cid)
+            sid = ident("segment", key, "reviewed", cid, start, end)
+            tables["segments"].append(dict(segment_id=sid, item_id=key, segment_order="", category_id="reviewed_wording", text=text[start:end], start_offset=start, end_offset=end, review_status="reviewed", source_reference=reference, notes="Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input."))
+            reviewed_evidence.add((ident("ann", key, "tp_" + cid), sid))
+    for key, reviewed in item_reviews["items"].items():
+        page = page_index[key]
+        text_path = ROOT / page["transcription_path"]
+        if hashlib.sha256(text_path.read_bytes()).hexdigest() != reviewed["transcription_sha256"]:
+            raise ValueError("Person/inclusion review text changed: " + key)
+        text = text_path.read_text()
+        reference = "scripts/inputs/item_reviews.json#/items/" + key
+        annotation(key, "research_inclusion_rationale", reviewed["inclusion_rationale"], "source_reading", reference, "reviewed")
+        tables["annotations"][-1]["notes"] = (reviewed["inclusion_scope"] + " " + reviewed.get("bibliographic_category_review", "")).strip()
+        for index, role in enumerate(reviewed["roles"]):
+            start, end = role["start_offset"], role["end_offset"]
+            if text[start:end] != role["role_as_recorded"]:
+                raise ValueError("Person role wording changed: " + key)
+            source = reference + "/roles/" + str(index)
+            sid = ident("segment", key, "contributor_role", index, start, end)
+            tables["segments"].append(dict(segment_id=sid, item_id=key, segment_order="", category_id="contributor_role_wording", text=text[start:end], start_offset=start, end_offset=end, review_status="reviewed", source_reference=source, notes=role["interpretation"]))
+            pid = ident("person", unicodedata.normalize("NFC", role["preferred_name"]))
+            persons.setdefault(pid, dict(person_id=pid, preferred_name=role["preferred_name"], identification_note="Printed title-leaf attribution; no external authority identity or cross-name equivalence inferred."))
+            relation = next((row for row in tables["item_persons"] if row["item_id"] == key and row["person_id"] == pid and row["relationship_type"] == role["relationship_type"]), None)
+            if relation is None:
+                relation = dict.fromkeys(TABLES["item_persons"], "")
+                relation.update(item_id=key, person_id=pid, relationship_type=role["relationship_type"], name_as_recorded=role["preferred_name"])
+                tables["item_persons"].append(relation)
+            relation.update(role_as_recorded=role["role_as_recorded"], evidence_segment_id=sid, source_reference=source, review_status="reviewed", notes=role["interpretation"] + " " + role["identity_scope"])
+    tables["persons"] = sorted(persons.values(), key=lambda row: row["person_id"])
+    for key, reviewed in catalogue_inclusions["items"].items():
+        if key in item_reviews["items"]:
+            continue
+        annotation(key, "research_inclusion_rationale", reviewed["rationale"], "catalogue_subject_provenance", "scripts/inputs/catalogue_inclusion_reviews.json#/items/" + key, "reviewed")
+        tables["annotations"][-1]["notes"] = reviewed["review_scope"]
+    tables["annotation_evidence"].extend(dict(annotation_id=a, segment_id=s) for a, s in sorted(reviewed_evidence))
     used_media = {row[field] for row in tables["title_pages"] for field in ["image_path", "transcription_path"] if row[field]}
     for asset in previous_assets:
         relative = asset["path"]
@@ -474,12 +613,12 @@ def build(args):
                 assets.append({"path": path.relative_to(ROOT).as_posix(), "bytes": path.stat().st_size, "hash": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()})
     package = {
         "profile": "tabular-data-package", "name": "framing-communities-of-learning-title-pages",
-        "title": "Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education — Companion Dataset",
-        "version": "0.5.0", "description": "Layered companion research dataset restricted to 1482–1705, with documented author curation and separately identified primary-evidence imports.",
+        "title": release.get("title", "Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education — Companion Dataset"),
+        "version": version, "description": "Layered companion research dataset restricted to 1482–1705, with documented author curation and separately identified primary-evidence imports.",
         "licenses": [{"name": "CC-BY-4.0", "path": "LICENSES/CC-BY-4.0.txt", "title": "Creative Commons Attribution 4.0 International"}],
         "x-code-license": {"name": "MIT", "path": "LICENSES/MIT.txt"},
         "x-rights-scope": "CC BY 4.0 covers the research team's data, documentation and classifications; MIT covers code. Third-party media and source material retain their separately recorded rights.",
-        "x-status": "incomplete", "x-snapshot-date": snapshot["snapshot_date"],
+        "x-status": release_status, "x-snapshot-date": snapshot["snapshot_date"],
         "x-provenance": "scripts/inputs/provenance.json", "x-assets": assets,
         "x-recovered-provenance": recovered_path + "provenance.json",
         "resources": [],
@@ -501,29 +640,31 @@ def build(args):
         package["resources"].append({"name": name, "path": "data/" + name + ".csv", "profile": "tabular-data-resource", "format": "csv", "encoding": "utf-8",
                                       "description": DESCRIPTIONS[name], "bytes": path.stat().st_size,
                                       "hash": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest(),
-                                      "x-row-count": counts[name], "x-status": "incomplete",
+                                      "x-row-count": counts[name], "x-status": release_status,
                                       "schema": {"fields": schema_fields, "missingValues": [""], "primaryKey": PRIMARY[name], "foreignKeys": FOREIGN[name]}})
     (ROOT / "datapackage.json").write_text(json.dumps(package, ensure_ascii=False, indent=2) + "\n")
-    codebook = ["# Codebook", "", "Status: incomplete development version 0.5.0.", "",
+    release_scope_counts = {cid: sum(a["category_id"] == cid and a["value"] == "yes" for a in tables["annotations"])
+                            for cid in ["in_comparison_1482_1705", "in_elements_representatives_1482_1705", "in_geography_1482_1705"]}
+    codebook = ["# Codebook", "", "Version: " + version + ". Status: " + release_status + ".", "",
                 "## Layers and keys", "",
                 "Historical evidence comprises bibliographic metadata in `items.csv`, source-copy records and media/transcriptions. Researcher interpretation comprises segments, annotations, entity identifications, relationships and historical regions. `bibliographic_category` is an interpretation stored with the item metadata for convenience.", "",
-                "`item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.", "",
+                "`item_aliases.csv` resolves author-approved duplicate identifiers to canonical items without adding to any denominator. `item_id` identifies the neutral research unit throughout. Each item has one title-page record. Multiple source copies are recorded in `title_page_sources.csv`; they are witnesses/access sources, not additional items. Person and place identifiers represent literal frozen metadata labels, not completed authority disambiguation.", "",
                 "## Missing values and evidence", "",
-                "Empty CSV cells are missing. Explicit yes/no/unknown decisions are distinct from a missing annotation. Retained false markers describe the retained classification, not demonstrated historical absence. `retained_unverified` does not claim a new human review. `unreviewed` marks imported person relationships awaiting disambiguation. Annotation evidence links now identify reproducible lexical triggers under the recovered historical rule, in the item's own extracted segments. They are computational evidence, not a new semantic reading. No cross-item or merely nearby segment is used as evidence.", "",
+                "Empty CSV cells are missing. Explicit yes/no/unknown decisions are distinct from a missing annotation. Retained false markers describe the retained classification, not demonstrated historical absence. `retained_unverified` does not claim a new human review. `unreviewed` marks imported person relationships awaiting disambiguation. Historical annotation evidence links identify reproducible lexical triggers under the recovered rules. New tp_ annotations instead contain documented source readings under the author-approved scheme, with literal wording links where aligned; image-only readings remain explicit in their source record. Philological and symbolic methods are active under approved-2; category-specific assessed denominators and uncertainty are required, and unreviewed methods remain unassessed. Source-based contributor roles and inclusion rationales have their own methods and references. No cross-item or merely nearby segment is used as evidence.", "",
                 "## Recovered historical rules", "",
-                "The June chat 'Reassess title page trends' preserves the exact Python predicates for the 11 exported claim markers, 26 granular social markers, and the earlier broad religious marker. Their replay reproduces all 30,856 retained representative-level decisions checked. Some historical feature values were aggregated at representative/reprint-group level and differ from the own-item segments; disagreements are identified in annotation notes and scripts/inputs/recovered/replay_audit.json. Retained decisions are not silently replaced by own-item replays.", "",
+                "The June chat 'Reassess title page trends' preserves the exact Python predicates for the 11 exported claim markers, 26 granular social markers, and the earlier broad religious marker. Their replay reproduces all 30,856 retained representative-level decisions checked, including historical records subsequently merged as aliases. Some historical feature values were aggregated at representative/reprint-group level and differ from the own-item segments; disagreements are identified in annotation notes and scripts/inputs/recovered/replay_audit.json. Retained decisions are not silently replaced by own-item replays.", "",
                 "The recovered eight-way assignments reproduce the 78-item historical heuristic. It searched metadata and subject labels as well as title-page text, with later keyword matches overriding earlier ones. Its original note explicitly calls the scheme provisional. Narrow categories such as brevity, philological restoration, symbolic/algebraic method and institutional audience remain distinct; the broad recovered markers do not automatically populate them. Operational rules can be much broader than their interpretive labels: canonical identity includes generic geometry/principles terms; translation includes language names; named_private_patron means any dedication; the legacy Jesuit union can match non-Jesuit religious wording.", "",
                 "## Transcriptions and segments", "",
-                "Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded, except that the author has explicitly accepted the handwritten title of bib-174 as a substitute; its text remains unavailable pending verification. s.l_1650 has no title page; Venice_1482 has an opening heading rather than a separate title page. Both remain bibliographic records and are excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.", "",
-                "All 845 items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. Corrected marks documented changes to imported text. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.", "",
+                "Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. The separately recorded elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb supplies two recovered Girard title/imprint texts and exact source-copy deltas; see scripts/inputs/upstream_assistant_commit_675d6cd.json. Its two ProQuest images remain development evidence outside release media, and its English translations remain separately identified source data outside the release schema. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded. On 22 November the author superseded the former handwritten-substitute decision for bib-174: it has no title page. The same author-confirmed absence applies to 70Q8M8 and OT231L. Together with s.l_1650 and the Book I opening of Venice_1482, these five remain bibliographic records excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.", "",
+                "All retained items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. author_verified_text instead means complete EiP text verified by the author without local image inspection; these readings retain a text digest and an explicitly null image digest. The author confirmed the three Chinese headings are complete and selected volume1 for two multi-volume imports. Corrected marks documented changes to imported text. A remote witness may establish verification without a bundled image: its exact image URL, leaf identifier, hash, edition comparison and copy-specific rights are retained in the comparison record. Internet Archive scan leaf numbers refer to exact JP2 members, not an assumed equivalence with page-labelled JPEG downloads. Bounded searches of the initial 60 no-local-image records are in `scripts/inputs/source_search.json`; five witnesses were initially accepted. Later author verification of complete EiP texts is recorded separately in eip_author_text_verification_2026-11-22.json; current source outcomes distinguish it from image inspection. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.", "",
                 "A segment is a literal span of the distributed transcription, carrying an imported category assignment. Joined historical extractions are split at ` | `, then aligned conservatively after normalization of case, whitespace, compatibility ligatures/long s and line-wrap hyphenation. The original source substring and exact Unicode code-point offsets are exported. Ambiguous or unmatched extractions are omitted from segments and recorded in scripts/inputs/segmentation_audit.json; original values remain in the input snapshot. No reading order is inferred from feature columns. This verifies textual location, not semantic categorization or source-copy identity. Items without title text receive no title-page semantic annotations. The 26 Appendix A categories and three additional extraction categories are defined separately from their observed assignments. Empty categories do not imply assessed absence.", "",
                 "## Reproduction and counting", "",
-                "The package is restricted to dated items within 1482–1705. Its 845 records start from 812 comparison representatives and 292 items in the period-restricted frozen geography source population. Author corrections yield 260 Elements and 552 other comparison representatives and 291 Elements-geography items. The Rotterdam Stevin item 1QQS64 is excluded from Elements geography but retained as a related-item witness for RH6KEE. Elements-only memberships follow documented item categorizations; frozen source memberships remain distinguishable in the input snapshot. The former unrestricted population and its 25 extra items are excluded. There is no complete preserved raw-to-matrix reconstruction. The bundled selected-input snapshot is the explicit reproduction boundary for this export.", "",
+                f"The package is restricted to dated items within 1482–1705. The frozen selected input has 845 records from 812 comparison representatives and 292 geography-source items. Current release data retain {counts['items']} items, with {release_scope_counts['in_comparison_1482_1705']} comparison representatives, {release_scope_counts['in_elements_representatives_1482_1705']} Elements representatives and {release_scope_counts['in_geography_1482_1705']} Elements-geography items. Memberships overlap and must not be added. Explicit author scope decisions and duplicate merges are recorded in curation.json, item_merges.json, release_decisions_2026-11-22.json, release_followup_decisions_2026-11-22.json and bounded_duplicate_decisions_2026-11-22.json. Hardy-3 and Rome_1593 are nonmathematical historical witnesses outside release analyses; Venice_1491, 4ZSED7 and D40ZCO are other mathematical books. Frozen inputs and original copy records are preserved. item_aliases.csv resolves duplicate identifiers without adding to denominators; canonical source readings are not inherited across distinct publications. Corrected or superseded readings remain in the decision audits. There is no complete preserved raw-to-matrix reconstruction; the bundled selected-input snapshot is the reproduction boundary.", "",
                 "Date filtering and quarter-century assignment use year_start. By author instruction, London_1680–81 is dated to 1680, Mainz_1611_1612 to 1611, and bib-248 to 1491; year_end equals year_start for these items, and their source dates are preserved in notes. Language capitalization is normalized and comma-separated languages are counted individually; multilingual items can contribute to several denominators. Firenze is normalized to Florence and Louvain to Leuven, with original labels preserved in item_places.place_as_recorded. Profiles group the complete literal author/editor string; they are not automatically individual-person counts or established textual lineages.", "",
                 "`reprint_of` imports the explicit related-item field from elements-dh's selected-studies metadata export. Where that field has no entry, an explicit two-member reprint cluster with both members included supplies an unambiguous related-item link; its cluster ID is recorded in notes. Larger or conflicting clusters do not generate arbitrary targets. Reciprocal and forward-date links record related items, not a demonstrated chronological genealogy. Only in-package targets are foreign-keyed; references to outside targets are preserved in item notes and the source snapshot. Representative mapping remains a separate analytical mapping. Classifications are exported only for their own representative items; no semantic flags are silently propagated to other title pages.", "",
                 "The reason included in 'Euclid in print' catalog is assigned from explicit origin_eip_csv membership in the imported corpus metadata. Absence of that provenance tag does not establish that an item is absent from the catalogue. Other inclusion rationales remain unassigned until documented. See the catalogue reference in README.md.", "",
                 "## Image rights", "",
-                "Rights are interpreted per source-copy row. Public-domain/no-copyright declarations and explicit CC BY 4.0 statements can qualify a matching local image for inclusion. Restrictive, qualified, unknown or absent statements are not automatically cleared. The selected permitted image is copied byte-for-byte in its original format. Other copies retain their source links and statements even when no image is distributed. Explicit new examinations and rights checks are recorded in source_evidence.json. The reproducible OCR coverage screen in source_screen.json is a triage aid, not visual verification or proof of source-copy alignment. Known wrong-work images and dedication leaves are excluded from title-page use with the reason retained on their source rows.", "",
+                "Rights are interpreted per source-copy row. Public-domain/no-copyright declarations and explicit CC BY 4.0 statements can qualify a matching local image for inclusion. Restrictive, qualified, unknown or absent statements are not automatically cleared. The selected permitted image is copied byte-for-byte in its original format. Other copies retain their source links and statements even when no image is distributed. Explicit new examinations and rights checks are recorded in source_evidence.json. The reproducible OCR coverage screen in source_screen.json is a triage aid, not visual verification or proof of source-copy alignment. Known wrong-work images and dedication leaves are excluded from title-page use with the reason retained on their source rows. Eleven replacement images supplied with the assistant findings were inspected and retained in the development review directory, without inferring permission to redistribute them in the release media. The additional supplied Venice_1491 image matches the already accepted image byte-for-byte. Five further images supplied on 22 November are preserved unchanged in the research repository’s agent-work/dataset-preparation/review-archive/research_assistant_2026-11-22/images/ (outside the dataset); source links, hashes, metadata replacements and outcomes are in research_assistant_completion_2026-11-22.json. No new image redistribution permission is inferred.", "",
                 "## Tables and columns", ""]
     for name, fields in TABLES.items():
         codebook.extend(["### " + name + ".csv", "", DESCRIPTIONS[name], "", "Primary key: " + ", ".join("`" + k + "`" for k in PRIMARY[name]) + ".", "", "| Column | Definition |", "|---|---|"])

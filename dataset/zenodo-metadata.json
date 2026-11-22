@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education",
+    "creators": [
+      {
+        "name": "Joskowicz, Mia"
+      }
+    ],
+    "version": "v1.0.0",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Euclid",
+      "Elements",
+      "history of mathematics",
+      "early modern",
+      "title pages",
+      "book history",
+      "digital humanities",
+      "history of science",
+      "mathematical education"
+    ],
+    "description": "<p>This dataset accompanies <em>Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education</em>, by Mia Joskowicz.</p><p>Version v1.0.0 retains 822 bibliographic items dated 1482–1705. Explicit overlapping memberships identify 777 comparison representatives (256 Elements and 521 other mathematical books) and 285 Elements print-geography items. It provides bibliographic metadata, title-page transcriptions, copy-specific source and rights records, alias/correction provenance, and own-leaf readings under an approved 23-category scheme. All 778 eligible title texts are assessed (754 image-based and 24 author-verified EiP texts without local images); unavailable or absent leaves remain distinct from uncertain interpretations and negative findings.</p><p>Historical lexical measures are preserved separately from reviewed classifications. The package includes standalone rebuild and validation scripts, category definitions and explicit counting rules. Manuscript-specific calculations and reconciliation are maintained separately in the research repository. Person/profile labels are literal metadata, without exhaustive authority disambiguation. Title pages describe advertised presentation, not actual readership, circulation or complete contents.</p><p>Research contributions are CC BY 4.0; scripts are MIT. Third-party source material retains its recorded rights. Only 25 images with matching-copy redistribution permission are included. Development review attachments and working notes are excluded.</p>",
+    "publication_date": "2026-11-22"
+  }
+}
