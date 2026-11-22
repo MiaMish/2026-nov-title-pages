@@ -1,124 +1,184 @@
 # Dataset completion checklist
 
-Working document only; exclude it from the Zenodo deposit.
+Working document only; exclude it from the Zenodo deposit. Status checked against the current working dataset on 22 November 2026. The source follow-up and classification pass were completed on 21 November; no additional classifications are claimed by this status update. The supplied assistant findings and elements-dh commit `675d6cda51e876cf9610a685c7adf9a9f9e2a6bb` are incorporated.
 
-The aim is a trustworthy dataset grounded in the sources. Historical counts, old classification assignments and manuscript statements are not targets to preserve. Recovered analyses are useful leads and provenance. We may replace their rules, results or memberships when the evidence warrants it. Manuscript reconciliation is a later, separate task.
+The aim is a trustworthy dataset grounded in the sources for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**. Historical counts, classifications and manuscript statements are not targets to preserve. Recovered analyses are leads and provenance; their rules, results or memberships may change when the evidence warrants it. Manuscript reconciliation remains separate.
 
-## 1. Establish the source evidence — source-comparison pass completed
+This is the current checklist. It supersedes the earlier checkpoint totals, statements that no assistant findings had arrived, and the provisional/all-unassessed policy for the two method categories. Historical inputs, prior item reviews and author decisions remain in the referenced evidence records.
 
-Completed on 21 November 2026:
+## Current state
 
-- Recorded an explicit outcome for every one of the 845 items: 710 matched, 20 corrected, 37 conflicting, 60 without a usable local image, 16 without usable transcription, and two bibliographic-only records without a separate title page.
-- Compared available images visually for title/work identity, distinctive content and attribution, and available imprint. Used contact sheets for the first comparison and individual images for exceptions. This is **not a completed letter-by-letter diplomatic proofread**, and textual agreement does not reconstruct the original physical copy used for an imported transcription. OCR scores were only triage.
-- Applied 20 source-based corrections. These remove appended English translations, catalogue/editorial sentences and ownership inscriptions mistakenly read as printed text; correct clear date/attribution errors; correct Cataldi's advertised geometric/algebraic content; and restrict Mainz_1611_1612 and Venice_1603 to the inspected general/volume-one title. Mainz retains the author's 1611 item date, while its inspected general title explicitly says 1612.
-- Recorded the systematic mismatch between numbered ustc item keys and local image filenames. Did not transfer image permissions between witnesses or infer physical-copy origin from matching words. Only 25 inspected matching images with recorded permission remain bundled.
-- Applied the author's Venice_1482 decision: retain bibliography, exclude the opening Book I heading, definitions, diagrams and colophon from title-page analysis. s.l_1650 also remains bibliographic only. bib-174's handwritten substitute is approved, but its wording remains unavailable.
-- Recovered seven previously missing readings (Venice_1491, 4ZSED7, MM0YD0, Venice_1647, 2BRI1Z, bib-90 and WNYVAP). Detailed witness/method/rights records remain in source_evidence.json. Venice_1491 retains the supplied Internet Archive Boston witness and author-selected year, with its undated leaf/catalogue-1492 qualification explicit.
-- Withheld all 37 unresolved conflict texts, two question-mark placeholders and the other unavailable title texts from exported title-page segmentation and semantic classification. Original imports remain unchanged in research_inputs.json. The package has 790 usable transcription files; missing assignments mean unassessed, not negative.
-- Rebuilt exact segment offsets and lexical evidence links after corrections. Semantic interpretation remains unverified; a literal match is not a semantic review.
+**Active task: continue source-based classification of the 555 accepted leaves not yet reviewed.** All 203 started reviews cover all 23 active categories, with uncertainty recorded explicitly. The dataset-agent source queue has three resolved cases and one evidence-dependent case (`ustc-59`); that remaining case does not block classification of other identified leaves. Section 2 remains deferred by author instruction, not completed. The dataset is not ready for release.
 
-The complete item-level record is `dataset/scripts/inputs/source_comparison.json`, with inspected filenames/hashes, corrections and qualifications; the CSV exposes source_comparison_status. No generic verification task is being handed back to the author.
+| Population or output | Current count |
+|---|---:|
+| Retained bibliographic items, 1482–1705 | 842 |
+| Comparison representatives | 810: 259 Elements / 551 other |
+| Elements representatives | 259 |
+| Elements print-geography items | 288 |
+| Matched title-page records | 707 |
+| Corrected title-page records | 51 |
+| Unresolved source conflicts | 10 |
+| No usable local image; imported text explicitly unverified | 55 |
+| Missing usable transcription or matching title-page witness | 17 |
+| Established absent separate title page | 2 |
+| Exported transcriptions | 813 |
+| Distributed images with recorded matching-copy permission | 25 |
+| Accepted leaves eligible for classification | 758 |
+| Reviews covering all 23 active categories | 203 |
+| Partially completed reviews | 0 |
+| Eligible leaves not yet reviewed | 555 |
+| Retained items outside accepted-source scope | 84 |
 
-Specific evidence gaps remaining:
+The analysis populations overlap and must not be added. Matched/corrected establishes title/work and available-imprint agreement, not exhaustive diplomatic proofreading or the original physical-copy provenance. Missing images do not establish that a book lacked a title page.
 
-- [ ] Resolve the 37 conflicting source associations below by locating the correct work/printing/volume/title leaf or independently establishing the catalogue error. They are already withheld safely; a superficially similar printing is not a replacement.
-- [ ] Obtain an identified title-page image for the 60 no_local_image records if their imported texts are to be visually verified. These texts remain explicitly unverified; the complete list is available by filtering title_pages.csv.
-- [ ] Recover 16 unavailable/placeholder texts where possible. Fourteen are 136K7I, 5ZF83O, 66HH5T, 70Q8M8, 77RUJE, DDUZGF, E7J0Y4, HFRLRC, OT231L, UOH868, V3JZK3, VQDBOK, ZNLALU and bib-174. Frankfurt_1506 and Vicenza_1491 contain only question-mark placeholders. No-title-page records are not missing-text recovery tasks.
-- [ ] Review semantic categories and remaining ambiguous/unmatched extracted phrases in section 3. Source identity comparison does not finish interpretation.
+The current package is incomplete. Root `data/analysis_ready/`, frozen metadata and original selected inputs are retained research evidence, not disposable output. Dataset corrections are explicit overlays; these counts do not replace the historical report’s frozen denominators implicitly. Membership revisions are recorded in `dataset/scripts/inputs/curation.json`, `item_merges.json` and `research_assistant_findings.json`.
 
-### Assigned responsibilities — author decision, 21 November 2026
+## 1. Establish source evidence
 
-The human research assistant is responsible for both of the following tasks, and may use her own agent to help:
+### Assistant findings incorporated
 
-1. Resolve **all 37 records** in “Conflicting source records withheld from analysis” below.
-2. Recover the **16 unavailable/placeholder texts** listed above, where possible.
+- [x] Incorporate the 28 supplied findings: **24 selected leaves accepted/corrected, three matching title-page images unavailable, and `ABSZLW` removed completely**.
+- [x] Preserve all twelve supplied images unchanged in `dataset/review/research_assistant_2026-11-21/images/`. Eleven replace rejected leaves; `Venice_1491` is byte-identical to its previously accepted Boston witness. These development attachments add no new release-image permissions.
+- [x] Record prior discrepancies, original metadata, supplied-image hashes, source links, catalogue excerpts and outcomes in `dataset/scripts/inputs/research_assistant_findings.json`. The readable item summary is `dataset/review/research_assistant_2026-11-21/README.md`.
+- [x] Rebuild transcriptions, segment offsets, evidence links and affected analysis memberships; preserve the frozen imports.
 
-These two lists define her assignment. They include both straightforward recovery and cases requiring bibliographic interpretation; the agent working on the rest of the dataset should leave these cases with her unless the author reassigns them. The 60 records without a usable local image are outside this assignment and remain in the dataset agent's source-recovery queue.
+Specific decisions now applied:
 
-For each assigned case, record the item key, exact source/copy URL or shelfmark, title-leaf image/page reference, proposed transcription or metadata correction, and supporting evidence. Explicitly report an unavailable source, a publication without a title page, or an unresolved identity rather than substituting a similar-looking printing. Unresolved records remain withheld or explicitly incomplete; finding every missing source is not assumed possible.
-
-The dataset agent remains responsible for the other work in this checklist, incorporating the assistant's findings with provenance and validation, and asking the author focused questions about any remaining ambiguities. Independent checking of the 20 applied transcription corrections is useful optional quality control, but is not part of the assistant's assigned scope.
-
-### Conflicting source records withheld from analysis
-
-| Item | Observed discrepancy |
+| Item(s) | Current decision |
 |---|---|
-| `144JC3` | Title, dedication and imprint agree with transcription, dated 1587; frozen item year is 1586. Printing/year identity needs resolution. |
-| `1496` | The imported title is only a question-mark placeholder; the image has the printed contents-title In hoc opere contenta / Arithmetica decem libris demonstrata / Musica libris demonstrata quattuor / Epitome ... Boetii / Rithmimachie .... Placeholder is not a transcription. |
-| `8DP4C1` | Image is the 1620 Cataldi title (M. DC. XX), not evidence of the catalogued 1613 item. The imported text includes an English translation not printed on the page. No usable verified transcription for this item. |
-| `ABSZLW` | Item metadata identifies Faulhaber on perspective; both image and transcription instead concern Der Niederländischen Historien Dritter Theil (Amsterdam, Janson, 1630). Wrong work, not just OCR error. Imported title-page evidence quarantined. |
-| `Amsterdam_1652` | Image is Aristides Quintilianus De musica, volumen II, within the Meibom collection. Imported transcription instead gives the general Antiquae musicae auctores septem title. A volume-component title does not verify the general title. |
-| `Bamberg_1677` | Image is Schott Cursus mathematicus, Herbi(poli), 1661; imported transcription claims Bamberg, Martin Schönwetter, 1677. Same work, different printing/imprint; association rejected. |
-| `Cambridge_1665` | Only local image is a dedication to Nicolas Fouquet, not a title page or evidence of the Cambridge 1665 imprint. Retain the access link as an unverified lead. |
-| `Cologne_1612` | Image and imported imprint read M.D.CXI (1611), while bibliographic item year is 1612. Copy/year identity remains uncertain. |
-| `Frankfurt_1654` | Image is the title of Euclidis posteriores libri IX, whereas imported title identifies Elementorum libri XV and combines two volumes. Component title does not verify that imported primary-title text. |
-| `GDC2CP` | The image is Grandi/Andreini, Florence, MDCCXLVII (1747), outside the corpus period; it is not Archimedes/Rivault, Paris 1615. Earlier working description as nineteenth-century is corrected here. |
-| `GDIHEX` | Both local image and imported transcription are a modern edition of Sabbattini edited by Elena Povoledo (Carlo Bestetti, Rome), not the historical 1638 title page. Neither is valid title-page evidence for the retained item. |
-| `Lyon_1674` | Image is tomus tertius; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf. |
-| `Lyon_1690` | Image is tomus secundus; imported transcription describes tomus primus. Volume-specific title text is not verified by this leaf. |
-| `MorisS-21-6` | Image is Questions harmoniques, Paris Villery 1634, identical to the image under MorisS-21-5. Imported transcription is Les Preuves de l’harmonie universelle / Questions curieuses, Paris Guenon 1634. Different printed titles and publishers; association rejected. |
-| `MorisS-21-9` | Printed title-page date and transcription are 1639; retained item year is 1638. Work matches but printing/date association remains unresolved. |
-| `MorisS-25-8` | Printed title-page date and transcription are 1658; retained item year is 1659. Work matches but printing/date association remains unresolved. |
-| `MorisS-4-2` | Local image is the dedication to de Noyers, not the printed La Maniere universelle title page. It does not verify the imported title/imprint. |
-| `Paris_1500` | Image advertises composition of the astronomical ring of Boni Latensis; imported transcription instead mentions Lili expositione / Iacobi Lefranc. Similar Sacrobosco title, but these clauses conflict; not accepted as the same title-page wording. |
-| `Paris_1565a` | Image reads Le premier livre d’Archimede des choses egallement pesantes; imported transcription instead names Le livre d’Archimede des pois qui aussi est dict des choses tombantes en l’humide. Different Archimedean work; image does not verify imported title. |
-| `Rome_1593` | Image is Possevino, Iudicium, Lyon, Buisson 1593; imported title is Bibliotheca selecta, Rome, Vatican press 1593. Wrong work and imprint. Both local alternatives were visually inspected and show the Lyon Iudicium, not Bibliotheca selecta. |
-| `ZQIHYL` | Image is Epistola ad lectorem followed by main text, not a standalone title page. Printed preface date is 1529; retained item year 1531 cannot be verified from this leaf. |
-| `bib-1` | Image is page 3, an opening heading followed by the author’s prologue, rather than a separate title page. Imported heading matches, but title-page witness remains unestablished. |
-| `bib-102` | Image shows 1653, whereas imported transcription and item metadata say 1652. Work otherwise agrees; printing/year identity unresolved. |
-| `bib-119` | Image and transcription date 1634, whereas retained item year is 1646. Work matches; printing association unresolved. |
-| `bib-13` | Image and imported transcription date 1575, whereas retained item year is 1565. Work matches; printing association unresolved. |
-| `bib-179` | Engraved plate dated 1628; metadata item date 1641 could reflect later use of the plate. Title text agrees, but the imprint of the 1641 item is not established by this plate. |
-| `bib-198` | Image and imported transcription read 1673; retained item year is 1671. Printing/date association unresolved. |
-| `bib-247` | Image is a table explaining numerical symbols and abbreviations, not a title page. Imported transcription matches that table; title-page text not established. |
-| `bib-253` | Image and transcription imprint read 1585, while retained item year is 1583 (also the starting year of ephemerides coverage). Printing/date association requires bibliographic resolution. |
-| `bib-269` | Local image and imported transcription show 1625; retained item year is 1652. Work matches, printing/date association unresolved. |
-| `bib-273` | Local image and imported transcription show 1684; retained item year is 1685. Work matches, printing/date association unresolved. |
-| `bib-50` | Image and imported transcription date 1577; retained item year is 1570. Work matches but printing/date association unresolved. |
-| `bib-99` | Image and imported transcription date 1697; retained item year is 1679. Work matches but printing/date association unresolved. |
-| `ustc-15` | Correct-work image and imported text say 1634; frozen bibliographic year is 1630. Copy/year identity unresolved. |
-| `ustc-23` | Attached image is Malthus 1629 (now correctly associated with ustc-6), not Logocanon 1626. A matching Logocanon title has not yet been found locally. |
-| `ustc-26` | Correct-work image and imported first-volume text say 1623; frozen metadata says 1627, possibly a multi-volume/issue distinction. Do not silently assign this 1623 leaf to the 1627 item. |
-| `ustc-8` | Correct-work image and imported text say 1610; frozen bibliographic year is 1605. Copy/year identity unresolved. |
+| `144JC3` | Replace the wrong leaf with the supplied Ferrara 1586 title; retain 1586. |
+| `1496` | Use the printed contents-title block, as requested; do not substitute the following laudatory poem. |
+| `Amsterdam_1652`, `Bamberg_1677`, `GDC2CP`, `GDIHEX`, `Lyon_1674`, `Lyon_1690`, `MorisS-21-6`, `MorisS-4-2`, `ZQIHYL` | Use the supplied matching historical title leaves and their checked/corrected transcriptions. |
+| `Cologne_1612` | Fresh reading confirms 1612; the earlier 1611 comparison was a reading error. |
+| `Frankfurt_1654` | Retranscribe the inspected *Posteriores libri IX* title only; do not combine it with an unseen volume-one title. |
+| `Paris_1500` | Retranscribe the selected Sacrobosco title, including the Boni Latensis astronomical-ring clause. |
+| `Paris_1565a` | Correct to Archimedes’ *Premier livre des choses egallement pesantes*; remove the former Elements title, hydrostatics transcription and superseded related-item link. Exclude from Elements geography. |
+| `Rome_1593` | Correct to Possevino’s *Iudicium*, Lyon, Buisson, 1593; clear the superseded format/book coverage and exclude from Elements-only populations. Keep the stable key. Comparison-corpus inclusion remains a separate boundary question. |
+| `MorisS-21-9`, `bib-102`, `bib-119`, `bib-13`, `bib-198` | Use 1639, 1653, 1634, 1575 and 1673 respectively in current dataset records. Preserve the old dates in provenance. |
+| `bib-119` | Use USTC 1007141 and Dutch; matching catalogue records support Amsterdam 1634 and octavo. |
+| `bib-13` | Use USTC 23464 metadata: Jean de Merliers, Paris, 1575, quarto. The title leaf prints Gorbin; catalogue spelling Gourbin is identified as catalogue information. |
+| `bib-198` | Retain USTC 3091676 after live verification established that it identifies the corrected 1673 printing. |
+| `MorisS-25-8`, `bib-179` | Retain the accepted date discrepancies: 1659 item / 1658 leaf, and 1641 item / 1628 engraved plate. Earlier printing/later publication is the assistant’s accepted assessment, not independently reconstructed issue history. |
+| `bib-247` | Use the supplied printed prefatory verse as the opening-title witness. No bibliographic title, imprint or date is asserted from the leaf; the follow-up BEIC leaf resolves the former `[ol?]` as **di**, and corrects the second line to **el primo grado**. |
+| `8DP4C1`, `Cambridge_1665`, `bib-1` | Matching title-page image unavailable; imported text remains withheld. This does not mean the books had no title pages. |
+| `ABSZLW` | Exclude completely from the current corpus and dependent exports; retain the original snapshot and review as provenance. |
 
-Access leads from the prior recovery pass remain useful: Gallica/Google for 136K7I; bib-174's catalogue note as a lead to its handwritten leaf, not a diplomatic transcription. UOH868 has a letterform plate rather than a full title page. Do not substitute the 1561 Forcadel for ZNLALU (1560), the 1626/1629 Girard for 5ZF83O (1627), or an earlier Mydorge for VQDBOK (1638).
+Historical feature strings and classifications for the replaced works/pages of `Rome_1593`, `Paris_1565a`, `GDIHEX` and `bib-247` remain withheld. Fresh own-leaf reviews now supply separate `tp_` classifications; they do not validate the superseded historical assignments.
 
-Validation: schema/identifier/evidence/media checks, base-key checks and the CSV-derived dataset analysis passed after this pass. An isolated standalone rebuild reproduced all CSVs, the codebook, descriptor and audits byte-for-byte, and its validator passed. No manuscript changes are part of this work.
+### Additional assistant commit imported
 
-## 2. Finalize item metadata and inclusion
+- [x] Import exact deltas from elements-dh commit `675d6cda51e876cf9610a685c7adf9a9f9e2a6bb` (`metadata edit`). The local elements-dh checkout did not contain it; it was fetched into a temporary repository without changing that checkout or importing unrelated live metadata.
+- [x] Recover `136K7I` (Girard, Amsterdam 1629) and `5ZF83O` (Girard, The Hague 1627): import committed title/imprint text and visually check the exact committed images. Preserve original long s and abbreviations. English translations remain separately identified in the source audit; they are not substituted for printed text or added as a new release resource. Both now have fresh reviews of all 23 active categories.
+- [x] Preserve both ProQuest images unchanged in `dataset/review/upstream_assistant_675d6cd/images/`, outside release media; no redistribution permission inferred.
+- [x] Correct `136K7I`’s publisher spelling in notes (there is no publisher column in `items.csv`); adopt the committed Alcala short title and equivalent `1-6` book-range spelling. Its Spanish language and `Rome_1679`’s Elements/unknown-coverage status were already corrected here.
+- [x] Remove the misassigned Rome 1574 MPG `868386588` source association and add it under `Frankfurt_1607`. Update the retained Rome MPG `1860505074` record to its committed Public Domain Mark 1.0 statement and both-volumes note. Keep existing inspected title witnesses/reviews unchanged; the new Frankfurt access link is not itself copy verification or a reuse licence.
+- [x] Add `70Q8M8`’s Internet Archive source lead: `https://archive.org/details/OEXV810_3_P2/page/n9/mode/2up`. It remains missing text pending title-leaf inspection/recovery.
+- [x] Record the Rome 1574 cluster removal, bookkeeping-only source edits, already-applied decisions and out-of-population Frankfurt place normalizations without expanding the corpus or altering frozen inputs. Reordered cluster rows are unchanged memberships.
 
-- [ ] Check the identifying metadata needed for the release: item identity, title, date, language, format and book coverage where known. Correct errors with a recorded source or author decision; distinguish unknown values from errors. The publication does not require every optional field to be filled.
-- [ ] Give each retained item a clear reason for inclusion and an accurate Elements/other category. Euclid in Print membership is already recorded for tagged items; establish reasons for the remaining inclusions without assuming every untagged item is a catalogue exception.
-- [ ] Make the analysis populations and related-item links consistent with the final records. Corpus changes are allowed; document them and remove unused dependent records. A related book need not be added merely because it is mentioned by an included item.
+The full six-CSV before/after deltas, Git blob IDs, source-copy overlays, original missing-text statuses and image hashes are retained in `dataset/scripts/inputs/upstream_assistant_commit_675d6cd.json`. This import leaves **842 items / 810 comparison / 259 Elements representatives / 288 Elements geography** unchanged. Accepted leaves increase to **755**, exported texts to **810**, and missing-text records decrease to **17** (14 original assistant cases plus the three previously confirmed unavailable matching images). This was the import checkpoint; the subsequent dataset-agent follow-up below resolves three more conflicts, bringing current totals to 758 accepted leaves, 813 exported texts and ten conflicts.
 
-The approved date, language, place-name and item-category corrections are recorded in `dataset/scripts/inputs/curation.json`. The publication scope remains 1482–1705 unless the author deliberately changes it.
+### Remaining human research assistant assignment
+
+The original assignment comprised 37 conflicts and 16 unavailable/placeholder texts. Of the 37 conflicts, 28 now have incorporated outcomes. The assistant remains responsible for the following **nine unresolved conflicts** and **14 still-missing texts** from the original 16, where recovery is possible. `136K7I` and `5ZF83O` are now recovered from the specified commit. The three newly confirmed unavailable-image cases above are recorded outcomes, not silently returned as unresolved identity conflicts.
+
+| Item | Unresolved discrepancy |
+|---|---|
+| `bib-253` | Leaf/transcription 1585; item 1583, also the start of ephemerides coverage. |
+| `bib-269` | Leaf/transcription 1625; item 1652. |
+| `bib-273` | Leaf/transcription 1684; item 1685. |
+| `bib-50` | Leaf/transcription 1577; item 1570. |
+| `bib-99` | Leaf/transcription 1697; item 1679. |
+| `ustc-15` | Leaf/transcription 1634; item 1630. |
+| `ustc-23` | Wrong Malthus 1629 image; matching *Logocanon* 1626 leaf not established. |
+| `ustc-26` | Inspected first-volume leaf/transcription 1623; item 1627. Volume/issue identity unresolved. |
+| `ustc-8` | Leaf/transcription 1610; item 1605. |
+
+- [ ] Resolve those nine associations with a matching work/printing/volume/leaf or independent evidence of the catalogue error. Similar titles and years alone do not establish identity.
+- [ ] Recover the remaining 14 unavailable/placeholder texts where possible: `66HH5T`, `70Q8M8`, `77RUJE`, `DDUZGF`, `E7J0Y4`, `HFRLRC`, `OT231L`, `UOH868`, `V3JZK3`, `VQDBOK`, `ZNLALU`, `bib-174`, `Frankfurt_1506`, `Vicenza_1491`.
+
+Record the exact source/copy URL or shelfmark, leaf/page reference, proposed text or metadata change, and supporting evidence. Explicitly report unavailable evidence or unresolved identity; exhaustive recovery is not assumed. The dataset agent should leave these remaining assigned cases with the assistant unless the author reassigns them.
+
+Useful existing leads: the newly supplied Internet Archive copy for `70Q8M8` (access reference only, no recovered title text yet), and the catalogue reference to `bib-174`’s approved handwritten substitute, whose text is still unavailable. `UOH868` has a letterform plate rather than an established title page. Do not substitute the 1561 Forcadel for `ZNLALU` (1560), or an earlier Mydorge for `VQDBOK` (1638).
+
+### Dataset-agent source queue
+
+The four subsequent conflicts were investigated separately from the human assistant’s assignment. Evidence, fetched-image hashes, catalogue excerpts, rejected alternatives and limitations are in `dataset/scripts/inputs/source_queue_followup.json`; review-only images are in `dataset/review/source_queue_2026-11-21/images/`.
+
+| Item | Follow-up outcome |
+|---|---|
+| `EW54CX` | **Resolved.** Replace Nicandrus’s sermons with the photographed 1599 *Soli Deo Gloria / Ein schöner kurtzer Extract der Geometriae vnnd Perspectiuae* leaf, corroborated by USTC 694066. Author/place attribution comes from the catalogue/colophon, not an invented title imprint. |
+| `Leiden_1615` | **Resolved.** Independently inspected Rome copy confirms Iacobus Marcus, Leiden 1615, agreeing with the local Leiden leaf. Replace unsupported imported Marcße imprint; retain printed `FVNDAMEMTA` with a note. |
+| `London_1661` | **Resolved.** Independently inspected Tomlins copy matches the retained metadata/import. Reject Sawbridge as this item’s witness; keep dedication/frontispiece leaves outside title-page coding. |
+| `ustc-59` | **Unresolved after renewed bounded search.** Live USTC 6001925 still identifies Michel Daniel, Paris 1618, with a Bordeaux copy but no digitisation. No Daniel leaf or evidence of catalogue error established. Pacard remains rejected; do not merge with `ustc-33`. Text/classifications stay withheld. |
+
+- [x] Investigate all four cases and record outcomes; three are resolved and freshly classified.
+- [ ] Obtain an identifiable Daniel title leaf, shelfmark/copy evidence or supported catalogue correction for `ustc-59`. This remains an evidence dependency, not a reason to block other classifications.
+- [x] Complete the bounded initial search of the original 60 `no_local_image` records: five matching witnesses accepted, 55 explicitly unverified. Attempts and outcomes are in `source_search.json`; remaining leads belong to the dataset agent. Exhaustive recovery is not assumed.
+- [x] Clarify `bib-247` against BEIC file `FL8024737`: **di**, and **el primo grado** in the second line. Retain the prior uncertain reading in the audit; no title/imprint/date is inferred from the verse.
+
+Established exceptions remain: `s.l_1650` has no title page; the retained `Venice_1482` leaf is the opening of Book I, excluded from title-page analysis by author decision. `bib-174`’s handwritten title is approved as a substitute but its wording is unavailable. `Venice_1491` retains the author-selected 1491 date despite the Boston mathematical section’s catalogue/colophon date 1492; its title leaf is undated.
+
+## 2. Finalize item metadata and inclusion — deferred
+
+By author instruction, proceed directly to classifications after the source queue. The broad metadata/inclusion sweep below is **deferred, not completed**, and is not a prerequisite for reading an identified leaf. Any work/printing/leaf identity problem encountered during classification still requires resolution or withholding. Current corpus memberships remain explicit and provisional where noted; final publication will need the remaining inclusion decisions.
+
+- [x] Apply the supplied identity/date/place/language corrections and update the curated populations explicitly. `ABSZLW` removal reduces comparison membership by one; correcting `Rome_1593` and `Paris_1565a` removes one Elements representative and two Elements geography items.
+- [x] Merge `F2WVY3` into `Oxford_1705` and `ustc-52` into `ustc-27`, preserving aliases, source rows and original inputs. The Saradin merge follows matching title/copy evidence. The Pacard/Daniel globe pair remains distinct and unresolved as described above.
+- [ ] Check remaining identifying metadata: title, date, language, format and book coverage where known. Optional gaps are unknown values, not diagnosed errors. The current metadata audit lists **353 empty short titles, 390 unknown formats and six items lacking both short title and usable transcription**.
+- [ ] Establish inclusion rationales for the **519 items** still lacking a separately recorded basis. Currently 323 distinct items have a basis: 222 Euclid-in-print provenance tags and 121 source-reading/catalogue-subject rationale annotations, with overlap. Catalogue subject evidence does not establish an advertised title-page claim or an Elements edition.
+- [ ] Resolve content/catalogue-level category boundaries for `Venice_1491`, `4ZSED7`, `D40ZCO` and `Hardy-3`. Hardy’s Erasmus civility translation is nonmathematical; its original portfolio-comparison rationale is still unestablished. Explicit Euclid wording and inherited Elements membership are separate questions.
+- [ ] Decide whether the corrected Possevino `Rome_1593` (*Iudicium*) belongs in the mathematical comparison corpus. It remains provisionally included as the requested replacement; it is no longer counted as Elements.
+- [ ] Recheck final memberships and related-item links after subsequent identity/inclusion decisions. Current exports contain 95 in-package related-item links; reciprocal/forward-date links are not a demonstrated chronological genealogy.
+
+Evidence: `curation.json`, `metadata_corrections.json`, `catalogue_metadata_snapshot.json`, `catalogue_inclusion_reviews.json`, `item_reviews.json`, `item_merges.json`, `duplicate_review.json`, `research_assistant_findings.json`, `upstream_assistant_commit_675d6cd.json`, and `dataset/review/metadata_audit.json`. Input filenames in this paragraph are under `dataset/scripts/inputs/` unless a full path is given. The earlier crawler snapshot has an unknown crawl date and remains distinct from the recorded live USTC checks. Publication scope remains 1482–1705.
 
 ## 3. Produce defensible classifications — the main research task
 
-- [ ] Review and, where necessary, replace the historical lexical rules with clear source-based category definitions. Separate explicit Euclid identity from generic geometry, translation from a language name, Jesuit affiliation from other religious wording, and audience from an adapter's credentials or patronage.
-- [ ] Apply the final scheme to each assessed item's own title page. Recompute classifications rather than preserving representative-group decisions. The 39 disagreements across 21 items are a starting point for checking this problem, not the entire review population.
-- [ ] Reassess the recovered eight-way typology and any retained narrow categories: brevity, restoration, symbolic/algebraic methods, institutional audience/affiliation and named-person references. Revise, merge or omit categories that cannot be defined and applied reliably; do not preserve an old count or force an old scheme.
-- [ ] Link final positive interpretations to supporting passages, record the classification/review method, and distinguish explicit absence, uncertainty and unassessed cases. Define the assessed population for each category. An automated keyword trigger alone is not a completed semantic review.
+- [x] Approve the overlapping scheme and 20-case pilot; complete the original active-category reviews for all pilot items in production. Original pilot artifacts remain historical records.
+- [x] Activate **symbolic method and philological method** under `approved-2`, by subsequent author instruction. The earlier provisional/all-unassessed policy is superseded; no further general approval is needed.
+- [x] Add full own-leaf reviews for **29 additional items**: 24 accepted assistant leaves, two Girard leaves from the specified commit and the three resolved dataset-agent cases.
+- [ ] Review the **555 matched/corrected leaves not yet started**. An accepted source identity is not a completed semantic review.
+- [x] Complete the two newly activated methods for all **146 previously partial reviews**, after fresh inspection of each own witness and verification of its recorded image hash. The Lomazzo image was refetched byte-for-byte; no prior broad marker was converted into a method decision. Superseded unassessed decisions are retained in `method_completion_2026-11-21.json`.
+- [ ] Complete classification coverage: **203 items now cover all 23 active categories**, allowing explicit uncertainty; no started review is partial. **555 of 758 eligible leaves remain unstarted**. The other **84 retained items** remain outside matched/corrected evidence scope.
+- [ ] Reassess retained historical lexical categories and the recovered eight-way heuristic. Their source rules and 78 assignments explain earlier results but are not a completed human assessment. The item-level replay disagreements are leads, not the entire review population.
+- [ ] Link final positive interpretations to supporting wording, record witness/transcription hashes, and keep explicit absence, uncertainty and unassessed values distinct. Use image-only locators where wording is not in the transcription; do not invent offsets.
 
-Recovered material is in `dataset/scripts/inputs/recovered/`. `replay_audit.json` lists the 39 current disagreements. The recovered rules and 78 type assignments explain the old results, but do not certify their historical validity. We do not need to recover a lost old review trail before doing a new, documented assessment.
+The production record is `dataset/scripts/inputs/semantic_review.json`; operational definitions are in `approved_classification_scheme.json`. The reproducible queue is `dataset/review/semantic_coverage.json`. `semantic_followup.json` records specific boundaries, including the cropped `Cambridge_1703` imprint: no whole-leaf negatives have been assigned to that incomplete witness.
 
-## 4. Finish the people and geographical relationships we retain
+Current rules retain these distinctions:
 
-- [ ] Check person identification, duplicate names, joint adapters and their actual roles. Define adapter groups consistently if publishing them; do not equate a name split or identical metadata string with an established historical lineage.
-- [ ] Check place identification and, if retaining regional categories, define the regions and assign places consistently. Allow multiple memberships only within explicitly named geographical schemes.
+- Explicit Euclid identity versus generic geometry/elements; primary work, named component, foundational reference and polemical reference remain distinct.
+- Translation action versus bilingual presentation; commentary, explanation, demonstrations, additions and correction are independent claims.
+- Brevity versus selection; ease versus general benefit versus a named practical application.
+- Intended audience/institutional user versus a contributor’s credential, employment or affiliation; dedication does not establish subsidy.
+- Jesuit affiliation requires explicit Society of Jesus wording; other religious credentials, privileges and bookseller signs are separate.
+- Philological method requires an identifiable textual-critical operation; restoration rhetoric, named exemplars or source citations alone do not always establish that procedure.
+- Symbolic method requires an explicit connection of signs/symbols or algebraic procedures to exposition, solution or proof. Listing algebraic contents alone is insufficient.
 
-Authority links such as VIAF/Wikipedia are optional enrichment, not a requirement for every person. We do not need to recreate the old geographical profiles or their totals. Omit unused classifications or optional empty resources rather than treating them as unfinished research obligations.
+The current method review is purposive: **203 inspected items**, with symbolic method **4 yes / 198 no / 1 uncertain**, and philological method **4 yes / 195 no / 4 uncertain**. Explicit yes/no denominators are **202** and **199**, respectively. The other **639 retained items** are unassessed for each method (555 eligible leaves plus 84 outside the accepted-source scope). These are not corpus prevalence estimates. The initial 28-item pass remains documented in `method_activation.json`; the new readings do not rewrite its historical checkpoint. New positives include Girard’s equation-solving (`136K7I`), geometric problems solved *per Algebram* (`Leiden_1615`), and Dechales/Varcin’s correction from the author’s manuscripts (`Lyon_1690`). Amsterdam 1662’s appended mathematical names/characters remain explicitly uncertain for symbolic method.
+
+Reyher (`Kiel_and_Leipzig_1699`) and Moore (`London_1680–81`) are symbolic positives. `Basel_1546a` supports manuscript-aided correction; `Cologne_1607` and `Cologne_1627` support exemplar-collation claims without an inferred manuscript source. `Basel_1570`, `London_1620`, `6PMNRZ` and `Venice_1569` retain explicit philological uncertainty. The engraved `EVCLID` on `6PMNRZ` supports its corrected name decision, while the advertised relationship remains uncertain. Full wording, qualifications and superseded decisions are in `method_activation.json` and `semantic_review.json`.
+
+## 4. Finish retained people and geographical relationships
+
+- [x] Record 24 advertised person-role relationships across 21 items and 22 visual inclusion rationales, with wording/offsets and source provenance. These distinguish method originators, presenters, translators, editors and source authors.
+- [ ] Check remaining person identification, duplicate names, joint adapters and actual roles. A split name string or repeated metadata label does not establish authority identity or intellectual lineage. Generic `Michael`, Tancke and Melanchthon associations for `4ZSED7` have not been silently equated with the printed Psellus/Meurer attribution.
+- [ ] Check place identification. If regional categories are retained, define the scheme and assign places explicitly; no regional classification is currently inferred.
+
+VIAF/Wikipedia links are optional enrichment. Omit unused optional resources rather than treating their emptiness as an automatic research obligation. Printing-place normalization retains Firenze → Florence and Louvain → Leuven, with source wording preserved.
 
 ## 5. Prepare the release
 
-- [ ] Bring the README, codebook, schemas and provenance into agreement with the final data and methods. Remove provisional material from the final research outputs or label it accurately if it has a useful documented purpose.
-- [ ] Finalize contributor/citation metadata and the release version. A Zenodo DOI is not required to finish the local dataset; it can be added during deposit.
-- [ ] Run validation and a standalone rebuild after the final substantive changes. Check identifiers, foreign keys, evidence links, missing-value meanings, rights and reproducibility; then update completion status and exclude this working document from the deposit.
+- [x] Rebuild and validate after source-queue resolution and the classification pass: dataset schemas/keys, author corrections, foreign keys, exact evidence offsets, media rights/hashes, curated memberships, original pilot records, metadata and semantic coverage audits, and CSV-derived analysis passed. `python3 scripts/check_base_keys.py` also passed.
+- [ ] Finish substantive source and classification work above and revisit the deferred metadata/inclusion decisions before release; the current successful checks do not mean the research is complete.
+- [ ] Bring README, codebook, schemas, provenance and release status into agreement with the final data. Refresh numbers after substantive changes rather than copying earlier checkpoint totals.
+- [ ] Finalize contributor/citation metadata and release version. A Zenodo DOI can be added during deposit and is not required to finish locally.
+- [ ] Run a final isolated standalone rebuild and compare outputs after the final substantive changes. The current source/classification checkpoint reproduced all 21 checked outputs byte-for-byte in an isolated standalone rebuild (15 CSVs, package, codebook, two input audits and two coverage/metadata audits). Results and hashes are in `dataset/review/source_queue_2026-11-21/validation.json`. The earlier post-commit 19-output check remains in `dataset/review/upstream_assistant_675d6cd/validation.json`; older checkpoint results remain in `dataset/review/validation.json`.
+- [ ] Exclude development `review/` material and this working document from the deposit unless explicitly promoted. Third-party image/transcription rights remain distinct from CC BY 4.0 research contributions; scripts use MIT.
 
-## Already established
-
-The directory structure, item terminology, licence split (CC BY 4.0 for research contributions; MIT for code), initial source imports, permitted-image copying, historical recovery and validation scripts are in place. Author-approved corrections have been applied. Current structural checks and standalone reproduction pass. Remaining work is chiefly evidential and interpretive, not recovering old numerical results.
+From the repository root, use `python3 scripts/check_base_keys.py`. From `dataset/`, use `python3 scripts/build_dataset.py`, `python3 scripts/validate_dataset.py`, `python3 scripts/validate_review.py`, `python3 scripts/audit_metadata.py`, `python3 scripts/audit_semantic_coverage.py`, and `python3 scripts/reproduce_paper_numbers.py`. The CSV-derived analysis does not edit the manuscript. A full historical-report rebuild, when applicable, is `python3 scripts/rebuild_report.py` from the repository root; it does not rebuild the retained raw-to-matrix joins.
 
 ## Outside this checklist
 
-Updating manuscript prose, percentages, tables, graphs, footnotes, figure selections and bibliography is separate. Historical citation-count reconciliation and the three references to books outside the dataset are not release blockers. The manuscript will follow the completed dataset.
+Manuscript prose, percentages, tables, graphs, footnotes, figures and bibliography are a separate task. Preserve the October draft conversion and its bibliographic discrepancies as historical sources. The manuscript will follow the completed dataset. No manuscript changes were made while incorporating these assistant findings or updating this checklist.
