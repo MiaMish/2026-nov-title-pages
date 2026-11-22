@@ -1,7 +1,8 @@
 {
   "status": "Frozen v1.0.0 calculation; proposed manuscript revision for author review",
   "manuscript_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
-  "manuscript_untouched": true,
+  "calculation_edits_manuscript": false,
+  "manuscript_inventory_is_pre_edit": true,
   "data_sha256": {
     "items.csv": "3b383c98478d2bc4007240b2af5e5931c533dea521ee7327bef3c36fe4a2c7e0",
     "annotations.csv": "5e75cb29b944369ae0e8832f03393e526dabcb3c3edeaa00a93732dd9976c956",

@@ -2,7 +2,7 @@
 
 This is the style-alignment working copy prepared on 19 November 2026 for **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**. Start subsequent manuscript revisions in `main.tex` here. The historical October conversion remains unchanged in `../october-2025-latex/`.
 
-The authority for this pass is the retained `../sources/submission-guidelines/LWW style guide ADMP (1).docx`, especially “Footnotes”, “Bibliography”, “Bibliographical references”, “Subheadings”, and “Technical details”. This is a chapter-level working adaptation of the October text, not a revision incorporating the June presentation or current report. All original corpus figures remain for later review. Bibliographic amendments and remaining discrepancies are documented in `bibliography-gaps.md`.
+The authority for this pass is the retained `../sources/submission-guidelines/LWW style guide ADMP (1).docx`, especially “Footnotes”, “Bibliography”, “Bibliographical references”, “Subheadings”, and “Technical details”. This is a chapter-level working adaptation of the October text, not a revision incorporating the June presentation or current report. On 22 November, the author requested application of the supported dataset reconciliation to this active draft. Current counts, reviewed comparisons, source coverage and selected source corrections are now applied; unresolved research choices are marked as explanatory `RECONCILIATION` todos, including commented plans. Individual-adapter and regional figures remain explicitly provisional. The corpus chart is regenerated from the current dataset; the historical October files remain unchanged. Bibliographic amendments and remaining discrepancies are documented in `bibliography-gaps.md`.
 
 ## Citation system
 
@@ -74,3 +74,7 @@ pdflatex main.tex
 The local BasicTeX installation lacked `biblatex` and `logreq`. Validation used temporary copies of these packages, including biblatex 3.21 matching TeX Live 2025; no global TeX installation was changed. Install the missing packages in the TeX environment used by your editor to compile this project there.
 
 The generated `preview.pdf` is a reading copy, not a final submission file. Citation-key coverage, footnote count, successful compilation and representative page layouts were checked. Benign underfull-box warnings remain with the ragged-right layout; the legacy-backend and optional-csquotes notices are expected.
+
+## Dataset reconciliation applied, 22 November 2026
+
+See `../dataset-reconciliation/README.md` for calculations and the preserved pre-edit claim inventory. The author requested an uncommitted review copy: no commit or push was made for this pass. Eight identifying primary-source bibliography entries were added from selected dataset texts. Further person/region research, composite-category definitions and the optional eight-way reference typology remain decisions for the author, not completed analyses.
