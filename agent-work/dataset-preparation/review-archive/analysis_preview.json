@@ -1,0 +1,694 @@
+{
+  "status": "incomplete",
+  "counting_rule": "Explicit analysis memberships; year_start for period allocation; each normalized metadata language counted individually.",
+  "elements": {
+    "items": 257,
+    "distinct_printing_place_labels": 55,
+    "languages": [
+      "Arabic",
+      "Chinese",
+      "Dutch",
+      "English",
+      "French",
+      "German",
+      "Greek",
+      "Italian",
+      "Latin",
+      "Spanish"
+    ],
+    "language_count": 10,
+    "formats": {
+      "Duodecimo": 30,
+      "Folio": 50,
+      "Octavo": 103,
+      "Octodecimo": 1,
+      "Quarto": 62,
+      "Sexto": 5,
+      "unknown": 6
+    },
+    "quarter_century_start_counts": {
+      "1475": 5,
+      "1500": 10,
+      "1525": 16,
+      "1550": 39,
+      "1575": 14,
+      "1600": 38,
+      "1625": 36,
+      "1650": 37,
+      "1675": 46,
+      "1700": 16
+    },
+    "canonical_identity": {
+      "count": 222,
+      "denominator": 249,
+      "unknown_or_unassessed": 8,
+      "percent": 89.2
+    },
+    "euclid_or_elements_reference": {
+      "count": 227,
+      "denominator": 249,
+      "unknown_or_unassessed": 8,
+      "percent": 91.2
+    },
+    "mediation": {
+      "claim_method_demonstration_order": {
+        "count": 112,
+        "denominator": 249,
+        "unknown_or_unassessed": 8,
+        "percent": 45.0
+      },
+      "claim_translation_vernacularization_transfer": {
+        "count": 71,
+        "denominator": 249,
+        "unknown_or_unassessed": 8,
+        "percent": 28.5
+      },
+      "claim_correction_revision_accuracy": {
+        "count": 62,
+        "denominator": 249,
+        "unknown_or_unassessed": 8,
+        "percent": 24.9
+      },
+      "claim_augmentation_enrichment_composition": {
+        "count": 106,
+        "denominator": 249,
+        "unknown_or_unassessed": 8,
+        "percent": 42.6
+      },
+      "claim_selection_extraction_abridgment": {
+        "count": 44,
+        "denominator": 249,
+        "unknown_or_unassessed": 8,
+        "percent": 17.7
+      }
+    },
+    "at_least_one_mediation_marker": {
+      "count": 204,
+      "denominator": 249
+    },
+    "at_least_two_mediation_markers": {
+      "count": 119,
+      "denominator": 249
+    },
+    "jesuit_marked": {
+      "count": 23,
+      "denominator": 249,
+      "unknown_or_unassessed": 8,
+      "percent": 9.2
+    },
+    "jesuit_comparison": {
+      "marked": {
+        "items": 23,
+        "features": {
+          "claim_method_demonstration_order": {
+            "count": 16,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 69.6
+          },
+          "claim_translation_vernacularization_transfer": {
+            "count": 0,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 0.0
+          },
+          "claim_correction_revision_accuracy": {
+            "count": 11,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 47.8
+          },
+          "claim_augmentation_enrichment_composition": {
+            "count": 11,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 47.8
+          },
+          "claim_selection_extraction_abridgment": {
+            "count": 2,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 8.7
+          },
+          "claim_utility_practice_application": {
+            "count": 7,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 30.4
+          },
+          "claim_visual_material_aids": {
+            "count": 2,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 8.7
+          },
+          "claim_ancient_authority_restoration": {
+            "count": 19,
+            "denominator": 23,
+            "unknown_or_unassessed": 0,
+            "percent": 82.6
+          }
+        },
+        "formats": {
+          "Octavo": 8,
+          "Duodecimo": 7,
+          "Folio": 4,
+          "Octodecimo": 1,
+          "Sexto": 1,
+          "Quarto": 2
+        }
+      },
+      "other": {
+        "items": 226,
+        "features": {
+          "claim_method_demonstration_order": {
+            "count": 96,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 42.5
+          },
+          "claim_translation_vernacularization_transfer": {
+            "count": 71,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 31.4
+          },
+          "claim_correction_revision_accuracy": {
+            "count": 51,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 22.6
+          },
+          "claim_augmentation_enrichment_composition": {
+            "count": 95,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 42.0
+          },
+          "claim_selection_extraction_abridgment": {
+            "count": 42,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 18.6
+          },
+          "claim_utility_practice_application": {
+            "count": 13,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 5.8
+          },
+          "claim_visual_material_aids": {
+            "count": 40,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 17.7
+          },
+          "claim_ancient_authority_restoration": {
+            "count": 196,
+            "denominator": 226,
+            "unknown_or_unassessed": 0,
+            "percent": 86.7
+          }
+        },
+        "formats": {
+          "Quarto": 57,
+          "Octavo": 94,
+          "Duodecimo": 22,
+          "Folio": 44,
+          "unknown": 5,
+          "Sexto": 4
+        }
+      }
+    },
+    "jesuit_by_language": {
+      "Arabic": {
+        "count": 0,
+        "denominator": 1,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      },
+      "Chinese": {
+        "count": 0,
+        "denominator": 2,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      },
+      "Dutch": {
+        "count": 0,
+        "denominator": 19,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      },
+      "English": {
+        "count": 3,
+        "denominator": 14,
+        "unknown_or_unassessed": 0,
+        "percent": 21.4
+      },
+      "French": {
+        "count": 5,
+        "denominator": 48,
+        "unknown_or_unassessed": 1,
+        "percent": 10.4
+      },
+      "German": {
+        "count": 0,
+        "denominator": 10,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      },
+      "Greek": {
+        "count": 0,
+        "denominator": 16,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      },
+      "Italian": {
+        "count": 0,
+        "denominator": 9,
+        "unknown_or_unassessed": 1,
+        "percent": 0.0
+      },
+      "Latin": {
+        "count": 15,
+        "denominator": 147,
+        "unknown_or_unassessed": 6,
+        "percent": 10.2
+      },
+      "Spanish": {
+        "count": 0,
+        "denominator": 7,
+        "unknown_or_unassessed": 0,
+        "percent": 0.0
+      }
+    }
+  },
+  "other_mathematics": {
+    "items": 537,
+    "distinct_printing_place_labels": 74,
+    "languages": [
+      "Dutch",
+      "English",
+      "French",
+      "German",
+      "Italian",
+      "Latin",
+      "Spanish"
+    ],
+    "language_count": 7,
+    "formats": {
+      "Duodecimo": 11,
+      "Folio": 47,
+      "Octavo": 46,
+      "Quarto": 61,
+      "Sextodecimo": 3,
+      "unknown": 369
+    },
+    "quarter_century_start_counts": {
+      "1475": 8,
+      "1500": 19,
+      "1525": 23,
+      "1550": 66,
+      "1575": 57,
+      "1600": 82,
+      "1625": 153,
+      "1650": 72,
+      "1675": 48,
+      "1700": 9
+    },
+    "canonical_identity": {
+      "count": 143,
+      "denominator": 522,
+      "unknown_or_unassessed": 15,
+      "percent": 27.4
+    },
+    "euclid_or_elements_reference": {
+      "count": 76,
+      "denominator": 522,
+      "unknown_or_unassessed": 15,
+      "percent": 14.6
+    },
+    "mediation": {
+      "claim_method_demonstration_order": {
+        "count": 84,
+        "denominator": 522,
+        "unknown_or_unassessed": 15,
+        "percent": 16.1
+      },
+      "claim_translation_vernacularization_transfer": {
+        "count": 44,
+        "denominator": 522,
+        "unknown_or_unassessed": 15,
+        "percent": 8.4
+      },
+      "claim_correction_revision_accuracy": {
+        "count": 60,
+        "denominator": 522,
+        "unknown_or_unassessed": 15,
+        "percent": 11.5
+      },
+      "claim_augmentation_enrichment_composition": {
+        "count": 149,
+        "denominator": 522,
+        "unknown_or_unassessed": 15,
+        "percent": 28.5
+      },
+      "claim_selection_extraction_abridgment": {
+        "count": 38,
+        "denominator": 522,
+        "unknown_or_unassessed": 15,
+        "percent": 7.3
+      }
+    },
+    "at_least_one_mediation_marker": {
+      "count": 235,
+      "denominator": 522
+    },
+    "at_least_two_mediation_markers": {
+      "count": 104,
+      "denominator": 522
+    },
+    "jesuit_marked": {
+      "count": 16,
+      "denominator": 522,
+      "unknown_or_unassessed": 15,
+      "percent": 3.1
+    }
+  },
+  "scope_counts": {
+    "comparison_1482_1705": 794,
+    "elements_representatives_1482_1705": 257,
+    "geography_1482_1705": 286
+  },
+  "metadata_reprint_links": 95,
+  "source_evidence": {
+    "comparison_outcomes": {
+      "absent": 5,
+      "corrected": 58,
+      "matched": 700,
+      "missing_transcription": 9,
+      "no_local_image": 55
+    },
+    "distributed_transcriptions": 813,
+    "distributed_images": 25,
+    "meaning": "Identity/available-imprint comparison; matched and corrected do not imply full diplomatic proofreading or reconstructed physical-copy provenance."
+  },
+  "catalogue_inclusion_reasons": 222,
+  "euclid_reference_types": {
+    "Applied Euclid as encyclopedic program": 1,
+    "Euclidean corpus beyond the Elements": 1,
+    "Euclidean practical geometry / measurement": 17,
+    "Mixed mathematical system with Euclidean geometry": 18,
+    "New/reformed Elements-like geometry": 4,
+    "Other Euclid/Elements reference": 26,
+    "Selected Euclidean book/proposition extract": 5,
+    "Visual/spatial arts using Euclidean geometry": 4
+  },
+  "historical_rule_replay": {
+    "predicates_checked": 30856,
+    "historical_mismatches": 0,
+    "own_item_disagreements": 39,
+    "lexical_evidence_links": 4080
+  },
+  "named_citation_counts": {
+    "clavius_lineage_citations": {
+      "citation_count": 13,
+      "distinct_item_count": 12
+    },
+    "clavius_jesuit_citations": {
+      "citation_count": 10,
+      "distinct_item_count": 9
+    },
+    "commandino_citations": {
+      "citation_count": 7,
+      "distinct_item_count": 7
+    }
+  },
+  "not_yet_reproducible": [
+    "Historical regional adapter-profile table",
+    "Illustration and image-examination counts",
+    "Fully disambiguated individual-adapter totals",
+    "Chronological reprint genealogy and reviewed textual-lineage counts",
+    "Narrow semantic categories without separately reviewed assignments"
+  ],
+  "source_reviewed_semantics": {
+    "items_reviewed": 248,
+    "all_active_categories_reviewed_items": 248,
+    "partially_reviewed_items": 0,
+    "eligible_matching_leaves": 758,
+    "eligible_not_yet_reviewed": 510,
+    "outside_matching_leaf_scope": 69,
+    "scope": "Twenty author-approved pilot cases plus item-specific agent readings under the approved scheme; remaining items are unassessed. Partial coverage is not a corpus prevalence estimate. Distinct from historical lexical counts above.",
+    "categories": {
+      "euclid_named": {
+        "no": 119,
+        "yes": 129
+      },
+      "euclid_relation": {
+        "foundational_reference": 7,
+        "named_component": 8,
+        "none": 119,
+        "polemical_reference": 1,
+        "primary_work": 112,
+        "uncertain": 1
+      },
+      "translation": {
+        "no": 183,
+        "uncertain": 4,
+        "yes": 61
+      },
+      "bilingual_presentation": {
+        "no": 240,
+        "uncertain": 4,
+        "yes": 4
+      },
+      "commentary_explanation": {
+        "no": 185,
+        "uncertain": 2,
+        "yes": 61
+      },
+      "correction": {
+        "no": 197,
+        "uncertain": 3,
+        "yes": 48
+      },
+      "restoration_claim": {
+        "no": 239,
+        "uncertain": 1,
+        "yes": 8
+      },
+      "philological_method": {
+        "no": 240,
+        "uncertain": 4,
+        "yes": 4
+      },
+      "addition": {
+        "no": 171,
+        "uncertain": 3,
+        "yes": 74
+      },
+      "demonstration": {
+        "no": 172,
+        "uncertain": 4,
+        "yes": 72
+      },
+      "brevity": {
+        "no": 210,
+        "yes": 38
+      },
+      "selection": {
+        "no": 161,
+        "uncertain": 4,
+        "yes": 83
+      },
+      "ease": {
+        "no": 184,
+        "uncertain": 2,
+        "yes": 62
+      },
+      "general_benefit": {
+        "no": 182,
+        "yes": 66
+      },
+      "practical_application": {
+        "no": 151,
+        "uncertain": 16,
+        "yes": 81
+      },
+      "audience": {
+        "no": 193,
+        "uncertain": 1,
+        "yes": 54
+      },
+      "institutional_audience": {
+        "no": 244,
+        "yes": 4
+      },
+      "institutional_credential": {
+        "no": 134,
+        "uncertain": 26,
+        "yes": 88
+      },
+      "jesuit_affiliation": {
+        "no": 204,
+        "uncertain": 1,
+        "yes": 43
+      },
+      "other_religious_credential": {
+        "no": 228,
+        "uncertain": 1,
+        "yes": 19
+      },
+      "dedication": {
+        "no": 197,
+        "uncertain": 4,
+        "yes": 47
+      },
+      "algebraic_content": {
+        "no": 234,
+        "uncertain": 2,
+        "yes": 12
+      },
+      "symbolic_method": {
+        "no": 239,
+        "uncertain": 2,
+        "yes": 7
+      }
+    },
+    "binary_category_denominators": {
+      "euclid_named": {
+        "yes": 129,
+        "assessed_yes_or_no": 248,
+        "uncertain": 0,
+        "unassessed_in_retained_corpus": 579
+      },
+      "translation": {
+        "yes": 61,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "bilingual_presentation": {
+        "yes": 4,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "commentary_explanation": {
+        "yes": 61,
+        "assessed_yes_or_no": 246,
+        "uncertain": 2,
+        "unassessed_in_retained_corpus": 579
+      },
+      "correction": {
+        "yes": 48,
+        "assessed_yes_or_no": 245,
+        "uncertain": 3,
+        "unassessed_in_retained_corpus": 579
+      },
+      "restoration_claim": {
+        "yes": 8,
+        "assessed_yes_or_no": 247,
+        "uncertain": 1,
+        "unassessed_in_retained_corpus": 579
+      },
+      "philological_method": {
+        "yes": 4,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "addition": {
+        "yes": 74,
+        "assessed_yes_or_no": 245,
+        "uncertain": 3,
+        "unassessed_in_retained_corpus": 579
+      },
+      "demonstration": {
+        "yes": 72,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "brevity": {
+        "yes": 38,
+        "assessed_yes_or_no": 248,
+        "uncertain": 0,
+        "unassessed_in_retained_corpus": 579
+      },
+      "selection": {
+        "yes": 83,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "ease": {
+        "yes": 62,
+        "assessed_yes_or_no": 246,
+        "uncertain": 2,
+        "unassessed_in_retained_corpus": 579
+      },
+      "general_benefit": {
+        "yes": 66,
+        "assessed_yes_or_no": 248,
+        "uncertain": 0,
+        "unassessed_in_retained_corpus": 579
+      },
+      "practical_application": {
+        "yes": 81,
+        "assessed_yes_or_no": 232,
+        "uncertain": 16,
+        "unassessed_in_retained_corpus": 579
+      },
+      "audience": {
+        "yes": 54,
+        "assessed_yes_or_no": 247,
+        "uncertain": 1,
+        "unassessed_in_retained_corpus": 579
+      },
+      "institutional_audience": {
+        "yes": 4,
+        "assessed_yes_or_no": 248,
+        "uncertain": 0,
+        "unassessed_in_retained_corpus": 579
+      },
+      "institutional_credential": {
+        "yes": 88,
+        "assessed_yes_or_no": 222,
+        "uncertain": 26,
+        "unassessed_in_retained_corpus": 579
+      },
+      "jesuit_affiliation": {
+        "yes": 43,
+        "assessed_yes_or_no": 247,
+        "uncertain": 1,
+        "unassessed_in_retained_corpus": 579
+      },
+      "other_religious_credential": {
+        "yes": 19,
+        "assessed_yes_or_no": 247,
+        "uncertain": 1,
+        "unassessed_in_retained_corpus": 579
+      },
+      "dedication": {
+        "yes": 47,
+        "assessed_yes_or_no": 244,
+        "uncertain": 4,
+        "unassessed_in_retained_corpus": 579
+      },
+      "algebraic_content": {
+        "yes": 12,
+        "assessed_yes_or_no": 246,
+        "uncertain": 2,
+        "unassessed_in_retained_corpus": 579
+      },
+      "symbolic_method": {
+        "yes": 7,
+        "assessed_yes_or_no": 246,
+        "uncertain": 2,
+        "unassessed_in_retained_corpus": 579
+      }
+    },
+    "method_policy": "Philological and symbolic methods are active under approved-2. Include only item-specific assessments, with category-specific yes/no denominators, uncertainty and unassessed counts; no corpus prevalence claim from the initial targeted cases."
+  }
+}

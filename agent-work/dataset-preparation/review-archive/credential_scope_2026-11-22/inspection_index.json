@@ -1,0 +1,389 @@
+{
+  "Paris_1605": {
+    "image_sha256": "0d36b5323a52d7e1fb299bff93f8d3da76771dadc41d9e29330a041f6b88610f",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/paris_1605_tp_9102gc.jpg",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-1.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal personal service, without explicit named institution; institutional boundary uncertain.",
+      "evidence": {
+        "wording": "Ingenieur du Tres-chrestien ROY",
+        "locator": "Printed wording directly inspected on title leaf; image-only when not uniquely aligned in current transcription.",
+        "alignment_status": "unmatched"
+      }
+    }
+  },
+  "Leiden_1607": {
+    "image_sha256": "2942b450c1031e4636184275b428b45e89952b8f5f0a5333127566fab454bfd2",
+    "local_source": null,
+    "inspection_basis": "Retained verified transcription and previous own-image review; no fresh image inspection claimed",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal professional appointment; educational/institutional credential boundary remains uncertain.",
+      "evidence": {
+        "wording": "der stadt Leyden Lantmeter ende Wijnroeyer",
+        "locator": "Exact current transcription span checked against inspected title leaf.",
+        "alignment_status": "aligned",
+        "start_offset": 450,
+        "end_offset": 492
+      }
+    }
+  },
+  "bib-30": {
+    "image_sha256": "b66b8dafe89efab31c065f45649b35337d35dcb2f636fc10f9b87c113bf3e704",
+    "local_source": null,
+    "inspection_basis": "Retained verified transcription and previous own-image review; no fresh image inspection claimed",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal engineer appointment; same boundary retained as Dou’s municipal office, without inferred university affiliation.",
+      "evidence": {
+        "wording": "der Loblichen Statt Zürich bestelten Ingenieur",
+        "locator": "Exact current transcription span checked against inspected title leaf.",
+        "alignment_status": "aligned",
+        "start_offset": 338,
+        "end_offset": 384
+      }
+    }
+  },
+  "ustc-27": {
+    "image_sha256": "f7b5befdef69336dec62bc9fa6a14a39842d240ed04bbd784425981b54d0d385",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/ustc-27_tp.jpeg",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-1.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "The inventor is a guard of a named duke; the title does not name a separate institutional body. Keep uncertainty rather than equating personal service with an academy credential.",
+      "evidence": {
+        "wording": "l'vn des Gardes de Monseigneur le Duc de Longueuille",
+        "locator": "Identified title leaf; employment wording."
+      }
+    }
+  },
+  "0NKS71": {
+    "image_sha256": "0384ffde08fc7d0012430993ec5812829cc26dd462dd2000bdb1724295e4a949",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/0NKS71_tp_1.jpeg",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-2.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal lecturer is an official credential, but no teaching institution is named; distinguish from institutional audience.",
+      "evidence": {
+        "wording": "Lecteur du\nRoy ez Mathe-\nmatiques.",
+        "start_offset": 86,
+        "end_offset": 120,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "22INUJ": {
+    "image_sha256": "c56242fbe04edc5a6a2eae014f388c93f43b5ce3fa36423063bf1ebeacc09ac9",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/22inuj_tp_u4r416.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-2.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal engineer credential belongs to the inventor; institutional affiliation beyond royal service is unspecified.",
+      "evidence": {
+        "wording": "ALEAVME, Ingenieur\ndu ROY.",
+        "start_offset": 383,
+        "end_offset": 409,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "5J1UUA": {
+    "image_sha256": "1b6de3678ba33165faea1210502d5202bb945e0dcbb2b0df7265a3eb4b1d78a2",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/5J1UUA_tp_1.jpeg",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-2.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal lecturer credential does not name a teaching institution; institutional scope uncertain.",
+      "evidence": {
+        "wording": "LECTEVR DV\nROY EZ MATHEMATIQVES.",
+        "start_offset": 50,
+        "end_offset": 82,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "9TXK4F": {
+    "image_sha256": "04caa915b5ce5c102d8188bfcae863f402309b1219c2efca831c3e0432129f52",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/9txk4f_tp_3y2qat.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-2.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal household engineer credential without a separately named institutional body.",
+      "evidence": {
+        "wording": "Ingenieur du Serennissime Prince de\nGalles",
+        "start_offset": 76,
+        "end_offset": 118,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Alcala_1637": {
+    "image_sha256": "13ee799e3566d7715ea9e6fb7f67eaba8db13d415d31baa0c8c7d5e1e84c1432",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Alcala_1637_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-3.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal personal service; named institution is not explicit.",
+      "evidence": {
+        "wording": "Mathematico de su Magestad",
+        "start_offset": 248,
+        "end_offset": 274,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Amsterdam_1616": {
+    "image_sha256": "3c41c005445aa5bb0440fb3e387db2cd6ff1839338550d8b0df2dad7b26030bd",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1616_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-3.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal office rather than named educational institution; credential boundary retained.",
+      "evidence": {
+        "wording": "der stadt Leyden Landtmeter ende Wijnroeyer",
+        "start_offset": 455,
+        "end_offset": 498,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Amsterdam_1626": {
+    "image_sha256": "726ee753a8d290c424fc5da807a6a78ebc36dfcd5a5e3238a5db1ee7fabb2d4c",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1626_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-3.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal appointment, without named educational institution.",
+      "evidence": {
+        "wording": "der stadt Leyden Landtmeter ende Wijnroeyer",
+        "start_offset": 455,
+        "end_offset": 498,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Amsterdam_1695": {
+    "image_sha256": "354c464fa29d60c4dc4f7fafe4feafb0843d80c293d940194b8b13fc843f51f2",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1695_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-3.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Sworn surveyor and teacher, without named institution.",
+      "evidence": {
+        "wording": "Geswooren Landmeeter en Leermeester",
+        "start_offset": 339,
+        "end_offset": 374,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Amsterdam_1700b": {
+    "image_sha256": "c17d96b8ea0a6a66921320735db6fc5c1aaa3f8496a4603d9b0522a8d638d26a",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1700b_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-4.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal professional office; named educational institution absent.",
+      "evidence": {
+        "wording": "Landt-meter ende Wijn-roeyer der Stadt LEYDEN",
+        "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
+        "alignment_status": "unmatched"
+      }
+    }
+  },
+  "Amsterdam_1701": {
+    "image_sha256": "72e9e5f5a565052692b7ad84dfdcb7e21c84df63787826b1e9bd539d534173d3",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1701_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-4.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal professional office; named educational institution absent.",
+      "evidence": {
+        "wording": "Landt-meter ende Wijn-roeyer der Stadt LEYDEN",
+        "locator": "Direct visual reading of identified title leaf; not a uniquely aligned substring of imported wording.",
+        "alignment_status": "unmatched"
+      }
+    }
+  },
+  "Amsterdam_1702": {
+    "image_sha256": "ddfcb563def3e327355a249e14148d861cc37c5ffd023878f14c6454250f5d22",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Amsterdam_1702_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-4.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Lectureship located in Leiden; institution is not named.",
+      "evidence": {
+        "wording": "Lector in de MATHESIS tot LEYDEN",
+        "start_offset": 110,
+        "end_offset": 142,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Ansbach_1610": {
+    "image_sha256": "4f710d3e177be5a064a84e8e827064e737142fbff0a41edcbbe7a59e7be092c7",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Ansbach_1610_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-4.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Princely appointment; named institution boundary uncertain.",
+      "evidence": {
+        "wording": "Fürstlichen Brandenb: bestalten Mathematicum",
+        "start_offset": 717,
+        "end_offset": 761,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Beaulieu-1": {
+    "image_sha256": "00f4745edb4b812320eec298ce2e3f0e9c7acdd07b1d1eee3114e37d2531661d",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Beaulieu-1_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-5.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal surveying appointment, but named institution is not explicit.",
+      "evidence": {
+        "wording": "Arpenteur juré ordinaire de sa Majesté",
+        "start_offset": 635,
+        "end_offset": 673,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "E4JQEB": {
+    "image_sha256": "8a421515af233540ee114840d0285857d67216ce66447972b6353696a90fa67a",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/E4JQEB_tp_1.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-5.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal readership appointment; institution not named.",
+      "evidence": {
+        "wording": "Lecteur du Roy",
+        "start_offset": 71,
+        "end_offset": 85,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Florence_1573": {
+    "image_sha256": "c904131b8c11f7748c55febc29858536143f1c8433635143eeb381e7c7c56223",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Florence_1573_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-5.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Personal princely appointment; named institution not explicit.",
+      "evidence": {
+        "wording": "Cosmografo del Seren. Gran Duca di Toscana",
+        "start_offset": 199,
+        "end_offset": 241,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "I9PE2Y": {
+    "image_sha256": "f80b976a1a19575b596ec9309562f3327a85842757618c8a658df8faec6215fb",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/I9PE2Y_tp_1.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-5.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Imperial personal appointment; institutional boundary uncertain.",
+      "evidence": {
+        "wording": "A S. C. Mᵗⁱˢ. S. Mathematico",
+        "start_offset": 249,
+        "end_offset": 277,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Innsbruck_1634": {
+    "image_sha256": "37cae9ce6a3ae638f04e6f34746087ef5f9fd6df2c15b51ddcaabd978bfca2ec",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Innsbruck_1634_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-6.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Abbreviated possible order affiliation; no named teaching institution.",
+      "evidence": {
+        "wording": "ANDREAS ARZET S. I.",
+        "start_offset": 214,
+        "end_offset": 233,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "LQNZBJ": {
+    "image_sha256": "420da4d44e08daab898335913533075c28c8e1324a0ce3e43c8d5d6407ac8f75",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/LQNZBJ_tp_1.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-6.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Personal royal office; institution not named.",
+      "evidence": {
+        "wording": "Lecteur du Roy",
+        "start_offset": 190,
+        "end_offset": 204,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Leiden_1599": {
+    "image_sha256": "0f986343aa8f762850c05df1364559ceb5cd2044fe6e2cce5874c440e6effcbe",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Leiden_1599_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-6.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Pena’s royal personal office; named institution absent.",
+      "evidence": {
+        "wording": "Regium Mathematicum",
+        "start_offset": 61,
+        "end_offset": 80,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Leiden_1606": {
+    "image_sha256": "341dabc39648a2aa78cb7721c9566997c216b2c0212af7009964b8e5d14eddc0",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Leiden_1606_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-6.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Municipal office; named educational institution absent.",
+      "evidence": {
+        "wording": "der stadt Leyden Lantmeter",
+        "start_offset": 399,
+        "end_offset": 425,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "Leiden_1617": {
+    "image_sha256": "3fbf6e1e618ab52f325febc7870f1e48515abd4823556fea1bf67b8547e0fbf8",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Leiden_1617_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-7.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Professorship located in Leiden, without explicit institution name.",
+      "evidence": {
+        "wording": "Professor Matheseos tot\nLeyden",
+        "start_offset": 151,
+        "end_offset": 181,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  },
+  "London_1651": {
+    "image_sha256": "3921847b4de546d1c27be719b1b7f0e71ac397ae3ba4279d9b68d80414731b53",
+    "local_source": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/London_1651_tp.png",
+    "contact_file": "agent-work/dataset-preparation/review-archive/credential_scope_2026-11-22/page-7.png",
+    "prior_decision": {
+      "value": "uncertain",
+      "rationale": "Royal personal appointment; named institution absent.",
+      "evidence": {
+        "wording": "Chiefe Engineer to his late Majesty",
+        "start_offset": 126,
+        "end_offset": 161,
+        "locator": "Exact item transcription span checked against the identified title leaf."
+      }
+    }
+  }
+}

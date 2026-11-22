@@ -1,0 +1,16 @@
+{
+  "items": {
+    "MorisS-21-5": {
+      "old_transcription_sha256": "e5dcc91450bdcb52beabc0dd81407be37c04a8b648443acb21c132efafae3852",
+      "corrected_text": "QVESTIONS\nHARMONIQVES.\n\nDans lesquelles sont contenues plu-\nsieurs choses remarquables pour\nla Physique, pour la Morale,\n& pour les autres sciences.\n\nA PARIS\nChez IACQVES VILLERY, ruë Clopin\nà l'Escu de France, & au coin de la ruë\nDauphine aux trois Perruques.\n\nM. DC. XXXIIII.\n\nAVEC PRIVILEGE DV ROY.\n",
+      "witness_sha256": "12d40d2e7e186818ed168e70911b458c97670bbaeff4b1121aa39910ae2bd216",
+      "reason": "Inspected printed leaf has one Paris/Villery imprint block; current export duplicates that block verbatim. Remove only the duplicate block."
+    },
+    "Rome_1679": {
+      "old_transcription_sha256": "6dfbacb0840e70c00d43c1e2d7cc212f1181751731775ecd37c8c101b18e66fa",
+      "corrected_text": "EVCLIDES\nRESTITVTVS\nDenuò limatus,\nSive\nPRISCAE GEOMETRIAE\nELEMENTA\nBrevius, & faciliùs contexta.\nIn quibus praecipuè\nPROPORTIONVM THEORIAE\nnova firmiorique Methodo\nproponuntur.\nEditio tertia, cui subsequuntur Apollonij Elementa conica, atque Archimedis opera breviori methodo demonstrata.\nA IO. ALPHONSO BORELLIO.\n\nROMAE,\nEx Typographia Mascardi, 1679.\nSuperiorum permissu.\n",
+      "witness_sha256": "15ac541e53ae4e88b548b9d938e0502f8c4c73183c3ab16d7f296980edd70080",
+      "reason": "Selected leaf explicitly has Denuò limatus, Sive and faciliùs; retained transcription omitted these/claimed luculentiùs instead. Corrected full reading from own leaf."
+    }
+  }
+}

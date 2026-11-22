@@ -1,0 +1,1272 @@
+{
+  "items": {
+    "Paris_1545": {
+      "item_id": "Paris_1545",
+      "year": "1545",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "text_path": "sources/transcriptions/Paris_1545.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "893efdafa8ceb03aee508d8d2f0a0196b4b42d90715472a5b3688a2d96cb48c3",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "Euclides.",
+            "start_offset": 0,
+            "end_offset": 9,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Entire minimal title names Euclid as the work identity, without more specific contents.",
+          "evidence": {
+            "wording": "Euclides.",
+            "start_offset": 0,
+            "end_offset": 9,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "893efdafa8ceb03aee508d8d2f0a0196b4b42d90715472a5b3688a2d96cb48c3",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    },
+    "Paris_1552": {
+      "item_id": "Paris_1552",
+      "year": "1552",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "text_path": "sources/transcriptions/Paris_1552.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "7ea5fc20304f72d89ddfff3295074964ccb2e2678eaee21892af4f963ad80689",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "Euclidis",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "BookX of Elements is primary title.",
+          "evidence": {
+            "wording": "Euclidis elementorum LIBER DECIMVS",
+            "start_offset": 0,
+            "end_offset": 34,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Named interpreter expressly presents translation; transfer languages not supplied.",
+          "evidence": {
+            "wording": "PETRO Montaureo interprete",
+            "start_offset": 36,
+            "end_offset": 62,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Numbered book limit:BookX only; no inference of shortened propositions.",
+          "evidence": {
+            "wording": "LIBER DECIMVS",
+            "start_offset": 21,
+            "end_offset": 34,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Explicit address to Cardinal Jean duBellay as dedicatee, not author credential.",
+          "evidence": {
+            "wording": "Ad Ioannem Bellaïum Cardinalem",
+            "start_offset": 64,
+            "end_offset": 94,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Cardinal is dedicatee, not contributor; not counted as contributor religious/institutional credential.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [
+        {
+          "name": "Petrus Montaureus",
+          "advertised_role": "interpreter/translator"
+        },
+        {
+          "name": "Ioannes Bellaius",
+          "advertised_role": "cardinal dedicatee"
+        }
+      ],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "7ea5fc20304f72d89ddfff3295074964ccb2e2678eaee21892af4f963ad80689",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    },
+    "Paris_1602": {
+      "item_id": "Paris_1602",
+      "year": "1602",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "text_path": "sources/transcriptions/Paris_1602.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "8c1fb9a9c78a95f2748e01892c6f41f71db2382bdcb1fca133f75fe01dd0436c",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Elements primary work.",
+          "evidence": {
+            "wording": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA",
+            "start_offset": 0,
+            "end_offset": 51,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Restoration explicitly repairs accumulated lapses/errors.",
+          "evidence": {
+            "wording": "E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA",
+            "start_offset": 103,
+            "end_offset": 160,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "yes",
+          "rationale": "Express restoration of corrupted work, no inferred textual procedure.",
+          "evidence": {
+            "wording": "E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA",
+            "start_offset": 103,
+            "end_offset": 160,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Express appended16thbook; later17th/18th also newly supplied.",
+          "evidence": {
+            "wording": "Accessit decimussextus liber",
+            "start_offset": 273,
+            "end_offset": 301,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Explicit promise of genuine/correct understanding of geometry.",
+          "evidence": {
+            "wording": "AD GERMANAM GEOMETRIAE INTELLIGENTIAM",
+            "start_offset": 64,
+            "end_offset": 101,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "yes",
+          "rationale": "Explicit royal dedicatee address.",
+          "evidence": {
+            "wording": "AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM REGEM",
+            "start_offset": 614,
+            "end_offset": 661,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Collationes/conferentiae compare geometrical solids and inscriptions, not textual exemplars; philological no. King is dedicatee, not contributor credential. XVI–XVIII additions do not algebraically demonstrate contents.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [
+        {
+          "name": "Franciscus Flussas Candalla",
+          "advertised_role": "author/adapter"
+        },
+        {
+          "name": "Carolus IX",
+          "advertised_role": "royal dedicatee"
+        }
+      ],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "8c1fb9a9c78a95f2748e01892c6f41f71db2382bdcb1fca133f75fe01dd0436c",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    },
+    "Paris_1626a": {
+      "item_id": "Paris_1626a",
+      "year": "1626",
+      "languages": "Latin",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "text_path": "sources/transcriptions/Paris_1626a.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "a89546fd2cc3e2edfe28316f58d646917cb3a4b856943cfdfd19df700d06bf6e",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EVCLIDIS",
+            "start_offset": 12,
+            "end_offset": 20,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Elements primary title withOptics also listed.",
+          "evidence": {
+            "wording": "ELEMENTORVM EVCLIDIS LIBRI XVI.",
+            "start_offset": 0,
+            "end_offset": 31,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Explicit additions credited toMaurolycus/Candalla.",
+          "evidence": {
+            "wording": "CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ",
+            "start_offset": 32,
+            "end_offset": 71,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. SixteenElements books not limited subset;Optics fivebooks separate listedcontent does not aloneassert addition or practical task. No imprint provided in verified text.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [
+        {
+          "name": "Maurolycus",
+          "advertised_role": "author of additions"
+        },
+        {
+          "name": "Candalla",
+          "advertised_role": "author of additions"
+        }
+      ],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "a89546fd2cc3e2edfe28316f58d646917cb3a4b856943cfdfd19df700d06bf6e",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    },
+    "Paris_1630": {
+      "item_id": "Paris_1630",
+      "year": "1630",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "",
+        "facsimile_url": "",
+        "text_path": "sources/transcriptions/Paris_1630.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "332ac9b686ebf9aa8afeeab42a26c436ecf8e8eb288bc3cf95fee26dd55f307e",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EVCLIDE",
+            "start_offset": 38,
+            "end_offset": 45,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "FirstsixElements books primary work.",
+          "evidence": {
+            "wording": "LES SIX PREMIERS LIVRES DES ELEMENS D’EVCLIDE",
+            "start_offset": 0,
+            "end_offset": 45,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "yes",
+          "rationale": "Explicit Latin-to-French translation.",
+          "evidence": {
+            "wording": "Traduits de Latin en François",
+            "start_offset": 95,
+            "end_offset": 124,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Firstsix numberedbook subset; following Extraicts confirms extraction.",
+          "evidence": {
+            "wording": "LES SIX PREMIERS LIVRES",
+            "start_offset": 0,
+            "end_offset": 23,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Mathematician is not institutional office; no inference from other Henrion editions.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [
+        {
+          "name": "D. Henrion",
+          "advertised_role": "translator; mathematician"
+        }
+      ],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "332ac9b686ebf9aa8afeeab42a26c436ecf8e8eb288bc3cf95fee26dd55f307e",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    },
+    "Paris_1682": {
+      "item_id": "Paris_1682",
+      "year": "1682",
+      "languages": "French",
+      "source_comparison_status": "no_local_image",
+      "witness": {
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "source_url": "https://www.google.co.il/books/edition/LES_ELEMENS_D_EUCLIDE/N_93zzmDiRYC",
+        "facsimile_url": "https://www.google.co.il/books/edition/LES_ELEMENS_D_EUCLIDE/N_93zzmDiRYC",
+        "text_path": "sources/transcriptions/Paris_1682.txt",
+        "author_decision_reference": "Author instruction in release chat, 22 November 2026: EiP corpus title text verified even without local image.",
+        "visual_method": null
+      },
+      "transcription_sha256": "de86b2a4563550cdde1666cd712e233e070fc981bd473862f16c78b66d077b51",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EUCLIDE",
+            "start_offset": 14,
+            "end_offset": 21,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Elements primary title.",
+          "evidence": {
+            "wording": "LES ELEMENS D’EUCLIDE",
+            "start_offset": 0,
+            "end_offset": 21,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "yes",
+          "rationale": "Explicit explanation advertised.",
+          "evidence": {
+            "wording": "EXPLIQUEZ",
+            "start_offset": 23,
+            "end_offset": 32,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "Explicit veryeasy method.",
+          "evidence": {
+            "wording": "nouvelle & tres-facile",
+            "start_offset": 47,
+            "end_offset": 69,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "yes",
+          "rationale": "General mathematical usefulness of every proposition; no named operational task.",
+          "evidence": {
+            "wording": "AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques",
+            "start_offset": 71,
+            "end_offset": 147,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Named contributor expressly Society ofJesus affiliate.",
+          "evidence": {
+            "wording": "Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS",
+            "start_offset": 149,
+            "end_offset": 217,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Explicit SocietyofJesus affiliation ofDechales.",
+          "evidence": {
+            "wording": "de la Compagnie de JESUS",
+            "start_offset": 193,
+            "end_offset": 217,
+            "locator": "Unique literal span in this item’s own author-verified EiP title text; no image inspection claimed."
+          },
+          "mention_roles": [
+            {
+              "person_identification": "Claude François Millet Dechalles",
+              "role": "advertised contributor",
+              "affiliation_wording": "de la Compagnie de JESUS"
+            }
+          ]
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Whole own author-verified EiP title text read; no qualifying claim under this category. Newedition alone no correction; generaluse in mathematicalparts no concrete operational application. P. not independently assigned another religious order.",
+          "evidence": {
+            "locator": "Entire supplied own title transcription, including imprint; author verifies EiP text, no image inspection claimed."
+          }
+        }
+      },
+      "named_references": [
+        {
+          "name": "Claude François Millet Dechalles",
+          "advertised_role": "expositor;SocietyofJesus member"
+        }
+      ],
+      "qualification": "Author-verified exact-own EiP text assessment; no facsimile inspection or matching-copy verification asserted.",
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-22",
+        "image_sha256": null,
+        "transcription_sha256": "de86b2a4563550cdde1666cd712e233e070fc981bd473862f16c78b66d077b51",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "All23 categories read from own author-verified text; no inheritance and no image inspection. Broad symbolic-language rule active."
+      }
+    }
+  }
+}

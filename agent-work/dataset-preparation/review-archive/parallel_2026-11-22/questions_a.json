@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "item_id": "Paris_1625",
+      "wording": "ad Geometricæ quoque Analyseos instaurationem",
+      "category_id": "restoration_claim",
+      "problem": "Restoration of ancient mathematical analysis rather than explicitly of text integrity; category target boundary.",
+      "proposed": "yes if restoration of mathematical practice qualifies; philological method no because no textual procedure.",
+      "status": "resolved by author via root: restoration yes, philological method no",
+      "image": "/tmp/review-a-32.jpg"
+    },
+    {
+      "item_id": "VQDBOK",
+      "wording": "discutees & restablies plusieurs experiences Physiques y proposees",
+      "category_id": "restoration_claim",
+      "proposed": "yes, with correction and commentary yes",
+      "problem": "Physical experiments re-established: does approved restoration scope include mathematical/physical practice, per Paris_1625?",
+      "image": "/tmp/review-a-60.jpg",
+      "status": "resolved author same wording MorisS-23-1 via root: restoration no, correction no"
+    },
+    {
+      "item_id": "Venice_1603",
+      "wording": "Vide post Epistolam Dedicatoriam AD CLEMENTEM VIII. PONT. MAX.",
+      "category_id": "dedication",
+      "problem": "Title leaf explicitly names dedicatee of epistle elsewhere, as a navigational reference.",
+      "proposed": "yes: leaf explicitly identifies dedication/dedicatee",
+      "image": "/tmp/review-a-64.jpg",
+      "status": "resolved author: dedication yes"
+    },
+    {
+      "item_id": "Z0K13S",
+      "wording": "Motus stellarum ... cum ex veteribus, tum etiam ex recentibus observationibus restitutos",
+      "category_id": "restoration_claim/correction",
+      "problem": "Stellar motions re-established from ancient/recent observations, rather than restoration of text/ancient method.",
+      "proposed": "no/no per Mydorge physical-experiments boundary",
+      "image": "/tmp/review-a-72.jpg",
+      "status": "resolved author: restoration no, correction no"
+    },
+    {
+      "item_id": "bib-120",
+      "wording": "Tractatus de Resolutione Æquationum qualitercunque adfectarum in numeris; Et Declaratio ... Euclidis",
+      "category_id": "symbolic_method",
+      "problem": "Separate equation-solving tract then Euclid explanation, without procedure connection.",
+      "proposed": "algebraic_content yes; symbolic_method no",
+      "image": "/tmp/review-a-80.jpg",
+      "status": "resolved root: existing separate-contents rule, algebraic content yes symbolic method no"
+    },
+    {
+      "item_id": "bib-155",
+      "wording": "EUCLIDES (woodcut figure label)",
+      "category_id": "euclid_relation",
+      "problem": "Named Euclid in allegorical liberal arts diagram, no work title or verbal source relationship.",
+      "proposed": "euclid_named yes; euclid_relation foundational_reference",
+      "image": "/tmp/review-a-92.jpg",
+      "status": "resolved author: euclid_named yes; foundational_reference, iconographic subtype"
+    },
+    {
+      "item_id": "bib-66",
+      "wording": "SVPPLEMENTVM GEOMETRIÆ. Ex opere restitutæ Mathematicæ Analyseos, seu Algebrâ novâ.",
+      "category_id": "symbolic_method",
+      "problem": "Source larger algebra/new restored analysis work, without applying algebraic procedure explicitly to geometric target.",
+      "proposed": "restoration yes, algebraic content yes, selection yes; symbolic method no",
+      "image": "/tmp/review-a-140.jpg",
+      "status": "resolved root: restoration/algebraic content yes; symbolic method no per scheme"
+    },
+    {
+      "item_id": "ustc-49",
+      "wording": "Poristique, & Exegetique, parties restantes de l’Analitique. Soit que l’Exegetique soit traité en Nombres ou en Lignes.",
+      "category_id": "algebraic_content/symbolic_method",
+      "problem": "Technical named Viète Zetetiques and analytic components, no literal algebra/sign wording; possible explicit algebra terminology.",
+      "proposed": "uncertain unless author recognizes explicit technical algebra meaning",
+      "image": "/tmp/review-a-164.jpg",
+      "status": "resolved author: algebraic_content and symbolic_method uncertain for version1"
+    }
+  ]
+}

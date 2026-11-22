@@ -1,0 +1,18 @@
+{
+  "items": {
+    "bib-171": {
+      "old_sha256": "3462c268486fb54c8a9cbcbd4ddba3e57068b5d2305b567957f47b04ca0893b1",
+      "exact_new_text": "Opera Ioannis Foenisecae Augn.\nhæc in se habent.\n\nQuadratum sapientiæ: continens in se septem\nartes liberales veterum.\nCirculos biblic. iiii. in quibus metaphysica\nmosaica.\nCommentaria horum.\nAd hœc / libri rubrica inferius\nsignati: necessarii sunt.\n\nGrammatica\nLogica\nRhetorica\nMonastica\nOeconomic\nPolitica\nAlcarithmus subalternus\nArithmetica\nGeometria\nPerspectiva subalterna\nMusica\nAstronomia\nGeographia\nPhysica\nMedicina subalterna\nMetaphysica\n\ndon. alex. gua. lasca. Poetc\nnouus\nboetius\nboetius\npetrus iacobi\nboetius ephemerides\nptolemeus Historiæ\ndioscorides\nbibliaum triplex\naa i.\n",
+      "new_sha256": "eb90dbf887d3550c9c31840175534da4fe8a4048daa3681d5960141506fd9780",
+      "witness_sha256": "8d521f048fda9abd0bca25ccd070104bcc9c945a8099ade535250f5e413b09b5",
+      "reason": "Own printed name normalized from Fœnisecæ to Foenisecae; minimal correction only."
+    },
+    "ustc-9": {
+      "old_sha256": "e41a79fed03dcd7f30eb3668d3f00a2aec3e0eaa1793986aa3dc78a4e82d291c",
+      "exact_new_text": "ARITHMETIQVE\nLOGARITHMETIQVE,\nOV\nLa Construćtion & Vſage des Ta-\nbles Logarithmetiques.\nPar le moyen deſquelles, multiplication ſe\nfait par addition, diuiſion par ſou-\nſtraction, l’extraction de la racine quar-\nrée par bipartition, & de la racine cu-\nbique par tripartition, &c. Finalement la\nregle de trois, & la reſolution des trian-\ngles tant rectilignes que ſpheriques par\naddition & ſouſtraction.\nPar Edmond VVingate,\nGentil-homme Anglois.\nEn la page ſuiuante vous verrez le con-\ntenté de ce qu'naus auons adiouſté.\n\nA PARIS,\nChez MELCHIOR MONDIERE,\nen l'Iſle du Palais, ruë de Har-\nlay, aux deux Viperes.\nM. DC. XXVI.\n",
+      "new_sha256": "13236dcb25f01dc31c80a2b9992971db0530939a6370c35609cd3a478c1fa0e7",
+      "witness_sha256": "a256e42af749ad005f650c72dd1c184484cba4e6d7c75bee5d64ae9d8c2b335f",
+      "reason": "Exact selected leaf prints Melchior Mondiere, not imported Matthieu."
+    }
+  }
+}

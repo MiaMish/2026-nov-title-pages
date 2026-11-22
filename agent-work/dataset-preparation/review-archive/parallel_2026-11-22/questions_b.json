@@ -1,0 +1,34 @@
+{
+  "items": {
+    "P3JCQH": {
+      "wording": "EUCLIDES LOGISTICUS SIVE DE RATIONE EUCLIDEA",
+      "problem": "Title names Euclid as Euclides logisticus, but does not state Elements edition or books. Boundary is primary_work versus foundational_reference.",
+      "proposal": "Propose foundational_reference: Nonancourt authors a treatise on Euclidean ratio; explicit Euclidean foundation, no identified text rendering.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/p3jcqh_tp_7s730j.png",
+      "status": "resolved_by_author",
+      "decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Paris_1639": {
+      "wording": "Demonstrez par Notes, d’vne methode tres-brieve & intelligible",
+      "problem": "Notes could mean symbolic notation or explanatory annotations; explicit symbolic-method boundary.",
+      "proposal": "Propose symbolic_method=yes: demonstrations par Notes contrasted with other mathematics sans Notes names a notation-based proof method; Herigone context reinforces but own wording may need author confirmation.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Paris_1639_tp.jpeg",
+      "status": "resolved_by_author",
+      "decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "Venice_1543": {
+      "wording": "DILIGENTEMENTE REASSETTATO, ET ALLA INTEGRITA RIDOTTO ... Secondo le due Tradottioni",
+      "problem": "Does restoration according to two translations explicitly identify textual comparison strongly enough for philological method?",
+      "proposal": "Propose uncertain for v1 unless author reads the two-translation basis as sufficient comparison; no explicit collated/compared verb.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/Venice_1543_tp.png",
+      "status": "resolved_by_author",
+      "decision_reference": "scripts/inputs/paper_and_reading_decisions_2026-11-22.json"
+    },
+    "bib-190": {
+      "wording": "Together with divers Etymologies, Symbols, Characters, and Abbreviations for Artificial Terms, Words, Names, and Denominations",
+      "problem": "Do terminology symbols constitute advertised symbolic method? Algebra separately explicit contents. Draft yes held pending author answer.",
+      "proposal": "Propose symbolic_method=no: signs promise terminology aid, no explicit symbolic solving/proving/expositing mathematical procedure.",
+      "image_path": "/Users/mia/dev/personal/elements-dh/ocrflow/store/data/tps/imgs/bib-190_tp.png"
+    }
+  }
+}

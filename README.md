@@ -2,6 +2,12 @@
 
 Independent research and paper repository, extracted from `elements-dh` on 14 November 2026. See [DEPENDENCIES.md](DEPENDENCIES.md) for the original cross-folder dependencies and how they are now contained here.
 
+## Current working layout
+
+- [`dataset/`](dataset/README.md): the single current Zenodo dataset, including prepared metadata and validation records.
+- [`writing/dataset-reconciliation/`](writing/dataset-reconciliation/README.md): paper-number calculations and proposed numerical revisions.
+- [`agent-work/`](agent-work/README.md): agent development history and preserved supporting attachments; not dataset or manuscript deliverables.
+
 ## Start Here
 
 Read [`results/report/report.md`](results/report/report.md). It is the canonical analysis: *The Place of Euclid's Elements in Early Modern Mathematical Print: A Title-Page Ecology*.

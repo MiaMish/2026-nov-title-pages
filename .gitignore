@@ -9,3 +9,13 @@ __pycache__/
 # Optional reading packets are rebuilt from the canonical report.
 results/report/print_packet.md
 results/report/print_packet.html
+
+# Local-only source attachments and superseded packaging artifacts.
+# Copy-specific image permissions are recorded in dataset/; these agent copies are not cleared for redistribution.
+agent-work/**/archived-bundle/
+agent-work/**/*.png
+agent-work/**/*.jpg
+agent-work/**/*.jpeg
+agent-work/**/*.jp2
+agent-work/**/*.tif
+agent-work/**/*.tiff

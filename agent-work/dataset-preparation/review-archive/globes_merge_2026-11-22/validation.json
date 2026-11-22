@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "checks": [
+    "python3 scripts/check_base_keys.py",
+    "python3 dataset/scripts/build_dataset.py",
+    "python3 dataset/scripts/validate_dataset.py",
+    "python3 dataset/scripts/validate_review.py",
+    "python3 dataset/scripts/audit_metadata.py",
+    "python3 dataset/scripts/audit_semantic_coverage.py",
+    "python3 dataset/scripts/reproduce_paper_numbers.py"
+  ],
+  "canonical_item": "ustc-33",
+  "alias": "ustc-59",
+  "ustc_id": "6017044",
+  "retained_items": 839,
+  "unresolved_source_conflicts": 0,
+  "source_copy_rows_total": 1259,
+  "canonical_source_copy_ids": [
+    "source_222513d4a478a386",
+    "source_d9ad5dc3465b08c5"
+  ],
+  "existing_canonical_review_preserved": true,
+  "canonical_transcription_sha256": "175552a65b13bde8d14ccccc6f778a0fee76599a218ce10ba7cdd0524066cce4"
+}

@@ -1,0 +1,47 @@
+{
+  "purpose": "Interim preflight of author scope changes without development review material; not final release rebuild",
+  "path": "/var/folders/41/w2d5q5w563s7zkmlm_2698180000gn/T/euclid-scope-preflight-86jwgnv6/dataset",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "scripts/build_dataset.py"
+      ],
+      "passed": true
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/validate_dataset.py"
+      ],
+      "passed": true
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/reproduce_paper_numbers.py"
+      ],
+      "passed": true
+    }
+  ],
+  "byte_identical_outputs": {
+    "data/item_aliases.csv": true,
+    "data/segments.csv": true,
+    "data/place_regions.csv": true,
+    "data/regions.csv": true,
+    "data/item_places.csv": true,
+    "data/title_page_sources.csv": true,
+    "data/classification_scheme.csv": true,
+    "data/places.csv": true,
+    "data/annotation_evidence.csv": true,
+    "data/persons.csv": true,
+    "data/title_pages.csv": true,
+    "data/annotations.csv": true,
+    "data/items.csv": true,
+    "data/item_persons.csv": true,
+    "data/person_links.csv": true,
+    "datapackage.json": true,
+    "CODEBOOK.md": true
+  },
+  "analysis_identical": true
+}

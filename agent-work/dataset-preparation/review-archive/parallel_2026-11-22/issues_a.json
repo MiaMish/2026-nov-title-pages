@@ -1,0 +1,70 @@
+{
+  "reported_to_root": [
+    {
+      "item_ids": [
+        "bib-173",
+        "bib-177"
+      ],
+      "type": "corpus_scope",
+      "evidence": "Aristotelian logic; Ramus Dialecticae institutiones, no mathematical title contents.",
+      "image": "/tmp/review-a-96.jpg",
+      "status": "root/user decision pending; independent reviews complete"
+    },
+    {
+      "item_ids": [
+        "bib-36",
+        "bib-43"
+      ],
+      "type": "corpus_scope",
+      "evidence": "Boethius philosophical Consolation; Covarrubias Spanish language lexicon, no mathematical title contents.",
+      "image": "/tmp/review-a-132.jpg",
+      "status": "root/user decision pending; independent reviews complete"
+    },
+    {
+      "item_ids": [
+        "bib-228",
+        "bib-230"
+      ],
+      "type": "corpus_scope",
+      "evidence": "1698/1694 Commiers Sibylline oracle works; possible numerical recreational mechanism needs author intent.",
+      "images": [
+        "/tmp/review-a-112.jpg",
+        "/tmp/review-a-116.jpg"
+      ],
+      "recommendation": "Ask author before any bounded contents check.",
+      "status": "root/user decision pending; independent reviews complete"
+    },
+    {
+      "item_ids": [
+        "bib-47"
+      ],
+      "type": "year",
+      "evidence": "Own leaf appears1561; imported item/transcription1562.",
+      "image": "/tmp/review-a-136.jpg",
+      "status": "resolved author:1561; root applies release year correction"
+    },
+    {
+      "item_ids": [
+        "ustc-54"
+      ],
+      "type": "year",
+      "evidence": "Initial agent reading1607; root enlarged and confirms1608 (M.DCVIII).",
+      "image": "/tmp/review-a-164.jpg",
+      "status": "resolved retain1608; private review rationale updated"
+    },
+    {
+      "item_ids": [
+        "ustc-2",
+        "ustc-31"
+      ],
+      "type": "duplicate",
+      "evidence": "Same Tartaglia/Gosselin arithmetic first-part title, Paris Adrian Perier1613; same visible own-copy witness.",
+      "images": [
+        "/tmp/review-a-156.jpg",
+        "/tmp/review-a-160.jpg"
+      ],
+      "recommendation": "Merge unless pre-existing distinction; parent handles authorized audit.",
+      "status": "root notified; both independent reviews complete"
+    }
+  ]
+}
