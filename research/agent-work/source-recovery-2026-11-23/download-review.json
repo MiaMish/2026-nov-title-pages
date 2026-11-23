@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-23",
+  "scope": "Offline completion of downloads already obtained before the author stopped further searching.",
+  "integration": "Source supplement only. Frozen release inputs, tables, classifications, memberships and manuscript are unchanged.",
+  "method": "Own downloaded images visually inspected. New readings normalize long s and lineation, exclude ownership marks and monograms; Gothic uncertainty is bracketed. No independent second-reader proofread.",
+  "rights": "All downloaded images remain local-only and Git-ignored. No new matching-copy redistribution clearance is inferred.",
+  "items": [
+    {
+      "item_id": "77RUJE",
+      "image_path": "new-images/77RUJE_leaf4.jp2",
+      "image_sha256": "4f9babd86e2b34765175fa9fdcba2c571dd7a862eeb8c2f928ab0786134de21e",
+      "status": "identified_title_leaf",
+      "source_url": "https://archive.org/details/gri_33125001119094/page/n4/mode/1up",
+      "transcription_path": "transcriptions/77RUJE.txt",
+      "transcription_sha256": "1ee9a3f9c3e23eb9c0cf7e752e888c1beb18c3ad558d8ba1686608cda01ac772",
+      "notes": "Engraved title names Marolois, The Hague, Hondius and 1614. The visible leaf is French, although retained metadata says Latin; no silent metadata correction. Leaf 24 is a later section heading."
+    },
+    {
+      "item_id": "V3JZK3",
+      "image_path": "new-images/V3JZK3.jpg",
+      "image_sha256": "07d17b38d80d813563007e4b986d6b948e7a2dde223cac0bbdc40f74279e4beb",
+      "status": "identified_title_leaf",
+      "source_url": "https://www.nuernberg.museum/projects/show/425-unnderweissung-der-proportzion",
+      "transcription_path": "transcriptions/V3JZK3.txt",
+      "transcription_sha256": "4c6289c9973337fcf02afa2c261f5ae152b7c33eaa34315da42cf82cbe8ec5a2",
+      "notes": "Title names Erhart Schon, Norenmberg and 1538. Museum identifies Stadtbibliothek Nürnberg, an:Will II 127. 4°, photograph Theo Noll, 2015. One Gothic word remains explicitly uncertain in the new reading. Downloaded through browser after direct HTTP requests failed."
+    },
+    {
+      "item_id": "N000JX",
+      "image_path": "new-images/N000JX_leaf2.jp2",
+      "image_sha256": "64491e06d07c9436ab733e5534135f9f37eb1ae3aa085501845a1fb7c34ca2c4",
+      "status": "title_leaf_catalogue_dated",
+      "source_url": "https://archive.org/details/bub_gb_7FrFC_vNDf8C/page/n2/mode/1up",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Title and Ciruelo attribution agree. The downloaded metadata dates the volume 1516; this leaf has no printed date or imprint. Exact printing still needs a colophon check. Leaf 4 is prefatory prose, not the title."
+    },
+    {
+      "item_id": "bib-14",
+      "image_path": "new-images/bib-14_leaf5.jp2",
+      "image_sha256": "d45798968455aee1ea421bfca8594cd8651be85e05abd5dae525fcdfd64c0ca1",
+      "status": "title_leaf_catalogue_dated",
+      "source_url": "https://archive.org/details/summadearithmeti00paci/page/n5/mode/1up",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Printed contents-title identifies Summa de Arithmetica Geometria Proportioni e Proportionalita. Catalogue dates the volume 1494; no date is printed on this leaf. Visible wording is Italian although retained language metadata says Latin. Existing released transcription covers only the heading, not the extensive contents below it. No complete transcription claimed."
+    },
+    {
+      "item_id": "Paris_1534a",
+      "image_path": "new-images/Paris_1534a_google.jpg",
+      "image_sha256": "c75a404026280c141cdf8d5f14f8518c5003908933de527c87014cd5764e5d51",
+      "status": "identified_title_leaf",
+      "source_url": "https://books.google.com/books?id=175Y7ym3ricC",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Vogelin, Elementale geometricum; Paris, Christian Wechel, 1534 visible. Low-resolution image supports identification, not exhaustive diplomatic checking. This does not verify the separate Sacrobosco item Paris_1534, whose recorded link points to the same book."
+    },
+    {
+      "item_id": "Paris_1682",
+      "image_path": "new-images/Paris_1682_google.jpg",
+      "image_sha256": "7e4509ac220084ebcdd4998a8fa6a0dd48c9800570d5c1351d7fef9f2214d539",
+      "status": "identified_title_leaf",
+      "source_url": "https://books.google.com/books?id=N_93zzmDiRYC",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Dechalles, Les Elemens, Nouvelle edition; Paris, Estienne Michallet, 1682 visible. Extensive handwritten additions obscure some printing. The existing author-verified text remains the text source; no new absence claims."
+    },
+    {
+      "item_id": "XHZ2XV",
+      "image_path": "new-images/XHZ2XV_google.jpg",
+      "image_sha256": "64434786629f61452950a2f247dae72d593862da693ca74e5010b1187d4bd8fb",
+      "status": "identified_title_leaf",
+      "source_url": "https://books.google.com/books?id=O71pAAAAcAAJ",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Psellus, Arithmetica musica et geometria, with Procli Sphaera, Elie Vinet; Tournon, Claude Michel, 1592 visible. Existing released text appends an English translation rather than the printed Tournon imprint; a new diplomatic transcription was not undertaken."
+    },
+    {
+      "item_id": "bib-232",
+      "image_path": "new-images/bib-232_google.jpg",
+      "image_sha256": "42fc8cedaaf6c130e27475309ca4ec10e848afda8e4a32390514c1cb56b5b117",
+      "status": "identified_title_leaf",
+      "source_url": "https://books.google.com/books?id=9hJaAAAAcAAJ",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Rudimenta arithmetices, Iohannes Vuolphius Hersbrugiensis, 1527 visible. Printing place and printer are not present on the leaf and remain catalogue-derived. Low-resolution image; no full diplomatic review."
+    },
+    {
+      "item_id": "MorisS-21-4",
+      "image_path": "new-images/MorisS-21-4_leaf0.jp2",
+      "image_sha256": "8d45eb53833c91dd0020d0deca70c8d892dd14ac10692461b04f1326b64894cd",
+      "status": "rejected_wrong_work",
+      "source_url": "https://archive.org/details/bub_gb_yKNvuZphg-8C/page/n0/mode/1up",
+      "transcription_path": "",
+      "transcription_sha256": "",
+      "notes": "Downloaded leaf is Questions inouyes / recreation des scavans, not the selected Traité des mouvemens et de la cheute des corps pesans. Matching author and year do not resolve the gap; no other bound leaves were downloaded or accepted."
+    }
+  ]
+}

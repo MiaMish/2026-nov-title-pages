@@ -1,0 +1,25 @@
+[
+  {
+    "item_id": "bib-14",
+    "url": "https://archive.org/download/summadearithmeti00paci/summadearithmeti00paci_jp2.zip/summadearithmeti00paci_jp2/summadearithmeti00paci_0005.jp2",
+    "path": "agent-work/source-recovery-2026-11-23/new-images/bib-14_leaf5.jp2",
+    "bytes": 1243312
+  },
+  {
+    "item_id": "N000JX",
+    "url": "https://archive.org/download/bub_gb_7FrFC_vNDf8C/bub_gb_7FrFC_vNDf8C_jp2.zip/bub_gb_7FrFC_vNDf8C_jp2/bub_gb_7FrFC_vNDf8C_0004.jp2",
+    "path": "agent-work/source-recovery-2026-11-23/new-images/N000JX_leaf4.jp2",
+    "bytes": 505675
+  },
+  {
+    "item_id": "MorisS-21-4",
+    "url": "https://archive.org/download/bub_gb_yKNvuZphg-8C/bub_gb_yKNvuZphg-8C_jp2.zip/bub_gb_yKNvuZphg-8C_jp2/bub_gb_yKNvuZphg-8C_0000.jp2",
+    "path": "agent-work/source-recovery-2026-11-23/new-images/MorisS-21-4_leaf0.jp2",
+    "bytes": 214851
+  },
+  {
+    "item_id": "V3JZK3",
+    "url": "https://nuernberg.museum/img/sch--n_noll--1-_.jpg",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

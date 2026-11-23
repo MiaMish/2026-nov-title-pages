@@ -41,13 +41,13 @@ Run from this directory. The build recreates CSVs, schemas, the codebook and ass
 
 `zenodo-metadata.json` contains the prepared deposit metadata. This directory contains no upload ZIP or separate staged copy. Publication still requires the author's instruction.
 
-## Dataset, manuscript work and development history
+## Release boundary and development history
 
-- This `dataset/` folder contains the research data, schemas, source and correction provenance, permitted media, citation/licence information, metadata and rebuild/validation scripts.
-- The repository's `writing/dataset-reconciliation/` folder contains the paper-number calculations, claim-by-claim reconciliation and their scripts. Those are manuscript preparation outputs and are outside the dataset deposit.
-- The repository's `agent-work/dataset-preparation/` folder preserves agent scratch work, historical review batches, old packaging attempts, maintainer intake tools and supplied source evidence. It is excluded from the deposit and is not a rebuild dependency.
+This directory is the complete Zenodo package. The sibling `research/` directory holds analyses, release-change records, development archives and maintainer tools; none is a package rebuild dependency or part of the deposit. The manuscript is maintained in a separate repository.
 
-The production readings and necessary correction records in `scripts/inputs/` are substantive dataset provenance. They remain here. Some historical records retain their original `review/...` attachment paths; those attachments now live under `agent-work/dataset-preparation/review-archive/` in the research repository. Original provenance records and core frozen input hashes are preserved.
+The package is in wrap-up with its existing coverage frozen. Develop new analyses in `research/` first. Deliberately accepted results (including new categories or LLM semantic extraction), with necessary methods and provenance, become part of this package when required for Zenodo; record their manuscript impact. Do not expand coverage as an incidental cleanup. Verified factual errors require documented corrections and review of their consequences for dataset counts and manuscript claims.
+
+The production readings and necessary correction records in `scripts/inputs/` are substantive dataset provenance and remain here. Some historical records retain original `review/...` attachment paths; those attachments are archived under `research/agent-work/dataset-preparation/review-archive/` in the research repository. Historical paths and frozen input hashes are preserved.
 
 ## Rights and citation
 

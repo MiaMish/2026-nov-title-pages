@@ -1,54 +1,23 @@
-# Euclid Title-Page Research
+# Euclid title pages
 
-Independent research and paper repository, extracted from `elements-dh` on 14 November 2026. See [DEPENDENCIES.md](DEPENDENCIES.md) for the original cross-folder dependencies and how they are now contained here.
+One Git repository, two separate projects:
 
-## Current working layout
+| Folder | Purpose |
+|---|---|
+| [`research/`](research/README.md) | Research inputs, analyses, reports, source investigations and tools used to prepare the dataset. |
+| [`dataset/`](dataset/README.md) | The self-contained Zenodo release package: data, evidence, documentation, provenance and reproducibility scripts. |
 
-- [`dataset/`](dataset/README.md): the single current Zenodo dataset, including prepared metadata and validation records.
-- [`writing/dataset-reconciliation/`](writing/dataset-reconciliation/README.md): paper-number calculations and proposed numerical revisions.
-- [`agent-work/`](agent-work/README.md): agent development history and preserved supporting attachments; not dataset or manuscript deliverables.
+The manuscript lives in a separate repository. Research outputs and local source archives are outside the deposit. The dataset rebuild needs nothing from `research/`.
 
-## Start Here
+## Wrap-up policy
 
-Read [`results/report/report.md`](results/report/report.md). It is the canonical analysis: *The Place of Euclid's Elements in Early Modern Mathematical Print: A Title-Page Ecology*.
+The current dataset is the release boundary. Develop analyses in `research/`. Promote accepted results and their necessary methods/provenance into `dataset/` when needed for Zenodo, including deliberately added categories or LLM semantic extraction. Do not expand transcriptions, source coverage or classifications incidentally during cleanup. Verified factual errors must be corrected, with the evidence and consequences for numbers and manuscript claims made explicit.
 
-Its central conclusion is that the metadata-defined *Elements* corpus functioned as an authoritative demonstrative corpus repeatedly made usable through translation, correction, commentary, selection, explanation, new demonstrations, visual furnishing, institutional authority, and practical adaptation. The strongest contrast is not theoretical versus practical mathematics, but mediation of an authoritative text versus more direct advertisement of practical or procedural application.
+Every file change under `dataset/` is a release change. Check for drift with:
 
-The report's appendices, cited tables, and cited figures are beside it. The final audit also incorporated controlled same-person comparisons, Jesuit-marked corpus contrasts, and print-geography findings directly into the report.
+```sh
+python3 research/scripts/check_dataset_boundary.py
+python3 research/scripts/check_dataset_boundary.py --validate
+```
 
-Returning after a long break: use [`DATA_GUIDE.md`](DATA_GUIDE.md) to choose the correct dataset and [`RUNBOOK.md`](RUNBOOK.md) to rebuild or extend the analysis.
-
-Preparing the paper: start with [`writing/README.md`](writing/README.md) for an inventory, a comparison of the October 2025 draft with the June 2026 presentation and current report, and the corpus differences to resolve before revision. The supplied DOCX and PDFs, including the presentation's speaker notes, are preserved in `writing/sources/`.
-
-## Evidence
-
-`data/raw/` contains the retained extraction/classification evidence:
-
-- `title_page_features_larger_corpus.csv`: larger-corpus title-page extraction;
-- `title_page_features_reviewed_elements.csv`: manually reviewed Elements-oriented extraction;
-- `subject_classifications_new_representatives.csv`: newly classified representative rows (13,899 decisions);
-- `title_page_to_subject_representative_map.csv`: reprint/representative mapping;
-- `subject_classifications_reviewed_overlap.csv`: the earlier 155-edition reviewed classification evidence, copied unchanged from the original sibling study.
-
-`data/analysis_ready/` contains the five joined matrices consumed by the retained scripts. They are retained because the original exploratory workspace did not preserve one complete script that rebuilds every join from raw inputs. They are therefore the reproducible input boundary for this analysis, not disposable output.
-
-The metadata used by the scripts is frozen locally in `data/metadata/`: `items_print.csv`, `metadata_elements_print.csv`, `cluster_items.csv`, `clusters.csv`, and `title_page.csv`. These are the exact original study versions recovered from Git, not the newer live metadata in `elements-dh`. See [the metadata provenance](data/metadata/README.md).
-
-## Reproduction
-
-From this repository root, follow [RUNBOOK.md](RUNBOOK.md): create a Python environment, install `scripts/requirements.txt`, run `python scripts/check_base_keys.py`, then `python scripts/rebuild_report.py`. All required analysis inputs are local; neither the `elements-dh` checkout nor an online service is required.
-
-Generated scripts may emit additional diagnostic tables; only outputs cited by the report belong in this curated folder.
-
-## Guardrails
-
-- The central corpus is metadata-defined *Elements*, not every title page mentioning Euclid or “elements.”
-- Subject classification is multi-label.
-- Reprints inherit representative classification unless reprint variation is the object of study.
-- Title pages show public presentation, not the full intellectual contents of a book.
-- Sparse title pages require controls for place, language, period, format, book coverage, and local title-page fashion.
-- Rich social/intellectual tags are navigational classifications; major claims still require close reading.
-
-## Git repository
-
-This independent repository uses branch `main` and is hosted at [MiaMish/2026-nov-title-pages](https://github.com/MiaMish/2026-nov-title-pages). The export starts a new Git history; the original file history remains in `elements-dh` and its source commit is recorded in [DEPENDENCIES.md](DEPENDENCIES.md).
+The second command validates and rebuilds a temporary copy, leaving the release untouched. The baseline and author-facing change record live in [`research/release-control/`](research/release-control/README.md). Passing checks does not acknowledge a manuscript change on the author's behalf.

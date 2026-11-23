@@ -1,0 +1,1114 @@
+[
+  {
+    "item_id": "66HH5T",
+    "query": "mediatype:texts AND year:1640 AND (creator:\"Guenon\" OR title:\"Guenon\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1640+AND+%28creator%3A%22Guenon%22+OR+title%3A%22Guenon%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "70Q8M8",
+    "query": "mediatype:texts AND year:1495 AND (creator:\"Bradwardine\" OR title:\"Bradwardine\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1495+AND+%28creator%3A%22Bradwardine%22+OR+title%3A%22Bradwardine%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "77RUJE",
+    "query": "mediatype:texts AND year:1614 AND (creator:\"Marolois\" OR title:\"Marolois\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1614+AND+%28creator%3A%22Marolois%22+OR+title%3A%22Marolois%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Marolois, Samuel",
+        "date": "1614-01-01T00:00:00Z",
+        "identifier": "gri_33125001119094",
+        "publisher": "A La Haye : Chez Henr. Hondius",
+        "title": "Perspective, contenant la theorie et la practique d'icelle"
+      }
+    ]
+  },
+  {
+    "item_id": "Barcelona_1698",
+    "query": "mediatype:texts AND year:1698 AND (creator:\"Mauleon\" OR title:\"Mauleon\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1698+AND+%28creator%3A%22Mauleon%22+OR+title%3A%22Mauleon%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Beijing_1607",
+    "query": "mediatype:texts AND year:1607 AND (creator:\"Guangqi\" OR title:\"Guangqi\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1607+AND+%28creator%3A%22Guangqi%22+OR+title%3A%22Guangqi%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Beijing_1611",
+    "query": "mediatype:texts AND year:1611 AND (creator:\"Guangqi\" OR title:\"Guangqi\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1611+AND+%28creator%3A%22Guangqi%22+OR+title%3A%22Guangqi%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Beijing_1629",
+    "query": "mediatype:texts AND year:1629 AND (creator:\"Guangqi\" OR title:\"Guangqi\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1629+AND+%28creator%3A%22Guangqi%22+OR+title%3A%22Guangqi%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Brussels_1701",
+    "query": "mediatype:texts AND year:1701 AND (creator:\"Medrano\" OR title:\"Medrano\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1701+AND+%28creator%3A%22Medrano%22+OR+title%3A%22Medrano%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "E7J0Y4",
+    "query": "mediatype:texts AND year:1556 AND (creator:\"Forcadel\" OR title:\"Forcadel\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1556+AND+%28creator%3A%22Forcadel%22+OR+title%3A%22Forcadel%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Pierre Forcadel",
+        "date": "1556-01-01T00:00:00Z",
+        "identifier": "bub_gb_Pis8AAAAcAAJ",
+        "publisher": "Cauellat",
+        "title": "L' Arithmeticque En La Qvelle Sont Traictées quatre reigles briefues, qui contiennenet les deux cents quarante anciennes & plusieurs autres reigles, pour l'exercice des nombres entiers, par lesquels on peut facilement paruenir à la cognoissance de l'Algebre ..."
+      }
+    ]
+  },
+  {
+    "item_id": "FA6MQ0",
+    "query": "mediatype:texts AND year:1551 AND (creator:\"Recorde\" OR title:\"Recorde\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1551+AND+%28creator%3A%22Recorde%22+OR+title%3A%22Recorde%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Florence_1690",
+    "query": "mediatype:texts AND year:1690 AND (creator:\"Viviani\" OR title:\"Viviani\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1690+AND+%28creator%3A%22Viviani%22+OR+title%3A%22Viviani%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Hardy-4",
+    "query": "mediatype:texts AND year:1643 AND (creator:\"Hardy\" OR title:\"Hardy\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1643+AND+%28creator%3A%22Hardy%22+OR+title%3A%22Hardy%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Hardy-5",
+    "query": "mediatype:texts AND year:1644 AND (creator:\"Hardy\" OR title:\"Hardy\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1644+AND+%28creator%3A%22Hardy%22+OR+title%3A%22Hardy%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Hardy-6",
+    "query": "mediatype:texts AND year:1641 AND (creator:\"Hardy\" OR title:\"Hardy\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1641+AND+%28creator%3A%22Hardy%22+OR+title%3A%22Hardy%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Kiel_Hamburg_and_Leipzig_1697",
+    "query": "mediatype:texts AND year:1697 AND (creator:\"Reyher\" OR title:\"Reyher\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1697+AND+%28creator%3A%22Reyher%22+OR+title%3A%22Reyher%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Lausanne_1683",
+    "query": "mediatype:texts AND year:1683 AND (creator:\"Dechales\" OR title:\"Dechales\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1683+AND+%28creator%3A%22Dechales%22+OR+title%3A%22Dechales%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Leipzig_1607",
+    "query": "mediatype:texts AND year:1607 AND (creator:\"Meurer\" OR title:\"Meurer\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1607+AND+%28creator%3A%22Meurer%22+OR+title%3A%22Meurer%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Meurer, Christoph",
+        "date": "1607-01-01T00:00:00Z",
+        "identifier": "00025862bsb",
+        "title": "Kurtz und nutzlich hauss-regiment darinnen grundlichen vermeldet und angezeiget wird wie ein hausvater sich und sein gesind vor der schrecklichen seuche der pestilentz huten sol"
+      }
+    ]
+  },
+  {
+    "item_id": "London_1703",
+    "query": "mediatype:texts AND year:1703 AND (creator:\"Dechales\" OR title:\"Dechales\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1703+AND+%28creator%3A%22Dechales%22+OR+title%3A%22Dechales%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Lyon_1646",
+    "query": "mediatype:texts AND year:1646 AND (creator:\"Mardele\" OR title:\"Mardele\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1646+AND+%28creator%3A%22Mardele%22+OR+title%3A%22Mardele%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Lyon_1660",
+    "query": "mediatype:texts AND year:1660 AND (creator:\"Dechales\" OR title:\"Dechales\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1660+AND+%28creator%3A%22Dechales%22+OR+title%3A%22Dechales%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "MorisS-15-2",
+    "query": "mediatype:texts AND year:1638 AND (creator:\"Hardy\" OR title:\"Hardy\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1638+AND+%28creator%3A%22Hardy%22+OR+title%3A%22Hardy%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "MorisS-18-3",
+    "query": "mediatype:texts AND year:1659 AND (creator:\"Lalouvere\" OR title:\"Lalouvere\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1659+AND+%28creator%3A%22Lalouvere%22+OR+title%3A%22Lalouvere%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "MorisS-21-4",
+    "query": "mediatype:texts AND year:1634 AND (creator:\"Mersenne\" OR title:\"Mersenne\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1634+AND+%28creator%3A%22Mersenne%22+OR+title%3A%22Mersenne%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 2,
+    "candidates": [
+      {
+        "creator": "Marin Mersenne",
+        "date": "1634-01-01T00:00:00Z",
+        "identifier": "bub_gb_yKNvuZphg-8C",
+        "publisher": "chez Iaques Villery, ruë Clopin à l'Escu de France, & au coin de la ruë Dauphine aux trois Perruques",
+        "title": "Questions inouyes. Ou recreation des scauans. Qui contiennent beaucoup de choses concernantes la theologie, la philosophie, & les mathematiques"
+      },
+      {
+        "creator": "Mersenne, Marin, 1588-1648",
+        "date": "1634-01-01T00:00:00Z",
+        "identifier": "questionsharmoni0000mers",
+        "publisher": "Paris : Chez Jacques Villery",
+        "title": "Questions harmoniques : dans lesquelles sont contenues plusieurs choses pour la physique, la morale & pour les autres sciences"
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-25-4",
+    "query": "mediatype:texts AND year:1658 AND (creator:\"Pascal\" OR title:\"Pascal\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1658+AND+%28creator%3A%22Pascal%22+OR+title%3A%22Pascal%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 5,
+    "candidates": [
+      {
+        "creator": [
+          "Catholic Church.Diocese of Nevers (France).Curés",
+          "Catholic Church. Diocese of Nevers (France). Curés",
+          "Pascal, Blaise, 1623-1662, supposed author",
+          "Chéry, Eustache de, bp. of Nevers"
+        ],
+        "date": "1658-01-01T00:00:00Z",
+        "identifier": "reqvestedescvrez00cath",
+        "publisher": "[N.p.",
+        "title": "Reqveste des cvrez de Nevers"
+      },
+      {
+        "creator": "Pascal, Blaise.",
+        "date": "1658-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1641-1700_les-provinciales-_pascal-blaise_1658_0",
+        "title": "Les provinciales, ... 1658"
+      },
+      {
+        "creator": "Pascal, Blaise",
+        "date": "1658-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1641-1700_les-provinciales-_pascal-blaise_1658",
+        "title": "Les provinciales,... 1658"
+      },
+      {
+        "creator": "Blaise Pascal",
+        "date": "1658-01-01T00:00:00Z",
+        "identifier": "bub_gb_zdXXY8_9qXcC",
+        "publisher": "apud Nicolaum Schouten [i.e. Johannes Elzevier]",
+        "title": "Ludovici Montaltii Litterae provinciales, de morali & politica Jesuitarum disciplina. A Willelmo Wendrockio Salisburgensi theologo, e Gallicâ in Latinam linguama translatae; et theologicis notis illustratae, .."
+      },
+      {
+        "creator": "Pascal, Blaise",
+        "date": "1658-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1641-1700_additionals-to-the-myste_pascal-blaise_1658",
+        "title": "Additionals to the mystery of Iesvitisme. 1658"
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-7-1",
+    "query": "mediatype:texts AND year:1647 AND (creator:\"Buot\" OR title:\"Buot\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1647+AND+%28creator%3A%22Buot%22+OR+title%3A%22Buot%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "MorisS-8-2",
+    "query": "mediatype:texts AND year:1636 AND (creator:\"Desargues\" OR title:\"Desargues\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1636+AND+%28creator%3A%22Desargues%22+OR+title%3A%22Desargues%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "MorisS-8-3",
+    "query": "mediatype:texts AND year:1639 AND (creator:\"Desargues\" OR title:\"Desargues\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1639+AND+%28creator%3A%22Desargues%22+OR+title%3A%22Desargues%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "N000JX",
+    "query": "mediatype:texts AND year:1516 AND (creator:\"Ciruelo\" OR title:\"Ciruelo\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1516+AND+%28creator%3A%22Ciruelo%22+OR+title%3A%22Ciruelo%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 2,
+    "candidates": [
+      {
+        "creator": [
+          "Ciruelo, Pedro, ca. 1470-ca. 1550",
+          "Brocar, Arnao Guillen de, -1523"
+        ],
+        "date": "1516-01-01T00:00:00Z",
+        "identifier": "ARes14408",
+        "publisher": "Compluti Arnaldus Guillelmus Brocarius",
+        "title": "Cursus quattuor mathematicarum artium liberalium"
+      },
+      {
+        "creator": "Pedro Ciruelo",
+        "date": "1516-01-01T00:00:00Z",
+        "identifier": "bub_gb_7FrFC_vNDf8C",
+        "publisher": "Arnaldus Guillen de Brocarius",
+        "title": "Cursus quattuor mathematicarum artium liberalium quas recollegit atque correxit magister Petrus Ciruelus Darocensis ..."
+      }
+    ]
+  },
+  {
+    "item_id": "Naples_1702",
+    "query": "mediatype:texts AND year:1702 AND (creator:\"Porpora\" OR title:\"Porpora\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1702+AND+%28creator%3A%22Porpora%22+OR+title%3A%22Porpora%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "OT231L",
+    "query": "mediatype:texts AND year:1560 AND (creator:\"Vries\" OR title:\"Vries\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1560+AND+%28creator%3A%22Vries%22+OR+title%3A%22Vries%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Vredeman de Vries, Hans, 1527-approximately 1604",
+        "date": "1560-01-01T00:00:00Z",
+        "identifier": "gri_33125008678118",
+        "publisher": "Imprimé en Anvers ... : En la maison de Hieronymus Cock",
+        "title": "Scenographiae, sive, Perspectivae : (vt aedificia, hoc modo ad opticam excitata, pictorum vulgus vocat) pulcherrimae viginti selectissimarum fabricarum"
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1521",
+    "query": "mediatype:texts AND year:1521 AND (creator:\"Sacrobosco\" OR title:\"Sacrobosco\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1521+AND+%28creator%3A%22Sacrobosco%22+OR+title%3A%22Sacrobosco%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1534",
+    "query": "mediatype:texts AND year:1534 AND (creator:\"Sacrobosco\" OR title:\"Sacrobosco\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1534+AND+%28creator%3A%22Sacrobosco%22+OR+title%3A%22Sacrobosco%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1534a",
+    "query": "mediatype:texts AND year:1534 AND (creator:\"Vogelin\" OR title:\"Vogelin\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1534+AND+%28creator%3A%22Vogelin%22+OR+title%3A%22Vogelin%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1545",
+    "query": "mediatype:texts AND year:1545 AND (creator:\"Ramee\" OR title:\"Ramee\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1545+AND+%28creator%3A%22Ramee%22+OR+title%3A%22Ramee%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1552",
+    "query": "mediatype:texts AND year:1552 AND (creator:\"Montdore\" OR title:\"Montdore\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1552+AND+%28creator%3A%22Montdore%22+OR+title%3A%22Montdore%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1602",
+    "query": "mediatype:texts AND year:1602 AND (creator:\"Foix-Candale\" OR title:\"Foix-Candale\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1602+AND+%28creator%3A%22Foix-Candale%22+OR+title%3A%22Foix-Candale%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1626a",
+    "query": "mediatype:texts AND year:1626 AND (creator:\"(?)\" OR title:\"(?)\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1626+AND+%28creator%3A%22%28%3F%29%22+OR+title%3A%22%28%3F%29%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1238,
+    "candidates": [
+      {
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "lasavterelledema00unse",
+        "publisher": "[S.l.] : [s.n.], [1626]",
+        "title": "La savterelle demasqvee a la France : du puits del'abysme sont sorries les Savterelles, ...."
+      },
+      {
+        "creator": "Ath, Andreas d' (15..-163.?)",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "VM100_7RES",
+        "publisher": "Bogard, Jean (1561-1627) (Douai)",
+        "title": "Tomus secundus. Prolusionum musicarum ter. quat. quin. sen. vocib. cum basso continuo ad organum, vel chelym, vel aliud istius modi instrumentum. Auctore M. Andrea d'Ath. servio in celeberrima aede D. Lamberti Leod. Sacellano. Sexta pars."
+      },
+      {
+        "creator": [
+          "Balzac, Jean-Louis Guez, seigneur de, 1597-1654",
+          "La Motte-Aigron, Jacques de"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "lettresdemonsieu00balz",
+        "publisher": "Paris, Tovssainct du Bray",
+        "title": "Lettres de monsieur de Balzac"
+      },
+      {
+        "creator": "B., S.",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_dissertatio-brevis-qua-d_b-s_1626",
+        "title": "Dissertatio brevis qua demonstratur quantum periculum immineat Angliae, Galliae, ... 1626"
+      },
+      {
+        "creator": "Ferdinand II., Emperor.",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_a-relation-of-a-new-leag_ferdinand-ii-emperor_1626",
+        "title": "A relation of a new league made by the Emperour of Germany, ... 1626"
+      },
+      {
+        "creator": "Jewel, John, Bp.",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_apologia-ecclesiae-angli_jewel-john-bp_1626",
+        "title": "Apologia Ecclesiae Anglicanae. ... 1626"
+      },
+      {
+        "creator": "Hall, Joseph, Bp.",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_contemplations-upon-the-_hall-joseph-bp_1626",
+        "publisher": "England : Printed by M. Flesher for Nath. Butter",
+        "title": "Contemplations upon the historicall part of the Old Testament. 1626"
+      },
+      {
+        "creator": "Beguin, Jean",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "BIUSante_39783",
+        "publisher": "A Rouen, chez Jean Boullay",
+        "title": "Les elemens de chymie de maistre Beguin, reveus, expliquez, & augmentez par Jean Lucas de Roy...quatriesme edition"
+      },
+      {
+        "creator": [
+          "Dupré, Guillaume - candidat",
+          "Lienard, Claude - président"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "BIUSante_ms02322_ms02337ax01x0018",
+        "publisher": "Paris : Prostant Exemplaria apud Nicolaum Boisset, Typographum, in Platea Malbertina, ad insigne D. Stephani",
+        "title": "An Cholerae morbo frigidae potus ?"
+      },
+      {
+        "creator": [
+          "Patin, Guy - candidat",
+          "Guerin, Denis - président"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "BIUSante_ms02322_ms02337ax01x0019",
+        "publisher": "Paris",
+        "title": "Datùrne certum graviditatis indicium ex Urina ?"
+      },
+      {
+        "creator": [
+          "Balzac, Jean-Louis Guez,seigneur de,1597-1654.",
+          "Balzac, Jean-Louis Guez, seigneur de, 1597-1654",
+          "Richelieu, Armand Jean du Plessis, duc de, 1585-1642"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "lettredemonsievr00balz",
+        "publisher": "Paris : De l'imprimerie de R. Estienne, chez T. Dv Bray, 1626",
+        "title": "Lettre de Monsievr de Balzac à Monseignevr le Cardinal de Richelieu."
+      },
+      {
+        "creator": "Lorenzo Franciosini",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_HqKIyAuWEfQC",
+        "publisher": "presso Giacomo Sarzina",
+        "title": "Dialogos apazibles, compuestos en castellano, y traduzidos en toscano. Dialoghi piaceuoli, composti in castigliano, e tradotti in toscano da Lorenzo Franciosini da Castelfiorentino ... Con vn vocabulario copiosissimo tutto a misura del desiderio del curioso lettore"
+      },
+      {
+        "creator": "Giacomo Federici",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_4S13ZzskCF0C",
+        "publisher": "apud hæredes Ioannis Rossij",
+        "title": "De electione et potestate prælatorum, et aliorum officialium regularium. Tractatus in quo omnia sunt vel ex theologica doctrina, vel ex vno, seu altero iure desumpta, ... Auctore fratre Sigismundo a' Bononia ... aliàs Iacobo Federico ... Cum indice dubiorum, & altero rerum, & verborum copiosissimo. Et item cum additionibus eiu"
+      },
+      {
+        "creator": "Marselaer, Frederik de",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_vaF11a89kfwC",
+        "publisher": "Antuerpiae : Ex officina Plantiniana",
+        "title": "Frederici de Marselaer equitis legatus. Libri duo. Ad Philippum 4. Hispaniarum regem"
+      },
+      {
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_n9ZfsqN1jb4C",
+        "publisher": "apud Zenobium Pignonium",
+        "title": "Floretum aluerninum, in quo de seraphici patriarchae Francisci sanctitatis preastantia luculenter, ac piè disseritur. Per fratrem Saluatorem Vitalem concionatorem Ord. min. regularis obseruantiae, .."
+      },
+      {
+        "creator": "Ioannes Matthaios Caryophyllos",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_o6EPAZS2C2cC",
+        "publisher": "apud Adrianum Taupinart, via Iacobaea sub signo Sphaerae",
+        "title": "Antirresis pros Neilon ton Thessalonikes peri tes arches tou papa. Confutatio Nili Thessalonicensis de primatu Papae. Auctore Io. Matthaeo Caryophyllo .."
+      },
+      {
+        "creator": "Erchempertus",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bub_gb_UTnFsDIDBlAC",
+        "publisher": "Typis Scorigianis",
+        "title": "Antiqui chronologi quatuor Herempertus Langobardus Lupus Protospata Anonymus Cassinensis Falco Beneuentanus cum appendicibus historicis. Ab his variae exterarum gentium in Neapolitanum Regnum irruptiones, praelia, ... veridico stylo describuntur. Nunc primùm è MM.SS. codicibus aspiciunt lucem, opera, ac studio Antonii Caraccio"
+      },
+      {
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "11284113bsb",
+        "title": "Biblia das ist Die Gantze heilige Schrifft Deutsch. 1"
+      },
+      {
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "10037958bsb",
+        "title": "Minne-Kunst: Minne-Baet, Minne-Dichten, Mengel-Dichten"
+      },
+      {
+        "creator": "Purchas, Samuel, 1577?-1626",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "b30334652",
+        "publisher": "London : Printed by William Stansby for Henrie Fetherstone",
+        "title": "Purchas his pilgrimage. Or relations of the world and the religions observed in all ages and places discovered, from the creation vnto this present. Contayning a theologicall and geographicall historie of Asia, Africa, and America, with the ilands adiacent. Declaring the ancient religions before the floud, the heathenis, Iewish, and Saracenicall in all ages since ..."
+      },
+      {
+        "creator": "Barnes, Thomas.",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_voxbelli-or-an-alarum-_barnes-thomas_1626",
+        "publisher": "England : Printed by H. L[ownes] for Nathanael Newbery",
+        "title": "Voxbelli, or, an alarum to warre. 1626"
+      },
+      {
+        "creator": "Pfann, Johann, fl. 1626-1670",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "biblischeemblema00pfan",
+        "publisher": "[Nürmberg : s.n.]",
+        "title": "Biblische Emblemata und Figuren : welche in den zweyen verneurten Stuben desz Hospitals zum heiligen Geist in Nürmberg allen Krancken zu sondern Trost anstatt der Schrifft sind vorgemalet worden. In Küpffer gestochen durch : Johanni Pfann .."
+      },
+      {
+        "creator": "Vinha, Geraldo da",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "res-4307-v_0000_capa-capa_t24-C-R0150_2",
+        "title": "Varia fortuna del soldado Pindaro / Por don Gonçalo de Cespedes y Meneses vezino y natural de Madrid."
+      },
+      {
+        "creator": "Tasso, Torquato",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "11924594bsb",
+        "title": "Gottfried von Bulljon, Oder Das Erlösete Jerusalem"
+      },
+      {
+        "creator": "Keller, Jakob",
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "10514354bsb",
+        "title": "Neuwe Perspectiv und Brüllen D. Lvdovico Camerario Vor sein dunckels Gesicht und trübe Augen (welche er in der Censur/ Vber den Strich, durch die Spanische Cancelley vbel auffgethan) zugericht/ damit er auff das künfftig das Gesicht scherffer/ und im Censurirn, sein Augen etwas besser erleuchteren möge: In diesem Tractat/ werden nicht allein die vornembste biß dahero/ wider die Catholische gebrauchte falsche Aufflagen/ und andere Famosschrifften/ als Synceratio Syncerationum, Camerarii Apologia, mit bestendigem Grund abgeleynt/ sondern auch newe Practicken enddecket/ und mit Originalschreiben und documentis, so biß dato geleugnet/ erwiesen"
+      },
+      {
+        "creator": [
+          "France. Sovereign (1610-1643 : Louis XIII)",
+          "France. Sovereign (1610-1643 : Louis XIII), enacting jurisdiction",
+          "Louis XIII, King of France, 1601-1643",
+          "Morel, Claude, 1574-1626, printer, publisher",
+          "Mettayer, Pierre, -1639, printer, publisher"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "edictduroy00fran_16",
+        "publisher": "A Paris : Chez C. Morel, & P. Mettayer, imprimeurs ordinaires du roy, MDCXXVI [1626]",
+        "title": "Edict du roy, portant suppression des bureaux generaux de ses finances, d'Angers, Chartres, Troyes, Alençon, & Agen, & creation de deux conseillers tresoriers de France & generaux des finances, & d'vn premier huissier garde des meubles en chacune generalité : auec augmentation de gages & taxations aux controolleurs & receueurs generaux des finances, du taillon, des bois, & des rentes, comme aussi aux greffiers des bureaux : ensemble la suppression des charges de grand voyer, voyer particulier de Paris, & capitaine des canaux : verifié en Parlement, Chambre des comptes & Cour des aydes."
+      },
+      {
+        "creator": [
+          "France. Sovereign (1610-1643 : Louis XIII)",
+          "France. Sovereign (1610-1643 : Louis XIII), enacting jurisdiction",
+          "Louis XIII, King of France, 1601-1643",
+          "Morel, Claude, 1574-1626, printer, publisher",
+          "Mettayer, Pierre, -1639, printer, publisher",
+          "Estienne, Antoine, 1592-1674, printer, publisher"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "edictsduroy00fran",
+        "publisher": "A Paris : Chez C. Morel, P. Mettayer, & A. Estiene, imprimeurs ordinaires du roy, MDCXXVI [1626]",
+        "title": "Edicts du roy, portans creation & suppression de trois offices de payeurs & controolleurs des rentes nouuellement constituees à l'Hostel de ville de Paris sur les gabelles : & attribution de deux deniers pour liure de taxation en heredité aux receueurs & payeurs de toutes les rentes constituees audit Hostel de ville assignees sur les gabelles : verifié en la Chambre des comptes le sixiesme mars mil six cens vingt-six."
+      },
+      {
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "SaloStatutiDellaRiviera1626Images",
+        "title": "Statuti criminali et civili della magnifica communità della riviera"
+      },
+      {
+        "creator": [
+          "Cunha, Francisco Cardoso da",
+          "Cabrera, Juan de",
+          "Guzmán, Bernardino de"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "A109085039",
+        "publisher": "Impressa en Madrid ... : con licencia en casa de Bernardino de Guzman",
+        "title": "Vitoria cierta, y verdadera que da quenta de la presa que las galeras del gran Duque de Florencia, juntamente con la Patrona de Sicilia, y su esquadra, an hecho de un navio de cosarios, turcos, moros, y renegados, que andavan robando en la costa de Cataluña, en este mes de abril passado de 1626"
+      },
+      {
+        "creator": [
+          "Porcel de Medina, Juan Bautista",
+          "Fajardo, Simón"
+        ],
+        "date": "1626-01-01T00:00:00Z",
+        "identifier": "A1480362",
+        "publisher": "En Seuilla : por Simon Faxardo",
+        "title": "Instrucion de penitentes para saber confessarse : con singulares avisos para todo genero y estado de personas, conforme las condiciones de la buena confession"
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1626b",
+    "query": "mediatype:texts AND year:1626 AND (title:Euclid* OR title:Theodos*)",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1626+AND+%28title%3AEuclid%2A+OR+title%3ATheodos%2A%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1630",
+    "query": "mediatype:texts AND year:1630 AND (creator:\"Henrion\" OR title:\"Henrion\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1630+AND+%28creator%3A%22Henrion%22+OR+title%3A%22Henrion%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 3,
+    "candidates": [
+      {
+        "creator": "Henrion, Denis",
+        "date": "1630-01-01T00:00:00Z",
+        "identifier": "hin-wel-all-00001118-001",
+        "publisher": "Dedin, Isaac",
+        "title": "L'usage du mecometre, qui est un instrument geometrique, avec lequel on peut ... mesurer toutes sortes de longueurs et distances visibles / [Denis Henrion]"
+      },
+      {
+        "creator": "Denis Henrion",
+        "date": "1630-01-01T00:00:00Z",
+        "identifier": "bub_gb_FgMOAAAAQAAJ",
+        "publisher": "Isaac Dedin",
+        "title": "L'usage du méiomère"
+      },
+      {
+        "creator": "Henrion, D. (Denis), ca. 1580-ca. 1632",
+        "date": "1630-01-01T00:00:00Z",
+        "identifier": "lvsagedvmecometr00henr",
+        "publisher": "A Paris : Imprimé par Isaac Dedin pour l'autheur ...; et se vend chez Samuel Thiboust ...",
+        "title": "L'vsage dv mecometre : qvi est vn instrvment geometrique, auec lequel on peut tres-facilement mesurer toutes sortes de longueurs & distances visibles : prendre & rapporter au petit pied le plan des villes, chasteaux & autres places : trasser tant sur le papier que sur la terre telles figures & fortifications qu'on voudra : faire toutes sortes de cartes tant geographiques que chorographiques : & pratiques toutes les autres operations d'arithmetique & de geometrie, qui se pratiquent auec le compas de proportion, la regle proportionelle, le graphometre & la boussole"
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1682",
+    "query": "mediatype:texts AND year:1682 AND (creator:\"Dechales\" OR title:\"Dechales\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1682+AND+%28creator%3A%22Dechales%22+OR+title%3A%22Dechales%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Paris_1695",
+    "query": "mediatype:texts AND year:1695 AND (creator:\"Lamy\" OR title:\"Lamy\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1695+AND+%28creator%3A%22Lamy%22+OR+title%3A%22Lamy%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Rome_1629",
+    "query": "mediatype:texts AND year:1629 AND (creator:\"Clavius\" OR title:\"Clavius\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1629+AND+%28creator%3A%22Clavius%22+OR+title%3A%22Clavius%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Rouen_1649",
+    "query": "mediatype:texts AND year:1649 AND (creator:\"Henrion\" OR title:\"Henrion\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1649+AND+%28creator%3A%22Henrion%22+OR+title%3A%22Henrion%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Rouen_and_Paris_1677",
+    "query": "mediatype:texts AND year:1677 AND (creator:\"Henrion\" OR title:\"Henrion\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1677+AND+%28creator%3A%22Henrion%22+OR+title%3A%22Henrion%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Rouen_and_Paris_1685",
+    "query": "mediatype:texts AND year:1685 AND (creator:\"Henrion\" OR title:\"Henrion\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1685+AND+%28creator%3A%22Henrion%22+OR+title%3A%22Henrion%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Strasbourg_1529",
+    "query": "mediatype:texts AND year:1529 AND (creator:\"Vogelin\" OR title:\"Vogelin\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1529+AND+%28creator%3A%22Vogelin%22+OR+title%3A%22Vogelin%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Strasbourg_1599",
+    "query": "mediatype:texts AND year:1599 AND (creator:\"(?)\" OR title:\"(?)\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1599+AND+%28creator%3A%22%28%3F%29%22+OR+title%3A%22%28%3F%29%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1151,
+    "candidates": [
+      {
+        "creator": "Macropus, Steph.",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-all-130011019774-001",
+        "publisher": "Ohr, Philipp",
+        "title": "Immortalitas Illustris Magnifici, et Nobilissimi viri Dn. Henrici Ranzovii, trium Potentissimorum Regum Daniæ in Ducatibus Schlesvigæ, Holsatiæ Stormariæ ..., Herois gloriosissimi, Mortalibus induvijs exuti Ad aperiendum vetustam Ranzovianægentis ... à M. Stephano Macropo Andreæmon"
+      },
+      {
+        "creator": "Andreae, Johannes",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-all-130018107369-001",
+        "publisher": "Reusner, Christoph",
+        "title": "Politica Christi, Das ist, Ehr und Regierstand unsers ewigen und allmechtigen Königs Jesu Christi, nach anleitung der hoch virdigen sechs Amptsnamen Esaiæ am neundten Capitel in sieben Predigten verfasset und zusammen getragen durch Ioannem Andream Adiuncta est Comparatio Regis Daniæ Friderici II. sanctissimæ recordationis, cum Josia rege pientissimo quondam Judæ, eodem authore anno 1588 edita"
+      },
+      {
+        "creator": "Pogwisch, Bartram",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-pil-130018113873-002",
+        "title": "Hamer wieder die Ketzer : Der Erste Tractat Verdeutschet, vnd Gemehret, nebenst etzlichen Triumpffen, vnd bey gesetzten Documenten, auch ein Tractat wieder Johan Winckelman. durch Bartramun Powiscum."
+      },
+      {
+        "creator": "Bang, Carl Jørgensen",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-pil-130018152895-001",
+        "publisher": "Gronenbergii, Simon",
+        "title": "Compendium naturalis scientiæ; ex octo libris physicæ auscultationis Aristotelis & aliis philosophis decerptum & in celeberrima Witebergensium Academia disquisitum, à Carolo Gaeorgio Bangio ..."
+      },
+      {
+        "creator": "Borch, Peder Iversen",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-pil-130018162726-001",
+        "publisher": "Vingaard, Mads",
+        "title": "Nogle herlige oc skønne Sennde Breffue imellem Alexandrum Magnum oc Didymum de Brachmaners Konge vdi Indien, oc nogle skønne Spørsmaal, som hand dennem faaresatte, nu nyligen vdsat paa Danske, Aff Vincentii Speculo Historiali, Arriano, Glyca oc Plutarcha [af Ped. Ivarsen Borch]"
+      },
+      {
+        "creator": "Holdius, Mich",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-pil-130018165083-007",
+        "title": "Almanach new und alt auff das Jhar ... 1599 Prognosticon Astrologicum auff das jhar 1599 durch Michaelem Holdium Crimmicensem"
+      },
+      {
+        "creator": "Christensen, Peder",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-all-130017588444-001",
+        "publisher": "Schröter, Johann, Basel, -1634",
+        "title": "Theses philosophicæ de sensibus tam exterioribus quam interioribus quas ... sub præsidio ... Iohannis Georgii Leonis ... publicè examinandas proponit Petrus Christianus Ripensis, Danus .."
+      },
+      {
+        "creator": "Hasebardus, Iacobus",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "den-kbd-pil-130018166144-001",
+        "publisher": "Waldkirch, Heinrich",
+        "title": "In praematurum obitum Friderici, ducis Slesvici et Holsatiæ etc., Regis Daniae et Norvegiae etc. Christiani quarti ac reginæ Annæ Catharinæ. e familia marchionum Brandenburgensium oriundæ filiol ... defuncti A. D. 1599, Jacobus Hasebardus"
+      },
+      {
+        "creator": "Ulisse Aldrovandi",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "vlyssisaldrouan00aldrgoog",
+        "publisher": "Apud Franciscum de Franciscis, apud Io: Baptistam Bellagambam, 1599",
+        "title": "Vlyssis Aldrouandi Ornithologiae: hoc est de auibus historiae libri XII."
+      },
+      {
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ned-kbn-all-00014618-001",
+        "publisher": "[S.n.]",
+        "title": "Lyste des krÄ³gs-volcx dat de protesterende Duytsche fursten te weghe ende op de beenen brengen tot wederstant des paus, keysers, ende Spaenschen conincx"
+      },
+      {
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ned-kbn-all-00014629-001",
+        "publisher": "[S.n.]",
+        "title": "Copie van zekeren brief, gheschreven by een van qualiteyt, aenden abt van N. vvesende tot Brussel .."
+      },
+      {
+        "creator": [
+          "Moller, Martin 1547-1606",
+          "Arngrímur Jónsson 1568-1648"
+        ],
+        "identifier": "SOLILOQVIADEPASS000274463v0MollReyk",
+        "title": "SOLILOQVIA DE PASSIONE IESV CHRISTI"
+      },
+      {
+        "creator": "Gifford, George.",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_a-dialogue-betweene-a-pa_gifford-george_1599",
+        "title": "A dialogue betweene a papist and a protestant, applied to the capacity of the unlearned, ... 1599"
+      },
+      {
+        "creator": "Hotman, François (1524-1590)",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "iurisconsultioperum02",
+        "title": "Franc. Hotmani Iurisconsulti Operum Tomus Secundus"
+      },
+      {
+        "creator": "Perin, Herederos de",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes146183",
+        "publisher": "In Vicenza : per gli Heredi di Perin libraro",
+        "title": "Il manico della lesina in trenta modi : et dopoi quelli in venti altri, venuto meno per l'uso continuo de' fratelli"
+      },
+      {
+        "creator": [
+          "Le Mercier, Jean - candidat",
+          "Pijart, Pierre - président"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "BIUSante_ms00072_ms00080x02x0285",
+        "publisher": "[Paris]",
+        "title": "An tertiae coctionis excrementum sudor ?"
+      },
+      {
+        "creator": "Hakluyt, Richard, 1552?-1616",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "principalnavigat1and2hakl",
+        "publisher": "London : G. Bishop, R. Newberie, and R. Barker",
+        "title": "The principal navigations, voyages, traffiques and discoveries of the English nation : made by sea or ouer-land to the remote and farthest distant quarters of the earth, at any time within the compasse of these 1600 years : diuided into three seuerall volumes, according to the positions of the regions ..."
+      },
+      {
+        "creator": "(明)李邦祥撰",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "nlc-892-411999021826-75905",
+        "publisher": "宏遠堂熊雲濱明萬曆27年[1599]",
+        "title": "精刻編集陽宅真傳秘訣 第2冊"
+      },
+      {
+        "creator": "Wagner, Bartholomäus",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "10179661bsb",
+        "title": "Avreola Martyrvm: Das ist, Nutzliche, Catholische, einfältige vnd Christenliche Predigen, auff etlicher heyligen Martyrer Fest vnd Feyertäg geordnet ... = Martyrer Kräntzlein"
+      },
+      {
+        "creator": "Lorichius, Iodocus",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "PugnaSpiritualis1599",
+        "publisher": "Friburgi Brisgoiae : Martinus Böckler",
+        "title": "Pugna spiritualis : tractatus vere aureus de Perfectione vitae christianae"
+      },
+      {
+        "creator": "Linschoten, Jan Huygen van",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "Nauigatio-ac-itinerarium-Iohannis-Hugonis-Linscotani-in-orientalem-siue-Lusitanoru-PHAIDRA_o_386621",
+        "publisher": "ex officinam Alberti Henrici. Impensis authoris & Cornelii Nicolai, prostantque apud Aegidium Elsevirum",
+        "title": "Nauigatio ac itinerarium Iohannis Hugonis Linscotani in orientalem siue Lusitanorum Indiam..."
+      },
+      {
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "tariffeduprsag00nism",
+        "publisher": "Nismes : S. Jaquy",
+        "title": "Tariffe du présage universel des provinces de la France et des vingt-deux diocèces du pays de Languedoc :ieux du dioce se de Nismes... avec la tariffe particulière des villes & lieux du diocèse de Nismes"
+      },
+      {
+        "creator": [
+          "Lasarte y Molina, Ignacio de",
+          "Madrigal, Pedro, viuda de"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes063171",
+        "publisher": "Madriti : apud viduam Petri Madrigal",
+        "title": "Ignatii Lassarte et Molina ... De decima venditionis & permutationis quae Alcauala nuncupatur liber uno : tractatus quidem omnibus iuri aperam dantibus tam in theorica, quam in praxi ..."
+      },
+      {
+        "creator": [
+          "Lasarte y Molina, Ignacio de",
+          "Madrigal, Pedro, ?-1594"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes063172",
+        "publisher": "Madriti : apud Petrum Madrigal",
+        "title": "Ignatii Lassarte et Molina ... Additamenta in suo tractatu de decima venditionis & permutationis quae Alcauala nancupatur : utilia sane ac prorsus necessaria omnibus ..."
+      },
+      {
+        "creator": [
+          "Isidoro, Santo, Arzobispo de Sevilla, 0560-0636",
+          "Flandro, Juan"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes662132",
+        "publisher": "Madriti : ex Typographia Regia : Apud Ioannem Flandrum",
+        "title": "Operum diui Isidori Hispal. Episcopi. Pars altera"
+      },
+      {
+        "creator": [
+          "Horacio Flaco, Quinto, 0065-0008 a.J.C.",
+          "Villén de Biedma, Juan",
+          "Mena, Sebastián de"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes67411",
+        "publisher": "En Granada : por Sebastian de Mena",
+        "title": "Q. Horacio Flacco ... Sus obras con la declaracion magistral en lengua Castellana"
+      },
+      {
+        "creator": [
+          "Valdés, Fernando de",
+          "Hidalgo, Clemente"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes7642112",
+        "publisher": "Seuilla : En casa de Clemente Hidalgo",
+        "title": "Disputa y aueriguaciones de la enfermedad pestilente"
+      },
+      {
+        "creator": [
+          "Pansa, Cristoforo",
+          "Compagnia Minima"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "ARes20406",
+        "publisher": "Venetiis : Apud Minimam Societatem",
+        "title": "Commentaria ad tit. Inst. De obligationibus, & Quibus modis re contrahitur oblig. Christophori Pantiae... Recta quadam methodo exposita"
+      },
+      {
+        "creator": [
+          "Aldrovandi, Ulisse, 1522-1605?, author",
+          "Franceschi, Francesco de, printer",
+          "Bellagamba, Gio. Battista (Giovanni Battista), active 1596-1613, printer",
+          "Bennini, Lorenzo, artist",
+          "Ligozzi, Jacopo, 1547-1626, artist",
+          "Swint, Cornelius, artist",
+          "Coriolano, Giovanni Battista, -1649, engraver",
+          "Coriolanus, Christophorus, engraver",
+          "Dwight, Jonathan, 1858-1929, former owner. DSI",
+          "Tucker, Marcia Brady, former owner. DS"
+        ],
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "vlyssisaldrovand11599aldr",
+        "publisher": "Bononiae : Apud Franciscum de Franciscis Senensem",
+        "title": "Vlyssis Aldrovandi philosophi ac medici Bononiensis historiam naturalem in gymnasio Bononiensi profitentis, Ornithologiae, hoc est, De avibus historiae libri XII ... : cum indice septendecim linguarum copiosissimo"
+      },
+      {
+        "creator": "Gifford, George, d. 1620",
+        "date": "1599-01-01T00:00:00Z",
+        "identifier": "sermonsuponwhole00gif",
+        "publisher": "London : Printed by Richard Field and Felix Kingston",
+        "title": "Sermons upon the whole boke of the Revelation"
+      }
+    ]
+  },
+  {
+    "item_id": "V3JZK3",
+    "query": "mediatype:texts AND year:1538 AND (creator:\"Schon\" OR title:\"Schon\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1538+AND+%28creator%3A%22Schon%22+OR+title%3A%22Schon%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Apuleius; Johann Sieder",
+        "date": "1538-01-01T00:00:00Z",
+        "identifier": "apulgedichtevoneinemguldeneselsub",
+        "publisher": "Niedersächsische Staats- und Universitätsbibliothek Göttingen",
+        "title": "Ain Schön Lieblich, auch kurtzweylig gedichte Lutij Apuleij von ainem gulden Esel"
+      }
+    ]
+  },
+  {
+    "item_id": "Venice_1641",
+    "query": "mediatype:texts AND year:1641 AND (creator:\"Doino\" OR title:\"Doino\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1641+AND+%28creator%3A%22Doino%22+OR+title%3A%22Doino%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": [
+          "Doino, Catarino, fl. 1596-1640",
+          "Cariola, Antonio"
+        ],
+        "date": "1641-01-01T00:00:00Z",
+        "identifier": "ritrattidesermip00doin",
+        "publisher": "In Ferrara : Appresso Catarin Doino",
+        "title": "Ritratti de sermi. principi d'Este sigri. di Ferrara : con l'aggionta de loro fatti più memorabili ridotti in sommario"
+      }
+    ]
+  },
+  {
+    "item_id": "Vicenza_1491",
+    "query": "mediatype:texts AND year:1491 AND (creator:\"Achati\" OR title:\"Achati\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1491+AND+%28creator%3A%22Achati%22+OR+title%3A%22Achati%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "Wittenberg_1661",
+    "query": "mediatype:texts AND year:1661 AND (creator:\"Rhode\" OR title:\"Rhode\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1661+AND+%28creator%3A%22Rhode%22+OR+title%3A%22Rhode%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "XHZ2XV",
+    "query": "mediatype:texts AND year:1592 AND (creator:\"Vinet\" OR title:\"Vinet\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1592+AND+%28creator%3A%22Vinet%22+OR+title%3A%22Vinet%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "ZNLALU",
+    "query": "mediatype:texts AND year:1560 AND (creator:\"Frisius\" OR title:\"Frisius\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1560+AND+%28creator%3A%22Frisius%22+OR+title%3A%22Frisius%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-14",
+    "query": "mediatype:texts AND year:1494 AND (creator:\"Pacioli\" OR title:\"Pacioli\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1494+AND+%28creator%3A%22Pacioli%22+OR+title%3A%22Pacioli%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 4,
+    "candidates": [
+      {
+        "creator": "Pacioli, Luca, ca. 1445-1517",
+        "date": "1494-01-01T00:00:00Z",
+        "identifier": "ljs488",
+        "title": "Cose di geometria"
+      },
+      {
+        "creator": [
+          "Pacioli, Luca, ca. 1445-1517",
+          "Paganini, Paganinus de"
+        ],
+        "date": "1494-01-01T00:00:00Z",
+        "identifier": "A335068",
+        "publisher": "Venezia : Paganino de Paganini, 20 noviembre",
+        "title": "Su[m]ma de Arithmetica Geometria Proportioni [et] Proportionalità"
+      },
+      {
+        "creator": [
+          "Pacioli, Luca, approximately 1445-1517",
+          "Burndy Library, donor. DSI"
+        ],
+        "date": "1494-01-01T00:00:00Z",
+        "identifier": "summadearithmeti00paci",
+        "publisher": "[Venice : Paganinus de Paganinis]",
+        "title": "Su[m]ma de arithmetica geometria proportioni [et] proportionalita"
+      },
+      {
+        "creator": "Luca Pacioli",
+        "date": "1494-01-01T00:00:00Z",
+        "identifier": "sucho-id-suma-de-arithmetica-geometria-proportioni-et-proportionalita",
+        "title": "Sũma De Arithmetica Geometria Proportioni Et Proportionalita"
+      }
+    ]
+  },
+  {
+    "item_id": "bib-170",
+    "query": "mediatype:texts AND year:1526 AND (creator:\"Fine\" OR title:\"Fine\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1526+AND+%28creator%3A%22Fine%22+OR+title%3A%22Fine%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-174",
+    "query": "mediatype:texts AND year:1503 AND (creator:\"Bovelles\" OR title:\"Bovelles\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1503+AND+%28creator%3A%22Bovelles%22+OR+title%3A%22Bovelles%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-184",
+    "query": "mediatype:texts AND year:1611 AND (creator:\"Metius\" OR title:\"Metius\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1611+AND+%28creator%3A%22Metius%22+OR+title%3A%22Metius%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-220",
+    "query": "mediatype:texts AND year:1613 AND (creator:\"Witt\" OR title:\"Witt\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1613+AND+%28creator%3A%22Witt%22+OR+title%3A%22Witt%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Witt, Richard.",
+        "date": "1613-01-01T00:00:00Z",
+        "identifier": "bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+        "title": "Arithmeticall questions, ... 1613"
+      }
+    ]
+  },
+  {
+    "item_id": "bib-232",
+    "query": "mediatype:texts AND year:1527 AND (creator:\"Wolf\" OR title:\"Wolf\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1527+AND+%28creator%3A%22Wolf%22+OR+title%3A%22Wolf%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-263",
+    "query": "mediatype:texts AND year:1558 AND (creator:\"Forcadel\" OR title:\"Forcadel\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1558+AND+%28creator%3A%22Forcadel%22+OR+title%3A%22Forcadel%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-268",
+    "query": "mediatype:texts AND year:1625 AND (creator:\"Marolois\" OR title:\"Marolois\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1625+AND+%28creator%3A%22Marolois%22+OR+title%3A%22Marolois%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-3",
+    "query": "mediatype:texts AND year:1562 AND (creator:\"Bullant\" OR title:\"Bullant\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1562+AND+%28creator%3A%22Bullant%22+OR+title%3A%22Bullant%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 0,
+    "candidates": []
+  },
+  {
+    "item_id": "bib-37",
+    "query": "mediatype:texts AND year:1639 AND (creator:\"Bourdin\" OR title:\"Bourdin\")",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1639+AND+%28creator%3A%22Bourdin%22+OR+title%3A%22Bourdin%22%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "creator": "Pierre Bourdin",
+        "date": "1639-01-01T00:00:00Z",
+        "identifier": "bub_gb_Cet6utUmXigC",
+        "publisher": "Apud Petrum Billaine, via Jacobea, sub signo Bonae Fidei",
+        "title": "Prima geometriae elementa ad vsum Academiae Mathematicae Collegij Claromontani Societatis Iesu, Parisijs Petrus Bourdin"
+      }
+    ]
+  },
+  {
+    "item_id": "s.l_1650",
+    "query": "mediatype:texts AND year:1650 AND (title:Euclid* OR title:Theodos*)",
+    "url": "https://archive.org/advancedsearch.php?q=mediatype%3Atexts+AND+year%3A1650+AND+%28title%3AEuclid%2A+OR+title%3ATheodos%2A%29&output=json&rows=30&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=publisher",
+    "num_found": 1,
+    "candidates": [
+      {
+        "date": "1650-01-01T00:00:00Z",
+        "identifier": "bub_gb_8yiI-pgX2ZYC",
+        "title": "Serenissimo principi Emmanueli Theodosio cardinali Bullonio ode quod acceptam nuper a summo pontifice purpuram sibi, meritisque suis vnice debeat"
+      }
+    ]
+  }
+]

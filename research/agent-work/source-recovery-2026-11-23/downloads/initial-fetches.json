@@ -1,0 +1,57 @@
+[
+  {
+    "key": "E7J0Y4-metadata",
+    "url": "https://archive.org/metadata/bub_gb_Pis8AAAAcAAJ",
+    "bytes": 5439,
+    "path": "agent-work/source-recovery-2026-11-23/downloads/E7J0Y4-metadata.json",
+    "content_type": "application/json"
+  },
+  {
+    "key": "E7J0Y4-text",
+    "url": "https://archive.org/download/bub_gb_Pis8AAAAcAAJ/bub_gb_Pis8AAAAcAAJ_djvu.txt",
+    "bytes": 300062,
+    "path": "agent-work/source-recovery-2026-11-23/downloads/E7J0Y4-text.txt",
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "key": "bib-14-metadata",
+    "url": "https://archive.org/metadata/summadearithmeti00paci",
+    "bytes": 117361,
+    "path": "agent-work/source-recovery-2026-11-23/downloads/bib-14-metadata.json",
+    "content_type": "application/json"
+  },
+  {
+    "key": "N000JX-metadata",
+    "url": "https://archive.org/metadata/bub_gb_7FrFC_vNDf8C",
+    "bytes": 5297,
+    "path": "agent-work/source-recovery-2026-11-23/downloads/N000JX-metadata.json",
+    "content_type": "application/json"
+  },
+  {
+    "key": "MorisS-21-4-metadata",
+    "url": "https://archive.org/metadata/bub_gb_yKNvuZphg-8C",
+    "bytes": 5273,
+    "path": "agent-work/source-recovery-2026-11-23/downloads/MorisS-21-4-metadata.json",
+    "content_type": "application/json"
+  },
+  {
+    "key": "MorisS-18-3-manifest",
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8626205q/manifest.json",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "MorisS-25-4-manifest",
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8626199f/manifest.json",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "MorisS-8-2-manifest",
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k681999/manifest.json",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "MorisS-8-3-manifest",
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8626269n/manifest.json",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

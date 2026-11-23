@@ -1,0 +1,2268 @@
+[
+  {
+    "item_id": "66HH5T",
+    "bibliography": {
+      "author_or_editor": "Henri Guenon",
+      "city": "Paris",
+      "format": "8",
+      "key": "66HH5T",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Pratique nouvelle et universelle de la perspective sur les seules parties égales du compas de proportion, sans y adjouster aucune ligne d'optique",
+      "ustc_id": "6028505",
+      "year": "1640"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "70Q8M8",
+    "bibliography": {
+      "author_or_editor": "Thomas Bradwardine, Pedro Ciruelo",
+      "city": "Paris",
+      "format": "4",
+      "key": "70Q8M8",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Breve compendium artis geometrie",
+      "ustc_id": "201284",
+      "year": "1495"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "absent",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "77RUJE",
+    "bibliography": {
+      "author_or_editor": "Samuel Marolois",
+      "city": "The Hague",
+      "format": "2",
+      "key": "77RUJE",
+      "language": "LATIN",
+      "notes": "This work was\nreprinted often, among the years of publication are 1628, 1638, 1647 and 1662;\nit appeared in Dutch, German, French, and Latin separately and as part of\nMarolois’s Opera mathematical Œuvres mathematiques which appeared from\n1614 onwards. There is some language confusion in several of the editions\ntheir title page being in one language and the main text in another.",
+      "short_title": "Perspective contenant la theorie, et practique, d'icelle",
+      "ustc_id": "1021274",
+      "year": "1614"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "8DP4C1",
+    "bibliography": {
+      "author_or_editor": "Pietro Antonio Cataldi",
+      "city": "Bologna",
+      "format": "",
+      "key": "8DP4C1",
+      "language": "ITALIAN",
+      "notes": "No digital scan found for 1613, only 1620. So I [Max] saw no possiblity to complete the entries. ",
+      "short_title": "I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica",
+      "ustc_id": "",
+      "year": "1613"
+    },
+    "state": "preserved_exact_witness",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "The first six books of Euclid’s Elements reduced to practice.",
+      "title": "I primi sei libri de gl’Elementi d’Euclide ridotti alla Prattica"
+    },
+    "source_copies": [
+      {
+        "copyright": "Public Domain",
+        "image_available": true,
+        "key": "8DP4C1",
+        "note": "",
+        "scan": "https://archive.org/details/bub_gb_Z1loGbRbHdsC/page/n3/mode/2up",
+        "shelf_mark": "Edition from 1620",
+        "title_page_img": "8dp4c1_tp_4gurw7.jpg",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "Barcelona_1698",
+    "bibliography": {
+      "author_or_editor": "Francisco Larrando de Mauleón",
+      "city": "Barcelona",
+      "format": "",
+      "key": "Barcelona_1698",
+      "language": "SPANISH",
+      "notes": "",
+      "short_title": "[Libro primero- sexto) de los elementos geometricos",
+      "ustc_id": "5056679",
+      "year": "1698"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Libro primero (- sexto) de los Elementos Geometricos de Euclides ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Barcelona_1698",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Beijing_1607",
+    "bibliography": {
+      "author_or_editor": "Xu Guangqi, Matteo Ricci",
+      "city": "Beijing",
+      "format": "",
+      "key": "Beijing_1607",
+      "language": "CHINESE",
+      "notes": "https://www.google.com/books/edition/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC/EtcM0QEACAAJ",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1607"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "",
+      "title": "幾何原本"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Beijing_1607",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Beijing_1611",
+    "bibliography": {
+      "author_or_editor": "Xu Guangqi, Matteo Ricci",
+      "city": "Beijing",
+      "format": "",
+      "key": "Beijing_1611",
+      "language": "CHINESE",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1611"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "",
+      "title": "幾何原本"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Beijing_1611",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Beijing_1629",
+    "bibliography": {
+      "author_or_editor": "Xu Guangqi, Matteo Ricci, Li Zhizao",
+      "city": "Beijing",
+      "format": "",
+      "key": "Beijing_1629",
+      "language": "CHINESE",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1629"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "",
+      "title": "天學初函"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Beijing_1629",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Brussels_1701",
+    "bibliography": {
+      "author_or_editor": "Sebastián Fernández de Medrano",
+      "city": "Brussels",
+      "format": "8",
+      "key": "Brussels_1701",
+      "language": "SPANISH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1701"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "EN BRUSELAS. En Casa de LAMBERTO MARCHANT\nMercader de Libros al Buen Pastor. CON PRIVILEGIO.",
+      "title": "LOS SEIS PRIMEROS LIBROS, ONZE, Y DOZE, DE LOS ELEMENTOS GEOMETRICOS DEL FAMOSO PHILOSOPHO\nEUCLIDES MEGARENSE, Amplificado de nuevas Demonstraciones, Por el Sargento General de Batalla Don SEBASTIAN FERNANDEZ DE MEDRANO, Director de la Academia Real y Militar de los Payses-Bajos. Y que Dirije Al Exmo. Señor Marques de BEDMAR, y de ASSENTAR, &c."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Brussels_1701",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Cambridge_1665",
+    "bibliography": {
+      "author_or_editor": "Georges Fournier",
+      "city": "Cambridge",
+      "format": "12",
+      "key": "Cambridge_1665",
+      "language": "LATIN",
+      "notes": "digital copy exist, but doesn;t contain title page...",
+      "short_title": "Euclidis sex primi Elementorum geometricorum libri, commodiùs demonstrati. A.P. Georg. Fournier è societate Jesu. Accesserunt elementa astronomica, ubi Theodosii Tripolitæ sphæricorum libri tres, & universa triangulorum resolutio demonstrantur per Johannem Baptistam Duhamel, Mathesews Professorem.",
+      "ustc_id": "3083853",
+      "year": "1665"
+    },
+    "state": "preserved_exact_witness",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "CANTABRIGIÆ, Excudebat J. Field, impensis Edwardi Story, MDCLXV.",
+      "title": "EUCLIDIS SEX PRIMI ELEMENTORUM GEOMETRI-\nCORVM LIBRI, Commodiùs demonstrati. A. P. GEORG. FOURNIER è societate JESU. Accesserunt Elementa Astronom-ica, ubi Theodosii Tripolitæ Sphæricorum libri tres, & universa triangulorum resolutio demonstrantur per Johannem Baptistam Duhamel, Matheseωs Professorem. Editio prioribus auctior atq; castigatior."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Cambridge_1665",
+        "note": "",
+        "scan": "https://www.proquest.com/docview/2240970758",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      },
+      {
+        "copyright": "",
+        "image_available": true,
+        "key": "Cambridge_1665",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "Cambridge_1665_tp_alt.jpeg",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "E7J0Y4",
+    "bibliography": {
+      "author_or_editor": "Pierre Forcadel",
+      "city": "Paris",
+      "format": "4",
+      "key": "E7J0Y4",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Le second livre de l'arithmetique ",
+      "ustc_id": "23228",
+      "year": "1556"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "FA6MQ0",
+    "bibliography": {
+      "author_or_editor": "Robert Recorde",
+      "city": "London",
+      "format": "4",
+      "key": "FA6MQ0",
+      "language": "ENGLISH",
+      "notes": "",
+      "short_title": "The Pathway to Knowledg, containing the First Principles of Geometrie",
+      "ustc_id": "504669",
+      "year": "1551"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "The pathway to KNOWLEDG, CONTAINING THE FIRST PRINciples of Geometrie, as they may moste aptly be applied vnto practise, bothe for vse of instrumentes Geometricall, and astronomicall and also for proiection of plattes in euerye kinde, and therfore much necessary for all sortes of men.\n\nGeometries verdicte\nAll fresshe fine wittes by me are filed,\nAll grosse dull wittes wishe me exiled:\nThoughe no mannes witte reiect will I,\nYet as they be, I wyll them trye."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "FA6MQ0",
+        "note": "",
+        "scan": "https://www.proquest.com/docview/2240870412/99850882",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "Florence_1690",
+    "bibliography": {
+      "author_or_editor": "Vincenzio Viviani",
+      "city": "Florence",
+      "format": "12",
+      "key": "Florence_1690",
+      "language": "ITALIAN",
+      "notes": "",
+      "short_title": "Elementi piani, e solidi agl'illustrissimi sig. dell'Accademia de' nobili",
+      "ustc_id": "1720908",
+      "year": "1690"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "Vol. 1: IN FIRENZE, Da Cesare, e Francesco Bindi. 1690.\nPer il Carlieri all’Insegna di S. Luigi. Con Licenza de’ Superiori.\nVol. 2: IN FIRENZE, Per Cesare, e Francesco Bindi 1690. E si vende all’Insegna di San Luigi Con licenza de’ Super.",
+      "title": "Vol. 1: ELEMENTI PIANI, E SOLIDI D’EVCLIDE AGL’-ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI.\nVol. 2: QVINTO LIBRO DEGLI ELEMENTI D’EVCLIDE, OVVERO SCIENZA VNIVERSALE DELLE PROPORZIONI SPIEGATA COLLA DOTTRINA DEL GALILEO, Con nuov’ordine\ndistesa, e pubblicata da Vincenzio Viviani ultimo suo Discepolo."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Florence_1690",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Hardy-4",
+    "bibliography": {
+      "author_or_editor": "Claude Hardy",
+      "city": "Paris",
+      "format": "",
+      "key": "Hardy-4",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil",
+      "ustc_id": "6041292",
+      "year": "1643"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Paris, chez Robert Sara, 1643",
+      "title": "La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Hardy-4",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Hardy-5",
+    "bibliography": {
+      "author_or_editor": "Claude Hardy",
+      "city": "Paris",
+      "format": "",
+      "key": "Hardy-5",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict",
+      "ustc_id": "6028221",
+      "year": "1644"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Hardy-5",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Hardy-6",
+    "bibliography": {
+      "author_or_editor": "Claude Hardy",
+      "city": "Paris",
+      "format": "",
+      "key": "Hardy-6",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne",
+      "ustc_id": "6030807",
+      "year": "1641"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Hardy-6",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Kiel_Hamburg_and_Leipzig_1697",
+    "bibliography": {
+      "author_or_editor": "Samuel Reyher",
+      "city": "Hamburg, Leipzig",
+      "format": "4",
+      "key": "Kiel_Hamburg_and_Leipzig_1697",
+      "language": "GERMAN",
+      "notes": "",
+      "short_title": "Samuel Reyhers, Icti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutscher Sprache vorgestellter Euclides, Dessen VI. erste Bücher auf sonderbahre Art, Mit Algebraischen Zeichen, also eingerichtet sind, daß man derselben Beweise auch in andern Sprachen gebrauchen kan",
+      "ustc_id": "2646026",
+      "year": "1697"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "Kiel, Bey Benjamin Schillern, in Hamburg und Leipzig zu bekommen, Jm Jahr 1697.",
+      "title": "Samuel Reyhers, JCti, Bey der Hoch-Fürstl. Holst. Universität Codic. und Mathematum Prof. In Teutscher Sprache vorgestellter EUCLIDES, Dessen VI. erste Bücher auf sonderbahre Art, Mit Algebraischen Zeichen, also eingerichtet sind, daß man derselben Beweise auch in andern Sprachen gebrauchen kan."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Kiel_Hamburg_and_Leipzig_1697",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Lausanne_1683",
+    "bibliography": {
+      "author_or_editor": "Claude-François Milliet Dechales",
+      "city": "Lausanne",
+      "format": "12",
+      "key": "Lausanne_1683",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Les Élémens d'Euclide, expliquez d'une manière nouvelle …  par le P. Claude-François Milliet-Dechales",
+      "ustc_id": "6124211",
+      "year": "1683"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A LAUSANNE, Chez DAVID GENTIL. M. DC. LXXXIII.",
+      "title": "LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Lausanne_1683",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Leipzig_1607",
+    "bibliography": {
+      "author_or_editor": "Christoph Meurer",
+      "city": "Leipzig",
+      "format": "8",
+      "key": "Leipzig_1607",
+      "language": "LATIN",
+      "notes": "no copies according to EiP",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1607"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "LIPSIAE, Excudebat Abraham Lamberg, An. 1607.",
+      "title": "EVCLIDIS OPTICA & CATOPTRICA, Cum Programmate CHRISTOPHORI MEURERI D. Mathematum Professoris."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Leipzig_1607",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "London_1703",
+    "bibliography": {
+      "author_or_editor": "Claude-François Milliet Dechales, Reeve Williams",
+      "city": "London",
+      "format": "12",
+      "key": "London_1703",
+      "language": "ENGLISH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1703"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "LONDON; Printed for A. Lea, Globemaker, at the Atlas and Hercules in Cheap-side, near Friday-street, 1703.",
+      "title": "THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of each PROPOSI-TION In all the Parts of the MATHEMATICKS. By Claude Francois Milliet D’Chales, a Jesuite. Done out of FRENCH, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of EVCLID, By Reeve Williams, Philomath."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "London_1703",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Lyon_1646",
+    "bibliography": {
+      "author_or_editor": "Pierre Le Mardelé",
+      "city": "Lyon",
+      "format": "8",
+      "key": "Lyon_1646",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1646"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A LYON, Chez SIMON RIGAVD, Marchand Libraire, ruë Merciere, à l’Escu de Venize. M. DC. XLVI.",
+      "title": "LES QVINZE LIVRES DES ELEMENTS GEOMETRIQVES D’EVCLIDE MEGARIEN. Traduits de Grec en François, & augmentez de plusieurs figures & demonstrations, auec la correction des erreurs commises és autres traductions. Dediez à MONSEIGNEVR l’Illustrissime & Reuerendissime CARDINAL de Lyon. Par PIERRE MARDELÉ Professeur és Mathematiques."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Lyon_1646",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Lyon_1660",
+    "bibliography": {
+      "author_or_editor": "Claude-François Milliet Dechales",
+      "city": "Lyon",
+      "format": "18",
+      "key": "Lyon_1660",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1660"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "LVGDVNI, Apud BENEDICTVM CORAL, in vico Mer-catorio. M. DC. LX. Cum Priuilegio Regis.",
+      "title": "EVCLIDIS ELEMENTORVM Libri octo. Ad faciliorem captum accommodati. AVCTORE P. CLAVDIO FRANCISCO MILLIET\nDECHALES, Camberiensi Societ. IESV."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Lyon_1660",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-15-2",
+    "bibliography": {
+      "author_or_editor": "Claude Hardy",
+      "city": "Paris",
+      "format": "",
+      "key": "MorisS-15-2",
+      "language": "FRENCH",
+      "notes": "https://catalogue.bnf.fr/ark:/12148/cb39315281x",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1638"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Réfutation de la manière de trouver un quarré égal au cercle"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-15-2",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-18-3",
+    "bibliography": {
+      "author_or_editor": "Antoine de Lalouvère",
+      "city": "",
+      "format": "",
+      "key": "MorisS-18-3",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1659"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "PROPOSITIO TRIGESIMA SEXTA.\n\nExcerpta ex quarto libro de Cycloide Antonii Laloveræ nondum\nquidem edito, viris tamen doctrina & fide insignibus ante\naliquot menses communicato."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-18-3",
+        "note": "",
+        "scan": "https://gallica.bnf.fr/ark:/12148/btv1b8626205q",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-21-4",
+    "bibliography": {
+      "author_or_editor": "Marin Mersenne",
+      "city": "Paris",
+      "format": "",
+      "key": "MorisS-21-4",
+      "language": "FRENCH",
+      "notes": "https://catalogue.bnf.fr/ark:/12148/cb33629088n",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1634"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "A Paris Chez Jacques Villery, ruë Clopin à l'Escu de France, & au coin de la ruë Dauphine, aux Trois perruques. M. DC. XXXIIII.",
+      "title": "Traité des mouvemens, et de la cheute des corps pesans, & et de la proportion de leurs differentes vitesses. Dans lequel l'on verra plusieurs experiences tres-exactes."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-21-4",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-25-4",
+    "bibliography": {
+      "author_or_editor": "Blaise Pascal",
+      "city": "",
+      "format": "",
+      "key": "MorisS-25-4",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1658"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "HISTORIA TROCHOIDIS\nsiue Cycloidis, Gallicè, la Roulette.\n\nIn qua narratur quibus gradibus ad intimam illius lineae\nnaturam cognoscendam peruentum sit."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-25-4",
+        "note": "",
+        "scan": "https://gallica.bnf.fr/ark:/12148/btv1b8626199f",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-7-1",
+    "bibliography": {
+      "author_or_editor": "Jacques Buot",
+      "city": "Paris",
+      "format": "",
+      "key": "MorisS-7-1",
+      "language": "FRENCH",
+      "notes": "https://catalogue.bnf.fr/ark:/12148/cb301766003",
+      "short_title": "Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigles de l'arithmétique",
+      "ustc_id": "6040983",
+      "year": "1647"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Paris, Melchior Mondière, 1647",
+      "title": "Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigles de l'arithmétique... par J. Buot, de Laigle"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-7-1",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-8-2",
+    "bibliography": {
+      "author_or_editor": "Gérard Desargues",
+      "city": "Paris",
+      "format": "",
+      "key": "MorisS-8-2",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage",
+      "ustc_id": "6033482",
+      "year": "1636"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-8-2",
+        "note": "",
+        "scan": "https://gallica.bnf.fr/ark:/12148/bpt6k681999",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "MorisS-8-3",
+    "bibliography": {
+      "author_or_editor": "Gérard Desargues",
+      "city": "Paris",
+      "format": "",
+      "key": "MorisS-8-3",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan",
+      "ustc_id": "6040449",
+      "year": "1639"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "1639. AVEC PRIVILEGE.\nBROVILLON PROIECT D’VNE ATTEINTE AVX\neuénemens des rencontres du Cone auec vn Plan, Par L, S, G, D, L."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "MorisS-8-3",
+        "note": "",
+        "scan": "https://gallica.bnf.fr/ark:/12148/btv1b8626269n",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "N000JX",
+    "bibliography": {
+      "author_or_editor": "Pedro Ciruelo",
+      "city": "Alcala",
+      "format": "2",
+      "key": "N000JX",
+      "language": "LATIN",
+      "notes": "Listed as part of the library of Elie Vinet (Desgraves, Louis. Élie Vinet humaniste de Bordeaux :  1509-1587, vie, bibliographie, correspondance, bibliothèque. Travaux d’Humanisme et Renaissance 156. Droz [diffusion Minard] [diffusion Champion], 1977. http://gallica.bnf.fr/ark:/12148/bpt6k5620, p. 157)",
+      "short_title": "Cursus quattuor mathematicarum artium liberalium",
+      "ustc_id": "335713",
+      "year": "1516"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Cursus quattuor mathematica-\nrum artium liberalium quas recollegit atque correxit\nmagister Petrus Ciruelus Darocensis theologus\nsimul & philosophus."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "https://books.google.com/books?id=mHuuR9GTpVoC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "http://bdh-rd.bne.es/viewer.vm?id=0000079001&page=1",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "https://books.google.com/books?id=Vw7LmBrKluIC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "http://hdl.handle.net/2027/ucm.5316862961",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "http://fondosdigitales.us.es/fondos/libros/715",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "N000JX",
+        "note": "",
+        "scan": "http://bib.cervantesvirtual.com/FichaObra.html?Ref=http%3A%2F%2Ffondosdigitales.us.es%2Ffondos%2Flibros%2F715%2F&portal=303",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "Naples_1702",
+    "bibliography": {
+      "author_or_editor": "Porpora",
+      "city": "Naples",
+      "format": "8",
+      "key": "Naples_1702",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1702"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "NEAPOL 1702 APVD CAROLVM PORPORA",
+      "title": "EVCLIDIS ELEMENTA ex Traditione Federici Commandini"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Naples_1702",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "OT231L",
+    "bibliography": {
+      "author_or_editor": "Hans Vredeman de Vries",
+      "city": "Antwerp",
+      "format": "2",
+      "key": "OT231L",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Scenographiae, sive perspectivae",
+      "ustc_id": "409189",
+      "year": "1560"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "absent",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "Paris_1521",
+    "bibliography": {
+      "author_or_editor": "Johannes de Sacrobosco",
+      "city": "Paris",
+      "format": "2",
+      "key": "Paris_1521",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Parisiensis Academiae illustratus, cum compositione annuli astronomici et geometria",
+      "ustc_id": "145470",
+      "year": "1521"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "PARISIIS. Vænit apud Simonem Colinæum, e regione scholæ Decretorum. 1521",
+      "title": "TEXTVS  DE  SPHÆRA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADditione (quantum necessarium est) commentarioque, ad vtilitatem studentium philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1521",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1534",
+    "bibliography": {
+      "author_or_editor": "Johannes de Sacrobosco",
+      "city": "Paris",
+      "format": "2",
+      "key": "Paris_1534",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1534"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "PARISIIS Vænit apud Simonem Colinæum. 1534",
+      "title": "TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:\nINTRODVCTORIA ADDITIONE (QVANtum necessarium est) commentarióque, ad vtilitatem studentium Philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1534",
+        "note": "",
+        "scan": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1534a",
+    "bibliography": {
+      "author_or_editor": "Johann Vögelin",
+      "city": "Paris",
+      "format": "",
+      "key": "Paris_1534a",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1534"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "PARISIIS\nApud Christianum Wechelum sub scuto Basiliensi.\nAnno M. D. XXXIIII.",
+      "title": "ELEMENTALE GEOMETRI\nCVM, EX EUCLIDIS GEOMETRIA, á IONNE Vægelin, Hayl-\npronensi, ad omnium Mathematices studiosorum utilitatem\ndecerptum . : ."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1534a",
+        "note": "",
+        "scan": "https://www.google.com/books/edition/Elementale_geometricum_ex_Euclidis_geome/175Y7ym3ricC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1545",
+    "bibliography": {
+      "author_or_editor": "Pierre de la Ramée",
+      "city": "Paris",
+      "format": "8",
+      "key": "Paris_1545",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Elementa mathematica",
+      "ustc_id": "200620",
+      "year": "1545"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "PARISIIS. Apud Lud. Grandinum, è regione gymnasij Mar-iani sub signo galli. 1545.",
+      "title": "Euclides."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1545",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1552",
+    "bibliography": {
+      "author_or_editor": "Pierre de Montdoré",
+      "city": "Paris",
+      "format": "4",
+      "key": "Paris_1552",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1552"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "LVTETIAE, Apud Vascosanum, uia Iacobæa ad insigne Fontis. M. D. LII. CVM PRIVILEGIO.",
+      "title": "Euclidis elementorum LIBER DECIMVS, PETRO Montaureo interprete. Ad Ioannem Bellaïum Cardinalem."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1552",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1602",
+    "bibliography": {
+      "author_or_editor": "François de Foix-Candale",
+      "city": "Paris",
+      "format": "2",
+      "key": "Paris_1602",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1602"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "LVTETIAE PARISIORVM, ANNO 1602.",
+      "title": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIAM, E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA, ADIMPLETIS PRAETER\nMAIORVM SPEM, QVAE HACTEnus deerant, solidorum regu-larium conferentijs ac inscriptionibus. Accessit decimussextus liber, ac solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori editioni quodammodo polliciti, de componendorum, inscribendo-rum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. FRANCISCO FLVSSATE CAN-DALLA. AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM REGEM."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1602",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1626a",
+    "bibliography": {
+      "author_or_editor": "Marin Mersenne (?)",
+      "city": "Paris",
+      "format": "8",
+      "key": "Paris_1626a",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1626"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "",
+      "title": "ELEMENTORVM EVCLIDIS LIBRI XVI. CVM ADDITION-IBVS MAVROLYCI ET CANDALLÆ. ET OPTICORVM LIBRI V."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1626a",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1626b",
+    "bibliography": {
+      "author_or_editor": "",
+      "city": "Paris",
+      "format": "6",
+      "key": "Paris_1626b",
+      "language": "LATIN",
+      "notes": "Paris 1626a in EiP; no copies according to EiP",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1626"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Lutetiae, ex oicina Rob. Stephani. M. DC. XXVI. Cum privilegio regis",
+      "title": "Theodosii, Menelai et Mavrolyci sphærica. Ad D. D. De Frenicle, in omni genere litteraturæ versatißimum"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1626b",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1630",
+    "bibliography": {
+      "author_or_editor": "Denis Henrion",
+      "city": "Paris",
+      "format": "8",
+      "key": "Paris_1630",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion",
+      "ustc_id": "6003127",
+      "year": "1630"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A PARIS, Chez SAMVEL THIBOVST, au Palais en la gallerie des Prisonniers. M. DC. XXX. Auec Priuilege du Roy.",
+      "title": "LES SIX PREMIERS LIVRES DES ELEMENS D’EVCLIDE, Extraicts & tirez de ses Oeuures Mathematiques, Traduits de Latin en François, Par D. HENRION Mathematicien."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1630",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1682",
+    "bibliography": {
+      "author_or_editor": "Claude-François Milliet Dechales",
+      "city": "Paris",
+      "format": "12",
+      "key": "Paris_1682",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Les Elemens d'Euclide expliqués par le P. Claude François Milliet Dechalles",
+      "ustc_id": "6088268",
+      "year": "1682"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A PARIS, Chez ESTIENNE MICHALLET, ruë S. Jacques, à l’Image S. Paul, proche la Fontaine Saint Severin. M. DC. LXXXII. AVEC PRIVILEGE DV ROY.",
+      "title": "LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1682",
+        "note": "",
+        "scan": "https://www.google.co.il/books/edition/LES_ELEMENS_D_EUCLIDE/N_93zzmDiRYC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Paris_1695",
+    "bibliography": {
+      "author_or_editor": "Bernard Lamy",
+      "city": "Paris",
+      "format": "12",
+      "key": "Paris_1695",
+      "language": "FRENCH",
+      "notes": "https://catalogue.bnf.fr/ark:/12148/cb30730879p",
+      "short_title": "Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône",
+      "ustc_id": "6101501",
+      "year": "1695"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Paris_1695",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Rome_1629",
+    "bibliography": {
+      "author_or_editor": "Christopher Clavius, Christoph Grienberger",
+      "city": "Rome",
+      "format": "12",
+      "key": "Rome_1629",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1629"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "ROMAE, Apud Hæredem Bartholomæi Zannetti. 1629.\nSuperiorum permissu.",
+      "title": "EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM\nLibri cum parte Vndecimi Ex maioribus CLAVII Commentariis in commodiorem formam contracti. RERVMQ. MATHEMATI-CARVM CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV OPUSCVLVM PRIMVM."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Rome_1629",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Rouen_1649",
+    "bibliography": {
+      "author_or_editor": "Denis Henrion",
+      "city": "Rouen",
+      "format": "8",
+      "key": "Rouen_1649",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Les quinze livres des éléments, , traduicts de latin en françois par D. Henrion",
+      "ustc_id": "6811239",
+      "year": "1649"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A ROVEN, Chez CLEMENT MALASSIS, prés le grand Portail nostre Dame. M. DC. XLIX.",
+      "title": "LES QVINZE LIVRES DES ELEMENTS D’EVCLIDE. Traduicts de Latin en François: Par D. HENRION Mathematicien. CINQVIESME EDITION. Reueuë, corrigée, & de beaucoup augmentée"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Rouen_1649",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Rouen_and_Paris_1677",
+    "bibliography": {
+      "author_or_editor": "Denis Henrion",
+      "city": "Rouen, Paris",
+      "format": "8",
+      "key": "Rouen_and_Paris_1677",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1677"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "A Rouen, & se vend à Paris, chez Jean d’Houry, au bout du Pont-Neuf, sur le quay des Augustins, à l’image de S. Jean. M. DC. LXXVII",
+      "title": "Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathematicien. Derniere edition. Reveuë et augmentée de plusieurs figures, et du Livre des Donnez du même Auteur."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Rouen_and_Paris_1677",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Rouen_and_Paris_1685",
+    "bibliography": {
+      "author_or_editor": "Denis Henrion",
+      "city": "Rouen, Paris",
+      "format": "8",
+      "key": "Rouen_and_Paris_1685",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Les quinze livres des Elemens geometriques d'Euclide; et son Livre des donnez avec des commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes, et un Traité sommaire de l'algebre par le Sieur Henrion.",
+      "ustc_id": "3142241",
+      "year": "1685"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "[Vol. 1] Imprimez à Roüen, & se vendent A PARIS, Chez\nJ. JOMBERT, prês des Augustins, à l’Image Notre Dame. M. DC. LXXXV.\n[Vol. 2] Imprimez à Roüen, & se vendent A PARIS, Chez J. JOMBERT, prês des Augustins, à l’Image Notre-Dame. M. DC. LXXXV.",
+      "title": "[Vol. 1]: LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.\n[Vol. 2]: LES QUINZE LIVRES DES ELEMENS GEOMETRIQUES D’EUCLIDE, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes. Par le Sieur HENRION. TOME II."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Rouen_and_Paris_1685",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Strasbourg_1529",
+    "bibliography": {
+      "author_or_editor": "Johann Vögelin",
+      "city": "Strasbourg",
+      "format": "",
+      "key": "Strasbourg_1529",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Elementale geometricum, ex Euclidis geometria",
+      "ustc_id": "710249",
+      "year": "1529"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "ARGENTORATI, apud Christianum\nEgenolphum. An. M.D.XXIX.",
+      "title": "ELEMEN-\nTALE GEOMETRICVM, EX EVCLI-\ndis Geometria, à Ioanne Vœgelin, Haylpronensi,\nad omnium Mathematicæ studiosorum\nutilitatem decerptum.\nGERARDVS NOVIOMAGVS\nLectori:\nQuid punctum, quid linea, circulus, angulus, orbis\nDesignet; paucis haec elementa docent.\nSydereos cursus hinc disces; ut venerere\nPatrem, qui terras condidit, astra, polos."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Strasbourg_1529",
+        "note": "",
+        "scan": "https://www.google.com/books/edition/Elementale_geometricum/mN9RAAAAcAAJ",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Strasbourg_1529",
+        "note": "",
+        "scan": "https://search.proquest.com/docview/2090320510",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "Strasbourg_1599",
+    "bibliography": {
+      "author_or_editor": "Conrad Dasypodius (?)",
+      "city": "Strasbourg",
+      "format": "8",
+      "key": "Strasbourg_1599",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1599"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "ARGENTORATI TYPIS IOsiæ Rihelij, per Andream Rietschium. Anno 1599.",
+      "title": "ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΠΡΩΤΟΝ. EVCLIDIS ELE-\nMENTVM primum. PRO ACADEMIA ARgentinensi."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Strasbourg_1599",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "V3JZK3",
+    "bibliography": {
+      "author_or_editor": "Erhard Schön",
+      "city": "Nuremberg",
+      "format": "4",
+      "key": "V3JZK3",
+      "language": "GERMAN",
+      "notes": "",
+      "short_title": "Unnderweissung der proportzion unnd stellung der possen, liegent unnd stehend ab gestolen wie man das vor augen sicht in dem puchlein fur die jungenu geselenn unnd jungen zu unntherrichtung die zu der kunst lieb thragenn und in denn truck gepracht.1538.",
+      "ustc_id": "701822",
+      "year": "1538"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "Venice_1482",
+    "bibliography": {
+      "author_or_editor": "Erhard Ratdolt",
+      "city": "Venice",
+      "format": "2",
+      "key": "Venice_1482",
+      "language": "LATIN",
+      "notes": "Erhard Rathold edited the Campano da Novara edition and published it.",
+      "short_title": "Preclarissimus liber elementorum Euclidis perspicacissimi, in artem geometrie incipit quam foelicissime",
+      "ustc_id": "",
+      "year": "1482"
+    },
+    "state": "preserved_exact_witness",
+    "source_status": "absent",
+    "transcription": {
+      "imprint": "Opus elementorú euclidis megarensis in geometria arté In id quoqz Lampa/ni pspicacissimi Lómentationes finiút. Erbardus ratdolt Augustensis impressor solertissimus. venetiis imressit. Anno salutis V/I.cccc.lxxxii. Octavis. Lalen. Jun. Lector Vale.",
+      "title": "Preclarissimum opus Elementorum Euclidis megarensis, in artem geometrie incipit quamfoelicissime"
+    },
+    "source_copies": [
+      {
+        "copyright": "Public Domain",
+        "image_available": true,
+        "key": "Venice_1482",
+        "note": "",
+        "scan": "https://archive.org/details/preclarissimusli00eucl/page/n1/mode/2up",
+        "shelf_mark": "",
+        "title_page_img": "venice_1482_tp_w3rhuz.jpg",
+        "volume": ""
+      },
+      {
+        "copyright": "Public domain https://www.hathitrust.org/the-collection/search-access/access-use-policy/#pd",
+        "image_available": true,
+        "key": "Venice_1482",
+        "note": "",
+        "scan": "https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t3vt3074v&seq=7",
+        "shelf_mark": "",
+        "title_page_img": "Venice_1482_tp_alt.jpeg",
+        "volume": ""
+      },
+      {
+        "copyright": "Public domain",
+        "image_available": false,
+        "key": "Venice_1482",
+        "note": "",
+        "scan": "https://archive.org/details/OEXV231RES/page/n7/mode/2up",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "unknown",
+        "image_available": false,
+        "key": "Venice_1482",
+        "note": "",
+        "scan": "https://archive.org/details/gri_000033125009354198/mode/2up",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "CC BY 4.0 (NOSCEMUS)",
+        "image_available": false,
+        "key": "Venice_1482",
+        "note": "Transkribus: Euclides & Campanus, Johannes - Elementa. Venice 1482.pdf",
+        "scan": "https://app.transkribus.org/sites/noscemus/doc/911544?colId=88639",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "Venice_1641",
+    "bibliography": {
+      "author_or_editor": "Caterino Doino",
+      "city": "Venice",
+      "format": "12",
+      "key": "Venice_1641",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1641"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "VENETIIS M.D. C.XLI. APVD TVRRINVM.",
+      "title": "EVCLIDIS ELEMENTORVM Libri VI Ad Per Illm. et Eccum. D.\nD. Ioannem Libiolam Philosophum. ac Medicum. insignum:"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Venice_1641",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Vicenza_1491",
+    "bibliography": {
+      "author_or_editor": "Leonardo Achati",
+      "city": "Vicenza",
+      "format": "2",
+      "key": "Vicenza_1491",
+      "language": "LATIN",
+      "notes": "We don't have the title page, and from the wording of the title we do have, I suspect there is no title page� The EiP title is: Preclarissimus liber elementorum Euclidis perspicacissimi: in artem Geometrie incipit quamfœlicissime:",
+      "short_title": "",
+      "ustc_id": "-",
+      "year": "1491"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": "?"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Vicenza_1491",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "Wittenberg_1661",
+    "bibliography": {
+      "author_or_editor": "Ambrosius Rhode",
+      "city": "Wittenberg",
+      "format": "8",
+      "key": "Wittenberg_1661",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Euclidis Elementorum Libri XIII., Succinctis & perspicuis demonstrationibus comprehensi a D. Ambrosio Rhodio Kembergensi, Mathematum Super: Professore publico in Academia Leucorea: Editio novissima, priore Correctior & Emendatior",
+      "ustc_id": "2589624",
+      "year": "1661"
+    },
+    "state": "author_verified_text_only",
+    "source_status": "author_verified_text",
+    "transcription": {
+      "imprint": "WITTEBERGÆ, Typis & impensis Jobi Wilh. Fincelij, Anno M. DC. LXI.",
+      "title": "EUCLIDIS ELEMENTORUM LIBRI XIII. Succinctis & per-\nspicuis demonstrationibus comprehensi à D. Ambrosio Rhodio, Kembergensi, Mathematum Super: Professore publico in Academia Leucorea. Editio novissima, priore Correctior & Emendatior."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "Wittenberg_1661",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "XHZ2XV",
+    "bibliography": {
+      "author_or_editor": "Elie Vinet",
+      "city": "Tournon",
+      "format": "12",
+      "key": "XHZ2XV",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Arithmetica, musica et geometria: Procli sphaera",
+      "ustc_id": "110639",
+      "year": "1592"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Michael Psellus’ Arithmetic, Music and Geometry; likewise Proclus’ Sphere, translated by Elie Vinet of Saintes.\n\nIn this latest edition there has been added a very convenient division of each book into chapters, and of the chapters into sections.\n\nFor the use of the studious youth of the Academy of Tournon of the Society of Jesus.",
+      "title": "MICHAELIS PSELLI\nARITHMETICA,\nMVSICA, ET GEO-\nMETRIA:\nItem\nPROCLI SPHÆRA,\nElia Vineto Santone interprete.\n\nAccessit in hac vltima editione singulorum librorum\nin capita, necnon capitum in sectiones\npercommoda distributio:\n\nIn vsum studiosæ Iuventutis Academiæ\nTurnoniæ Societ. IESV."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "XHZ2XV",
+        "note": "",
+        "scan": "https://books.google.fr/books?id=O71pAAAAcAAJ&hl=iw&pg=PA1#v=onepage&q&f=false",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "ZNLALU",
+    "bibliography": {
+      "author_or_editor": "Gemma Frisius, Pierre Forcadel",
+      "city": "Paris",
+      "format": "4",
+      "key": "ZNLALU",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "L'arithmetique ",
+      "ustc_id": "37755",
+      "year": "1560"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": []
+  },
+  {
+    "item_id": "bib-1",
+    "bibliography": {
+      "author_or_editor": "Charles de Bovelles",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-1",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Livre singulier et utile touchant l'art et practique de geometrie",
+      "ustc_id": "24271",
+      "year": "1542"
+    },
+    "state": "preserved_exact_witness",
+    "source_status": "missing_transcription",
+    "transcription": {
+      "imprint": "",
+      "title": "Liure singulier & vti-\nle, touchant l’art et pra-\nctique de Geometrie, Composé nouuellement en\nFrancoys, par maistre Charles de Bou-\nuelles, Chanoyne de\nNoyon."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": true,
+        "key": "bib-1",
+        "note": "",
+        "scan": "https://www.proquest.com/docview/2090341012",
+        "shelf_mark": "",
+        "title_page_img": "bib-1_tp.jpg",
+        "volume": ""
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-1",
+        "note": "",
+        "scan": "http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb10164554-7",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-1",
+        "note": "",
+        "scan": "https://search.proquest.com/docview/2090341012",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "bib-14",
+    "bibliography": {
+      "author_or_editor": "Luca Pacioli",
+      "city": "Venice",
+      "format": "",
+      "key": "bib-14",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Somma di arithmetica, geometria, proporzioni e proporzionalità",
+      "ustc_id": "",
+      "year": "1494"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Suma de Arithmetica Geometria Proportioni & Proportionalita"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-14",
+        "note": "",
+        "scan": "https://www.google.com/books/edition/S%C5%A9ma_de_arithmetica_geometria_proportio/HzLM_2s-8MAC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-14",
+        "note": "",
+        "scan": "http://digital.bodleian.ox.ac.uk/inquire/p/3e2fc55c-b7cc-45c8-8a7c-5d0cccddf9b0",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-14",
+        "note": "",
+        "scan": "http://diglib.hab.de/inkunabeln/83-1-quod-2f/start.htm",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-14",
+        "note": "",
+        "scan": "http://fondosdigitales.us.es/books/digitalbook_view?oid_page=218154",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      },
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-14",
+        "note": "",
+        "scan": "https://search.proquest.com/docview/2090348977",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": "1"
+      }
+    ]
+  },
+  {
+    "item_id": "bib-170",
+    "bibliography": {
+      "author_or_editor": "Oronce Finé, Nicolas Savetier",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-170",
+      "language": "LATIN",
+      "notes": "",
+      "short_title": "Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et usu facillimum",
+      "ustc_id": "184559",
+      "year": "1526"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Paris, in officina Nicolas Savetier, 1526",
+      "title": "Aequatorium planetarum, vnico instrumento conprehensum, omnium antehac excogitatorum, & intellectu & vsu facillimum ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-170",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-174",
+    "bibliography": {
+      "author_or_editor": "Charles de Bovelles, Jacques Lefèvre d'Étaples, Josse Clichtove",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-174",
+      "language": "LATIN",
+      "notes": "There is a handwritten \"title\" in the facsimilie. Transcription:\n\nEpitome compendiosaque introductio in libros arithmeticos divi Severini Boetii, adiecto familiari [Clichtovei] commentario dilucidata. Praxis numerandi certis quibusdam regulis (auctore Clichtoveo). Introductio in geometriam Caroli Bovilli. Astronomicon Stapulensis.\n\nTranslation:\n\nA concise and summary introduction to the arithmetical books of Saint Severinus Boethius, explained with an accessible commentary by [Clichtoveus].\nThe practice of calculation according to certain fixed rules (by Clichtoveus).\nAn introduction to geometry by Charles Bovillus (Charles de Bovelles).\nThe Astronomicon of the Stapulensian (i.e., Lefèvre d’Étaples).",
+      "short_title": "Epitome compendiosaque introductio in libros arithmeticos divi Severini Boetii, adjecto familiari commentario dilucidata. Praxis numerandi certis quibusdam regulis constricta. Introductio in geometriam sex libris distincta",
+      "ustc_id": "142874",
+      "year": "1503"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "absent",
+    "transcription": {
+      "imprint": "",
+      "title": ""
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-174",
+        "note": "",
+        "scan": "https://books.google.com/books?id=A_yT6uJjXxAC",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-184",
+    "bibliography": {
+      "author_or_editor": "Adriaan Metius",
+      "city": "Leiden",
+      "format": "",
+      "key": "bib-184",
+      "language": "LATIN",
+      "notes": "Another edition? at USTC 1007091",
+      "short_title": "Arithmeticae et geometriæ practica",
+      "ustc_id": "1010632",
+      "year": "1611"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Franeker, excudebat Rombertus Doyema, [Leiden] apud Elzeviriana, 1611",
+      "title": "Arithmeticae et geometriæ practica ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-184",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-220",
+    "bibliography": {
+      "author_or_editor": "Richard Witt",
+      "city": "London",
+      "format": "",
+      "key": "bib-220",
+      "language": "ENGLISH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1613"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Arithmeticall questions, ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-220",
+        "note": "",
+        "scan": "https://archive.org/details/bim_early-english-books-1475-1640_arithmeticall-questions-_witt-richard_1613",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-232",
+    "bibliography": {
+      "author_or_editor": "Johannes Wolf, Sebald Heyden",
+      "city": "Nuremberg",
+      "format": "",
+      "key": "bib-232",
+      "language": "LATIN",
+      "notes": "Specified in source\" referenced this as the link for some reason or by mistake: https://makingscience.royalsociety.org/items/clp_25/classified-papers-volume-25-concerning-politics-and-trades\nbib-233,\"Traite de la parole, langue et ecritures contenant la steganographie impenetrable",
+      "short_title": "Rudimenta arithmetices",
+      "ustc_id": "691615",
+      "year": "1527"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Nürnberg, per Friedrich Peypus, 1527",
+      "title": "Rudimenta arithmetices"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-232",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-263",
+    "bibliography": {
+      "author_or_editor": "Pierre Forcadel",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-263",
+      "language": "FRENCH",
+      "notes": "https://catalogue.bnf.fr/ark:/12148/cb30449051z",
+      "short_title": "L'arithmetique par les gects",
+      "ustc_id": "23232",
+      "year": "1558"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Paris, Benoît Prévost pour Guillaume Cavellat, 1558",
+      "title": "L'arithmetique par les gects"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-263",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-268",
+    "bibliography": {
+      "author_or_editor": "Samuel Marolois",
+      "city": "Amsterdam",
+      "format": "",
+      "key": "bib-268",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture",
+      "ustc_id": "1009154",
+      "year": "1625"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "Amsterdam, apud Johannes Janssonius, 1625",
+      "title": "Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-268",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-3",
+    "bibliography": {
+      "author_or_editor": "Jean Bullant",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-3",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "Petit traicte de geometrie et d'horologiographie pratique",
+      "ustc_id": "23239",
+      "year": "1562"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Petit traicte de geometrie et d'horologiographie pratique"
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-3",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "bib-37",
+    "bibliography": {
+      "author_or_editor": "Pierre Bourdín",
+      "city": "Paris",
+      "format": "",
+      "key": "bib-37",
+      "language": "FRENCH",
+      "notes": "",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1639"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "no_local_image",
+    "transcription": {
+      "imprint": "",
+      "title": "Le Premier Inventaire des termes et pieces de la fortification.\nPrimvs Nomenclator Militaris ..."
+    },
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": false,
+        "key": "bib-37",
+        "note": "",
+        "scan": "",
+        "shelf_mark": "",
+        "title_page_img": "",
+        "volume": ""
+      }
+    ]
+  },
+  {
+    "item_id": "s.l_1650",
+    "bibliography": {
+      "author_or_editor": "",
+      "city": "",
+      "format": "8",
+      "key": "s.l_1650",
+      "language": "LATIN",
+      "notes": "Extracted presumably from Rome 1629/Graz 1636. The only copy known to us, at the Sächsische LandesbibliothekStaats- und Universitätsbibliothek Dresden, lacks a title page; we transcribe as its title the heading at the beginning of the main text. The library gives its date as ‘circa 1650’; we have not found any further relevant evidence.",
+      "short_title": "",
+      "ustc_id": "",
+      "year": "1650"
+    },
+    "state": "no_selected_witness_hash",
+    "source_status": "absent",
+    "transcription": null,
+    "source_copies": [
+      {
+        "copyright": "",
+        "image_available": true,
+        "key": "s.l_1650",
+        "note": "",
+        "scan": "https://digital.slub-dresden.de/werkansicht/dlf/26307/1",
+        "shelf_mark": "",
+        "title_page_img": "s.l_1650_tp.png",
+        "volume": ""
+      }
+    ]
+  }
+]

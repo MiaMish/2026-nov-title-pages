@@ -1,0 +1,14 @@
+[
+  {
+    "item_id": "Vicenza_1491",
+    "commit": "a1f2eb747ca2eb0a91e1726dd7c9fa12397838f7",
+    "source_path": "ocrflow/store/items_metadata/paratext_transcriptions.csv",
+    "row": {
+      "key": "Vicenza_1491",
+      "title": "?",
+      "imprint": "",
+      "colophon": "Opus elementorum euclidis megarensis in geometriam artem In id quoque Campani perspicacissimi Commentationes fini-unt. Impresum Vincentiæ per Magistrum Leonardum de Basilea & Gulielmum de Papia Socios. Anno salutis M.cccclxxxxi. Vigesimo. Calen. Iunius. Lector. Vale.",
+      "frontispiece": ""
+    }
+  }
+]

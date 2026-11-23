@@ -1,0 +1,34 @@
+{
+  "scope": "Current frozen release: 822 items; distinct from historical 909-title-page report population.",
+  "items": 822,
+  "transcriptions": {
+    "present": 808,
+    "no_released_transcription": 14
+  },
+  "images": {
+    "preserved_exact_witness": 754,
+    "no_selected_witness_hash": 40,
+    "archived_excluded_image": 4,
+    "author_verified_text_only": 24
+  },
+  "semantic_reviewed_text_hashes_verified": 778,
+  "distributed_images": 25,
+  "image_storage": "Local-only Git-ignored images/ beside this report. No additional images added to the release or cleared for redistribution.",
+  "missing_transcription_item_ids": [
+    "66HH5T",
+    "70Q8M8",
+    "77RUJE",
+    "8DP4C1",
+    "Cambridge_1665",
+    "E7J0Y4",
+    "OT231L",
+    "V3JZK3",
+    "Venice_1482",
+    "Vicenza_1491",
+    "ZNLALU",
+    "bib-1",
+    "bib-174",
+    "s.l_1650"
+  ],
+  "missing_recorded_image_item_ids": []
+}
