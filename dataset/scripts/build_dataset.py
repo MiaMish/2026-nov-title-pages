@@ -15,6 +15,7 @@ sys.dont_write_bytecode = True
 from model import DESCRIPTIONS, ENUMS, FIELD_NOTES, FOREIGN, PRIMARY, TABLES
 from historical_rules import evaluate, evidence_fields
 from align_segments import locate
+from euclid_use import load as load_euclid_use, REVIEW as EUCLID_USE_REVIEW
 
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = "scripts/inputs/research_inputs.json"
@@ -141,6 +142,7 @@ def build(args):
     approved_scheme = json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())
     semantic_review = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
     item_reviews = json.loads((ROOT / "scripts/inputs/item_reviews.json").read_text())
+    euclid_use_scheme, euclid_use_review = load_euclid_use(ROOT)
     illustration_path = "scripts/inputs/illustration_review_2026-11-23.json"
     illustration_review = json.loads((ROOT / illustration_path).read_text())["items"]
     catalogue_inclusions = json.loads((ROOT / "scripts/inputs/catalogue_inclusion_reviews.json").read_text())
@@ -217,6 +219,10 @@ def build(args):
             definition += " Author clarifications: " + " ".join(clarifications)
         category("tp_" + entry["category_id"], "source_reviewed", entry["label"], definition, "enum", entry["allowed_values"],
                  entry.get("publication_policy", "Author-approved overlapping scheme; source-based item review in scripts/inputs/semantic_review.json. Missing assignments mean unassessed. No representative inheritance or keyword-only assignment."))
+    for entry in euclid_use_scheme["categories"]:
+        category(entry["category_id"], "source_reviewed", entry["label"],
+                 entry["definition"] + " Exclusions: " + entry["exclusions"], "enum", entry["allowed_values"],
+                 "Scoped overlapping agent reading under euclid-use-1. Only active other mathematical items explicitly naming Euclid are eligible. Outside-scope missing rows are not negatives. See scripts/inputs/euclid_use_review_2026-11-23.json; no representative inheritance or new image inspection.")
     category("reviewed_wording", "segmentation", "Source-reviewed wording", "Exact supporting wording for an approved item-level semantic interpretation.", "text", rule="Only literal spans from an identified, inspected matching title leaf; interpretation recorded separately.")
     category("contributor_role_wording", "segmentation", "Advertised contributor role wording", "Printed attribution or role wording; interpretation and limits recorded in item_reviews.json.", "text", rule="Visual reading of the identified title leaf, with exact transcription offsets; not external person authority disambiguation.")
     category("research_inclusion_rationale", "source_reviewed", "Research inclusion rationale", "Source-backed reason for retaining a mathematical research item, distinct from a final Elements/other category judgment.", "text", rule="Item-specific title reading in scripts/inputs/item_reviews.json; no catalogue-exception inference from an absent tag.")
@@ -622,6 +628,27 @@ def build(args):
             sid = ident("segment", key, "reviewed", cid, start, end)
             tables["segments"].append(dict(segment_id=sid, item_id=key, segment_order="", category_id="reviewed_wording", text=text[start:end], start_offset=start, end_offset=end, review_status="reviewed", source_reference=reference, notes="Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input."))
             reviewed_evidence.add((ident("ann", key, "tp_" + cid), sid))
+    # Author-requested functional extension; separate from the 23-category core.
+    for key, reviewed in euclid_use_review["items"].items():
+        text = (ROOT / page_index[key]["transcription_path"]).read_text()
+        if hashlib.sha256(text.encode()).hexdigest() != reviewed["transcription_sha256"]:
+            raise ValueError("Euclid-use transcription changed: " + key)
+        for cid, decision in reviewed["decisions"].items():
+            reference = EUCLID_USE_REVIEW + "#/items/" + key + "/decisions/" + cid
+            annotation(key, cid, decision["value"], "agent_reading_euclid_use_1", reference, "reviewed")
+            tables["annotations"][-1]["notes"] = decision["rationale"]
+            wording = decision["evidence"]
+            if "start_offset" not in wording:
+                continue
+            start, end = wording["start_offset"], wording["end_offset"]
+            if text[start:end] != wording["wording"]:
+                raise ValueError("Euclid-use evidence offset changed: " + key + "/" + cid)
+            sid = ident("segment", key, "euclid-use-1", cid, start, end)
+            tables["segments"].append(dict(segment_id=sid, item_id=key, segment_order="",
+                category_id="reviewed_wording", text=text[start:end], start_offset=start, end_offset=end,
+                review_status="reviewed", source_reference=reference,
+                notes="Agent semantic reading from verified transcription; no new image inspection. Scope and prior witness in the extension input."))
+            reviewed_evidence.add((ident("ann", key, cid), sid))
     for key, reviewed in item_reviews["items"].items():
         page = page_index[key]
         text_path = ROOT / page["transcription_path"]
@@ -722,6 +749,8 @@ def build(args):
                 "## Recovered historical rules", "",
                 "The June chat 'Reassess title page trends' preserves the exact Python predicates for the 11 exported claim markers, 26 granular social markers, and the earlier broad religious marker. Their replay reproduces all 30,856 retained representative-level decisions checked, including historical records subsequently merged as aliases. Some historical feature values were aggregated at representative/reprint-group level and differ from the own-item segments; disagreements are identified in annotation notes and scripts/inputs/recovered/replay_audit.json. Retained decisions are not silently replaced by own-item replays.", "",
                 "The recovered eight-way assignments reproduce the 78-item historical heuristic. It searched metadata and subject labels as well as title-page text, with later keyword matches overriding earlier ones. Its original note explicitly calls the scheme provisional. Narrow categories such as brevity, philological restoration, symbolic/algebraic method and institutional audience remain distinct; the broad recovered markers do not automatically populate them. Operational rules can be much broader than their interpretive labels: canonical identity includes generic geometry/principles terms; translation includes language names; named_private_patron means any dedication; the legacy Jesuit union can match non-Jesuit religious wording.", "",
+                "## Scoped Euclid-use extension", "",
+                "Nine additional overlapping functions use the euclid_use_ prefix, separately from the 23-category tp_ core scheme. They apply only to the 52 active other-mathematical items explicitly naming Euclid under the existing verified-leaf policy. The extension records authority, foundation, methodological model, extraction/incorporation, practical foundation, reorganization, correction/contestation, interpretation and accompanying work. Missing rows outside that subset are not negative findings. Agent readings are in scripts/inputs/euclid_use_review_2026-11-23.json; definitions, boundaries and subtypes are in scripts/inputs/euclid_use_scheme_2026-11-23.json and the review input. Literal wording has offsets and evidence links where aligned; previous image-only evidence remains explicitly referenced. No new image inspection or independent human double coding is claimed. The functions overlap; uncertainty is separate from negative findings. Authority is not inferred from a bare name. Accompanying work distinguishes attributed works from separately identified derived treatments. The author requested the scheme; substantive item-level and manuscript review remains pending.", "",
                 "## Transcriptions and segments", "",
                 "Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. The separately recorded elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb supplies two recovered Girard title/imprint texts and exact source-copy deltas; see scripts/inputs/upstream_assistant_commit_675d6cd.json. Its two ProQuest images remain development evidence outside release media, and its English translations remain separately identified source data outside the release schema. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded. On 22 November the author superseded the former handwritten-substitute decision for bib-174: it has no title page. The same author-confirmed absence applies to 70Q8M8 and OT231L. Together with s.l_1650 and the Book I opening of Venice_1482, these five remain bibliographic records excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.", "",
                 "All retained items have an explicit source-comparison outcome in `title_pages.csv`, with methods, inspected image hashes, qualifications and additive corrections in `scripts/inputs/source_comparison.json`. Matched means visual title/work and available-imprint agreement, not exhaustive diplomatic proofreading or proof of the original physical copy. author_verified_text instead means complete EiP text verified by the author without local image inspection; these readings retain a text digest and an explicitly null image digest. The three Chinese editions were removed by author instruction on 23 November 2026; their prior readings remain in scripts/inputs/chinese_edition_exclusions_2026-11-23.json as historical provenance. The author selected volume1 for two retained multi-volume imports. Corrected marks documented changes to imported text. A remote witness may establish verification without a bundled image: its exact image URL, leaf identifier, hash, edition comparison and copy-specific rights are retained in the comparison record. Internet Archive scan leaf numbers refer to exact JP2 members, not an assumed equivalence with page-labelled JPEG downloads. Bounded searches of the initial 60 no-local-image records are in `scripts/inputs/source_search.json`; five witnesses were initially accepted. Later author verification of complete EiP texts is recorded separately in eip_author_text_verification_2026-11-22.json; current source outcomes distinguish it from image inspection. Conflicting records and placeholder/missing texts receive no distributed transcription, segments or title-page semantic classifications; their original imports remain in the frozen input snapshot. No-local-image texts remain available as explicitly unverified imports. The systematic numbered-image filename mismatch is documented without transferring another witness’s permissions. A general title or a specified volume title is analysed as one leaf; unseen additional volume titles are not combined with it.", "",

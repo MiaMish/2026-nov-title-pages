@@ -1,5 +1,10 @@
 # Changelog
 
+## 23 November 2026 — scoped Euclid-use functions
+
+Added nine author-requested overlapping functions for the 52 active other-mathematical items explicitly naming Euclid: 468 agent semantic decisions, with literal evidence, rationale, uncertainty and explicit prior image-only provenance. The `euclid_use_` extension is separate from the unchanged 23-category `tp_` core. No memberships, bibliographic classifications, transcriptions or source-verification statuses changed. The scope is 52 items, not all 497 other mathematical items. Author item-level and manuscript review remains pending. See `scripts/inputs/euclid_use_promotion_2026-11-23.json`.
+
+
 ## 23 November 2026 — author includes Cologne 1602 illustration
 
 - Changed Cologne_1602 from unknown to yes by explicit author instruction; preserved the previous assessment and rationale in the illustration review input.

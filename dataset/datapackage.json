@@ -4166,6 +4166,21 @@
       "hash": "sha256:6b6bdb8e089fc2df700cba04c001ce324d73289b1ba76a30905126a9327b17c5"
     },
     {
+      "path": "scripts/inputs/euclid_use_promotion_2026-11-23.json",
+      "bytes": 3661,
+      "hash": "sha256:c3ab3ea5785c0b06235d9b4ac8e45aef4fbc51b920b6580cad888c046a111b8b"
+    },
+    {
+      "path": "scripts/inputs/euclid_use_review_2026-11-23.json",
+      "bytes": 309824,
+      "hash": "sha256:31c4c52de835d227e023ca4ed7d220dc2a8f60b4197744b2957415a9a6c04d35"
+    },
+    {
+      "path": "scripts/inputs/euclid_use_scheme_2026-11-23.json",
+      "bytes": 6007,
+      "hash": "sha256:7ae8bb22dc69df2819e652d02bacc5818c38353bd85f5f6bf35a003c4c161f2c"
+    },
+    {
       "path": "scripts/inputs/final_author_decisions_2026-11-22.json",
       "bytes": 141668,
       "hash": "sha256:1ea705e73be244bb584d3ebfb8e2ff487a400c6b0739a308b0cc57eddbcf0e6e"
@@ -4297,8 +4312,8 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 2674,
-      "hash": "sha256:cab50f14054255b23f0ac090ed25ab49d8c6897a05faf173bf8acb898336c8b7"
+      "bytes": 2980,
+      "hash": "sha256:4edeeecaca2a4d60bf154afae52d9abc85e835433691ecd194b1330318b14fbd"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
@@ -4820,9 +4835,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3412977,
-      "hash": "sha256:9351c683f324dccc9f60462780f9ae42767726de88bc6928f62449448ab95399",
-      "x-row-count": 11988,
+      "bytes": 3451055,
+      "hash": "sha256:96e5eb60f7ebcdf555c042dc0effcd2c74faca75669aa229a8821742dafac511",
+      "x-row-count": 12090,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4926,9 +4941,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11343823,
-      "hash": "sha256:56dd251c52fa1bc5fd3647e5f5c7a71af564ee9da2319697317b7d28d6b651e6",
-      "x-row-count": 50522,
+      "bytes": 11537592,
+      "hash": "sha256:49989f8c8f9ae0c65f61d784d88130973476348adcc147e3c039654613eb3b80",
+      "x-row-count": 50990,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5022,9 +5037,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 339413,
-      "hash": "sha256:b2c69fe0811ff447ab3229ba3f08c6f214f4ac0c88d7ebf2ae94d32fd29cdb51",
-      "x-row-count": 7378,
+      "bytes": 344105,
+      "hash": "sha256:c87320ebef62bab1811dc69d5bb7d2463f69d6f5c4ca0e50559cba8469eb14bc",
+      "x-row-count": 7480,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5085,9 +5100,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical and analysis-membership definitions.",
-      "bytes": 63926,
-      "hash": "sha256:dc48467de3f84267872691b5cc98afd3ba37bccd755091ce70109fbf25c810b9",
-      "x-row-count": 108,
+      "bytes": 70011,
+      "hash": "sha256:0c92ffcdeda15cd320101436446d11a681309876a56989d921c9c76ba7f3f3c4",
+      "x-row-count": 117,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

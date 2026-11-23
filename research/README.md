@@ -60,3 +60,7 @@ This independent repository uses branch `main` and is hosted at [MiaMish/2026-no
 ## Current corpus manuscript tables
 
 The [regenerated corpus tables and figure](results/current-corpus/METHODS.txt) use the current active release membership (775 items: 278 Elements / 497 other mathematics), independently of the historical report populations. Rebuild with `python3 research/scripts/build_current_corpus_tables.py` from the repository root.
+
+## Functions of Euclid in other mathematical works
+
+The [completed scoped coding and tables](results/euclid-use/README.md) cover the 52 active other-mathematical items explicitly naming Euclid. Nine overlapping functions are preserved in `data/euclid-use/` and deliberately promoted as the separate `euclid_use_` dataset extension. Rebuild with `python3 research/scripts/build_euclid_use.py` from the repository root. This is agent semantic coding with explicit evidence and uncertainty; author item-level/manuscript review remains pending. The earlier [mediation baseline](results/euclid-mediation/README.md) remains a separate comparison of existing categories; the proposed refined mediation study has not been performed.

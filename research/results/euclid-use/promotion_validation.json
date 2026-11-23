@@ -1,0 +1,36 @@
+{
+  "all_existing_csv_rows_preserved": true,
+  "additions": {
+    "annotation_evidence": 102,
+    "annotations": 468,
+    "classification_scheme": 9,
+    "segments": 102
+  },
+  "isolated_standalone_byte_identical": true,
+  "rejected_mutations": [
+    "out-of-scope item",
+    "missing function",
+    "altered quote offset",
+    "stale transcription digest",
+    "fabricated new image inspection"
+  ],
+  "changed_release_paths": [
+    "CHANGELOG.md",
+    "CODEBOOK.md",
+    "README.md",
+    "SHA256SUMS",
+    "data/annotation_evidence.csv",
+    "data/annotations.csv",
+    "data/classification_scheme.csv",
+    "data/segments.csv",
+    "datapackage.json",
+    "scripts/build_dataset.py",
+    "scripts/euclid_use.py",
+    "scripts/inputs/euclid_use_promotion_2026-11-23.json",
+    "scripts/inputs/euclid_use_review_2026-11-23.json",
+    "scripts/inputs/euclid_use_scheme_2026-11-23.json",
+    "scripts/inputs/release_freeze.json",
+    "scripts/validate_dataset.py",
+    "validation/standalone_rebuild.json"
+  ]
+}

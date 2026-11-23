@@ -23,7 +23,9 @@
     "semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
     "approved_classification_scheme.json": "8c25140b108b1297d57e339efe5535038f0deb7a1d1aa455fed3160d7489a333",
     "source_comparison.json": "b989c287dcf0ba9e9e7f8c151d246ecca92e7f7cb8092ef335d4cee5d4330bfb",
-    "illustration_review_2026-11-23.json": "f746d03bbe8078591408d2570ed94b21acb932e67981944a85f8d1dff0e5864c"
+    "illustration_review_2026-11-23.json": "f746d03bbe8078591408d2570ed94b21acb932e67981944a85f8d1dff0e5864c",
+    "euclid_use_scheme_2026-11-23.json": "7ae8bb22dc69df2819e652d02bacc5818c38353bd85f5f6bf35a003c4c161f2c",
+    "euclid_use_review_2026-11-23.json": "31c4c52de835d227e023ca4ed7d220dc2a8f60b4197744b2957415a9a6c04d35"
   },
   "manuscript_source_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
   "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications.",
@@ -41,5 +43,6 @@
     "other_mathematics": 497,
     "Elements_geography": 278
   },
-  "illustration_review_reference": "scripts/inputs/illustration_review_2026-11-23.json"
+  "illustration_review_reference": "scripts/inputs/illustration_review_2026-11-23.json",
+  "euclid_use_extension_reference": "scripts/inputs/euclid_use_review_2026-11-23.json"
 }

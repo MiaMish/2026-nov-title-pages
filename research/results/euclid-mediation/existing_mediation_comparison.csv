@@ -1,0 +1,10 @@
+category_id,label,elements_total,elements_yes,elements_no,elements_uncertain,elements_missing,elements_assessed,elements_assessed_pct,elements_total_positive_pct,other_total,other_yes,other_no,other_uncertain,other_missing,other_assessed,other_assessed_pct,other_total_positive_pct,difference_pp
+tp_demonstration,Advertised demonstrations,278,82,189,1,6,271,30.2583,29.4964,497,65,421,4,7,486,13.3745,13.0785,16.8838
+tp_translation,Explicit linguistic transfer,278,106,162,4,6,268,39.5522,38.1295,497,45,445,0,7,490,9.1837,9.0543,30.3686
+tp_correction,Correction or revision,278,81,190,1,6,271,29.8893,29.1367,497,68,420,2,7,488,13.9344,13.6821,15.9549
+tp_addition,Advertised additions,278,118,153,1,6,271,43.5424,42.4460,497,162,326,2,7,488,33.1967,32.5956,10.3457
+tp_selection,Selection or limited book coverage,278,124,146,2,6,270,45.9259,44.6043,497,48,440,2,7,488,9.8361,9.6579,36.0899
+tp_commentary_explanation,Commentary or explanation,278,97,173,2,6,270,35.9259,34.8921,497,111,379,0,7,490,22.6531,22.3340,13.2729
+tp_restoration_claim,Restoration claim,278,22,250,0,6,272,8.0882,7.9137,497,3,486,1,7,489,0.6135,0.6036,7.4747
+tp_philological_method,Philological method,278,12,258,2,6,270,4.4444,4.3165,497,0,489,1,7,489,0.0000,0.0000,4.4444
+tp_symbolic_method,Symbolic language or algebraic method,278,11,261,0,6,272,4.0441,3.9568,497,18,469,3,7,487,3.6961,3.6217,0.3480

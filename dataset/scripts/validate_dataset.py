@@ -10,6 +10,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 from model import ENUMS, FOREIGN, PRIMARY, TABLES
 from historical_rules import evaluate, evidence_fields, eight_way
+from euclid_use import validate as validate_euclid_use
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -191,6 +192,13 @@ def main():
             require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Reviewed evidence differs from documented decision")
             require(annotation["review_status"] == segment["review_status"] == "reviewed", "Reviewed evidence lacks review status")
             continue
+        if cid.startswith("euclid_use_"):
+            require(annotation["value"] in {"yes", "no", "uncertain"}, "Invalid scoped evidence value")
+            require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Euclid-use evidence differs from documented decision")
+            require(annotation["review_status"] == segment["review_status"] == "reviewed", "Euclid-use evidence lacks agent review status")
+            # Includes context explaining an uncertain reading or explicit negative relation.
+            # Full scope, literal evidence and decision checks are in validate_euclid_use.
+            continue
         require(annotation["value"] == "yes", "Positive trigger linked to non-positive annotation")
         candidates = [rules[cid]] if cid in rules else [rules[c] for c in ["inst_jesuit", "jesuit_religious"]] if cid == "jesuit_marked" else []
         field = inverse_features[segment["category_id"]]
@@ -366,6 +374,7 @@ def main():
         eligible = {k for k,p in title_pages.items() if p['source_comparison_status'] in {'matched','corrected','author_verified_text'}}
         require(set(semantic)==eligible, 'Frozen release has pending eligible leaf reviews')
         require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
+    validate_euclid_use(ROOT, data)
     # Check author-promoted visual readings against their exact population and provenance.
     illustration = json.loads((ROOT / "scripts/inputs/illustration_review_2026-11-23.json").read_text())
     held_visual = set(json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())["item_ids"])

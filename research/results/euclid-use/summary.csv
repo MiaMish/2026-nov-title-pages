@@ -1,0 +1,10 @@
+category_id,label,eligible,yes,no,uncertain,unassessed,assessed,assessed_pct
+euclid_use_authority,Authority,52,7,45,0,0,52,13.46
+euclid_use_foundation,Foundation,52,25,27,0,0,52,48.08
+euclid_use_methodological_model,Methodological model,52,3,49,0,0,52,5.77
+euclid_use_extraction_incorporation,Extraction or incorporation,52,19,33,0,0,52,36.54
+euclid_use_practical_foundation,Practical foundation,52,21,31,0,0,52,40.38
+euclid_use_reorganization,Reorganization,52,6,46,0,0,52,11.54
+euclid_use_correction_contestation,Correction or contestation,52,3,48,1,0,51,5.88
+euclid_use_interpretation,Interpretation,52,15,36,1,0,51,29.41
+euclid_use_accompanying_work,Accompanying work,52,7,45,0,0,52,13.46

@@ -1,0 +1,17 @@
+{
+  "status": "preliminary inventory; no new semantic coding",
+  "inputs_sha256": {
+    "dataset/data/items.csv": "63444ddbfe73595582e6a8ab08431059c29b76481076fb0baedfbfb457e7972d",
+    "dataset/data/title_pages.csv": "4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb",
+    "dataset/data/annotations.csv": "56dd251c52fa1bc5fd3647e5f5c7a71af564ee9da2319697317b7d28d6b651e6",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b"
+  },
+  "active_elements": 278,
+  "active_other": 497,
+  "reviewed_elements": 272,
+  "reviewed_other": 490,
+  "other_explicitly_naming_euclid": 52,
+  "rate_definition": "yes / (yes + no); uncertain and missing reported separately",
+  "unit": "active bibliographic item, with retained reprints counted separately"
+}
