@@ -4,17 +4,17 @@
   "dataset_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "isolated_validation": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.",
   "standalone_byte_identical": true,
-  "compared_files": 914,
+  "compared_files": 912,
   "coverage": {
-    "all_active_categories_reviewed_items": 778,
-    "author_verified_text_items": 24,
+    "all_active_categories_reviewed_items": 775,
+    "author_verified_text_items": 21,
     "image_inspected_matching_leaf_items": 754,
-    "matching_leaf_items": 778,
+    "matching_leaf_items": 775,
     "partially_reviewed_items": 0,
     "pending_active_category_review_items": 0,
     "pending_matching_leaf_items": 0,
-    "retained_items": 822,
-    "reviewed_items": 778,
+    "retained_items": 819,
+    "reviewed_items": 775,
     "status": "eligible_scope_reviewed"
   }
 }

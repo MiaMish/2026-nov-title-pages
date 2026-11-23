@@ -1,5 +1,11 @@
 # Changelog
 
+## 23 November 2026 — author-requested Chinese-edition exclusion
+
+- Removed Beijing_1607, Beijing_1611 and Beijing_1629 from released tables and media; historical inputs and readings remain provenance.
+- Current populations: 819 items; 775 comparison representatives (254 Elements / 521 other mathematics); 282 geography items. Complete reviews: 775 (754 image-based / 21 author-verified text).
+- Prior release memberships and readings are preserved in `scripts/inputs/chinese_edition_exclusions_2026-11-23.json`. Manuscript calculations require follow-up in its separate repository.
+
 ## Model and credential review — 22 November 2026
 
 - Removed unused `regions`, `place_regions` and `person_links` table scaffolding; those optional enrichments are outside this release’s research scope.

@@ -531,21 +531,6 @@
       "hash": "sha256:c6b5d7ed815d9b5fe8f97600ad25e7d69a63f1baa7f362b7df0216179eb90adf"
     },
     {
-      "path": "sources/transcriptions/Beijing_1607.txt",
-      "bytes": 13,
-      "hash": "sha256:88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f"
-    },
-    {
-      "path": "sources/transcriptions/Beijing_1611.txt",
-      "bytes": 13,
-      "hash": "sha256:88bedaad71ce1fe3e9722bf6cc4afd62f0d60c2dbd993220d64b45eb2d7ecf9f"
-    },
-    {
-      "path": "sources/transcriptions/Beijing_1629.txt",
-      "bytes": 13,
-      "hash": "sha256:589afc9b50ba0e99b066fe93390eb5e1eb3fe6291bfa84b72b527291c195d5a7"
-    },
-    {
       "path": "sources/transcriptions/Bologna_1620.txt",
       "bytes": 388,
       "hash": "sha256:78e52abb33c8b2fff238e326b709167255c1eb1a3d2e5165d08cbcce6f02db8b"
@@ -4216,14 +4201,19 @@
       "hash": "sha256:4a65dbb11658b370c8a9ae82b5dc37e615ef9a3979862d4a6161c3f17aad1a36"
     },
     {
+      "path": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json",
+      "bytes": 84108,
+      "hash": "sha256:7c11cac515e3cd84da44b0639a729aa576ac583d9a289afecf3dd691f116c254"
+    },
+    {
       "path": "scripts/inputs/credential_scope_review_2026-11-22.json",
       "bytes": 21800,
       "hash": "sha256:1a4b24286b2cbf0bfc19d0203b78d40c86e2ac84940c590fdc67d4b7e3fa2f18"
     },
     {
       "path": "scripts/inputs/curation.json",
-      "bytes": 24265,
-      "hash": "sha256:af70e6df14aec4d2f48f95f4df7da675a813d7fe3b2452862ed1a280ffc9f96b"
+      "bytes": 25156,
+      "hash": "sha256:6dc41e9e4b06f184a02a7f2187ae80a769578a3eba5ed24480c15831e0185898"
     },
     {
       "path": "scripts/inputs/duplicate_review.json",
@@ -4257,8 +4247,8 @@
     },
     {
       "path": "scripts/inputs/item_merges.json",
-      "bytes": 14293,
-      "hash": "sha256:1f4e3949e5adc9be02656d819b44e81ac5ec2767261fe16d6c09b5acda85ea97"
+      "bytes": 14261,
+      "hash": "sha256:b857e4825309e0ea22d1a8a850e7c100b8d09e53219ccf05d9b653ae9e7a5703"
     },
     {
       "path": "scripts/inputs/item_reviews.json",
@@ -4328,7 +4318,7 @@
     {
       "path": "scripts/inputs/recovered/replay_audit.json",
       "bytes": 6696,
-      "hash": "sha256:4fd9576392c29dadd908c9ee5ddcc12a53b8b600f02c9d34ccd3cd1c1f8d1858"
+      "hash": "sha256:42a61e979d8f8748b7f0356ce91da201be83b03e6cfbf50afa4435ce89042783"
     },
     {
       "path": "scripts/inputs/recovered/representative_features.json",
@@ -4352,13 +4342,13 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 1858,
-      "hash": "sha256:3c4ad9becc80df1c8bdab52ba6155e64eee1e39b3eeac65b44efca9801637353"
+      "bytes": 1949,
+      "hash": "sha256:1e2f375f635ee5f4b5bbbf49f0682ef7af84ef93a26776a9c2c0440094175c03"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
-      "bytes": 41305,
-      "hash": "sha256:4a6c863037bdc23caaffbcc9804916737f460579cb535fbb53c8b9ada0ed6ee8"
+      "bytes": 41141,
+      "hash": "sha256:cee9dcf44e6cfb4ada69f311bc8dbcad4b2910bf139774d909f7275431483c5e"
     },
     {
       "path": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
@@ -4367,8 +4357,8 @@
     },
     {
       "path": "scripts/inputs/reprint_relationship_resolution.json",
-      "bytes": 20460,
-      "hash": "sha256:97daea6febe21faec3996a83c6750c7f44999e56226373ca2e01260aef8118f1"
+      "bytes": 20069,
+      "hash": "sha256:551ad1e15278577b48b1f61dc6fac3c6bee258bd3eec7f602e4d3b8f6bae865f"
     },
     {
       "path": "scripts/inputs/research_assistant_completion_2026-11-22.json",
@@ -4392,13 +4382,13 @@
     },
     {
       "path": "scripts/inputs/segmentation_audit.json",
-      "bytes": 1481458,
-      "hash": "sha256:7c77749243318f66a1b8dc3edddf148708f0885e5281f41b9054cc495002028b"
+      "bytes": 1480882,
+      "hash": "sha256:95cb04797b1eb92a1813de3f55dc034e37094c788248d545d2186db45416946b"
     },
     {
       "path": "scripts/inputs/semantic_review.json",
-      "bytes": 9738453,
-      "hash": "sha256:9ec42238e8dcd2fce2cbe1cba4927e7f65ced6a9157f6aeeb5b3091e592464dd"
+      "bytes": 9702801,
+      "hash": "sha256:f24a3c3b523d35d9cffb4b6687ef406fae1a7b1b7b8a1bd228daaf391df4f795"
     },
     {
       "path": "scripts/inputs/semantic_witness_alignment_2026-11-22.json",
@@ -4470,9 +4460,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Included bibliographic items; item is a neutral research unit.",
-      "bytes": 171745,
-      "hash": "sha256:3b383c98478d2bc4007240b2af5e5931c533dea521ee7327bef3c36fe4a2c7e0",
-      "x-row-count": 822,
+      "bytes": 171365,
+      "hash": "sha256:7cce91ac84005b9453913bf6495fdd3528d59658cb177af719cb63468d102f75",
+      "x-row-count": 819,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4581,9 +4571,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "One title-page record per item; selected image and transcription access.",
-      "bytes": 820952,
-      "hash": "sha256:9d8ae42cb73f7f7dc65f3c42c556be611eb5029bac6d25b6ae5abd870d550692",
-      "x-row-count": 822,
+      "bytes": 817628,
+      "hash": "sha256:4b7c85586da0cd949e98e2db88a7b65cfc191e6d8f5ea762c5189a1ecfa9baf6",
+      "x-row-count": 819,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4759,9 +4749,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "All retained source-copy references and their individual image rights.",
-      "bytes": 383593,
-      "hash": "sha256:4ff9ee854f00f422b6c0fd6dd42b7529c8df85bb608084d184d7e40a2f05b3e8",
-      "x-row-count": 1259,
+      "bytes": 383185,
+      "hash": "sha256:37b96d91dde1d1021dccc87b29a45c45bac18319c4a837d772bd424a2a57cdd9",
+      "x-row-count": 1256,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4869,9 +4859,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3437710,
-      "hash": "sha256:4dbe721fefd9ac280ee79654417ad79e1f806b99bdb6588b6ab7a717898ef465",
-      "x-row-count": 12078,
+      "bytes": 3436614,
+      "hash": "sha256:c5b79a0f55a985a5c398c848f7af020483d437eb9c7f66b24f3536f26b06feb8",
+      "x-row-count": 12074,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4975,9 +4965,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11582025,
-      "hash": "sha256:5e75cb29b944369ae0e8832f03393e526dabcb3c3edeaa00a93732dd9976c956",
-      "x-row-count": 51464,
+      "bytes": 11542389,
+      "hash": "sha256:c138a4ad11571f350b0528403fae54f2e8f3fd08ac6bc689c71558ac73b86bc5",
+      "x-row-count": 51303,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5213,9 +5203,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Literal bibliographic name identities; authority disambiguation is incomplete.",
-      "bytes": 45214,
-      "hash": "sha256:71c7f31da07b18da95866e34f05aee302c154f467c22669ea45bc82a7d916aac",
-      "x-row-count": 380,
+      "bytes": 44877,
+      "hash": "sha256:c2e39766860136f6d697d01442d3dfbbf46ad9427ce3293511bb8621763d5b2b",
+      "x-row-count": 377,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5254,9 +5244,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bibliographic person relationships and literal adapter-profile groupings.",
-      "bytes": 227124,
-      "hash": "sha256:d109da1c9dcb359bf67435ea0b0ac576e7a1ff714ee2edf1b0dbccf4be178ed0",
-      "x-row-count": 897,
+      "bytes": 225308,
+      "hash": "sha256:8f73cb7a12c11028822247586f6e9ffa35bed437c403e0845ecce6cd0640d15d",
+      "x-row-count": 890,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5384,9 +5374,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Distinct printing-place labels from frozen metadata.",
-      "bytes": 13624,
-      "hash": "sha256:a36f44489ead35637fdc43badd6597dca065215b9b38c9985b5e3f22785f135d",
-      "x-row-count": 95,
+      "bytes": 13481,
+      "hash": "sha256:b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+      "x-row-count": 94,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5425,9 +5415,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Printing places attributed to items in frozen metadata.",
-      "bytes": 90518,
-      "hash": "sha256:173c89a7494ee105e478ed04c4db8d88b00abd479b408ab46e45567830f1a1b6",
-      "x-row-count": 829,
+      "bytes": 90170,
+      "hash": "sha256:f3e5eff1b3c7817ca9d3563dcac503da116dc8e5e84d323aff548ae608569752",
+      "x-row-count": 826,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

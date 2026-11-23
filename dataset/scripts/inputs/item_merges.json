@@ -276,10 +276,10 @@
     }
   ],
   "expected_populations": {
-    "items": 822,
-    "in_comparison_1482_1705": 777,
-    "in_geography_1482_1705": 285,
-    "in_elements_representatives_1482_1705": 256
+    "items": 819,
+    "in_comparison_1482_1705": 775,
+    "in_geography_1482_1705": 282,
+    "in_elements_representatives_1482_1705": 254
   },
-  "population_revision_reference": "scripts/inputs/final_author_decisions_2026-11-22.json#/current_populations"
+  "population_revision_reference": "chinese_edition_exclusions_2026-11-23.json"
 }

@@ -1,6 +1,6 @@
 {
   "version": "v1.0.0",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "status": "frozen_for_author_review",
   "title": "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education",
   "creator": [
@@ -13,14 +13,14 @@
   "source_policy_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json",
   "reviewed_source_counts": {
     "image_inspected": 754,
-    "author_verified_eip_text": 24,
-    "full23_category_reviews": 778,
+    "author_verified_eip_text": 21,
+    "full23_category_reviews": 775,
     "outside_verified_text_scope": 44
   },
   "input_sha256": {
-    "curation.json": "af70e6df14aec4d2f48f95f4df7da675a813d7fe3b2452862ed1a280ffc9f96b",
-    "item_merges.json": "1f4e3949e5adc9be02656d819b44e81ac5ec2767261fe16d6c09b5acda85ea97",
-    "semantic_review.json": "9ec42238e8dcd2fce2cbe1cba4927e7f65ced6a9157f6aeeb5b3091e592464dd",
+    "curation.json": "6dc41e9e4b06f184a02a7f2187ae80a769578a3eba5ed24480c15831e0185898",
+    "item_merges.json": "b857e4825309e0ea22d1a8a850e7c100b8d09e53219ccf05d9b653ae9e7a5703",
+    "semantic_review.json": "f24a3c3b523d35d9cffb4b6687ef406fae1a7b1b7b8a1bd228daaf391df4f795",
     "approved_classification_scheme.json": "b773c5e42c6f99a214f7dc33ace787ed25a0e0d3ffc722ac352e8495d86113cd",
     "source_comparison.json": "27364c714266a2449bf42f7b77cd916482736454095f8f06b906731af5eb67e9"
   },
@@ -28,5 +28,6 @@
   "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications.",
   "credential_scope_reference": "scripts/inputs/credential_scope_review_2026-11-22.json",
   "relationship_policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
-  "model_scope": "11 populated research tables; duplicate corrections remain JSON provenance. No person authority-link or regional scaffolding. Suspected reprint direction follows author-approved year/completeness policy."
+  "model_scope": "11 populated research tables; duplicate corrections remain JSON provenance. No person authority-link or regional scaffolding. Suspected reprint direction follows author-approved year/completeness policy.",
+  "scope_revision_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
 }

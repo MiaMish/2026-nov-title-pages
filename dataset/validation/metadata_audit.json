@@ -1,14 +1,11 @@
 {
   "population": {
-    "items": 822,
+    "items": 819,
     "unit": "current retained bibliographic item; not deduplicated publications"
   },
   "method": "CSV-derived audit only. Empty optional fields are unknown, not errors. Candidate groups and literal person labels are not authority identifications or grounds for automatic merges.",
   "missing_fields": {
     "short_title": [
-      "Beijing_1607",
-      "Beijing_1611",
-      "Beijing_1629",
       "Brussels_1701",
       "Cambridge_1703",
       "Cologne_1612",
@@ -366,9 +363,6 @@
       "Barcelona_1698",
       "Basel_1546b",
       "Beaulieu-1",
-      "Beijing_1607",
-      "Beijing_1611",
-      "Beijing_1629",
       "Bologna_1620",
       "Bologna_1629a",
       "Bologna_1663",
@@ -787,9 +781,9 @@
     "ZQA6JR"
   ],
   "inclusion_basis": {
-    "catalogue_tag_count": 222,
+    "catalogue_tag_count": 219,
     "source_backed_rationale_count": 126,
-    "items_with_any_inclusion_basis": 328,
+    "items_with_any_inclusion_basis": 325,
     "remaining_meaning": "Frozen population membership is provenance, not a completed source-based inclusion rationale. Absence of a catalogue tag is not absence from Euclid in print. Catalogue-subject and visual rationales have separate methods and scopes."
   },
   "author_year_city_candidate_groups": [
@@ -1272,10 +1266,10 @@
   "same_image_year_place_candidates": [],
   "relationship_direction_flags": [],
   "people": {
-    "literal_person_records": 380,
-    "associations": 897,
+    "literal_person_records": 377,
+    "associations": 890,
     "review_status": {
-      "unreviewed": 871,
+      "unreviewed": 864,
       "reviewed": 26
     },
     "qualified_name_labels": [
@@ -1286,8 +1280,8 @@
     "policy": "Do not infer same-person identity or a lineage from splitting joint names or repeating a metadata label. Unreviewed adapter-profile strings remain explicitly provisional."
   },
   "places": {
-    "literal_place_records": 95,
-    "associations": 829,
+    "literal_place_records": 94,
+    "associations": 826,
     "policy": "No regional classifications are currently published; no inferred modern or historical region scheme added."
   }
 }

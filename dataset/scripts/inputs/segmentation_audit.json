@@ -5528,30 +5528,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "Beijing_1607",
-      "feature": "base_content",
-      "phrase": "幾何原本",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Beijing_1607",
-      "feature": "elements_designation",
-      "phrase": "幾何原本",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Beijing_1611",
-      "feature": "base_content",
-      "phrase": "幾何原本",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Beijing_1611",
-      "feature": "elements_designation",
-      "phrase": "幾何原本",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "Bologna_1620",
       "feature": "action_verbs",
       "phrase": "ridotti alla Pratica",

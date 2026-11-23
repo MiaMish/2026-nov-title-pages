@@ -1,8 +1,8 @@
 {
   "policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
-  "original_directed_links": 95,
-  "candidate_pairs": 54,
-  "exported_links": 52,
+  "original_directed_links": 93,
+  "candidate_pairs": 53,
+  "exported_links": 51,
   "decisions": [
     {
       "item_ids": [
@@ -128,25 +128,6 @@
       "outcome": "oriented_later_to_earlier",
       "item_id": "Basel_1558",
       "earlier_item_id": "Basel_1546"
-    },
-    {
-      "item_ids": [
-        "Beijing_1607",
-        "Beijing_1611"
-      ],
-      "original_directions": [
-        [
-          "Beijing_1607",
-          "Beijing_1611"
-        ],
-        [
-          "Beijing_1611",
-          "Beijing_1607"
-        ]
-      ],
-      "outcome": "oriented_later_to_earlier",
-      "item_id": "Beijing_1611",
-      "earlier_item_id": "Beijing_1607"
     },
     {
       "item_ids": [

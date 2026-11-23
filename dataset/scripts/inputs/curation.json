@@ -379,6 +379,18 @@
     "UOH868": {
       "reason": "Remove from corpus by explicit author instruction, 22 November 2026. Original snapshots and source assessment retained.",
       "source_reference": "scripts/inputs/research_assistant_completion_2026-11-22.json#/items/UOH868"
+    },
+    "Beijing_1607": {
+      "reason": "Chinese-language edition removed from the current release by explicit author instruction, 23 November 2026; historical inputs and readings retained as provenance.",
+      "source_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
+    },
+    "Beijing_1611": {
+      "reason": "Chinese-language edition removed from the current release by explicit author instruction, 23 November 2026; historical inputs and readings retained as provenance.",
+      "source_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
+    },
+    "Beijing_1629": {
+      "reason": "Chinese-language edition removed from the current release by explicit author instruction, 23 November 2026; historical inputs and readings retained as provenance.",
+      "source_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
     }
   }
 }

@@ -1,11 +1,12 @@
 {
   "version": "v1.0.0",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "status": "memberships_frozen_for_author_review",
   "decision_provenance": [
     "curation.json",
     "item_merges.json",
-    "final_author_decisions_2026-11-22.json"
+    "final_author_decisions_2026-11-22.json",
+    "chinese_edition_exclusions_2026-11-23.json"
   ],
   "counting_rules": {
     "bibliographic_unit": "Canonical retained item; aliases and multiple source copies add no items.",
@@ -98,9 +99,6 @@
     "Basel_1562",
     "Basel_1570",
     "Beaulieu-1",
-    "Beijing_1607",
-    "Beijing_1611",
-    "Beijing_1629",
     "Bologna_1620",
     "Bologna_1629",
     "Bologna_1629a",
@@ -920,8 +918,6 @@
       "Basel_1562",
       "Basel_1570",
       "Beaulieu-1",
-      "Beijing_1607",
-      "Beijing_1629",
       "Bologna_1620",
       "Bologna_1629a",
       "Bologna_1651",
@@ -1655,8 +1651,6 @@
       "Basel_1550",
       "Basel_1562",
       "Basel_1570",
-      "Beijing_1607",
-      "Beijing_1629",
       "Bologna_1651",
       "Bologna_1651a",
       "Bologna_1684",
@@ -1915,9 +1909,6 @@
       "Basel_1558",
       "Basel_1562",
       "Basel_1570",
-      "Beijing_1607",
-      "Beijing_1611",
-      "Beijing_1629",
       "Bologna_1629",
       "Bologna_1651",
       "Bologna_1651a",
