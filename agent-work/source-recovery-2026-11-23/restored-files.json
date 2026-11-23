@@ -1,0 +1,950 @@
+{
+  "source_commit": "fcc727f3c8b5fe6a5bc70e4a730478c1d7a261ac",
+  "deletion_commit": "7e7870961ebdab2feb590262cc8fa9fbc25fdf1b",
+  "files": [
+    {
+      "path": "dataset/sources/transcriptions/bib-146.txt",
+      "sha256": "1ca07202719e68d81f02d119c8f5911942fbc16d509b857179dc4e8400cd0583"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-147.txt",
+      "sha256": "1a095affecc5c1c1f76c3fad86a15069bbb006d50e16812e454685ce58545634"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-148.txt",
+      "sha256": "a0069ac5bd82a5bfa86089d7ca91e99742346ae3276cb219b666c241e4ebbeaa"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-149.txt",
+      "sha256": "38c5403180943d856edf551ac5f0252b8e7a52872b31a73ec3cab987252ce245"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-15.txt",
+      "sha256": "177f7366c9d94058121baf27dff1497d0b259b675144915fe5f5081f85d71fd0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-150.txt",
+      "sha256": "0badb0e156e8fa704c9f5210b09d598908428fee3ee90b512034c00304698ed3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-151.txt",
+      "sha256": "713cd978e4c141d1b9407990b26914a5e5fa1d88353eae592abaaa1ec75aa761"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-152.txt",
+      "sha256": "b8ba330e972b1cdb4396cf0a309f1e574b4f0ed5f0e772954c60d9ff8c984b33"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-153.txt",
+      "sha256": "a95a1b46e31524465e4097f4e08afa2409afa922186278281c02fc66916729c0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-154.txt",
+      "sha256": "cd819d091e6596b628746b2f387575642165b62e8adf3ad827bbd54f707b5a7a"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-155.txt",
+      "sha256": "7d12d8a3ab1815e79458defeea5fe850969604319cb20f4b13f9bac5f41a13ba"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-156.txt",
+      "sha256": "bfec0df6e0e10d373a85b22de008eda77f60c875acf77287cd7f7ea358e72465"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-157.txt",
+      "sha256": "b243ef3326ad6f1cff9efcc3557dedca7cbbcb98dc7b2daf4087bcbc31e63638"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-158.txt",
+      "sha256": "a467dc19a6de0844c30fdaeae3a1a2ff8bf00d00e351c2f840dda935db649477"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-159.txt",
+      "sha256": "7e407c09d9e35ecf48718d8713e7d68af588b08f374bb26d78137f4fa10b51e2"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-16.txt",
+      "sha256": "e169b868290f364394edfb5f01778c18584513626b96b408b3209e827c443c97"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-160.txt",
+      "sha256": "bea6c6c9973774bbd067907f2320216d4a06f2fa106a6f6127fbecf71290ead2"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-161.txt",
+      "sha256": "8b18d4debc9b0683b505c97dffe0dbb8aa5b7e9a7fedfbb349afc2ceda763f72"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-162.txt",
+      "sha256": "d0d6497185975c192afce1ef122ad17b6ed69ec7f520ed3a967c3e2fb39547e5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-167.txt",
+      "sha256": "0ef94b853e8d29f0465781c503dad8129e96d9126410e6aa14d7e71815b8dd68"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-168.txt",
+      "sha256": "0916762eb4d5917c946c24f7342b5bb7101dfb219412fe368cd10080560c64c8"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-169.txt",
+      "sha256": "8cac4aa58605d6989bec556b1937e29daf513697dd81722f7d49d0fec295c4c3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-17.txt",
+      "sha256": "1e12f107d1a07421502cf6656a78801dfe47a57da6927047cd9d36c11916e10c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-170.txt",
+      "sha256": "ea2e2c964dd56b6e6ac474a797093a2af8907b33b5bdc5f215d3aa5e7edf6625"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-172.txt",
+      "sha256": "9f672b70768156b2f645e0f927846f6edfcc076e45df8d26db49628839a44061"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-173.txt",
+      "sha256": "b1581e233cabf28e34552b8b7a15efde75b784f5594ecd64fd5e41f7f78ce725"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-175.txt",
+      "sha256": "e8bc257f27eb04f7ac726c673f5bfe806d9ec30934d623e3e388a0ffd8a3e6fe"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-176.txt",
+      "sha256": "a13c26ef028d4310d58c923255dc8b73f19822dbc7d45d8a096aeb3e9676f600"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-177.txt",
+      "sha256": "b6b35971aab917233540e25b11f4e05d139219d91a7054879725d3b93ffa7917"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-178.txt",
+      "sha256": "19b58d0cf6b6c0fb95a4e7a37e6f50d97fed29329921888f19257ce781ecd113"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-18.txt",
+      "sha256": "2bf120492b27ec38e63e610a00929877baa93d0364bbb5636a4b1b9eadbc04bd"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-180.txt",
+      "sha256": "15e8aff2d0f3bb4a259164f362453ca7895af58053f1a6b09d0b9ccc6b949e63"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-181.txt",
+      "sha256": "d25a2499ca487e4b6047da1fb0306624d48cf52afd7d58b14177b1af62df20a5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-182.txt",
+      "sha256": "2dd15816792fc111e79b2266fa07c738539a6e0d68b6bffae2b02f996cc3c881"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-183.txt",
+      "sha256": "0a63d5a4e435b2fff270d2af0dcdc861596bb9a46340daf2558fdf77459d1f75"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-184.txt",
+      "sha256": "5122a82843642f5f32af08bba3ef72761614d7c274b8193b537b1427cf6b0e96"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-185.txt",
+      "sha256": "ea83f1c25d803f20e06180601fef0ed17e98348af4bdc7b87eabc7b9d9882019"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-186.txt",
+      "sha256": "8b0da63e7859d78b876cc63323dc99f03f92534d0ebe607eb74eb81f0b5e999f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-187.txt",
+      "sha256": "14aff95d657c2b2b4bf1e60977b0cb2547c97dbe795fdac8cc64e75cb3933c9b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-188.txt",
+      "sha256": "04854d88fb7cf2e966bec9831c692ff2135c6c6debd65c63f2ab88bc3bc14dbb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-189.txt",
+      "sha256": "9027e950b4defe58fd8ea6f237506b5b72a5eb631c7168af360656d5655dc580"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-19.txt",
+      "sha256": "f49270e357b9c6338b0f69ef48ed463498b3620ff6d1d2445b2760cf810768eb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-191.txt",
+      "sha256": "da9f90c5635c09627d14dadea4e929352e26d5ac05bbbb48bb1ca636a943d20f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-193.txt",
+      "sha256": "a32579aa332c43f8982d43bc9526c13be531113d77f402475ebdd27ac350775b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-194.txt",
+      "sha256": "8add9bd2bf65bb1603996e43277fbd2726779ed39545e6492fb6203b9fa1c98d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-195.txt",
+      "sha256": "0b851e9ac320e7bb425bd14c8737816d5b0ae38ea32ffb8a959b46ddae22ce8c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-197.txt",
+      "sha256": "262df7c6015d7f61b24fcb3efee4a06deb9d338f5d37b5f5dc577f10083b9a17"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-199.txt",
+      "sha256": "665da7b481704614af1dc7f6db4250453a01fb9909eed52f0e7333747f35026c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-2.txt",
+      "sha256": "51b7c16ad97ee8f7b8447432a2dafe1d10f27757c61ff85dddacbe4f65c05f14"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-20.txt",
+      "sha256": "7181e7a4f6a7b0906f74a54d6fcc48bc5ea54807dcc1173179fe34f3656c1446"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-202.txt",
+      "sha256": "126939330907bb2b65aaf2818b95dd356142afabb1a977e01df0e1100b40e9eb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-203.txt",
+      "sha256": "f82f854402f9635988f080f9621b6646b8151c8691214c9f81a95df3a4f49720"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-204.txt",
+      "sha256": "42b52baa2ef1f554be395d55b1a26b2386a28be234bc35befa65376aec1e948b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-205.txt",
+      "sha256": "b9a62a9d0e66239981eabfdf629ff21c3ad4c8f4c7bac09745874a02cb423af2"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-206.txt",
+      "sha256": "129f32f6a33c654d04bdbe0373c348925c69c78a559cff2c5526849b284ab152"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-207.txt",
+      "sha256": "16026251ebe03ee80560620c7902146d1563e0143c02f72afce18104a674c272"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-208.txt",
+      "sha256": "b61e7fdc3cb31ab5261b0823886e03207a70d663a8db9f3e01cb6e8ee3ec308d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-209.txt",
+      "sha256": "e12df221db3d9e3de0bc98667227325b844ec39d9657f165d3c84d62a863a6c6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-210.txt",
+      "sha256": "f37d1f6ad9d0d32036830c5b4c57b11db968b2ddf04f331faeec291686e56193"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-211.txt",
+      "sha256": "6caf6a6a96e68539049664590f65043545f8f1b58757ad58d5926c0f91eb4601"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-212.txt",
+      "sha256": "88436de77af17fa96db01d6705db7bbc122e7e847ac3e613637fba4f854bb31c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-213.txt",
+      "sha256": "851f5221e8b9b006ba65c510ee932a901f82ebfcfe6678751796837f809696d4"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-214.txt",
+      "sha256": "b4c77e0f21ca8deac24cf2202f064c5d18670243cc929267a38d57e38bc5dc4c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-215.txt",
+      "sha256": "b1f714706d42c9754305ee9aeec800a6654ceba8c227e2920716e778f6c73b6c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-216.txt",
+      "sha256": "3747f193ce03038ab9515f04a167d17f3b8aa3a631e563ea83ba0fc59fcc97b3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-217.txt",
+      "sha256": "8c302b33a383d11cfe4294037173bd6f2c8b75289c9cbeca7ef3d6f51c81db1b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-218.txt",
+      "sha256": "7384093a2343302ff1b7f0831f846ca90e833b21f5e7809f16c7fcdd8afbf534"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-219.txt",
+      "sha256": "15903ff49b845106a1335a878ca7ceea7f51212c61ff540d15f5b48fb992ac27"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-22.txt",
+      "sha256": "7d12d8a3ab1815e79458defeea5fe850969604319cb20f4b13f9bac5f41a13ba"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-220.txt",
+      "sha256": "ba84642c61e6940186ff7c201ad2fb52a2258f8028cf6366ef3de08834b35ba1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-221.txt",
+      "sha256": "a9811eb480bc95453bd42eb902e5861d6b3683b9af09a63c971d9844930539ca"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-222.txt",
+      "sha256": "885e48e4573c9f045f71280d3bd1e321d2f1179a75637e5bc704e08f65cd0115"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-223.txt",
+      "sha256": "3306820d6e221029ae6c44b6d86e740efde96d0b1290c785749204e3a5238956"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-224.txt",
+      "sha256": "f2329dd342e77bc6102a1c0a71b8b2a6b3882cb460c9236f23d3ad7a0ad0207f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-225.txt",
+      "sha256": "7b09bbb3325f512d87083b71c40217cba8e8b9ed207a6a4f5fcaa888d9aac209"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-226.txt",
+      "sha256": "cc4486f886dde9dbd3959fcde911f379e9919d27e30de4b147fdf6d704fd36e7"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-227.txt",
+      "sha256": "ee8ab5d174538846c43a766a270933c5dafc7194b92000c2102f5ae4214a9020"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-228.txt",
+      "sha256": "bde5b3483a02a534b170d2ae48ecae46affd5bf0eb79c886353895f5939b5687"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-229.txt",
+      "sha256": "1697c60bbce522968116ebc965b9b02acabcb2cf66926d31709d26399ca2a8a5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-23.txt",
+      "sha256": "3faeac80968b05993b6d76ce3a11077eb3c06a6f22e1a8badc82be4d7421c1e6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-230.txt",
+      "sha256": "d75ec5eb6c2a19079f6584fa815d091ec480a305f18d88aaab71f221df3b61f9"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-231.txt",
+      "sha256": "0cefaa3a59cd250485f2e90bc8c2e401ce1293770ad63051451b33ef72ed102c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-232.txt",
+      "sha256": "12c0a779a9f36bc0a81e32702438693e389adca22677f3c80c9693730c98898d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-234.txt",
+      "sha256": "9d070c8c1c22d368d9e832acf68ca8db0c3a3815c433c234e2eaece0d7bb2be0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-235.txt",
+      "sha256": "14df9e463c6133b0eb873e341088956828dd9e58e4bd8bb3f0f16c3c93ee5f7e"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-236.txt",
+      "sha256": "e02f66211ee81475ee295c2e1e9db91a6dbf6c321a55f708ee649fa85a3e5380"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-237.txt",
+      "sha256": "90bf28e1fcf7cf82db3279d8f0ba51ecd13954776c4cab02af0557f3c3a93cf3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-239.txt",
+      "sha256": "7fdc5c3bb1b6a0f7ae990b23d55bec02d129242836fda92313498eff08b6be3c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-24.txt",
+      "sha256": "a5d53f65e207a55e001e18ca84271665bc6cae0c6bdfec70ad64428bc38d7835"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-248.txt",
+      "sha256": "7be4d02e830a193cd434300f46cfdd276b519921d89803890f10afd734a7df1c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-25.txt",
+      "sha256": "91497c7b0550aea527338c4e498baf4228e9afdc70881d844656dbc8350369c4"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-250.txt",
+      "sha256": "3bdf71a62c6941ad73ca03b9f37032f5d9a713ec862c8bcdb6d5d8376c74ed73"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-251.txt",
+      "sha256": "9da18b0ee57db01d6d34ee53a2898c5c61f0b3d33572042ef53913cc8ce833db"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-252.txt",
+      "sha256": "7c47e9f79b490588fa05c741f5a8590f6e5197710c449a1d03d03a4d4f246841"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-254.txt",
+      "sha256": "bc5c3258f335fe3f0913614ad8f2a403560c705b8c4f9e76fbe0afbd7a42d9e6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-255.txt",
+      "sha256": "79e62e7ba66f7e7313689103450ea01d3e9c3f00113d28bec863ecbd2394286b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-256.txt",
+      "sha256": "c0d0b8c38f4c89e2da14fa19ee83d0515849f997af5045e213cbc019d1bc9b65"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-257.txt",
+      "sha256": "9292bc531ebd16f0a0ca251451be8c731e1e79fe100c68ea503d7a43fc1d3ce3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-258.txt",
+      "sha256": "7d718508f1afdd60f0f44b9b955435ca2c2cd7ac06e55742b600a5e1a3f030be"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-259.txt",
+      "sha256": "4809fe0b42aabee48c1083ffa4ad2205d128d197c7300c4bcaa3e45e2fa9f1ac"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-26.txt",
+      "sha256": "b3be8c92b997c7e223b662112251315f75bb5ad51ff302306afa94eb5d8a2c0b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-260.txt",
+      "sha256": "1630e89215bddd436daf60e5bd56142eb827cc49d40913e2edfc9dae2c987867"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-261.txt",
+      "sha256": "ea2e01512fe11f2951f21b81f307ff4b1e4416f2500dc3e89a09da57c1028de4"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-262.txt",
+      "sha256": "982a29a0e7408e71f0b2eac7d8d324dbe069f2b96619d7f7b189547aa6bff539"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-263.txt",
+      "sha256": "3b655399ba1ace3a93c51e97f56134d6a71e1381b662d6f1914763647dae0976"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-264.txt",
+      "sha256": "b2ec6acb8e7ac88bc0680058c336a7659e06ea24b9427066624e87b8e869aaa8"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-265.txt",
+      "sha256": "4be46fec4ad9d2c54694ec6ed25d2219c4368e9cc91a16680e95a7d10af20e4b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-266.txt",
+      "sha256": "e118b698dfbb2eae94ec4f4aed93e648cae857e6f3c2dfa7a8270cf2936d4169"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-267.txt",
+      "sha256": "52fb28b050b70b5a83feab95a7279aa1e5a80d67b632bbda91846909d39940a3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-268.txt",
+      "sha256": "48adee95c62bc065837688cb73487e403b3607c9c0756076a1b5737eaef833d3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-27.txt",
+      "sha256": "157b847bca01d6f5fcf28e3914a3565cd4d3e5a71adf89ed3985a384390f58f7"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-270.txt",
+      "sha256": "d4140cb21e94cf15610ea1f96a0eb53a85b9c281f1ad8d814a1c3c9f0abdc87f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-271.txt",
+      "sha256": "95f6d6699f10f4d75eda67dfc3212429fbbbf385daba215667b825f747607a97"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-272.txt",
+      "sha256": "e8928b4e6b2bd2febe5c61cefedb65bf841dd8a8692224321a1d33272256740d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-274.txt",
+      "sha256": "9b7c7e01b16d836dee6c9e860812cf60447c46bb89e210703716f1110594fd97"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-275.txt",
+      "sha256": "d9f9e8cb01780b2955dd1fa13ea06ff6905b33293463ba2c65876824b4df45af"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-276.txt",
+      "sha256": "5ed827736690cbacd12f6a369950479ebe0596eedcc371903effccdcacf7e27c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-277.txt",
+      "sha256": "1ca95af1b694e4fbbf30eeb4594bc5d16e716ee9d619dfc1c4bd709337fa0917"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-278.txt",
+      "sha256": "399764d4d19325abe8747773ca613cd33f2ecde41fd416baba5d62f7c271f986"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-279.txt",
+      "sha256": "bbd9e64d2c664679d52d8feb2a1911b4d23985f592203ae3d2e3e5a0faa4f655"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-28.txt",
+      "sha256": "c7fbeb6bd7e75814a12d82bab40c833d5e1216e6f8e1ba5fa1fa8d132f34111b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-280.txt",
+      "sha256": "85668dfd9248a4a5d8f549c30a26c1fef3f1a76073a4dba860133643f0fb19a3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-282.txt",
+      "sha256": "bd18885c9b19410cf35bc1e320299523f99c5d9eedad44b622ca334e9cdd0f52"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-283.txt",
+      "sha256": "745f39993f2bdb44f240dec6c467e1a72e7ceac46b94defa4de555c2e35dae06"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-284.txt",
+      "sha256": "b234a497c31fc7ed4098e1f29b2c7f910c17b06a41df019c7b15eb96ebe97da3"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-285.txt",
+      "sha256": "cb0de34f51e28891263ca433aa354c466c5b9014479530a62b77c1ff6399bcbc"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-29.txt",
+      "sha256": "ab9ed8126ad65d5c38a4ccbd7b73fab212f817ece3e6705c93fa174d448fd89c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-3.txt",
+      "sha256": "c502f99b9f2359162ba985d946344ba03abf6ab58ec4199348a82c6593e387aa"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-31.txt",
+      "sha256": "04e6850203afacd4523d24c820b66520572619e230338860d64041ffa5b8e06d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-32.txt",
+      "sha256": "80ac71a326a1e18939a86cd3484950696f1325c8fb05bac8e6db8d49cb96a262"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-33.txt",
+      "sha256": "335c0725af43a0585c4988976f579d4d2db577fb8068c7488c1670c08e817eec"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-34.txt",
+      "sha256": "050278ef817fa8d4a4cb7d60a3c7f7728a2244221969579cbc03fcce1b306c61"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-35.txt",
+      "sha256": "6427ab775f681abf2bfddcdb0d672281dda5bf127dcc386996b38ee91719916f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-36.txt",
+      "sha256": "e96c9cfc706b91c757767befb9285ccd2de647b01a6f21a3bf3215f9953c12c5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-37.txt",
+      "sha256": "7d2524a9e5f26a24d43aee24b7211aea5e644ff3be35b1f0d80232574c612998"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-38.txt",
+      "sha256": "99041f7cc622407ea55a9d66c5f41e7f2a4fa99e9dcd5a26292116efff2a9e8d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-39.txt",
+      "sha256": "022eafe9d4660c56f6b60cec7b57d7513ce6bcfba61c037dcbb49b0b9e62a49b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-40.txt",
+      "sha256": "7b4f9807f63d4327f0c872d148779fead38115fb6ff551e8125295847bb5b838"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-41.txt",
+      "sha256": "d321004a9e1a683cc7dc202610a70993bf27eb00546aae127cd57eae76b29ea7"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-42.txt",
+      "sha256": "628b32a6857fb81d2497fbfc3649a8d48369b8b7acf62846a81193405e545c18"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-43.txt",
+      "sha256": "7615e4de8f3b368759d06da99b1ad2ed7187b9220d441eb4a325d28ad81ffe1e"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-44.txt",
+      "sha256": "7caca280a8a81931ecc27d77afb2e3dcaa509511f976c697aaca17dc8be224b0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-45.txt",
+      "sha256": "cdc2014175a5bcc499672243d5ca2892e25c836f5cd044a9c6324250a5305524"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-48.txt",
+      "sha256": "362a6b4fa192972ba952cac3fff043550628c2e78ab734bea4ef2453336c2761"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-49.txt",
+      "sha256": "1caf15908281254ee1b3f73bf22a63372560933c90d21389aaa69baea47137c0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-51.txt",
+      "sha256": "c8bd7b24959a9db12c6e4f65b52d9d0c52f6b970864cbfeaf8eff04d493c0408"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-52.txt",
+      "sha256": "0f63418ef8cdff8b16c9e6617dd2422eaad8d61ca643542f2656f178ed537ecb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-53.txt",
+      "sha256": "71b45150ca213c3d24f0797f4ea8b329335571b4551f7c550eabc454729b5dfb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-54.txt",
+      "sha256": "dcebb09eae26ef8f5dd9754d577b40fa78b1bee24ecd54d4c272f2278c97709c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-55.txt",
+      "sha256": "44e5ad8acf93e6f38e1b6744e52198cdf9ef0c421b69d5ae1ca7a3547032af62"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-57.txt",
+      "sha256": "6bb757200794c37a6449c84fe253e959f8962611355b95b97d127aee941383a6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-58.txt",
+      "sha256": "d74c8c227b752a4ddd11d4c8acb53bbfb60ea2bfedfd9119814d0bc91a4cf48c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-59.txt",
+      "sha256": "071eb99b680af6a8b6c39b6ae9fb1135119fd1e2db17dcd7844bef303ed3e58b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-6.txt",
+      "sha256": "914895b2f03c806f995cd37fa25047f055ad3b3e90c73d4ab53c6ecc85469b1c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-60.txt",
+      "sha256": "0aeca82b63b8c2c88679cabe999691a88b6f8784de1cc5e702a2c94e43f2b325"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-61.txt",
+      "sha256": "b1eecd4182a9c1efaa39094918c4e2b0d64167f2156991fa68fa8e2e065355ed"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-62.txt",
+      "sha256": "fd18acc589c54b91a51092c9e8dcc8177d3d4bdb79fa5cdbaafa1d79e0df57e0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-63.txt",
+      "sha256": "408fe099207b7d09392d0c22cedfedbd86124656ec685b5fce2152211db047a9"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-64.txt",
+      "sha256": "fc4253c88c6869e51e78b6d094b73f747f74ae3fd204478ccb03f9481fa849e5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-66.txt",
+      "sha256": "e85314170eb071a1fef281efe73d4d6002f0905ef99b2d5ea9a140353febad47"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-67.txt",
+      "sha256": "89db4a322395959ece5e5fc91c56b118dd10c2b1111a245dd3e90e397cedc890"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-68.txt",
+      "sha256": "fb3d65f1d3fb2053f3bc708f5d4ef0073881d60b5ee9e0756c9787988ba2cf42"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-69.txt",
+      "sha256": "0d0c072b800d6f17eb5e2dc781af02c2fd522bd22e5f47d16e12e11b71412eaf"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-7.txt",
+      "sha256": "ce9ca469228caf1354235dfaea69129f9e04fca6d0c1f61590fb0c47f249156c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-70.txt",
+      "sha256": "cf5c832c348bcba1f1ccc95edf3d19634119d5cb35053c5f764a500a2c3155c1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-71.txt",
+      "sha256": "3b3d35d03ab0c1be2d42c85fb7f2c62f27a7f1ff45a16bd7d156cc0e00c6a277"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-72.txt",
+      "sha256": "fd180ec00e9ef240c928853248c00c07b35fd7336e8d4a15d08ea755b2c56345"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-73.txt",
+      "sha256": "d613cf81a76d0210f426e4b2f756df9f422b1933a3e116d33bb8e78dd2802a9d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-74.txt",
+      "sha256": "3ed0a5dab1c06e2632513929e551611bf974775bb9d0fd13d8478d1e2424dad0"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-76.txt",
+      "sha256": "61dc61ad1cd1b9e89fdecf668861a9fa164785d9382f4e8b73b0bb655a91066c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-77.txt",
+      "sha256": "e8da369f066b76343e9d2e2e10b143dc19a10dae09660d4a963e44903267fd98"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-78.txt",
+      "sha256": "2532c6eeb9ae223e7d5c39f0f41f281e15af438f00465a77e2457038e65883a5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-79.txt",
+      "sha256": "2bae944a7495c2c7680bd9cd7e8860f6dffc685baffed077ffb64a0e91c1f080"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-8.txt",
+      "sha256": "7fdf6f41955592a3c67d2e4951e5fcf89e92b8e663647e306dfb435ebf4af263"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-80.txt",
+      "sha256": "2aaba4dfaf01ddcea8d6e6cb59ca2991ed868f0d9793bd7dd9a16ec2eff7883d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-82.txt",
+      "sha256": "0dc43fe02711bb10a5c8f838c084424872c5fbbb1277142b0535e2b6852346b4"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-83.txt",
+      "sha256": "c7b5c47a1063e14df1332bb19580de06e633a5bd4177c523b557d064928708dd"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-84.txt",
+      "sha256": "16b910d1bcef565a581342408b733d456b1fbf8da75720d459cb457c144e5bb5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-85.txt",
+      "sha256": "b02f4b71710433b99ea3b77c1126cd4ff364080c12ae42c343a6cdd7d60ef9da"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-86.txt",
+      "sha256": "115b126c9792b4fd6cc619d376143b5b967642005f15f2517788718f0ecdad2f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-87.txt",
+      "sha256": "1abdefa9adadada8f53fb493d19cb3b26cc425140ae34706b9510baddf282c8f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-88.txt",
+      "sha256": "c7b07febfbb6177413f87c120fb6e3c388d1ab34ea26a1e73e443cc0eaa6a486"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-89.txt",
+      "sha256": "305a0581de11ba5d60a38753b4f6d5993444c8cfb866c21683cd39dd69f8a55a"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-9.txt",
+      "sha256": "24b8469149e4b0a885b3e17d5e47eb61b1b1b35c59ad62b9648271e896f4d4fa"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-90.txt",
+      "sha256": "97100ffc849ad1b329fa9bb9b7f665cb37e6886ff8d0c147761b49b917c6502e"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-91.txt",
+      "sha256": "2bcaad293473955bf349d4340f8edf6d399d1f87155e47d1c482a5192b722786"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-92.txt",
+      "sha256": "4e72dd724bfa1b0d552d6facc895d91be205437782b9ea65ffb688ae6d36a381"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-93.txt",
+      "sha256": "76969bf0d93f2e66000ad31914fd67b57f8b92e167321747f9b75bf98b15cd9a"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-94.txt",
+      "sha256": "1b95929ea18abf6b413976ff08c359a1f5e7e661d8c781fbc7437f06875008eb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-95.txt",
+      "sha256": "337c6c5d41a7d118d638b10b9d5ac2f262155de187c0289044af5ddc0146f4be"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-96.txt",
+      "sha256": "c05660727c384752515312cb2bc4c9989b752e49f3f9e30c146c1d4f18a0b44c"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-97.txt",
+      "sha256": "b854c8f18f9e63c226e646c63f7102132e56eb2ae4dc791c52890b9eaa547990"
+    },
+    {
+      "path": "dataset/sources/transcriptions/bib-98.txt",
+      "sha256": "1c723895eccf8226b385d0fe9f53c8d563ca9c7f1843b1993b9e9772e4293bc1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-10.txt",
+      "sha256": "b013f653bab1b289124e5aa308aba4f77440f8914858a8480faa4d81b74c4cfa"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-11.txt",
+      "sha256": "78657b8c583bcfc1ea1ad058ae1bfb0e7b43496982e3fbad7825c5d9bc8ab2f9"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-12.txt",
+      "sha256": "50e674578ec626b38f4cf5771f3c82fc2210fd69942678171519fda68c48e5f9"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-13.txt",
+      "sha256": "0ade8d05dd679801c92194dca0bc25a97b95813cbd16298b07bd59c4c6d68435"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-14.txt",
+      "sha256": "d51cf3dc75efd92722b15085b5872ca9038c69a7e7e18735287ae0d961b1eb6b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-16.txt",
+      "sha256": "ae03db2d1631884f90f8364ab83e03d413a2d3de42996ef0780ba3c6fe46d311"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-17.txt",
+      "sha256": "958022137ab1ae27964b438e68670e1cc9631220934618a04215ebb9c7b755aa"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-18.txt",
+      "sha256": "9f6346f4e5a6c507fe1a4f7dd1da1fed86d0c3a84f9f42d06e85c86176ee1e39"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-2.txt",
+      "sha256": "059100dd85a4905854db045b64621be0ba9e95e05f0f9ca67bfe7e9749aa26f2"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-20.txt",
+      "sha256": "99ab05be6707370255db6d63dfecec9d5c22900f5273996386a5e71706716149"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-21.txt",
+      "sha256": "4f8d0477c5ab29496f89d7646a6d43f2feb8f6ed447ec8cbb8d21247939d39b5"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-24.txt",
+      "sha256": "391e35ee8f2e963a81fbc199915dfe15c574db1ef65eea5b7341844634710f5f"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-25.txt",
+      "sha256": "021066aeaf9ce17334f0131deb812071d257770c58098d437eb8f2639499609e"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-28.txt",
+      "sha256": "d54cb133cbf1ffd6691ef5a7fae87f3faef4cb63d8b0178602300b0125195e43"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-29.txt",
+      "sha256": "2371fa97636fe3f897b6161778d94ad0f51fa93c377519aafab97db74b6d0acb"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-3.txt",
+      "sha256": "8e1fefcfaea406b19cd9318dba408357c8f3dde7ae8e1a420f73c2d2e3f7401b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-32.txt",
+      "sha256": "fa800f4e5f5e2a74aa73371301a1da620bb8687afce9ddb2a03423d970892889"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-33.txt",
+      "sha256": "175552a65b13bde8d14ccccc6f778a0fee76599a218ce10ba7cdd0524066cce4"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-35.txt",
+      "sha256": "67f450c2090551114af7950e5a48f906b97b7a5e09e12733781f6ff294062c85"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-36.txt",
+      "sha256": "a439ec57b6e6f020f00ccf719ecc131c89173327faea9010c93289f826009ae6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-39.txt",
+      "sha256": "cf8ee9cb4f317612fbf0e0b8e672fa58e9b5526ed8b5493e28908bfb7d804a76"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-4.txt",
+      "sha256": "5b51ded935bd57126d57de81086af83991bd0ce12f096ee5f0d6569670a0f50b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-40.txt",
+      "sha256": "fd3f5c01151bbf3b30f4da3ee3f7a366ecf47ea46a8355dcfa6c8918e691028a"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-41.txt",
+      "sha256": "b91e182cfb771dcc34b510579ed6a0a6c63c2edde7dcca75ea51dc7e29256431"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-42.txt",
+      "sha256": "ff5a28c69221803a9283e6e705873bc8795e3c59a7a017c97f2730e6253b10c1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-44.txt",
+      "sha256": "927046c465c21a8fe68d2f372e7ab00fd0dfcea1c8b3405131df8f620d5c532d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-45.txt",
+      "sha256": "dc334d5342065017b5f8b51b7f1b02fb13422c9b66b1c874ff736dfe4634ead1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-46.txt",
+      "sha256": "7958619e6e26ac64c87be90cf9b2ee6763065c618121c0882996e7fb49547344"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-47.txt",
+      "sha256": "ff6b5d5806d3d5dd72590f9f35a0d55fc3ea97ee249f08c2f34349eeaf4adef6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-48.txt",
+      "sha256": "1c84b24fe92bc82fe5446efd54c8d77f83192948b4e82fc4bb42e9a638ed084d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-49.txt",
+      "sha256": "1c8e5506046ce65781ae3e25d99ef13989dbfcb33f7eec8dae3de7b23fb65eff"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-50.txt",
+      "sha256": "75b0df1ccf46aa6858e36b3cbdb97394bf40a7cee2558216d79b5a48cb2df769"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-53.txt",
+      "sha256": "054c6453e233575755164ebd9f79d4b308da8f15dd1472cceceb062ad7224377"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-54.txt",
+      "sha256": "1722132e15c8d53a8ec13228f2d1163f93e21b6e95b12c54edc9c0834e10797d"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-55.txt",
+      "sha256": "a01194e8b8a456cb24adf2d2ad5ae33aa2c9d74c898af8f54d44c5440959718a"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-56.txt",
+      "sha256": "a176b88c1bda00f843cd2fb78dcf8d977eed970fa3891ca7ff51fcd0250c0e3b"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-57.txt",
+      "sha256": "62b26c7283d2275bc7aaca0a81445d7ed129bacbacb16c94b26f1c30d18e1594"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-58.txt",
+      "sha256": "5ee7caeb2708540308b7001f7ddbe83b7f5d886781763c76b667cd83de230877"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-6.txt",
+      "sha256": "695f83b8d0eb84083dd2d0e9e6bbb0fba4c712f08134a7db5514b0917c7d37a1"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-60.txt",
+      "sha256": "189cdd0d71f63779d650e18857db901a394c4f1e8633334ae56affcd0fe407ae"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-63.txt",
+      "sha256": "22c5dd307ab5a383f439adffa9ea37f920cd6b64e57dbdb16138f776c6566ef6"
+    },
+    {
+      "path": "dataset/sources/transcriptions/ustc-7.txt",
+      "sha256": "f4a7eab8c900e507c5faf3342a14732a160a95ebb0e8907b39ea5a2f5f4bd844"
+    },
+    {
+      "path": "writing/dataset-reconciliation/render_corpus_figure.py",
+      "sha256": "ed60d5347d44d859bb9d692e22e2b8d43c157684f684df5fcf5c9275c5f16aae"
+    }
+  ]
+}
