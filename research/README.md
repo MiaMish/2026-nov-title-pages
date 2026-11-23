@@ -56,3 +56,7 @@ Generated scripts may emit additional diagnostic tables; only outputs cited by t
 ## Git repository
 
 This independent repository uses branch `main` and is hosted at [MiaMish/2026-nov-title-pages](https://github.com/MiaMish/2026-nov-title-pages). The export starts a new Git history; the original file history remains in `elements-dh` and its source commit is recorded in [DEPENDENCIES.md](DEPENDENCIES.md).
+
+## Current corpus manuscript tables
+
+The [regenerated corpus tables and figure](results/current-corpus/METHODS.txt) use the current active release membership (775 items: 278 Elements / 497 other mathematics), independently of the historical report populations. Rebuild with `python3 research/scripts/build_current_corpus_tables.py` from the repository root.

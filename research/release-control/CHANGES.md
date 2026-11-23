@@ -1,5 +1,14 @@
 # Release change record
 
+
+## 23 November 2026 — regenerate current active corpus tables and figure
+
+- Author request: recreate the three supplied corpus tables and stacked quarter-century figure from the latest dataset entries. Added `research/scripts/build_current_corpus_tables.py` and outputs under `research/results/current-corpus/`, with input hashes, exact membership IDs, numeric CSVs, LaTeX, PNG, SVG and methods. These are research outputs for manuscript use; no release promotion or baseline refresh is performed.
+- Inputs: current released `items.csv`, explicit `in_comparison_1482_1705=yes` annotations, normalized printing-place links and place table, checked against the fixed temporary-hold list. Counts include active reprints and exclude only the explicit holds; no verified-transcription restriction. Historical research matrices, frozen metadata and retained reports remain unchanged.
+- Manuscript replacements relative to the supplied tables: Elements 256 → 278; other mathematics 521 → 497; total 777 → 775. Printing cities: Elements 55 → 56, other mathematics 74 → 72, pooled 94 → 92. Languages: Elements 10 → 9, other mathematics remains seven, pooled 10 → 9. Three active items lack printing places (`s.l_1650`, `1496`, `bib-252`); they remain in item totals. Formats for 278 Elements: Folio 55, Quarto 69, Sexto four, Octavo 114, Duodecimo 31, Octodecimo one, Unknown four. All interval counts/percentages and chart labels regenerated from these memberships.
+- Manuscript follow-up: replace the three tables, figure and corresponding prose counts in the separate manuscript repository; preserve the distinction between the bibliographic active corpus and category-specific assessed semantic populations. No manuscript files edited and no author acknowledgement inferred.
+- Validation: active group totals and interval sums checked against 278/497/775; held IDs excluded; format counts sum to 278; place references resolve. Figure visually inspected against the supplied reference. Frozen research base-key check passed. Before/after release-boundary checks report the same previously documented baseline drift; dataset files remain unchanged by this work.
+
 ## 23 November 2026 — author includes Cologne 1602 illustration
 
 - Explicit author instruction: mark Cologne_1602 as yes. Updated has_illustration from unknown to yes; preserved the full earlier assessment and the author resolution in the standalone illustration-review provenance. This is an author inclusion decision, not a new bibliographical assertion that the image cannot be a printer device.
