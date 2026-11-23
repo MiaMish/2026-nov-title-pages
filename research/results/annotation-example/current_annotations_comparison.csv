@@ -1,0 +1,24 @@
+category_id,category,London_1678_value,London_1678_evidence,Oxford_1705_value,Oxford_1705_evidence
+euclid_named,Explicit Euclid identity,yes,EUCLIDIS ELEMENTORUM,yes,ENGLISH EUCLIDE
+euclid_relation,Advertised relationship to Euclid,primary_work,EUCLIDIS ELEMENTORUM,primary_work,ENGLISH EUCLIDE
+translation,Explicit linguistic transfer,no,,yes,Translated out of the GREEK
+bilingual_presentation,Advertised bilingual presentation,no,,no,
+commentary_explanation,Commentary or explanation,no,,yes,Annotations
+correction,Correction or revision,yes,mendis typographicis nunc demum purgati,no,
+restoration_claim,Advertised restoration,no,,no,
+philological_method,Advertised philological method,no,,no,
+addition,Advertised additions,no,,yes,useful Supplements
+demonstration,Advertised demonstrations,yes,breviter demonstrati,no,
+brevity,Brief presentation,yes,breviter demonstrati,no,
+selection,Selection or extraction,no,,yes,The First SIX ELEMENTS
+ease,Clarity or ease,no,,no,
+general_benefit,General benefit,no,,yes,useful Supplements
+practical_application,Advertised task or application,no,,no,
+audience,Expressly addressed audience,no,,no,
+institutional_audience,Institution as intended user,no,,no,
+institutional_credential,Adapter institutional credential,yes,Coll. TRIN. Soc.,yes,Prebendary of SARUM
+jesuit_affiliation,Explicit Jesuit affiliation of a named person,no,,no,
+other_religious_credential,Other explicit religious credential,no,,yes,Chaplain to his Grace the Duke of BUCKINGHAMSHIRE
+dedication,Printed dedication,no,,no,
+algebraic_content,Algebra advertised as content,no,,no,
+symbolic_method,Symbolic language or algebraic method,no,,no,

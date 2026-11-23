@@ -1,0 +1,94 @@
+Title-page annotation example — 23 November 2026
+
+Purpose: single-item illustration of the existing approved-2 semantic annotations,
+not a new classification or corpus analysis. Unit: London_1678's own selected
+primary title leaf. No population denominator or corpus rate is presented.
+
+Inputs (read only):
+- dataset/scripts/inputs/approved_classification_scheme.json (approved-2)
+- dataset/scripts/inputs/semantic_review.json#/items/London_1678
+- dataset/sources/images/London_1678.jpg
+- dataset/sources/transcriptions/London_1678.txt
+
+The figure shows all six positive/relation annotations for this item. Labels are
+from the approved scheme; primary_work is displayed as “primary work”. The four
+supporting spans are reproduced in the review record's spelling. Numbered,
+colored outlines show overlapping evidence; these are visual aids, not new
+segments. Negative decisions are not exhaustively plotted. The two explanatory
+boundary notes follow this item's existing review rationales. No classifications,
+transcriptions, release inputs or manuscript files were changed.
+
+Panel A reproduces the complete supplied image without cropping or retouching.
+Panel B reflows the distributed title-and-imprint transcription for legibility;
+the Greek epigraph, printer's device and manuscript marks are not transcribed.
+Line breaks are display choices. Panel C maps wording to existing categories.
+
+Image witness SHA-256:
+b87666ec9bf89944a26fa8ee55b9b06c94cb9ee6726e98f210fa7d653b6796c4
+Matching-copy source: Digital Libraries Connected (Max Planck Society),
+record 880550171, image 7:
+https://dlc.mpg.de/!image/880550171/7/-/
+Source-copy rights recorded in dataset/data/title_page_sources.csv:
+Public Domain; redistribution permitted; checked 21 November 2026.
+The MPIWG library's current public page also states that its DLC digitizations
+are available for free reuse (Public Domain), consulted 23 November 2026:
+https://www.mpiwg-berlin.mpg.de/de/page/bibliothek
+The DLC item URL was not accessible through the web reader during this task;
+no new shelfmark or holding institution has been inferred.
+
+Suggested credit line:
+Euclid, Euclidis Elementorum libri XV, edited by Isaac Barrow (London, 1678),
+title page. Digital image: Digital Libraries Connected, Max Planck Society,
+record 880550171, image 7. Public domain. Annotations by Mia Joskowicz.
+https://dlc.mpg.de/!image/880550171/7/-/
+
+Suggested caption:
+Title-page evidence and overlapping semantic annotations in Barrow's 1678
+Euclid. The facsimile (A) is paired with a reflowed title-and-imprint transcription
+(B) and an evidence-to-category key (C). Brief demonstrations, typographical
+correction and Barrow's Trinity fellowship are advertised on this leaf; neither
+selection nor an institutional audience is inferred from those claims.
+
+Outputs: 300 dpi PNG (3600 × 3960 pixels), SVG with editable text.
+Rebuild: python3 research/scripts/build_annotation_example.py
+Research output only; promotion to the manuscript/release requires author review.
+The existing release-boundary check reports pre-existing differences from its
+baseline; this task does not acknowledge or refresh that baseline.
+
+Additional figure: Scarburgh, Oxford 1705 (F2WVY3.jpg)
+
+Canonical item ID: Oxford_1705. F2WVY3 is a merged alias/image filename,
+not a second publication. The figure uses all nine existing positive/relation
+decisions from semantic_review.json#/items/Oxford_1705 under approved-2.
+The image SHA-256 is checked by the render script:
+a49b37a73d5df6ded7921a45f53db77ecc31b8a26499a8ecd7616a0085ca0cfc
+The entire image is shown without cropping or retouching. The transcription
+is reflowed and long s normalized, following the existing distributed text.
+The duke's Privy Seal title is outside the exact religious-credential evidence
+span but retained on the same displayed line for context. The key gives the
+exact recorded supporting phrase. No new semantic or illustration decision
+is introduced; existing illustration-status fields were not modified.
+
+Rights: the release's matching-copy source record identifies Wellcome Library,
+Internet Archive b30452806, full title on image 7, with Public Domain Mark 1.0
+and permitted redistribution. The selected bundled JPEG and inspected remote
+JP2 depict the same copy (including handwritten number 86895); they are
+separate byte-level witnesses. The original JPEG's physical import provenance
+is unknown, as already documented in the dataset. The source URL could not
+be reopened through the web reader on 23 November 2026; rights attribution
+here relies on the existing copy-specific review, not a claimed new web check.
+Source: https://archive.org/details/b30452806/page/n7/mode/1up
+Rights: https://creativecommons.org/publicdomain/mark/1.0/
+
+Suggested credit line:
+Edmund Scarburgh, The English Euclide (Oxford: Printed at the Theater, 1705),
+title page. Wellcome Library, via Internet Archive, b30452806, image 7.
+Public Domain Mark 1.0.
+
+Outputs: scarburgh_1705_annotations.png (300 dpi, 3600 × 4620 pixels),
+scarburgh_1705_annotations.svg (editable text), and
+current_annotations_comparison.csv (all 23 current semantic categories for
+London_1678 and Oxford_1705, including values and positive wording).
+Rebuild: python3 research/scripts/build_scarburgh_annotation_example.py
+No new corpus analysis or release changes. Base-key check passed; release
+boundary retains its pre-existing baseline differences.
