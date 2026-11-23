@@ -366,6 +366,22 @@ def main():
         eligible = {k for k,p in title_pages.items() if p['source_comparison_status'] in {'matched','corrected','author_verified_text'}}
         require(set(semantic)==eligible, 'Frozen release has pending eligible leaf reviews')
         require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
+    # Check author-promoted visual readings against their exact population and provenance.
+    illustration = json.loads((ROOT / "scripts/inputs/illustration_review_2026-11-23.json").read_text())
+    held_visual = set(json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())["item_ids"])
+    expected_visual = {key for key, row in items.items() if row["bibliographic_category"] == "Elements" and key not in held_visual}
+    require(set(illustration["items"]) == expected_visual, "Illustration audit population differs from active Elements")
+    for key, visual in illustration["items"].items():
+        require(title_pages[key]["has_illustration"] == visual["has_illustration"], "Illustration reading not exported: " + key)
+        require(bool(visual["rationale"]), "Illustration rationale missing: " + key)
+        if visual["has_illustration"] == "image unavailable":
+            require(not visual["image_filename"] and visual["image_sha256"] is None, "Unavailable illustration image has a witness: " + key)
+        else:
+            digest = visual["image_sha256"] or ""
+            require(bool(visual["image_filename"]) and bool(visual["image_url"]) and len(digest) == 64 and all(c in "0123456789abcdef" for c in digest), "Illustration witness missing: " + key)
+    for value, expected in illustration["expected_counts"].items():
+        require(sum(row["has_illustration"] == value for row in illustration["items"].values()) == expected, "Illustration count differs: " + value)
+    require(all(title_pages[key]["has_illustration"] == "" for key in illustration["previous_unassessed_item_ids"]), "Unassessed illustration values must be blank")
     require("1QQS64" not in items, "Explicitly deleted Stevin record restored")
     holds = json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())
     held_ids = set(holds["item_ids"])

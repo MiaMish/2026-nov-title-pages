@@ -4186,6 +4186,11 @@
       "hash": "sha256:d5a1280fb7c784d28d691c8c9d887ba0c7a0f2fda3f631b0e312ae537cb30550"
     },
     {
+      "path": "scripts/inputs/illustration_review_2026-11-23.json",
+      "bytes": 149692,
+      "hash": "sha256:f746d03bbe8078591408d2570ed94b21acb932e67981944a85f8d1dff0e5864c"
+    },
+    {
       "path": "scripts/inputs/item_counting_policy_2026-11-23.json",
       "bytes": 77058,
       "hash": "sha256:268cf81623e2b5d73c2686f517c8b306e8c750810f0637ab76ea6c5816c6f82c"
@@ -4292,8 +4297,8 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 2474,
-      "hash": "sha256:d358b11c7b58f49afd2bfe0532adcfdd398e634b001b5023a97484c328f90aab"
+      "bytes": 2674,
+      "hash": "sha256:cab50f14054255b23f0ac090ed25ab49d8c6897a05faf173bf8acb898336c8b7"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
@@ -4526,8 +4531,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "One title-page record per item; selected image and transcription access.",
-      "bytes": 798699,
-      "hash": "sha256:be501aca0f87a50b9105eed1a9fe50a45cb9d77f3db40d5db174167ef64e5fd5",
+      "bytes": 852469,
+      "hash": "sha256:4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb",
       "x-row-count": 805,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -4624,11 +4629,12 @@
           {
             "name": "has_illustration",
             "type": "string",
-            "description": "yes/no/unknown on the selected title page; excludes printer's devices, small ornaments, decorative frames and bleed-through. Engraved scenes, portraits and mathematical diagrams qualify. Unknown unless specifically assessed.",
+            "description": "yes/no for assessed illustration presence on the selected title leaf, including relevant scenes, portraits, instruments, solids and mathematical diagrams; excludes printer/publisher devices, generic frames, ornament, arms alone and bleed-through. image unavailable = no image in the audited gallery; blank = not assessed; unknown = assessed but unresolved. Gallery witness filenames, hashes, reasons and scope are in scripts/inputs/illustration_review_2026-11-23.json; image absence from the deposit does not imply image unavailability.",
             "constraints": {
               "enum": [
                 "yes",
                 "no",
+                "image unavailable",
                 "unknown"
               ]
             }

@@ -26,6 +26,10 @@ Historical lexical measures and the recovered eight-way heuristic remain separat
 
 The first-release model contains only populated research tables. Person authority links and regional grouping tables are omitted because those optional enrichments were not undertaken. Original-to-canonical merge mappings remain in the rebuild provenance, not a separate `data/item_aliases.csv` resource.
 
+## Illustration presence
+
+`title_pages.csv` uses `has_illustration`: `yes`, `no`, `image unavailable`, or blank for not assessed. `unknown` is reserved for an assessed but unresolved interpretation. The author-approved Elements gallery audit counts relevant pictorial imagery and mathematical diagrams: 30 yes, 217 no and 31 image unavailable. Cologne_1602 is included by explicit author decision. Reprints count separately. Venice_1482 is no because its diagram-bearing Book I opening is not a title page. Image unavailable describes the audited gallery, not missing package media or worldwide availability. Existing explicit readings outside Elements are retained; illustration review does not extend transcription verification. Exact witnesses, hashes, decisions and methods are in `scripts/inputs/illustration_review_2026-11-23.json`.
+
 ## Sources and provenance
 
 The frozen selected input `scripts/inputs/research_inputs.json` is the reproducible boundary. The original research workspace did not preserve a complete raw-to-matrix reconstruction. The package rebuilds the released tables from this retained snapshot and explicit additive corrections; it does not claim to reconstruct the original exploratory process.

@@ -141,6 +141,8 @@ def build(args):
     approved_scheme = json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())
     semantic_review = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
     item_reviews = json.loads((ROOT / "scripts/inputs/item_reviews.json").read_text())
+    illustration_path = "scripts/inputs/illustration_review_2026-11-23.json"
+    illustration_review = json.loads((ROOT / illustration_path).read_text())["items"]
     catalogue_inclusions = json.loads((ROOT / "scripts/inputs/catalogue_inclusion_reviews.json").read_text())
     merges = json.loads((ROOT / "scripts/inputs/item_merges.json").read_text())["merges"]
     aliases = {entry["alias_id"]: entry["item_id"] for entry in merges}
@@ -437,7 +439,7 @@ def build(args):
         if review.get("withhold_local_image"):
             available = False
         tp = {field: "" for field in TABLES["title_pages"]}
-        tp.update(item_id=key, title_page_status="unverified", image_examined="unknown", has_illustration="unknown", transcription_method="unknown",
+        tp.update(item_id=key, title_page_status="unverified", image_examined="unknown", has_illustration="", transcription_method="unknown",
                   transcription_rights_statement="unknown", image_redistribution_status="unclear")
         tp["source_comparison_status"] = review["status"]
         for field in ["shelfmark", "source_url", "facsimile_url", "image_rights_statement", "image_rights_url", "image_redistribution_status", "rights_basis", "rights_checked_date"]:
@@ -517,6 +519,12 @@ def build(args):
             if not tp["transcription_source"]:
                 tp["transcription_source"] = ref("transcriptions", key)
             counts["transcriptions"] += 1
+        # Illustration review is separate from transcription/source verification.
+        # It must not upgrade image_examined or source_comparison_status.
+        if key in illustration_review:
+            visual = illustration_review[key]
+            tp["has_illustration"] = visual["has_illustration"]
+            tp["notes"] += " Illustration review: " + illustration_path + "#/items/" + key + ". " + visual["rationale"]
         tables["title_pages"].append(tp)
         if not has_title:
             unavailable_text.add(key)

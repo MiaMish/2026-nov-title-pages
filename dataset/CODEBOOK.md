@@ -82,7 +82,7 @@ Primary key: `item_id`.
 | `transcription_source` | Reference to the separately imported transcription snapshot. |
 | `transcription_method` | Recorded transcription method; unknown when absent from the source. |
 | `image_examined` | Documented researcher examination: yes/no/unknown. File existence does not establish examination. |
-| `has_illustration` | yes/no/unknown on the selected title page; excludes printer's devices, small ornaments, decorative frames and bleed-through. Engraved scenes, portraits and mathematical diagrams qualify. Unknown unless specifically assessed. |
+| `has_illustration` | yes/no for assessed illustration presence on the selected title leaf, including relevant scenes, portraits, instruments, solids and mathematical diagrams; excludes printer/publisher devices, generic frames, ornament, arms alone and bleed-through. image unavailable = no image in the audited gallery; blank = not assessed; unknown = assessed but unresolved. Gallery witness filenames, hashes, reasons and scope are in scripts/inputs/illustration_review_2026-11-23.json; image absence from the deposit does not imply image unavailability. |
 | `image_rights_statement` | Verbatim recorded rights statement for this source copy, not an assertion about every copy. |
 | `image_rights_url` | Explicit rights URL, or a canonical licence URL identified by an explicit licence label. |
 | `image_redistribution_status` | permitted/not_permitted/unclear for this package; restrictive or ambiguous statements are not automatically cleared. |

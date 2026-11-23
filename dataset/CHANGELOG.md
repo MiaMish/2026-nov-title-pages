@@ -1,5 +1,16 @@
 # Changelog
 
+## 23 November 2026 — author includes Cologne 1602 illustration
+
+- Changed Cologne_1602 from unknown to yes by explicit author instruction; preserved the previous assessment and rationale in the illustration review input.
+- Active Elements illustration counts: 30 yes, 217 no, 31 image unavailable, zero unknown. Corpus membership and all other readings are unchanged.
+
+## 23 November 2026 — illustration presence audit
+
+- Promoted the author-requested active Elements gallery audit, including mathematical diagrams: 29 yes, 217 no, 31 image unavailable and one unresolved device case (unknown). All 278 active Elements items are represented; reprints remain separate.
+- Blank now means illustration presence not assessed; unknown means an assessed unresolved interpretation. Existing explicit yes/no readings outside Elements remain unchanged.
+- Preserved per-item image filenames, hashes, public URLs, reasons and previous values in the standalone rebuild inputs. No corpus membership, transcription verification, semantic classification or media redistribution changed.
+
 ## 23 November 2026 — temporarily set aside 30 unverified-text items
 
 - By explicit author decision, the fixed 30 records with imported transcriptions and no recorded verification are currently outside the corpus. Retain them for possible reinstatement; do not count them in active totals or analyses.
