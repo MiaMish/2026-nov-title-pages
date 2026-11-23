@@ -2,7 +2,7 @@
   "date": "2026-11-23",
   "status": "explicit_author_instruction",
   "author_instruction": "Reprints are fully included as separate items, with no reprint-based analysis exclusion unless explicitly requested. Remove duplicate records rather than retaining an analysis-only exclusion. Duplicate criteria are the same year, publisher, adapter and printing place; a different printing place is another item. Explicitly delete 1QQS64.",
-  "comparison_unit": "all_retained_items",
+  "comparison_unit": "retained_items_except_explicit_temporary_holds",
   "duplicate_criteria": [
     "year",
     "publisher",
@@ -48,8 +48,8 @@
     "Wittenberg_1634"
   ],
   "legacy_category_ids": {
-    "in_comparison_1482_1705": "All retained mathematical items, including reprints. Historical identifier retained for compatibility; no representative filtering.",
-    "in_elements_representatives_1482_1705": "All retained Elements items, including reprints. Historical identifier retained for compatibility; no representative filtering."
+    "in_comparison_1482_1705": "All active mathematical corpus items, including reprints; explicit author temporary holds excluded.",
+    "in_elements_representatives_1482_1705": "All active Elements corpus items, including reprints; explicit author temporary holds excluded."
   },
   "previous_population_freeze": {
     "version": "v1.0.0",
@@ -2740,6 +2740,46 @@
   },
   "restoration_reason": "Publisher disagreement in retained transcriptions: ustc-38 has MELCHIOR MONDIERE, ustc-9 has MATTHIEV MONDIERE. Previous same-leaf/stamps assertion does not resolve conflicting publisher readings. Conservatively retain as distinct pending verified resolution; no new source inspection performed.",
   "existing_merge_review": "No printing-place differences found among the other 20 existing author-confirmed duplicate pairs. Their prior own-leaf/identity decisions and source evidence remain attached; no new duplicate removal or automatic equality of missing fields inferred. Imported date disagreements for Boulenger and Henrion are resolved by documented author-selected 1634 and 1623 dates; imported contributor mislabels do not override the retained printed attributions.",
-  "geography_policy": "All retained Elements items enter print geography, including Rome_1679; no inherited representative or frozen-list exclusion.",
-  "inputs": "Current release items and memberships, frozen selected-input snapshot, original reprint mapping, bundled corrections and prior duplicate decisions. No live metadata refresh."
+  "geography_policy": "All active Elements items, including reprints; explicit temporary holds excluded.",
+  "inputs": "Current release items and memberships, frozen selected-input snapshot, original reprint mapping, bundled corrections and prior duplicate decisions. No live metadata refresh.",
+  "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+  "temporarily_outside_corpus_item_ids": [
+    "Barcelona_1698",
+    "FA6MQ0",
+    "Hardy-4",
+    "Hardy-5",
+    "Hardy-6",
+    "Leipzig_1607",
+    "MorisS-15-2",
+    "MorisS-18-3",
+    "MorisS-21-4",
+    "MorisS-25-4",
+    "MorisS-7-1",
+    "MorisS-8-2",
+    "MorisS-8-3",
+    "N000JX",
+    "Paris_1521",
+    "Paris_1534",
+    "Paris_1534a",
+    "Paris_1626b",
+    "Paris_1695",
+    "Strasbourg_1529",
+    "XHZ2XV",
+    "bib-14",
+    "bib-170",
+    "bib-184",
+    "bib-220",
+    "bib-232",
+    "bib-263",
+    "bib-268",
+    "bib-3",
+    "bib-37"
+  ],
+  "default_item_count": "Count active corpus items only: stored retained item IDs minus the explicit temporary-hold IDs. Do not quote all stored rows as the corpus size.",
+  "active_corpus_counts": {
+    "total": 775,
+    "Elements": 278,
+    "other_mathematics": 497,
+    "Elements_geography": 278
+  }
 }

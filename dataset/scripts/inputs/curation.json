@@ -267,7 +267,9 @@
     },
     "Paris_1626b": {
       "bibliographic_category": "Elements",
-      "note": " Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json."
+      "note": "Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json.\nTemporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json"
     },
     "bib-181": {
       "note": "Author retains as mathematical-education comparator: Testamentum publishes the endowed mathematics chair. Source: scripts/inputs/final_author_decisions_2026-11-22.json."
@@ -290,6 +292,151 @@
     "ustc-38": {
       "bibliographic_category": "other mathematical book",
       "note": "Restored as a separate item under the author’s same-year/publisher/adapter/place duplicate rule. Retained text names Melchior Mondiere, whereas ustc-9 names Matthieu Mondiere. Earlier same-leaf duplicate judgment is not sufficient to resolve this conflicting publisher evidence; no new facsimile inspection claimed. scripts/inputs/item_counting_policy_2026-11-23.json"
+    },
+    "Barcelona_1698": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "FA6MQ0": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Hardy-4": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Hardy-5": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Hardy-6": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Leipzig_1607": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-15-2": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-18-3": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-21-4": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-25-4": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-7-1": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-8-2": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "MorisS-8-3": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "N000JX": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Paris_1521": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Paris_1534": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Paris_1534a": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Paris_1695": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "Strasbourg_1529": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "XHZ2XV": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-14": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-170": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-184": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-220": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-232": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-263": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-268": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-3": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "bib-37": {
+      "exclude_from_analyses": true,
+      "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+      "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
     }
   },
   "decision_source": "Author instructions in the dataset-preparation research chat, 21 November 2026.",

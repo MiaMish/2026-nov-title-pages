@@ -1,5 +1,11 @@
 # Changelog
 
+## 23 November 2026 — temporarily set aside 30 unverified-text items
+
+- By explicit author decision, the fixed 30 records with imported transcriptions and no recorded verification are currently outside the corpus. Retain them for possible reinstatement; do not count them in active totals or analyses.
+- Default corpus size: 775 items (278 Elements / 497 other mathematics); Elements geography: 278. Stored bibliographic rows remain 805.
+- All 762 complete own-item semantic reviews remain active. Thirteen active items still lack usable TP transcriptions. Reprints are counted separately; only the explicit hold IDs are set aside.
+
 ## 23 November 2026 — include all reprints and delete 1QQS64
 
 - Current comparison counts every retained item, including all 29 formerly nonrepresentative Elements editions. Legacy flag IDs are retained with explicit item-level labels and definitions.

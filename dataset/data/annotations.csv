@@ -59,7 +59,7 @@ ann_004daed2c4f5493f,ustc-58,claim_utility_practice_application,no,retained_matr
 ann_004ec8e41a691c7c,Frankfurt_1654,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1654,retained_unverified,
 ann_004f2571ba771891,MorisS-16-11,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-16-11,retained_unverified,
 ann_0052b2b65cb221ce,Messina_1558,role_religious_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Messina_1558,retained_unverified,
-ann_0052bc3e2c933ecc,Paris_1626b,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_0052bc3e2c933ecc,Paris_1626b,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_00538c69b73224cf,bib-210,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-210,retained_unverified,
 ann_0055378db0b73dae,bib-128,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-128/decisions/correction,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Ramus arithmetic two books and geometry twenty-seven books, without explicit selection/extraction or limited Euclidean coverage. Printer surname Episcopius not ecclesiastical credential; arithmetic subject not algebra."
 ann_0055a786fc622067,EN496R,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/EN496R,retained_unverified,
@@ -464,7 +464,7 @@ ann_0260a4c0b54887c4,MorisS-3-1,claim_selection_extraction_abridgment,no,retaine
 ann_0261239a39ee69a9,Venice_1509,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1509,retained_unverified,
 ann_02625fe678322fa1,London_1678,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1678,retained_unverified,
 ann_0262cecadf58f6ad,Paris_1612,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1612,retained_unverified,
-ann_0263dcbdcba7cef5,bib-220,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_0263dcbdcba7cef5,bib-220,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0263fb727741b404,London_1660,claim_visual_material_aids,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1660,retained_unverified,
 ann_026773b3a72e22b3,bib-45,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-45/decisions/restoration_claim,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Five parts ordinary collection contents not selected/extracted operation. Mirrors alone no task; gentlemen and knight ranks no institutional office. Newly published not restoration.
 ann_0269c8338f41c06e,London_1695,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/London_1695/decisions/dedication,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. No specific institutional affiliation, addressed user group or translation claim."
@@ -1313,7 +1313,7 @@ ann_068f688f617f5204,bib-115,tp_dedication,no,source_reading_approved_scheme,scr
 ann_068fc1dc05bcb660,G2T7OK,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/G2T7OK,retained_unverified,
 ann_069160fa5cf55890,bib-139,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-139/decisions/dedication,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_06920948829e17ae,bib-271,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-271,retained_unverified,
-ann_06926e5c17232127,Hardy-4,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_06926e5c17232127,Hardy-4,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0692f361a67229da,Paris_1552,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1552,retained_unverified,
 ann_069472e4ffa1fff5,Amsterdam_1702,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1702,retained_unverified,
 ann_069701ad3f40de8c,Frankfurt_1607,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1607,retained_unverified,
@@ -1708,7 +1708,7 @@ ann_087ced4669409119,London_1685,role_religious_identity,no,retained_matrix,scri
 ann_087f1a8cfc478150,MorisS-16-3,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-16-3,retained_unverified,
 ann_087f84864ace8c63,Paris_1690,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1690,retained_unverified,
 ann_087f97955081501a,bib-222,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-222,retained_unverified,
-ann_08804671f84f3812,MorisS-25-4,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_08804671f84f3812,MorisS-25-4,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0880a81e10951582,Rouen_and_Paris_1677,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1677/decisions/other_religious_credential,reviewed,Whole author-verified EiP title text read independently; no qualifying wording under this category. Review alone not correction or textual collation. Fifteen books not selected subset. Generic mathematician no institutional office; no proof or easy-learning claim inferred from commentary.
 ann_088232c44bea33b5,ustc-39,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-39,retained_unverified,
 ann_08823e04f00f26e4,bib-98,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-98,retained_unverified,
@@ -1716,7 +1716,7 @@ ann_0882e3a32558d87e,bib-112,tp_symbolic_method,no,source_reading_approved_schem
 ann_0886fc2a11e72114,Paris_1544,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1544,retained_unverified,
 ann_08872282c48b62ed,bib-82,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-82,retained_unverified,
 ann_08893df2e18aade7,MorisS-4-7,claim_ancient_authority_restoration,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-4-7,retained_unverified,
-ann_0889dd9c220537b9,MorisS-8-3,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_0889dd9c220537b9,MorisS-8-3,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_088ac820f32576da,bib-108,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-108,retained_unverified,
 ann_088c73bbd62f50e7,MorisS-24-2,tp_translation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-24-2/decisions/translation,reviewed,Explicit derivation/rendering from Cospi’s Italian text; French presentation is separately visible.
 ann_088ee7cce9c3b9ec,136K7I,tp_symbolic_method,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/136K7I/decisions/symbolic_method,reviewed,"The algebraic work expressly targets solving equations and determining their number of solutions; a specified algebraic treatment of equations, not merely a separate algebra contents listing. No Euclidean target inferred."
@@ -1816,7 +1816,7 @@ ann_090e64cc3bc8739a,bib-213,tp_institutional_audience,no,source_reading_approve
 ann_090ed11430abad8e,Paris_1643b,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1643b,retained_unverified,
 ann_09101731f30994a9,bib-276,claim_novelty_modernity_invention,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-276,retained_unverified,
 ann_09110786640a3157,bib-85,tp_selection,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-85/decisions/selection,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_091339e2055fbf1c,Barcelona_1698,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_091339e2055fbf1c,Barcelona_1698,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_091416c7883d0704,GD0NV0,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/symbolic_method,reviewed,Whole selected title/imprint and visible frame inspected. No explicit symbolic/sign-based or algebraic treatment of exposition/solutions/proofs is specified.
 ann_09151748c1f3a49e,bib-221,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-221,retained_unverified,
 ann_0915512535fffa3d,6MOFBH,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/6MOFBH/decisions/dedication,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -2253,7 +2253,7 @@ ann_0b261cecf4df57bc,ustc-17,tp_bilingual_presentation,no,source_reading_approve
 ann_0b28e36fc33e216f,Strasbourg_1571,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Strasbourg_1571,retained_unverified,
 ann_0b2af93aea78c520,bib-195,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
 ann_0b2cdff34cd16a08,bib-127,claim_ancient_authority_restoration,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-127,retained_unverified,
-ann_0b2d8aea420dc3f9,bib-268,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_0b2d8aea420dc3f9,bib-268,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0b2d9938b7d8e332,Venice_1509,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1509,retained_unverified,
 ann_0b2e06cbadaeb386,bib-23,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-23/decisions/audience,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Eleven-book second part not limited Euclidean coverage or selected/extracted claim. Irrational quantities/roots alone not explicit algebra; no demonstration from speculative label. Portrait motto/device excluded.
 ann_0b2e52e00fafc2c4,Amsterdam_1618,tp_euclid_named,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1618/decisions/euclid_named,reviewed,"Explicit printed Euclid name, independently of generic geometry or metadata."
@@ -2269,12 +2269,12 @@ ann_0b408896ebc31403,MorisS-21-8,tp_jesuit_affiliation,no,source_reading_approve
 ann_0b410babe205b190,MorisS-9-3,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-9-3,retained_unverified,
 ann_0b42da747dc6198b,bib-129,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-129,retained_unverified,
 ann_0b43170c491446fc,ustc-41,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-41,retained_unverified,
-ann_0b49784c9e2b3b44,bib-170,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_0b49784c9e2b3b44,bib-170,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0b49b5fa9bc395ab,Hardy-6,research_inclusion_rationale,"Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",catalogue_subject_provenance,scripts/inputs/catalogue_inclusion_reviews.json#/items/Hardy-6,reviewed,Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit.
 ann_0b4cfcb5e3426837,Antwerp_1665,tp_jesuit_affiliation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Antwerp_1665/decisions/jesuit_affiliation,reviewed,Explicit Jesuit affiliation.
 ann_0b4d650970d873b7,Paris_1516a,tp_general_benefit,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1516a/decisions/general_benefit,reviewed,Explicit usefulness to students.
 ann_0b4e44808053ec7c,ustc-53,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-53/decisions/euclid_relation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Arithmetic tables/counters do not state algebraic symbolic procedure. Arithmetic professional title no institution. No proofs inferred from rules.
-ann_0b4f268859bc5fe5,MorisS-21-4,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_0b4f268859bc5fe5,MorisS-21-4,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0b50617b3abb53ea,Strasbourg_1571,tp_general_benefit,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Strasbourg_1571/decisions/general_benefit,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. First publication of Heron vocabulary with Item does not assert appended/additional material. M. academic abbreviation no named institution. No transfer claim from paired languages, no correction, restoration or method."
 ann_0b50eb052d767cee,Paris_1615,tp_brevity,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1615/decisions/brevity,reviewed,Algebra summary/abridgement explicitly advertised.
 ann_0b52a9def79201e4,bib-204,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-204,retained_unverified,
@@ -3098,7 +3098,7 @@ ann_0f7af9100b8639e3,ZGOHUR,aud_nobility_court_as_audience,no,retained_matrix,sc
 ann_0f7bcb11de288e2c,bib-134,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-134,retained_unverified,
 ann_0f7d019e45f95146,T4DFPF,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
 ann_0f7de8e34fc1a076,bib-12,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-12,retained_unverified,
-ann_0f7f5e2d24820e76,FA6MQ0,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_0f7f5e2d24820e76,FA6MQ0,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0f83e28d24ff9e47,TDJC06,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/TDJC06/decisions/symbolic_method,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Five volumes a distribution not selected Euclidean coverage. No Euclid name inferred from collection contents. Bishop is dedicatee, not contributor credential. Decorative mathematical scenes not operational promises."
 ann_0f84d65f7000e117,UX662Y,claim_correction_revision_accuracy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/UX662Y,retained_unverified,
 ann_0f86b113d3bae7de,Cambridge_1655,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cambridge_1655/decisions/symbolic_method,reviewed,Whole selected title/imprint and visible frame inspected. No explicit symbolic/sign-based or algebraic treatment of exposition/solutions/proofs is specified.
@@ -3169,7 +3169,7 @@ ann_0fd698469f56f15d,bib-203,jesuit_marked,no,derived_union,scripts/inputs/resea
 ann_0fd87c94756b4567,Bamberg_1677,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Bamberg_1677,retained_unverified,
 ann_0fd94f005cd20981,Oxford_1701,claim_novelty_modernity_invention,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Oxford_1701,retained_unverified,
 ann_0fda23d324787e6d,bib-221,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-221/decisions/commentary_explanation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Breviats tables numerical aids no explicit algebraic signs/procedures; resolved questions not demonstrations; practitioner no institution.
-ann_0fdaa92fcac41d6e,MorisS-15-2,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_0fdaa92fcac41d6e,MorisS-15-2,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_0fdb96190627e086,Paris_1624,tp_practical_application,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1624/decisions/practical_application,reviewed,Named task: fortifying and attacking strongholds.
 ann_0fdccab6fe888f1c,MMJVXG,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MMJVXG/decisions/algebraic_content,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Arithmetic heading and generic mathematician do not establish an institutional affiliation, symbolic procedure or practical task; geometric figures in the frame do not advertise such claims."
 ann_0fdccc9640d4f09c,L3XLGB,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/L3XLGB/decisions/demonstration,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -4175,7 +4175,7 @@ ann_14cf4867cef64dcc,bib-262,tp_other_religious_credential,no,source_reading_app
 ann_14d20cb0768c4ab7,bib-136,pat_named_private_patron,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-136,retained_unverified,
 ann_14d27976a77517b8,bib-127,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-127/decisions/restoration_claim,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Construct quadrilateral in circle from four lines; mathematical construction without practical external task, explicit proof or symbolic procedure."
 ann_14d2fe70e08c2be1,Paris_1683,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1683,retained_unverified,
-ann_14d3fc83b04525c1,FA6MQ0,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_14d3fc83b04525c1,FA6MQ0,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_14d44cedae9bcada,ustc-13,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-13,retained_unverified,
 ann_14d65f1b0775efb5,MorisS-13-2,claim_correction_revision_accuracy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-13-2,retained_unverified,
 ann_14d78285a451bbd1,Madrid_1665,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/Madrid_1665,retained_unverified,
@@ -4361,7 +4361,7 @@ ann_15bbe4f1ebcb29dc,London_1680–81,aud_merchants_commercial_users,no,retained
 ann_15bd9bf0b3cbd35f,bib-69,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-69/decisions/bilingual_presentation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Collected into one volume does not specify selected subset or added-to-prior-state material. Generic mathematics professorship plus Leiden origin adjective no explicitly named institution. No algebra inferred from known Viète works, and no Euclid, method, proof, audience or benefit advertised; device excluded."
 ann_15c16c105b8ae6c5,bib-120,role_mathematics_professor_lecturer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-120,retained_unverified,
 ann_15c36efe227cffe3,Oxford_1703,inst_libraries_collections,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Oxford_1703,retained_unverified,
-ann_15c3740d64cb88e4,MorisS-8-3,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_15c3740d64cb88e4,MorisS-8-3,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_15c3edab8204a9f1,ustc-42,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
 ann_15c47e16e5999070,Strasbourg_1570a,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Strasbourg_1570a/decisions/philological_method,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. propositions alone no demonstrations; fifteen Elements books not limited subset; multiple subjects not explicit additions.
 ann_15c64edc964779ef,Rouen_and_Paris_1683,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1683/decisions/jesuit_affiliation,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Exact selected volume-one title leaf inspected; volume-two transcription variant not used. Full fifteen-book title no subset selection. No institutional credential from generic mathematician. Diagram letters not advertised symbolic method.
@@ -4651,7 +4651,7 @@ ann_173c2bcba24cc943,Amsterdam_1660,inst_civic_state_institution,no,retained_mat
 ann_173d0fb7b4e52c2d,MIZPJ8,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MIZPJ8,retained_unverified,
 ann_173d23df2691ccc4,Hamburg_1633,elements_inclusion_basis,included in 'Euclid in print' catalog,corpus_metadata,scripts/inputs/research_inputs.json#/corpus_memberships/Hamburg_1633,retained_unverified,
 ann_173e0e417c688648,bib-188,tp_commentary_explanation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-188/decisions/commentary_explanation,reviewed,Snellius annotations expressly advertised.
-ann_173f52032ef71a92,N000JX,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_173f52032ef71a92,N000JX,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_174226a4b46849d9,bib-149,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-149,retained_unverified,
 ann_17435f23ddbb7758,MorisS-15-1,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-15-1,retained_unverified,
 ann_1743ee46ac0763c2,Cambridge_1703,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
@@ -5106,7 +5106,7 @@ ann_198e7934c81d1044,Venice_1509,claim_accessibility_clarity_pedagogy,no,retaine
 ann_198f835b9edf8735,bib-149,role_mathematics_professor_lecturer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-149,retained_unverified,
 ann_199172e242b6dc5c,bib-150,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-150,retained_unverified,
 ann_19919ab062ecc2d5,bib-17,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-17/decisions/other_religious_credential,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Generic use of geometry no concrete application task or expressly practical disciplinary label. Physician/mathematician occupations no named institution. No Euclid, proofs, commentary, translation or method; bookseller opposite college no institutional users."
-ann_1992ad4a345b1b06,Leipzig_1607,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_1992ad4a345b1b06,Leipzig_1607,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_199404319999d7af,Turin_1671,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Turin_1671,retained_unverified,
 ann_1995a48e61ae2328,3WV6N7,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/3WV6N7,retained_unverified,
 ann_19960dc651cc3e9f,GGD02E,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/GGD02E,retained_unverified,
@@ -6005,7 +6005,7 @@ ann_1df88a0e03987f32,bib-149,tp_general_benefit,yes,source_reading_approved_sche
 ann_1dfb15566e199a84,MorisS-27-1,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
 ann_1dfecfd29ad0de9c,Frankfurt_1674,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1674,retained_unverified,
 ann_1dff4a575546440e,ustc-9,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-9/decisions/correction,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. Selected image visually same as ustc38 and prints Melchior not imported Matthieu; root informed concrete duplicate/source-identity issue.
-ann_1e004d9628f23abd,Paris_1534a,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_1e004d9628f23abd,Paris_1534a,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_1e0086f7809f7992,Amsterdam_1702,tp_ease,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1702/decisions/ease,reviewed,Clear manner of demonstration.
 ann_1e03e499be4b89d2,bib-132,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-132/decisions/jesuit_affiliation,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Six-day learning promise is ease rather than textual brevity; brief appendix supplies independent brevity evidence. No recipient group beyond generic someone; D. abbreviation no explicit religious office. Diagram letters not symbolic algebra.
 ann_1e0443f7ca29cb15,612FNN,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/612FNN,retained_unverified,
@@ -6489,7 +6489,7 @@ ann_2043eefb450ffef8,G2T7OK,claim_ancient_authority_restoration,no,retained_matr
 ann_20458fee7a85f059,bib-87,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-87,retained_unverified,
 ann_2046451ecbd210ef,Paris_1557a,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1557a,retained_unverified,
 ann_2048202edcc1eff3,bib-278,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-278/decisions/audience,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_2048aaeba5410a69,Hardy-6,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_2048aaeba5410a69,Hardy-6,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2049830ea373b0d0,Venice_1498a,claim_augmentation_enrichment_composition,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1498a,retained_unverified,
 ann_204ae0da498a9b86,Lyon_1672,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Lyon_1672/decisions/algebraic_content,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Vernacular presentation is not an explicit translation claim; neither proofs, uses nor additions are inferred from other Dechales editions."
 ann_204afff85b11cb9c,MorisS-3-5,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-3-5,retained_unverified,
@@ -6817,7 +6817,7 @@ ann_21d8f5b9c10177a5,MorisS-21-5,tp_dedication,no,source_reading_approved_scheme
 ann_21dbbfdb5b63b237,bib-66,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-66,retained_unverified,
 ann_21dc5e59e73c6858,ustc-16,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-16/decisions/demonstration,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Archbishop/royal counsellor positions belong dedicatee not inventor. Origin and degree not profession-based readership. No mathematical proof or algebraic procedure stated.
 ann_21dc5e9adc840f0e,bib-48,claim_canonical_textual_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-48,retained_unverified,
-ann_21dd5db4345e8c75,Hardy-4,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_21dd5db4345e8c75,Hardy-4,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_21dd5e13f9eb3766,Arnhem_1605a,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
 ann_21ddafc282e07843,Paris_1534a,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1534a,retained_unverified,
 ann_21de209f4c140e4d,Brussels_1701,claim_canonical_textual_identity,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Brussels_1701,retained_unverified,
@@ -7034,7 +7034,7 @@ ann_231646a716a78f85,bib-49,claim_utility_practice_application,no,retained_matri
 ann_23165bdf8e073ad0,Oxford_London_1700,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Oxford_London_1700,retained_unverified,
 ann_231837c455797b2a,bib-248,pat_named_private_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-248,retained_unverified,
 ann_231a62687a4eb156,YCXMIJ,tp_practical_application,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/YCXMIJ/decisions/practical_application,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Two books Proclus not selected/extracted content or limited Euclidean coverage. No Euclid name or relationship inferred from authorship.
-ann_231e76b8cc4811d7,Strasbourg_1529,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_231e76b8cc4811d7,Strasbourg_1529,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_231ec1f2820d0874,Graz_1636,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Graz_1636,retained_unverified,
 ann_231f3fbe15b8cdb1,ZQIHYL,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ZQIHYL,retained_unverified,
 ann_232102312465f0d2,ustc-58,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-58/decisions/dedication,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Only four books practical geometry, author and imprint. Generic practical geometry without concrete task and numbered non-Euclidean total without selection claim."
@@ -7231,7 +7231,7 @@ ann_24334a6af58d1316,ustc-19,claim_canonical_textual_identity,no,retained_matrix
 ann_24349ed64bd99315,London_1660,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1660,retained_unverified,
 ann_24349eded0d3a98b,bib-82,inst_other_religious_orders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-82,retained_unverified,
 ann_2435a9334d435a17,bib-108,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-108,retained_unverified,
-ann_24367ad32f245029,bib-170,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_24367ad32f245029,bib-170,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_24378869b18f70ab,bib-150,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-150,retained_unverified,
 ann_24382e2874407f13,bib-153,tp_brevity,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-153/decisions/brevity,reviewed,Compendious teaching expressly advertised.
 ann_243a0b8150a8bd3d,Rome_1594,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Rome_1594,retained_unverified,
@@ -7921,7 +7921,7 @@ ann_27c1d85630ae98f5,Paris_1566,claim_selection_extraction_abridgment,yes,retain
 ann_27c291c5ea9dc48d,ustc-50,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-50,retained_unverified,
 ann_27c63e482b38672e,Leiden_1617,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Leiden_1617,retained_unverified,
 ann_27c6af8d92074805,bib-20,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-20,retained_unverified,
-ann_27c6e8eed9e00969,bib-170,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_27c6e8eed9e00969,bib-170,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_27c83f68105fc7eb,MorisS-4-7,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-4-7,retained_unverified,
 ann_27c9325434680e7b,144JC3,tp_ease,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/144JC3/decisions/ease,reviewed,Easier and stronger demonstrations and a more level royal road explicitly promised.
 ann_27c99d77a7f8014e,Basel_1546b,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Basel_1546b,retained_unverified,
@@ -8669,7 +8669,7 @@ ann_2b5ab0166b402d81,bib-29,aud_architects_builders,no,retained_matrix,scripts/i
 ann_2b5acf7dc85f451b,bib-221,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-221/decisions/demonstration,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Breviats tables numerical aids no explicit algebraic signs/procedures; resolved questions not demonstrations; practitioner no institution.
 ann_2b5fe5da4b705c31,Naples_1701,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/Naples_1701,retained_unverified,
 ann_2b62c2c64ac10c91,Paris_1625,claim_canonical_textual_identity,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1625,retained_unverified,
-ann_2b641151ba65d3d1,Strasbourg_1529,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_2b641151ba65d3d1,Strasbourg_1529,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2b660ca1da3e27f2,bib-68,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_2b6994ce44facc9a,YB32U5,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/YB32U5,retained_unverified,
 ann_2b6a2a6aca2147ee,bib-73,claim_canonical_textual_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-73,retained_unverified,
@@ -9341,7 +9341,7 @@ ann_2ebf481e2ee95523,bib-214,tp_other_religious_credential,no,source_reading_app
 ann_2ec0ec573b8172d4,MorisS-20-5,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-20-5/decisions/philological_method,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Mathematics students are performers defending propositions at a college anniversary, not expressly intended readers. Named saints and printer’s university office do not establish Jesuit contributor affiliation or institutional audience; propugnabunt does not explicitly advertise proofs."
 ann_2ec11f85f2c2c479,Paris_1654,claim_visual_material_aids,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1654,retained_unverified,
 ann_2ec443049d388439,Brussels_1701,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Brussels_1701,retained_unverified,
-ann_2ec4e3f5e545e02f,bib-37,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_2ec4e3f5e545e02f,bib-37,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2ec4ec0c9378880a,Venice_1491,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/Venice_1491,retained_unverified,
 ann_2ec59c81ac0e5ac0,XCQGKZ,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/XCQGKZ/decisions/institutional_credential,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Engineer of Milan not explicit municipal office; Catholic faith defender belongs dedicatee, not contributor credential. Rules alone no proof/ease promise."
 ann_2ec607fd34143487,Cologne_1627,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cologne_1627/decisions/restoration_claim,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -9361,7 +9361,7 @@ ann_2ed9c1fbd571be53,MorisS-24-2,tp_bilingual_presentation,no,source_reading_app
 ann_2eda752200604766,Z0K13S,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Z0K13S/decisions/euclid_relation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Author settles restitutos stellar motions from old/new observations as no restoration_claim and no correction. Observational reconstruction not textual-critical procedure. No Euclid/algebra, translation, additions, proof or commentary; printed epigram is not intended institutional readership."
 ann_2edd4305f5d65347,bib-181,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-181,retained_unverified,
 ann_2edf14d17f7b9d7a,YBCWZV,claim_canonical_textual_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/YBCWZV,retained_unverified,
-ann_2edfb01146e3c0a9,bib-184,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_2edfb01146e3c0a9,bib-184,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2ee16e1ee4391348,bib-82,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-82/decisions/demonstration,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_2ee2b14f60bc093a,Paris_1536,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1536,retained_unverified,
 ann_2ee2d23e6b439f86,bib-102,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-102/decisions/commentary_explanation,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
@@ -9448,7 +9448,7 @@ ann_2f58b50235fe2245,Bologna_1686,tp_euclid_relation,primary_work,source_reading
 ann_2f591709df1717cb,ustc-56,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-56/decisions/commentary_explanation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Newly brought to light no restoration/addition. Arithmetic/geometry subject no symbolic or proof claim; handwriting excluded.
 ann_2f59f78c7a49bce9,Antwerp_1654,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Antwerp_1654/decisions/dedication,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_2f5a4264d7080e71,MIZPJ8,claim_canonical_textual_identity,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MIZPJ8,retained_unverified,
-ann_2f5ba123db0d800d,bib-14,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_2f5ba123db0d800d,bib-14,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2f5c3f6f2f09e5dd,bib-68,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-68/decisions/bilingual_presentation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Vieta/Anderson known identities not used as substitute for printed method wording. Greek theorem adjective not parallel translated title display. No practice/ease claims.
 ann_2f5c8b949a81cb82,Bologna_1620,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Bologna_1620,retained_unverified,
 ann_2f5d02c52ba3cfad,Oxford_1705,claim_selection_extraction_abridgment,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Oxford_1705,retained_unverified,
@@ -9536,7 +9536,7 @@ ann_2fca8ce8448cd1fc,Paris_1531,tp_institutional_credential,no,source_reading_ap
 ann_2fcb006d8f60f784,bib-130,tp_institutional_credential,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-130/decisions/institutional_credential,reviewed,Royal professorship expressly credentialed.
 ann_2fcc22dbdf58b854,bib-280,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-280,retained_unverified,
 ann_2fcfc49c777df85c,Frankfurt_1607,claim_correction_revision_accuracy,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1607,retained_unverified,
-ann_2fd20a95ec745de1,Barcelona_1698,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_2fd20a95ec745de1,Barcelona_1698,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2fd595bcd4765641,ustc-57,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-57/decisions/demonstration,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Anonymous initials of reviser not expanded beyond leaf. Royal engineer contributor office not evidence of intended royal/institutional users. No Euclid, algebraic/textual method, proof, commentary, benefit or ease. Third edition alone not change evidence."
 ann_2fd63091e5ca8d2e,ustc-7,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-7,retained_unverified,
 ann_2fd747cb82fc4535,B80KIT,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/B80KIT,retained_unverified,
@@ -9560,7 +9560,7 @@ ann_2fec030cff482288,MorisS-21-7,tp_brevity,no,source_reading_approved_scheme,sc
 ann_2ff12abe8d8e0fae,ustc-53,claim_utility_practice_application,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-53,retained_unverified,
 ann_2ff18775c1538e13,ustc-2,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-2,retained_unverified,
 ann_2ff5ec16c0a37e1a,Paris_1677a,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/algebraic_content,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. General mathematical use names no professional task or operational application; novelty alone no method or addition.
-ann_2ff6094dd931f570,XHZ2XV,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_2ff6094dd931f570,XHZ2XV,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_2ff7753cabf3fc9e,G5IUDY,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_2ff7ea4515ef6edd,bib-226,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
 ann_2ff7fa7bb2c4539f,bib-47,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-47,retained_unverified,
@@ -9813,7 +9813,7 @@ ann_312a83891f37ee72,MorisS-3-4,inst_royal_court_institution,no,retained_matrix,
 ann_312be92175a87699,YB32U5,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/YB32U5,retained_unverified,
 ann_3132983cf228629e,4ZSED7,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/4ZSED7,retained_unverified,
 ann_3132ea3cc86bd95c,bib-272,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-272,retained_unverified,
-ann_3133bb4eabbaaa06,MorisS-7-1,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_3133bb4eabbaaa06,MorisS-7-1,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_3134ee045696d3ee,bib-86,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-86/decisions/euclid_relation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Instrument arithmetic operations no express algebraic signs/procedure; no limited book selection. Both author affiliation and task wording directly on own leaf.
 ann_31352ca5d2887a6e,136K7I,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/136K7I/decisions/philological_method,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
 ann_31362c6fb5df444e,Augsburg_1555,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Augsburg_1555,retained_unverified,
@@ -10769,7 +10769,7 @@ ann_3613d7d7d507a322,9TXK4F,inst_other_religious_orders,no,retained_matrix,scrip
 ann_3615e8be8f237a6f,bib-265,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-265/decisions/bilingual_presentation,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_361604d1b864eab5,Strasbourg_1564a,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Strasbourg_1564a/decisions/audience,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Arithmetic demonstration does not state algebraic/symbolic procedure. From Theon commentaries names source, not manuscript/collation procedure. No translation action inferred from paired languages."
 ann_36169d23fbeec8ed,Basel_1558,tp_commentary_explanation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Basel_1558/decisions/commentary_explanation,reviewed,Explicit expositions.
-ann_3616efe82d19563d,bib-220,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_3616efe82d19563d,bib-220,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_36195ddf57801699,Paris_1573,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1573,retained_unverified,
 ann_361a5bb68f9ee36f,bib-130,tp_addition,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-130/decisions/addition,reviewed,Augmentation expressly advertised.
 ann_361a8996eb35fc7f,YUHFFF,tp_selection,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/YUHFFF/decisions/selection,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Three subjects not explicit additions/selection; Psellus identity not inherited from related Euclid items. Printed device and library stamps excluded.
@@ -11908,7 +11908,7 @@ ann_3bd6f5b0ccb352e0,bib-160,claim_translation_vernacularization_transfer,no,ret
 ann_3bd90ddd9628746b,Leiden_and_Amsterdam_1673,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Leiden_and_Amsterdam_1673,retained_unverified,
 ann_3bdbf1179eb34c34,bib-137,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-137,retained_unverified,
 ann_3bdc9480ea749cfa,London_1695,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1695,retained_unverified,
-ann_3bdd3f5a786cbcea,Hardy-5,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_3bdd3f5a786cbcea,Hardy-5,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_3bded83273e12076,Cambridge_1665,tp_brevity,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/brevity,reviewed,Whole own author-verified title and imprint read; no qualifying wording under this category.
 ann_3bdf278a14ef36c4,bib-272,tp_general_benefit,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-272/decisions/general_benefit,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_3bdf9421dcd928dd,93LJS8,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/93LJS8,retained_unverified,
@@ -12108,7 +12108,7 @@ ann_3ce1d37011f1526e,Strasbourg_1599,role_engineer_practitioner,no,retained_matr
 ann_3ce316418c271dc1,bib-136,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_3ce3b8f879372dec,MorisS-24-2,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-24-2,retained_unverified,
 ann_3ce40ea12ad9895b,ustc-36,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-36/decisions/euclid_relation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Exact own1622 leaf read independently; no later-edition inheritance. Numerical roots/examples not explicit algebra or symbolic procedure. Six parts no Euclidean selection; no proofs, commentary, ease, audience, textual procedure or restoration."
-ann_3ce4c13e42d267b3,XHZ2XV,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_3ce4c13e42d267b3,XHZ2XV,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_3ce4c1599d7c0103,MIZPJ8,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MIZPJ8/decisions/translation,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Craft occupation and Nürnberg citizenship are not named institutional affiliations; Latin virtue/arts labels in the frame are not bilingual exposition.
 ann_3ce51c9a7f052958,bib-206,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-206,retained_unverified,
 ann_3ce5ec120fb313c1,MorisS-18-1,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-18-1,retained_unverified,
@@ -12873,7 +12873,7 @@ ann_409ee6a57c3cd67e,UEIZFO,claim_accessibility_clarity_pedagogy,no,retained_mat
 ann_409efee3a1eef38a,MorisS-22-5,tp_institutional_credential,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-22-5/decisions/institutional_credential,reviewed,Contributor’s royal mathematical professorship explicitly stated.
 ann_40a0021731263788,Venice_1498a,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1498a,retained_unverified,
 ann_40a043c46afc609e,bib-239,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-239,retained_unverified,
-ann_40a290759aa5c2fb,bib-184,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_40a290759aa5c2fb,bib-184,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_40a75133d4708901,1496,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
 ann_40a81eb579f9a307,bib-202,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-202,retained_unverified,
 ann_40a8d81364dfea72,6X6R6Y,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/6X6R6Y,retained_unverified,
@@ -13254,7 +13254,7 @@ ann_426000568bdf5257,Z0K13S,tp_practical_application,yes,source_reading_approved
 ann_42601cd343d827ab,Kiel_Hamburg_and_Leipzig_1697,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Kiel_Hamburg_and_Leipzig_1697,retained_unverified,
 ann_4263f488893e4993,Strasbourg_1599,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Strasbourg_1599,retained_unverified,
 ann_4266440878d88596,Frankfurt_1674,inst_jesuit,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1674,retained_unverified,
-ann_4266bbde8a0db287,Paris_1521,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_4266bbde8a0db287,Paris_1521,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_42674ef2bda7a607,Pesaro_1572,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Pesaro_1572/decisions/restoration_claim,reviewed,Ancient scholia and translation do not alone claim restoration.
 ann_4269d23d20ab3dae,Paris_1677a,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1677a,retained_unverified,
 ann_4269f551267b9088,Oxford_1705,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Oxford_1705,retained_unverified,
@@ -13613,7 +13613,7 @@ ann_442d41503d275361,bib-110,claim_correction_revision_accuracy,no,retained_matr
 ann_442e5e0848d3aed9,MMJVXG,claim_canonical_textual_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MMJVXG,retained_unverified,
 ann_442f2fc921b69d06,GY5QLD,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/GY5QLD/decisions/algebraic_content,reviewed,"Additional dataset-agent reading of the whole identified title leaf, including legible engraved frame wording: no qualifying claim under the approved definition."
 ann_44306c9ede621cdc,Le_Mans_1663,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Le_Mans_1663,retained_unverified,
-ann_4430ebf9b1891a88,Leipzig_1607,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_4430ebf9b1891a88,Leipzig_1607,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_4432eb9319d00a09,bib-53,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-53,retained_unverified,
 ann_44352f4fdae3f22a,Venice_1543,tp_commentary_explanation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Venice_1543/decisions/commentary_explanation,reviewed,Ample exposition expressly advertised.
 ann_44360e07169e5913,MorisS-2-1,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-2-1,retained_unverified,
@@ -15147,7 +15147,7 @@ ann_4bfb5457371858b4,MorisS-16-7,claim_selection_extraction_abridgment,no,retain
 ann_4bfc381d71affc2c,MorisS-4-6,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-4-6/decisions/dedication,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Accommodation to familiar units does not explicitly promise ease or linguistic translation; antique architecture is not textual restoration. A method on the following page is not evidence of symbolic/algebraic procedure on this leaf.
 ann_4bfd5a9a93e6467f,UX662Y,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/UX662Y,retained_unverified,
 ann_4bff3ff03c59d414,BKH4JK,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/BKH4JK,retained_unverified,
-ann_4c0314595639b906,Paris_1521,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_4c0314595639b906,Paris_1521,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_4c04f6f56e799220,Basel_1558,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Basel_1558/decisions/philological_method,reviewed,"Whole selected title/imprint and visible frame inspected. No textual collation, variant handling or manuscript-aided emendation is specified. Item boundary: Named ancient expositors and Latin translation do not establish philological method."
 ann_4c0655a4c312de6d,bib-216,tp_addition,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-216/decisions/addition,reviewed,Arithmetic/trade appendix explicitly added.
 ann_4c0801e29b751b95,bib-182,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-182/decisions/audience,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Retained transcription imperfect lower Latin; classification based on enlarged printed leaf, no copied lexical assignments. New rule not identified as algebraic/symbolic procedure. Arithmetic two/geometry six books not limited Euclid coverage."
@@ -15816,7 +15816,7 @@ ann_4f790090d7ac2ce1,MorisS-27-2,inst_universities_academies_colleges,yes,retain
 ann_4f799e258fb20e13,5ZF83O,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/5ZF83O,retained_unverified,
 ann_4f7c26b826490633,Amsterdam_1660,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1660,retained_unverified,
 ann_4f7c6c05e1f30bf3,Venice_1586,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Venice_1586/decisions/symbolic_method,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Two translations identify source versions without explicit collation/variant procedure. Not a paired-language promise. No ancient form inferred beyond explicit integrity restoration.
-ann_4f7cb9d7c9e08c7f,MorisS-8-2,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_4f7cb9d7c9e08c7f,MorisS-8-2,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_4f7d8481f1050460,N61RR8,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/N61RR8,retained_unverified,
 ann_4f7e7e17d8c3ad69,MMJVXG,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MMJVXG/decisions/restoration_claim,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Arithmetic heading and generic mathematician do not establish an institutional affiliation, symbolic procedure or practical task; geometric figures in the frame do not advertise such claims."
 ann_4f7ec840e3f37014,Amsterdam_1702,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1702,retained_unverified,
@@ -15936,7 +15936,7 @@ ann_500f96e2d921ca19,London_1651,tp_dedication,no,source_reading_approved_scheme
 ann_5011f7f5c21f7e6d,Augsburg_1555,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Augsburg_1555,retained_unverified,
 ann_5012e9e8073ccbc0,JTZKPV,aud_students_learners,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/JTZKPV,retained_unverified,
 ann_5012ed658bbaee5e,MorisS-20-5,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-20-5,retained_unverified,
-ann_50165791af6c59d5,bib-220,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_50165791af6c59d5,bib-220,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_5016a6c395408cbc,MorisS-9-3,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-9-3/decisions/other_religious_credential,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Discourse and three essays enumerate method and contents, without explicitly adding to a prior state, naming Euclid or advertising symbolic/algebraic exposition. No inference from the known contents of Descartes’s Geometry."
 ann_5016eebc03c353bd,ustc-6,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-6,retained_unverified,
 ann_5016eef35cce31e8,bib-110,tp_addition,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-110/decisions/addition,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Analysis listed without explicit algebra or signs; no algebraic-content/symbolic-method inference from disciplinary term. Measurement of body is geometry’s stated subject, without a practical professional task, instrument or expressly practical label. New Elements not automatic correction/addition."
@@ -16091,7 +16091,7 @@ ann_50e7e2ff756f5300,Siena_1691,claim_visual_material_aids,no,retained_matrix,sc
 ann_50e8ece78f48f8f8,Amsterdam_1701b,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1701b/decisions/commentary_explanation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_50e9a152d4e26061,9D1KT8,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/9D1KT8,retained_unverified,
 ann_50e9ce4b994b0047,bib-116,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-116,retained_unverified,
-ann_50ea4ac52563308e,bib-3,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_50ea4ac52563308e,bib-3,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_50ebb80b579bf711,Bologna_1651a,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Bologna_1651a,retained_unverified,
 ann_50ed9f4008543c8f,Osnabrück_1676,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Osnabrück_1676,retained_unverified,
 ann_50edb1ef3be14942,35H84Y,claim_correction_revision_accuracy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/35H84Y,retained_unverified,
@@ -16252,7 +16252,7 @@ ann_51a9fa7ae0f49cc2,bib-224,pat_noble_patron,no,retained_matrix,scripts/inputs/
 ann_51aa30e99c57f1f4,bib-235,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-235/decisions/bilingual_presentation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Plain trigonometry elements not Euclid; contents together/also not explicit added-to-prior-state claim. Bookseller mathematical/sea book stock no defined audience. No algebraic/textual method, correction, translation, proof or commentary advertised."
 ann_51aa8a13809a36f1,6AMYTJ,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/6AMYTJ/decisions/correction,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_51ab4d68c43218ea,Paris_1511,aud_students_learners,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1511,retained_unverified,
-ann_51ac9cca8768a098,Hardy-6,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_51ac9cca8768a098,Hardy-6,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_51af39ffceff98cf,bib-222,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-222,retained_unverified,
 ann_51b34f701c63da62,Rome_1594,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Rome_1594,retained_unverified,
 ann_51b3bfea1ee2cda5,Basel_1570,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Basel_1570,retained_unverified,
@@ -16500,7 +16500,7 @@ ann_52e51ef2eb1c7bfc,MorisS-25-3,inst_universities_academies_colleges,no,retaine
 ann_52e63a1b1407a507,Arnhem_1603,aud_architects_builders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Arnhem_1603,retained_unverified,
 ann_52e65ee999b79a91,ustc-7,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-7,retained_unverified,
 ann_52e69e12dc285eb1,bib-116,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
-ann_52e73c15e88e3999,Paris_1695,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_52e73c15e88e3999,Paris_1695,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_52ea40aed4f77f7a,Hardy-2,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Hardy-2,retained_unverified,
 ann_52eae711571af83f,ustc-29,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-29/decisions/other_religious_credential,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_52eb17599b97aee5,Siena_1691,tp_dedication,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Siena_1691/decisions/dedication,reviewed,Explicit dedicatee prince Giovanni Gastone.
@@ -16681,7 +16681,7 @@ ann_53bcef43a3c37f6c,Ingolstadt_1617,role_engineer_practitioner,no,retained_matr
 ann_53bee3d32897a291,MorisS-8-2,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-8-2,retained_unverified,
 ann_53c00e34b7198c94,Hardy-4,claim_canonical_textual_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Hardy-4,retained_unverified,
 ann_53c0655bda82a992,bib-199,tp_general_benefit,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-199/decisions/general_benefit,reviewed,Utility expressly claimed.
-ann_53c076b2fa63eaac,MorisS-7-1,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_53c076b2fa63eaac,MorisS-7-1,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_53c212131afdbe51,DDUZGF,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/DDUZGF/decisions/commentary_explanation,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Sparse printed Arithmetica boetij heading only; manuscript annotations are outside coding.
 ann_53c3634abdbf48b4,bib-147,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-147,retained_unverified,
 ann_53c573a693a6e580,bib-255,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-255/decisions/symbolic_method,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Gemma physician/mathematician among Leuven people no named institutional office. Cosmography and globe illustration not operational task without stated use. No Euclid, proofs, textual-critical procedure or restoration; correction rhetoric alone insufficient."
@@ -16697,7 +16697,7 @@ ann_53d213995bbae855,bib-155,role_religious_identity,no,retained_matrix,scripts/
 ann_53d312b33ae217a4,IC4Y79,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/IC4Y79/decisions/institutional_credential,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_53d76fe1cbae175b,Paris_1623,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1623,retained_unverified,
 ann_53d97e582fc36ebc,bib-50,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-50/decisions/algebraic_content,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Latin explanation of invented instrument does not explicitly assert translating source text. Delfino mathematician among Paduans no named institutional office. No proof, algebraic procedure, restoration or correction; tides/celestial sphere separate subject contents."
-ann_53dfe065c014ae48,Paris_1695,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_53dfe065c014ae48,Paris_1695,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_53e015074b38875a,TMVVZN,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/TMVVZN/decisions/institutional_credential,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_53e5bf344bc26f7d,bib-84,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-84,retained_unverified,
 ann_53e727db1cff1363,2I9HSY,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/2I9HSY,retained_unverified,
@@ -16878,7 +16878,7 @@ ann_54d3952f060ec427,bib-212,jesuit_marked,no,derived_union,scripts/inputs/resea
 ann_54d3995b4aae4978,ustc-6,tp_addition,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-6/decisions/addition,reviewed,"Accompanying observations, geometry abridgements, fortifications and arithmetic examples expressly added."
 ann_54d446f10c0b8e6e,MorisS-21-11,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-11,retained_unverified,
 ann_54d502e795a86240,bib-44,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-44/decisions/algebraic_content,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_54d50b2bca35ca6e,bib-263,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_54d50b2bca35ca6e,bib-263,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_54d6d6b4b9ecdacd,London_1678,tp_institutional_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/London_1678/decisions/institutional_audience,reviewed,A fellowship credential is not an intended institutional audience.
 ann_54da6fdfd1f793fe,X5YBIB,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/X5YBIB,retained_unverified,
 ann_54dbe816b74ed16e,MorisS-21-7,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-7,retained_unverified,
@@ -17533,7 +17533,7 @@ ann_58534b5ce074feca,Paris_1558,inst_royal_court_institution,no,retained_matrix,
 ann_58549c255b930d48,bib-222,tp_practical_application,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-222/decisions/practical_application,reviewed,"Explicit pen/counter arithmetic operation, whole numbers/fractions."
 ann_5854a28a6ba148a4,bib-96,tp_general_benefit,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-96/decisions/general_benefit,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_5854c7bd6ccc7a8c,Paris_1598,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1598/decisions/translation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Fifteen-book Elements advertised, not an expressly selected subset. Paired languages do not assert translation. Greek epigram is printed literary material, not evidence of algebraic, textual-critical or institutional claims; device motto excluded."
-ann_5854ca6387aa94d1,MorisS-25-4,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_5854ca6387aa94d1,MorisS-25-4,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_5855948f58ceee3f,WWE4ON,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/WWE4ON,retained_unverified,
 ann_58574b3dec5b3efa,Würzburg_1661,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Würzburg_1661/decisions/euclid_relation,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_5857fd14b034e6a8,bib-213,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-213,retained_unverified,
@@ -17860,7 +17860,7 @@ ann_5a081bbc7e2610fc,Seville_1576,tp_restoration_claim,no,source_reading_approve
 ann_5a0b19b44bf18e24,bib-187,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-187,retained_unverified,
 ann_5a0bbb9455a74ea9,Paris_1549,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1549,retained_unverified,
 ann_5a0c1aab047295ca,ustc-13,role_religious_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-13,retained_unverified,
-ann_5a0cedf436eba9b7,bib-263,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_5a0cedf436eba9b7,bib-263,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_5a0d3a85f563963a,bib-19,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-19,retained_unverified,
 ann_5a0eb629e3f5ab42,bib-93,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-93,retained_unverified,
 ann_5a0ed0cf4defd1b1,YBCWZV,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/YBCWZV/decisions/philological_method,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
@@ -18614,7 +18614,7 @@ ann_5dac0a3b7c596ec4,bib-184,inst_other_religious_orders,no,retained_matrix,scri
 ann_5dac23994caf9291,bib-123,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-123/decisions/institutional_credential,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Arithmetic and geometry two contents not advertised added materials. New things not addition to prior edition. Artisans as beneficiaries do not themselves specify an operational application. No Euclid, institution, algebra or method."
 ann_5dadc92ded01352f,Paris_1677a,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/demonstration,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. General mathematical use names no professional task or operational application; novelty alone no method or addition.
 ann_5db127a4fbfa9283,bib-188,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-188/decisions/demonstration,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_5db35ed2e3be5b69,XHZ2XV,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_5db35ed2e3be5b69,XHZ2XV,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_5db3c67de4cbf46a,MorisS-5-4,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-5-4,retained_unverified,
 ann_5db4162c05fb9573,Strasbourg_1564a,inst_other_religious_orders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Strasbourg_1564a,retained_unverified,
 ann_5db517c92c8ea6e3,99CARP,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/99CARP,retained_unverified,
@@ -19161,7 +19161,7 @@ ann_60602b9c51ac924c,B9OW5O,tp_bilingual_presentation,no,source_reading_approved
 ann_6060635ff243160d,bib-188,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-188,retained_unverified,
 ann_606159fb8f6d2d50,MorisS-21-7,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-7,retained_unverified,
 ann_60615e317cc8aca2,bib-111,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-111,retained_unverified,
-ann_60619a2c2d25d43b,MorisS-18-3,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_60619a2c2d25d43b,MorisS-18-3,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_606211f896013fdb,bib-143,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
 ann_60652464dd93fc37,Paris_1598a,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1598a/decisions/bilingual_presentation,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_60686ec167045096,MorisS-18-4,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/philological_method,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Ancient geometry promoted is not an explicit restoration claim. Seven books concern cycloid, not limited Euclid coverage. Royal/academic printer credentials are not the author’s institutional audience."
@@ -19354,7 +19354,7 @@ ann_617ab28ae8331fb9,bib-132,tp_demonstration,no,source_reading_approved_scheme,
 ann_617c671b5112be06,bib-117,claim_ancient_authority_restoration,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-117,retained_unverified,
 ann_617e0994e24b28e5,bib-225,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-225,retained_unverified,
 ann_6181136feb959b0b,Paris_1538,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1538/decisions/other_religious_credential,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Addition is introductory; no symbolic or philological procedure. Publisher location near schools does not imply contributor credential; pictorial device inscriptions excluded.
-ann_61815c306a55e6e6,bib-3,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_61815c306a55e6e6,bib-3,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_61825394831e9a97,MorisS-25-8,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-25-8,retained_unverified,
 ann_6184aa2af1739faf,bib-248,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-248,retained_unverified,
 ann_6185e1aeb7b48e44,MorisS-17-3,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-17-3,retained_unverified,
@@ -20604,7 +20604,7 @@ ann_67de6644c78be09c,bib-182,claim_augmentation_enrichment_composition,no,retain
 ann_67df2db3440506f0,2BRI1Z,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/2BRI1Z,retained_unverified,
 ann_67df3d5618d65e6d,ustc-46,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-46,retained_unverified,
 ann_67dffd9cb78c8e1a,bib-70,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-70,retained_unverified,
-ann_67e07c6112c29566,Paris_1534,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_67e07c6112c29566,Paris_1534,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_67e4f60db3e31f91,ustc-13,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-13/decisions/translation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Own 1639 witness independently read. Author approved wording boundary: discussing/restablishing physical experiments does not qualify either restoration or correction; no transfer of semantically broader lexical flags.
 ann_67e5fe10264fcba1,Rome_1695,tp_practical_application,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rome_1695/decisions/practical_application,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. No prior-edition professorship inherited. Restoration and proportion theory do not advertise collation, algebraic procedure, proof, correction or selected numbered Euclidean coverage. Licensing is not religious affiliation."
 ann_67e66c25e5b73dfc,bib-198,claim_visual_material_aids,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-198,retained_unverified,
@@ -21045,7 +21045,7 @@ ann_69fb300a76ceb685,bib-18,claim_novelty_modernity_invention,no,retained_matrix
 ann_69ffa9acfa501c19,Amsterdam_1672,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1672,retained_unverified,
 ann_69ffb84ac992e52f,bib-119,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-119/decisions/correction,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
 ann_6a00c87ca35147e6,London_1651,claim_ancient_authority_restoration,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1651,retained_unverified,
-ann_6a00e36013513563,Paris_1534a,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_6a00e36013513563,Paris_1534a,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_6a04c62e2addef88,Paris_1604,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1604/decisions/other_religious_credential,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Translation from Greek does not explicitly promise paired languages. Preface on optical use gives no named practical operation; dedicatee ecclesiastical office is not contributor credential.
 ann_6a04c76c86d60bdf,S105XB,tp_commentary_explanation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/S105XB/decisions/commentary_explanation,reviewed,Instruction expressly advertised.
 ann_6a05f64dde0dbb13,bib-277,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
@@ -21466,7 +21466,7 @@ ann_6c2dd169889cdb42,Venice_1586,in_elements_representatives_1482_1705,yes,autho
 ann_6c2dd692cc6d65b9,MorisS-4-3,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-4-3,retained_unverified,
 ann_6c2df59e95e9f920,bib-28,role_mathematics_professor_lecturer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-28,retained_unverified,
 ann_6c2f21d09b357896,Strasbourg_1559,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Strasbourg_1559/decisions/other_religious_credential,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Theon source named without explicit commentary claim, translation, collation or restoration. Greek-only title not bilingual. No credential, addressed audience, benefit, proof or application advertised; manuscript notes excluded."
-ann_6c2f39f061c0e8be,MorisS-8-3,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_6c2f39f061c0e8be,MorisS-8-3,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_6c31fa889e2a2ab1,Paris_1629,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/Paris_1629,retained_unverified,
 ann_6c32734da496863f,ustc-47,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-47,retained_unverified,
 ann_6c33d943d35bcd8e,Ferrara_1587,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Ferrara_1587,retained_unverified,
@@ -22266,7 +22266,7 @@ ann_706a548b4531f441,GDC2CP,tp_symbolic_method,no,source_reading_approved_scheme
 ann_706bcdeac801cbc2,Amsterdam_1662,pat_named_private_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1662,retained_unverified,
 ann_706cb96b1bb6d22b,Innsbruck_1634,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_706d44134540fb8d,bib-54,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-54,retained_unverified,
-ann_706d94e33f1f08c6,MorisS-15-2,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_706d94e33f1f08c6,MorisS-15-2,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_706da2740b6f4578,London_1659,claim_novelty_modernity_invention,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1659,retained_unverified,
 ann_7074aa8e46b7a495,MorisS-18-4,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/translation,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Ancient geometry promoted is not an explicit restoration claim. Seven books concern cycloid, not limited Euclid coverage. Royal/academic printer credentials are not the author’s institutional audience."
 ann_707503a8a096a0c8,bib-229,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-229/decisions/jesuit_affiliation,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. Oracle questions from Comiers manuscripts; scope boundary sent root. Manuscript source alone no textual-critical comparison/correction procedure.
@@ -23322,7 +23322,7 @@ ann_760dbd1c4b610588,MorisS-16-7,aud_merchants_commercial_users,no,retained_matr
 ann_760fd35257671b09,bib-64,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-64,retained_unverified,
 ann_7611eba569c57f86,Cologne_1607,jesuit_marked,yes,derived_union,scripts/inputs/research_inputs.json#/ecology/Cologne_1607,retained_unverified,
 ann_76144c177d9f1d15,ZQIHYL,tp_institutional_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ZQIHYL/decisions/institutional_audience,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
-ann_761710161d790d7a,bib-268,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_761710161d790d7a,bib-268,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_761769abf02a73f3,Paris_1558,claim_accessibility_clarity_pedagogy,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1558,retained_unverified,
 ann_761935c196caf035,Basel_1570,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Basel_1570/decisions/translation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_761aa74213d287c1,Padua_1694,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Padua_1694,retained_unverified,
@@ -24279,7 +24279,7 @@ ann_7ad5b492dcf0f62f,AWKSO4,tp_institutional_audience,no,source_reading_approved
 ann_7ad6fbb5fc1b7fb5,Paris_1545,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1545/decisions/bilingual_presentation,reviewed,Whole own author-verified EiP title text read; no qualifying claim under this category. Bookseller location opposite gymnasium not contributor credential or intended audience.
 ann_7ad82b5ff8af1424,bib-262,tp_practical_application,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-262/decisions/practical_application,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Arithmetic image no symbolic/algebraic procedure stated; ordinary numerical subject no proof. Handwritten provenance excluded.
 ann_7ad899403d1daaa7,bib-185,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-185/decisions/audience,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_7ad8b6ef046c5bb3,bib-184,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_7ad8b6ef046c5bb3,bib-184,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_7ad998c7b11f7684,MorisS-21-8,tp_selection,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-21-8/decisions/selection,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Listing instruments, composition and musical voice does not itself assert proof, explanation, new additions or symbolic algebra; royal music printer is not a contributor credential."
 ann_7ada5750a6eb2285,Paris_1683,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1683,retained_unverified,
 ann_7adac7714e2130b5,Valencia_1673,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Valencia_1673,retained_unverified,
@@ -24354,7 +24354,7 @@ ann_7b33d67733a92edc,Paris_1644a,tp_algebraic_content,no,source_reading_approved
 ann_7b3984dec05c54cd,GDC2CP,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/GDC2CP/decisions/jesuit_affiliation,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
 ann_7b3a9a4329ae505a,Venice_1641,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1641,retained_unverified,
 ann_7b3c1bc9db00a187,bib-50,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-50/decisions/demonstration,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Latin explanation of invented instrument does not explicitly assert translating source text. Delfino mathematician among Paduans no named institutional office. No proof, algebraic procedure, restoration or correction; tides/celestial sphere separate subject contents."
-ann_7b3cd098027b5c83,Hardy-4,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_7b3cd098027b5c83,Hardy-4,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_7b3cd900e0a6be63,ustc-7,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-7,retained_unverified,
 ann_7b3dddbd2d17dd48,MorisS-13-5,aud_architects_builders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-13-5,retained_unverified,
 ann_7b3e15c25a13aa66,N61RR8,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/N61RR8,retained_unverified,
@@ -24636,7 +24636,7 @@ ann_7c94610bf094fd4a,Q4F538,claim_visual_material_aids,no,retained_matrix,script
 ann_7c95a472ec92c678,MorisS-4-4,pat_named_private_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-4-4,retained_unverified,
 ann_7c9645d26387711f,bib-78,tp_institutional_credential,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-78/decisions/institutional_credential,reviewed,Royal sciences academy membership plus royal reader/professor and architecture academy director/professor explicit.
 ann_7c9676053856643f,C8SLYQ,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/C8SLYQ,retained_unverified,
-ann_7c96782ced37452e,bib-37,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_7c96782ced37452e,bib-37,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_7c981309d90aed20,Hamburg_1638,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Hamburg_1638,retained_unverified,
 ann_7c988170eeeec43c,MorisS-3-4,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-3-4,retained_unverified,
 ann_7c98c052c73abfbb,Z0K13S,claim_ancient_authority_restoration,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Z0K13S,retained_unverified,
@@ -24758,7 +24758,7 @@ ann_7d301a25b4ed081f,bib-235,pat_royal_princely_patron,no,retained_matrix,script
 ann_7d35564dfa529bc0,bib-58,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-58,retained_unverified,
 ann_7d36a330f7d0bf21,bib-62,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-62,retained_unverified,
 ann_7d3787a20f823347,Pesaro_1572,tp_selection,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Pesaro_1572/decisions/selection,reviewed,"Additional dataset-agent reading of the whole identified title leaf, including legible engraved frame wording: no qualifying claim under the approved definition."
-ann_7d37937ec26121a5,bib-268,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_7d37937ec26121a5,bib-268,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_7d3ae6177e173a26,bib-55,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-55,retained_unverified,
 ann_7d3b142815aa6781,bib-195,research_inclusion_rationale,"Mathematical research comparator: the retained USTC export explicitly classifies this publication as Mathematics. Existing catalogue identifier, year and place agree with the retained item. This does not establish an Elements edition or an advertised title-page claim.",catalogue_subject_provenance,scripts/inputs/catalogue_inclusion_reviews.json#/items/bib-195,reviewed,Bibliographic subject provenance only; not fresh visual source review or a live catalogue audit.
 ann_7d3b34a7e0d83b9f,bib-53,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-53,retained_unverified,
@@ -25662,7 +25662,7 @@ ann_81a5c490385514a4,Naples_1702,role_engineer_practitioner,no,retained_matrix,s
 ann_81a746f2f2cc513c,bib-193,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-193,retained_unverified,
 ann_81aa61b7ec68a00f,Amsterdam_1695,tp_brevity,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1695/decisions/brevity,reviewed,Brief presentation explicitly claimed.
 ann_81aaa67b8c5a61c6,Paris_1683,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1683,retained_unverified,
-ann_81ab0cc996f402c9,Leipzig_1607,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_81ab0cc996f402c9,Leipzig_1607,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_81ab5c6fc5da71cc,Madrid_1665,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Madrid_1665,retained_unverified,
 ann_81ac06660ea65adc,bib-110,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-110,retained_unverified,
 ann_81ac925eeef073f4,Rome_1545a,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Rome_1545a,retained_unverified,
@@ -27301,7 +27301,7 @@ ann_89c03169b697d5fe,Leiden_1615,role_religious_identity,no,retained_matrix,scri
 ann_89c10ad13820630a,Paris_1630,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1630,retained_unverified,
 ann_89c2d891405ac59d,bib-143,claim_correction_revision_accuracy,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-143,retained_unverified,
 ann_89c3ad0f66e86afa,bib-262,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-262/decisions/symbolic_method,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Arithmetic image no symbolic/algebraic procedure stated; ordinary numerical subject no proof. Handwritten provenance excluded.
-ann_89c5f69bdd6f1aa6,Hardy-6,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_89c5f69bdd6f1aa6,Hardy-6,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_89c72c9e31b7ad67,Leiden_1599,tp_brevity,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Leiden_1599/decisions/brevity,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_89cb9f74113bc3b2,MorisS-8-2,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-8-2,retained_unverified,
 ann_89ccd0a1a16087e0,Seville_1576,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Seville_1576,retained_unverified,
@@ -28382,7 +28382,7 @@ ann_8f20a8230b960492,MorisS-26-2,aud_artisans_visual_trades,no,retained_matrix,s
 ann_8f2329d0ddff49ab,Paris_1557b,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1557b,retained_unverified,
 ann_8f234545f990d154,AVXGNJ,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/AVXGNJ,retained_unverified,
 ann_8f2518ce06f1ee32,bib-16,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-16,retained_unverified,
-ann_8f25c1a8e3ec3767,Paris_1534a,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_8f25c1a8e3ec3767,Paris_1534a,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_8f271fc5b9750df2,bib-203,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-203,retained_unverified,
 ann_8f27aa049fc2e296,bib-39,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_8f2831358e9e689a,bib-206,tp_audience,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-206/decisions/audience,reviewed,Own leaf reads für Incipienten und ... Practicanten: beginners and practitioners explicitly addressed.
@@ -28875,7 +28875,7 @@ ann_91c339bbbade37cd,Venice_1586,tp_addition,yes,source_reading_approved_scheme,
 ann_91c5fc053fb4a0ae,bib-97,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-97/decisions/algebraic_content,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. First decade of mathematical exercises includes theorems/problems offered or noticed during reading; neither proofs nor explicit solving procedure claimed. Reading noticed problems no philological collation. No professional task/reader inferred.
 ann_91c6f5f034656f54,Lyon_1690,claim_novelty_modernity_invention,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Lyon_1690,retained_unverified,
 ann_91c70e4d0c795df3,2I9HSY,tp_practical_application,uncertain,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/2I9HSY/decisions/practical_application,reviewed,Perspective is named but the page gives no explicit operational use or practical modifier; painter credential alone is insufficient.
-ann_91c8408774ea792a,MorisS-7-1,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_91c8408774ea792a,MorisS-7-1,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_91c840ef650ef5b8,MorisS-4-3,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-4-3,retained_unverified,
 ann_91c921512c5bfdef,bib-282,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-282,retained_unverified,
 ann_91c9c148131a23d8,6X6R6Y,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/6X6R6Y,retained_unverified,
@@ -29097,7 +29097,7 @@ ann_92d8abd1bd6445d6,bib-90,tp_restoration_claim,no,source_reading_approved_sche
 ann_92dc42f196d87ad8,bib-130,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-130,retained_unverified,
 ann_92dc557c321b9844,TDJC06,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/TDJC06,retained_unverified,
 ann_92dd4790093dcae2,FA6MQ0,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/FA6MQ0,retained_unverified,
-ann_92dd5f09739e0fcb,bib-232,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_92dd5f09739e0fcb,bib-232,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_92dfa63c25ae3ae1,144JC3,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/144JC3,retained_unverified,
 ann_92dfb6cac993f1df,MIZPJ8,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MIZPJ8,retained_unverified,
 ann_92dff918abedf5a1,ustc-11,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-11/decisions/demonstration,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Newly published alone not revision. Figures no algebraic method; no Euclid, source commentary, proof, selected subset, benefit or intended user group."
@@ -29532,7 +29532,7 @@ ann_950578f30acbd508,bib-58,in_comparison_1482_1705,yes,frozen_membership,script
 ann_9506ccd908533f09,Wittenberg_1661,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Wittenberg_1661,retained_unverified,
 ann_9507372ada794318,Paris_1644,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1644,retained_unverified,
 ann_950af3b58d7dc895,Pisa_1658,tp_practical_application,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/practical_application,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. New/firmer method of proportion theory does not identify algebraic or textual-critical procedure. Restoration alone not asserted correction of errors, nor selection; no proof or commentary term."
-ann_950d291e76777540,bib-14,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_950d291e76777540,bib-14,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_950d544312dd8ea4,ustc-28,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/ustc-28/decisions/euclid_relation,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Root extraction/numerical examples not explicit algebra or symbolic treatment under narrow scheme. Methodical/perfect arithmetic not ease/proof. Six parts not Euclidean selection. Library ownership label not institutional audience/author affiliation.
 ann_95101a299f174a15,ustc-12,role_mathematics_professor_lecturer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-12,retained_unverified,
 ann_95116ca9fe1da4d7,ustc-8,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-8,retained_unverified,
@@ -30275,7 +30275,7 @@ ann_98f4d5bce573021f,MorisS-23-1,tp_philological_method,no,source_reading_approv
 ann_98f5999fc3419c9b,bib-227,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-227,retained_unverified,
 ann_98f5d80243c065b1,Basel_1546b,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Basel_1546b,retained_unverified,
 ann_98f81d0a73a10d10,bib-167,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-167,retained_unverified,
-ann_98f9e1e7aad0e859,MorisS-15-2,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_98f9e1e7aad0e859,MorisS-15-2,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_98fa44dca2eac34e,Amsterdam_1618,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1618,retained_unverified,
 ann_98fb0d4bc623772b,bib-252,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-252,retained_unverified,
 ann_98fb24d2db01ed80,bib-180,pat_noble_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-180,retained_unverified,
@@ -31063,7 +31063,7 @@ ann_9d0622dba1008170,MYFHIS,claim_novelty_modernity_invention,no,retained_matrix
 ann_9d062b1dd0b0b570,JT4H92,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/JT4H92/decisions/bilingual_presentation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_9d07385725fab49b,MorisS-1-1,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-1-1/decisions/correction,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Pleasurable numerical problems and newly invented problems do not themselves advertise algebraic procedure, correction, ease, or an appended supplement."
 ann_9d08491cbbd531eb,MorisS-21-12,tp_institutional_credential,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-21-12/decisions/institutional_credential,reviewed,Named order membership credentials the contributor.
-ann_9d093f9f91ce8a07,Hardy-5,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_9d093f9f91ce8a07,Hardy-5,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_9d0a3a07fb523c3d,bib-248,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-248,retained_unverified,
 ann_9d0a6ce98a8bf3b1,MorisS-21-4,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-4,retained_unverified,
 ann_9d0ba8df690c90e3,Paris_1643b,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1643b,retained_unverified,
@@ -32025,7 +32025,7 @@ ann_a1f64121914b78b1,Pesaro_1572,research_inclusion_rationale,Retain as a source
 ann_a1f7ad1401b88981,2I9HSY,role_engineer_practitioner,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/2I9HSY,retained_unverified,
 ann_a1f891c1717f5d55,London_1696,aud_architects_builders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/London_1696,retained_unverified,
 ann_a1f8e8b289cbdc13,70Q8M8,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
-ann_a1f99aaae644dc30,bib-37,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_a1f99aaae644dc30,bib-37,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_a1fb018fe415a56d,bib-229,euclid_or_elements,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-229,retained_unverified,
 ann_a1fb690617082d08,MorisS-18-1,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-18-1,retained_unverified,
 ann_a1fc277a38ad507c,Paris_1551a,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1551a,retained_unverified,
@@ -32177,7 +32177,7 @@ ann_a2be46271c7fd4d2,Paris_1612,pat_named_private_patron,yes,retained_matrix,scr
 ann_a2c0e3d50999fda9,OQBIL8,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/OQBIL8,retained_unverified,
 ann_a2c328b039e278e0,S105XB,claim_visual_material_aids,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/S105XB,retained_unverified,
 ann_a2c60c34f7296630,bib-84,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-84/decisions/bilingual_presentation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Two first parts not Euclidean subset. Familiar geometry title not explicit ease claim. Architect occupation no named institution. Reprint/new advice not correction; no Euclid, proof, commentary or method."
-ann_a2c74dd46abb05d5,Strasbourg_1529,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_a2c74dd46abb05d5,Strasbourg_1529,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_a2c7a0761bc2aff1,Paris_1644b,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1644b/decisions/correction,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_a2c829ec6779ec97,Rome_1695,tp_restoration_claim,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rome_1695/decisions/restoration_claim,reviewed,Explicit restoration with ancient geometry elements.
 ann_a2c8539b338e33a9,London_1678a,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/London_1678a/decisions/jesuit_affiliation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -32798,7 +32798,7 @@ ann_a5db1592efb45c53,ustc-4,aud_surveyors_geometers_engineers,no,retained_matrix
 ann_a5de89d3e4a6827a,MorisS-16-6,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-16-6/decisions/restoration_claim,reviewed,Whole identified leaf read under approved-2; no qualifying wording for this category. Royal engineering office does not identify intended readers; anonymous editor initials do not establish a named affiliation. No symbolic procedure or linguistic transfer asserted.
 ann_a5e0b82b702d5950,GDIHEX,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/GDIHEX/decisions/commentary_explanation,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
 ann_a5e3cac1647deec4,bib-171,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-171,retained_unverified,
-ann_a5e5b79b9fc0dc41,MorisS-25-4,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_a5e5b79b9fc0dc41,MorisS-25-4,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_a5e5e99c796d85e1,ustc-47,role_religious_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-47,retained_unverified,
 ann_a5e6cbe0dadd6140,Cambridge_1703,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Cambridge_1703,retained_unverified,
 ann_a5e6ffacf2cd35be,Cologne_1580,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cologne_1580/decisions/algebraic_content,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -34121,7 +34121,7 @@ ann_ac744305021dd862,D40ZCO,inst_engineering_military_schools,no,retained_matrix
 ann_ac7455834a4498a4,MorisS-16-10,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-16-10,retained_unverified,
 ann_ac750cd76dc144fd,Madrid_1665,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Madrid_1665,retained_unverified,
 ann_ac75cccba0bc892e,Rotterdam_1661,tp_euclid_named,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rotterdam_1661/decisions/euclid_named,reviewed,Explicit name.
-ann_ac7882b86846c883,Paris_1534,in_comparison_1482_1705,yes,author_curation,scripts/inputs/item_counting_policy_2026-11-23.json,reviewed,
+ann_ac7882b86846c883,Paris_1534,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_ac7a99717be353e6,Paris_1500,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1500,retained_unverified,
 ann_ac7b6b936772308e,Nuremberg_1625,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Nuremberg_1625,retained_unverified,
 ann_ac7c9533284a7acf,Paris_1643,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1643,retained_unverified,
@@ -34799,7 +34799,7 @@ ann_afed26324b0bc6dd,ustc-46,inst_libraries_collections,no,retained_matrix,scrip
 ann_aff0bc5cc5cf9d6e,Messina_1558,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/Messina_1558,retained_unverified,
 ann_aff1d655edba2d0b,AVXGNJ,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/AVXGNJ/decisions/algebraic_content,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_aff35b89023e506a,DMOHT7,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/DMOHT7/decisions/commentary_explanation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
-ann_aff35bf961be88ad,bib-232,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_aff35bf961be88ad,bib-232,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_aff659a1ea004a32,MorisS-9-3,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
 ann_aff7e9018a839394,Lyon_1672,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Lyon_1672,retained_unverified,
 ann_aff9ba490f7a7868,ustc-63,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-63,retained_unverified,
@@ -35973,7 +35973,7 @@ ann_b5ce391dd9f64bef,bib-47,tp_correction,no,source_reading_approved_scheme,scri
 ann_b5ce53f613389cce,London_1700,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/London_1700,retained_unverified,
 ann_b5ce93e0a6d67998,bib-147,euclid_or_elements,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-147,retained_unverified,
 ann_b5cfebbe1d9c909e,MorisS-21-6,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-6,retained_unverified,
-ann_b5d0e16981fb1a0b,bib-263,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_b5d0e16981fb1a0b,bib-263,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_b5d2605e5fdec7de,bib-213,tp_general_benefit,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-213/decisions/general_benefit,reviewed,Explicit many uses for listed instruments.
 ann_b5d41032c7da8afc,0NKS71,aud_general_readers_lovers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/0NKS71,retained_unverified,
 ann_b5d507b594afe192,Cologne_1612,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cologne_1612/decisions/dedication,reviewed,Selected title scope inspected; no qualifying claim under the approved definition.
@@ -37046,7 +37046,7 @@ ann_bb34beede1b92b12,Messina_1558,aud_nobility_court_as_audience,no,retained_mat
 ann_bb35d49c09b3e32c,Bologna_1686,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Bologna_1686/decisions/audience,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_bb35e1945dfee54f,bib-106,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-106,retained_unverified,
 ann_bb369c1cc5f76ea4,bib-63,tp_general_benefit,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-63/decisions/general_benefit,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Second volume mathematical memoirs of geometrical practice exercised by Maurice. Princely titles historical practitioner, not explicit dedication; geometric praxis without concrete external task."
-ann_bb36b0828cf02749,Hardy-5,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_bb36b0828cf02749,Hardy-5,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_bb37f3d0e29ed9b0,DA54XK,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/DA54XK,retained_unverified,
 ann_bb3893b6671516b8,3WV6N7,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/3WV6N7,retained_unverified,
 ann_bb39ab281b43d728,bib-282,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-282,retained_unverified,
@@ -37208,7 +37208,7 @@ ann_bc17b5fcfe2f9c86,Cambridge_1655,tp_philological_method,no,source_reading_app
 ann_bc18d6e987403a41,Leipzig_1577,inst_other_religious_orders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Leipzig_1577,retained_unverified,
 ann_bc1a00d38d70cfae,Cologne_1607,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Cologne_1607,retained_unverified,
 ann_bc1a72b6ebb12109,Lyon_1645,aud_merchants_commercial_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Lyon_1645,retained_unverified,
-ann_bc1b88b99d68e380,MorisS-18-3,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_bc1b88b99d68e380,MorisS-18-3,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_bc231b9d631e8438,London_1651,elements_inclusion_basis,included in 'Euclid in print' catalog,corpus_metadata,scripts/inputs/research_inputs.json#/corpus_memberships/London_1651,retained_unverified,
 ann_bc240b68dcd06825,bib-180,tp_institutional_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-180/decisions/institutional_audience,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Trade is application, without explicit merchant reader group addressed. Schoolholding in Rotterdam supplies occupation/location, not named institutional office. Numerical fraction methods no explicit algebra/signs. No Euclid, commentary, proof or correction."
 ann_bc243b8e4cf990bf,612FNN,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/612FNN,retained_unverified,
@@ -37480,7 +37480,7 @@ ann_bd7abdd3c7941633,bib-270,aud_artisans_visual_trades,no,retained_matrix,scrip
 ann_bd7d81f3fdd73b32,bib-61,tp_euclid_relation,none,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-61/decisions/euclid_relation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Appendix algebra topic not expressly identified algebraic procedure applied to conic exposition. Leyden origin no institutional affiliation; no proof from solution.
 ann_bd7dbc28ab6add76,bib-189,claim_correction_revision_accuracy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-189,retained_unverified,
 ann_bd7febdb3e54e622,bib-285,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-285/decisions/philological_method,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. London citizenship not office/institution; necessary rules/questions no mathematical proof. Newly printed no added content claim.
-ann_bd804bf049fa0866,MorisS-8-2,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_bd804bf049fa0866,MorisS-8-2,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_bd80db6b45fff898,bib-190,tp_symbolic_method,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-190/decisions/symbolic_method,reviewed,"Author explicitly counts advertised Symbols, Characters and Abbreviations for terminology as symbolic language in a broad sense; no particular algebraic procedure inferred."
 ann_bd8225ac61d01f47,Paris_1578,tp_correction,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1578/decisions/correction,reviewed,Restoration explicitly repairs lapses contracted over time.
 ann_bd82cdbeadf73369,Amsterdam_1660a,tp_institutional_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1660a/decisions/institutional_audience,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
@@ -39332,7 +39332,7 @@ ann_c721da835c3b2ca2,bib-224,tp_euclid_named,no,source_reading_approved_scheme,s
 ann_c72376ff63d34330,bib-218,claim_utility_practice_application,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-218,retained_unverified,
 ann_c72690a4572a173b,bib-148,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-148,retained_unverified,
 ann_c7275a202f26ba3e,XHZ2XV,inst_libraries_collections,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/XHZ2XV,retained_unverified,
-ann_c7298024a99199cb,Barcelona_1698,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_c7298024a99199cb,Barcelona_1698,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_c72a464fe340f2be,bib-91,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-91,retained_unverified,
 ann_c72a4a2eaa2ddff8,MorisS-16-5,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-16-5,retained_unverified,
 ann_c72c34f3b750edf9,bib-211,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-211,retained_unverified,
@@ -39433,7 +39433,7 @@ ann_c7ad693896bfd0ea,MorisS-5-3,pat_noble_patron,no,retained_matrix,scripts/inpu
 ann_c7afe37f0d9e97ca,bib-152,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-152,retained_unverified,
 ann_c7b1895ea32f1f01,Milan_1702,tp_practical_application,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Milan_1702/decisions/practical_application,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Sparse title has no dedication or claims of proof, ease or use. No decisions inherited from the separately inspected 1671 title."
 ann_c7b1c655633a9a60,Amsterdam_1695,claim_novelty_modernity_invention,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1695,retained_unverified,
-ann_c7b20649470e08e3,MorisS-21-4,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_c7b20649470e08e3,MorisS-21-4,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_c7b24a3ebc94a3f3,Messina_1558,tp_euclid_relation,named_component,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Messina_1558/decisions/euclid_relation,reviewed,Phaenomena is an expressly named component within the spherical-mathematics collection.
 ann_c7b39e16cb0854f7,Paris_1511,claim_selection_extraction_abridgment,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1511,retained_unverified,
 ann_c7b7266e922ebf0b,bib-250,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-250,retained_unverified,
@@ -39989,7 +39989,7 @@ ann_ca83fe4ebe6fada6,Paris_1552,aud_students_learners,no,retained_matrix,scripts
 ann_ca860ff1fb4d2559,bib-27,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-27/decisions/commentary_explanation,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_ca86c104cf45eb7f,Rome_1545,tp_jesuit_affiliation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Rome_1545/decisions/jesuit_affiliation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Papal privilege not contributor credential; handwritten college ownership excluded. Fifteen books not selected subset.
 ann_ca889b90cdc1ddfe,bib-267,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-267,retained_unverified,
-ann_ca88e75d417de2e7,Paris_1521,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_ca88e75d417de2e7,Paris_1521,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_ca8a5c798d419231,WNYVAP,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/WNYVAP,retained_unverified,
 ann_ca8a999c760e685f,bib-135,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/bib-135,retained_unverified,
 ann_ca8af7fdc26ee0c4,bib-73,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-73/decisions/commentary_explanation,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Universal mathematics method unspecified; nine books no Euclidean selection; more ornate elaboration no explicit additions, brevity or easy understanding."
@@ -41396,7 +41396,7 @@ ann_d1630bb6fdf14998,bib-76,role_mathematics_professor_lecturer,no,retained_matr
 ann_d165c1dfb95d7c17,Paris_1690,inst_engineering_military_schools,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1690,retained_unverified,
 ann_d166434b94b0b852,London_1685,jesuit_marked,no,derived_union,scripts/inputs/research_inputs.json#/ecology/London_1685,retained_unverified,
 ann_d166a0868ab53b8c,ustc-17,claim_translation_vernacularization_transfer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-17,retained_unverified,
-ann_d16815a90cc2f765,Paris_1626b,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_d16815a90cc2f765,Paris_1626b,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_d16889d437fc01ee,Amsterdam_1700,claim_canonical_textual_identity,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1700,retained_unverified,
 ann_d168c40bf06c6551,bib-202,tp_ease,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-202/decisions/ease,reviewed,Ready/rapid calculation promised for inexperienced learners.
 ann_d16aa7e073cfadaf,5ZF83O,inst_other_religious_orders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/5ZF83O,retained_unverified,
@@ -41476,7 +41476,7 @@ ann_d1d82bdd6dc01719,bib-38,tp_demonstration,no,source_reading_approved_scheme,s
 ann_d1d8e25a605bcdb6,bib-45,tp_audience,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-45/decisions/audience,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Five parts ordinary collection contents not selected/extracted operation. Mirrors alone no task; gentlemen and knight ranks no institutional office. Newly published not restoration.
 ann_d1d9202f0ff7cb0a,Venice_1510,tp_euclid_relation,primary_work,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Venice_1510/decisions/euclid_relation,reviewed,"Euclidean works, led by Elements, primary contents."
 ann_d1d98e90d0fe2ef8,bib-16,inst_civic_state_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-16,retained_unverified,
-ann_d1d9f4079679cd63,Paris_1626b,in_elements_representatives_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_d1d9f4079679cd63,Paris_1626b,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_d1da64652888e7e1,London_1680–81,elements_inclusion_basis,included in 'Euclid in print' catalog,corpus_metadata,scripts/inputs/research_inputs.json#/corpus_memberships/London_1680–81,retained_unverified,
 ann_d1dc2c13b293f80c,bib-17,aud_nobility_court_as_audience,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-17,retained_unverified,
 ann_d1dd4fc1509b7e51,bib-101,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-101/decisions/institutional_credential,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Former writing/presentation at Rosarum Academy is provenance of work, without named contributor office/affiliation or explicit current institutional readership. No printed dedication inferred from general benefit formula."
@@ -41841,7 +41841,7 @@ ann_d3c5067aafcdb3a4,London_1705,tp_commentary_explanation,no,source_reading_app
 ann_d3c5641d7ca2e2b5,MorisS-13-2,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-13-2,retained_unverified,
 ann_d3c98b1f8f410fca,MorisS-25-3,aud_students_learners,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-25-3,retained_unverified,
 ann_d3cc60db9c217440,Amsterdam_1701,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1701,retained_unverified,
-ann_d3ceb73b3e6fc674,MorisS-21-4,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_d3ceb73b3e6fc674,MorisS-21-4,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_d3d1f7742f7d92e0,ustc-63,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-63,retained_unverified,
 ann_d3d38f1edb46974a,bib-144,tp_commentary_explanation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-144/decisions/commentary_explanation,reviewed,Explicit explanation of mathematical matters and exotic words.
 ann_d3d71bfeeb5931f0,bib-59,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-59/decisions/algebraic_content,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. Two cyclometric elements do not advertise selected Euclidean books or name Euclid. States are dedicatee, not institutional readership; parentage abbreviation no affiliation."
@@ -44194,7 +44194,7 @@ ann_dfcb841a3953d141,ustc-15,claim_accessibility_clarity_pedagogy,no,retained_ma
 ann_dfcce8a7983ab830,bib-199,claim_accessibility_clarity_pedagogy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-199,retained_unverified,
 ann_dfce7722818eb73f,Strasbourg_1572,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Strasbourg_1572/decisions/demonstration,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. First publication not restoration/philological method. Propositions alone no demonstration. Author list deferred to following page, not inherited into own selected leaf."
 ann_dfcf11fca702ec86,bib-275,tp_philological_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-275/decisions/philological_method,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
-ann_dfcfa20c7e944ad6,FA6MQ0,in_geography_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_dfcfa20c7e944ad6,FA6MQ0,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_dfd10c3bf675e06b,bib-139,tp_restoration_claim,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-139/decisions/restoration_claim,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
 ann_dfd55bbba84f2e14,bib-101,claim_method_demonstration_order,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-101,retained_unverified,
 ann_dfd920827221dde5,Venice_1603,inst_other_religious_orders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Venice_1603,retained_unverified,
@@ -44819,7 +44819,7 @@ ann_e2f0c9cb04927944,Brussels_1688,pat_noble_patron,no,retained_matrix,scripts/i
 ann_e2f6787012e5be23,ustc-15,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
 ann_e2f7668f6d54c57b,MorisS-5-2,role_mathematics_professor_lecturer,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-5-2,retained_unverified,
 ann_e2f78a9d450490c0,bib-129,pat_royal_princely_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-129,retained_unverified,
-ann_e2f79ce62ab3ce2b,bib-3,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_e2f79ce62ab3ce2b,bib-3,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_e2f916bb3d260578,BKH4JK,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/BKH4JK,retained_unverified,
 ann_e2f9b57f66aa5bab,bib-277,tp_correction,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-277/decisions/correction,reviewed,Explicit newly ordered/revised reckoning book.
 ann_e2fbf12167aef82d,bib-47,role_engineer_practitioner,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-47,retained_unverified,
@@ -45125,7 +45125,7 @@ ann_e48d536ae4dab15f,I9PE2Y,inst_jesuit,no,retained_matrix,scripts/inputs/resear
 ann_e48e41faafbcf98d,Hardy-2,tp_brevity,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Hardy-2/decisions/brevity,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
 ann_e48f26d533d8aced,MorisS-16-10,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-16-10/decisions/translation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Recreational problems and enumerated subjects do not themselves claim proof, ease, symbolic algebra, intended audience, or a specific professional operation. Newly added figures are distinct from observed title-page illustration."
 ann_e48f9c3816d0ed76,bib-12,claim_correction_revision_accuracy,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-12,retained_unverified,
-ann_e4906d4f5dd3e5be,MorisS-8-2,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_e4906d4f5dd3e5be,MorisS-8-2,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_e491e7ddb108bde4,Paris_1538,tp_bilingual_presentation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1538/decisions/bilingual_presentation,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Addition is introductory; no symbolic or philological procedure. Publisher location near schools does not imply contributor credential; pictorial device inscriptions excluded.
 ann_e492300d5e3adf07,Paris_1640,tp_addition,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1640/decisions/addition,reviewed,Accompanying discourse explicitly advertised.
 ann_e493fc8a33a8f8c2,bib-66,tp_translation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-66/decisions/translation,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Larger algebra work is source/content relationship without explicit algebraic/sign procedure applied to geometric exposition; symbolic_method no under scheme separate-content boundary, confirmed by root. No Euclid, textual-critical procedure, correction, proof, audience, benefit or institution; royal printer only imprint."
@@ -46098,7 +46098,7 @@ ann_e9969f863f57ca68,Brussels_1701,tp_restoration_claim,no,source_reading_approv
 ann_e9983bbfd2361485,3WRC2Y,claim_augmentation_enrichment_composition,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/3WRC2Y,retained_unverified,
 ann_e998bc2ee7d01916,MorisS-21-1,tp_selection,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-21-1/decisions/selection,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. Minim order and generalship belong to the dedicatee, not a named contributor; no contributor religious/institutional credential inferred. Synopsis is a title designation rather than an explicit brevity promise. Ownership annotations excluded."
 ann_e9998de5e6e9dfc0,ustc-26,pat_civic_collective_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/ustc-26,retained_unverified,
-ann_e999cbad1dda593b,Paris_1534,in_elements_representatives_1482_1705,yes,author_curation,scripts/inputs/item_counting_policy_2026-11-23.json,reviewed,
+ann_e999cbad1dda593b,Paris_1534,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_e99b4f154d675aac,Uppsala_1642,role_religious_identity,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Uppsala_1642,retained_unverified,
 ann_e99ca9f838f56cc7,Frankfurt_1674,claim_utility_practice_application,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Frankfurt_1674,retained_unverified,
 ann_e99d57492e170231,bib-95,tp_general_benefit,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-95/decisions/general_benefit,reviewed,Explicit for the benefit/favour of young students.
@@ -46177,7 +46177,7 @@ ann_e9f851c162a6a427,London_1680–81,in_comparison_1482_1705,yes,frozen_members
 ann_e9f958841b58d1c1,bib-279,tp_correction,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-279/decisions/correction,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Review no explicit correction. Theorems not separately advertised proofs. Arts use general benefit no named professional task; four books no Euclidean selection.
 ann_e9f99d2a90570c52,Wittenberg_1609,tp_algebraic_content,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Wittenberg_1609/decisions/algebraic_content,reviewed,"Own complete legible printed title leaf inspected; no qualifying claim under this category. No further claims inferred from geometrical subject, university credential or thirteen-book scope."
 ann_e9fbd690bccc656c,Paris_1643b,tp_euclid_named,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/euclid_named,reviewed,Euclid explicitly named.
-ann_e9fc6f8951908784,N000JX,in_elements_representatives_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/elements_representatives_1482_1705,retained_unverified,
+ann_e9fc6f8951908784,N000JX,in_elements_representatives_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_e9ff2adebe9ef78c,Cologne_1612,inst_universities_academies_colleges,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Cologne_1612,retained_unverified,
 ann_ea007f777c374366,Beaulieu-1,tp_audience,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Beaulieu-1/decisions/audience,reviewed,Users without mathematical knowledge expressly addressed; learned users also addressed later.
 ann_ea00889312c07d3b,Amsterdam_1683,claim_method_demonstration_order,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1683,retained_unverified,
@@ -46737,7 +46737,7 @@ ann_ecd6be8e11fd538e,VWMZ7L,claim_canonical_textual_identity,no,retained_matrix,
 ann_ecd7c45daa7e04ff,MorisS-13-3,inst_royal_court_institution,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-13-3,retained_unverified,
 ann_ecd97ecc6304a744,bib-53,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-53,retained_unverified,
 ann_ecda53e246ae86b2,bib-224,tp_symbolic_method,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-224/decisions/symbolic_method,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. Schoolchildren not identified institutional school membership. Numerals/algorithm/rule of three/false position do not expressly identify algebraic treatment or proof. Booklet diminutive not separate brevity claim.
-ann_ecdb1e5f813d8dd1,bib-232,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_ecdb1e5f813d8dd1,bib-232,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_ecdd7886f1c89db7,Leiden_1606,role_royal_official,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Leiden_1606,retained_unverified,
 ann_ecdea695f2f5f5c9,Z0K13S,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_ece334ca793c2a36,UEIZFO,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/UEIZFO,retained_unverified,
@@ -47590,7 +47590,7 @@ ann_f142e23032de0498,Leiden_1607,aud_architects_builders,no,retained_matrix,scri
 ann_f14368fead21703b,2I9HSY,claim_ancient_authority_restoration,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/2I9HSY,retained_unverified,
 ann_f144eacf0a5101db,MorisS-21-9,aud_students_learners,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-21-9,retained_unverified,
 ann_f1454dd0b33821d7,Cologne_1600,tp_institutional_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Cologne_1600/decisions/institutional_credential,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
-ann_f14578b1b37c3b6e,Paris_1695,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_f14578b1b37c3b6e,Paris_1695,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_f14983456f0241a6,Paris_1610,aud_navigators_pilots,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1610,retained_unverified,
 ann_f149a686af8c7a89,Padua_1694,aud_mathematicians_scholars,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Padua_1694,retained_unverified,
 ann_f14ba278b2f626cd,bib-133,tp_other_religious_credential,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-133/decisions/other_religious_credential,reviewed,Whole own identified legible leaf inspected; no qualifying claim for this category. 
@@ -47679,7 +47679,7 @@ ann_f1c4bac65ce36a78,bib-33,aud_navigators_pilots,no,retained_matrix,scripts/inp
 ann_f1c58c6cb8658851,Amsterdam_1618,tp_translation,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Amsterdam_1618/decisions/translation,reviewed,Explicit rendering into German from Dou’s Dutch second edition.
 ann_f1c58d5d4960c3fe,bib-207,tp_addition,yes,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/bib-207/decisions/addition,reviewed,Dou/Everdijck land-measure treatise expressly added; edition enlarged.
 ann_f1c69d11f36045ed,Amsterdam_1634,inst_jesuit,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Amsterdam_1634,retained_unverified,
-ann_f1c6f489bfe7f380,N000JX,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_f1c6f489bfe7f380,N000JX,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_f1c808f0e3eaadf2,bib-210,aud_artisans_visual_trades,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-210,retained_unverified,
 ann_f1c86c71c9ed859b,MorisS-20-6,aud_military_users,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-20-6,retained_unverified,
 ann_f1ca6cb03a4875d1,E4JQEB,claim_visual_material_aids,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/E4JQEB,retained_unverified,
@@ -48075,7 +48075,7 @@ ann_f3bd604521065bba,JXC181,claim_utility_practice_application,no,retained_matri
 ann_f3bf3f56541c97f4,VRHOHN,aud_architects_builders,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/VRHOHN,retained_unverified,
 ann_f3c138f8d95c97d3,MorisS-22-5,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
 ann_f3c16395570020b5,London_1654,tp_commentary_explanation,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/London_1654/decisions/commentary_explanation,reviewed,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.
-ann_f3c1f82c43c03dad,bib-14,in_comparison_1482_1705,yes,frozen_membership,scripts/inputs/research_inputs.json#/scope/comparison_1482_1705,retained_unverified,
+ann_f3c1f82c43c03dad,bib-14,in_comparison_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_f3c1fc2552df0cc2,MorisS-4-4,tp_dedication,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/MorisS-4-4/decisions/dedication,reviewed,"Whole own identified legible leaf inspected; no qualifying claim for this category. Desargues is method originator, Bosse presenter/engraver; occupation is not a named institutional affiliation. Ensemble lists contents without claiming additions, and universal method alone does not promise ease or symbolic treatment."
 ann_f3c7a2899e83e709,Geneva_1611,claim_augmentation_enrichment_composition,yes,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Geneva_1611,retained_unverified,
 ann_f3c82a31f83110fb,Paris_1634,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Paris_1634,retained_unverified,
@@ -48886,7 +48886,7 @@ ann_f7e63b63e7d6b8e7,ustc-17,research_inclusion_rationale,"Mathematical research
 ann_f7e76be4cf3f7595,Leipzig_1577,jesuit_religious,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/Leipzig_1577,retained_unverified,
 ann_f7e79fbd45266171,Pisa_1658,tp_demonstration,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/demonstration,reviewed,"Whole identified leaf read under approved-2; no qualifying wording for this category. New/firmer method of proportion theory does not identify algebraic or textual-critical procedure. Restoration alone not asserted correction of errors, nor selection; no proof or commentary term."
 ann_f7ea21c4230dd40e,L3XLGB,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/L3XLGB,retained_unverified,
-ann_f7ec24d95b4c9df3,MorisS-18-3,in_geography_1482_1705,no,frozen_membership,scripts/inputs/research_inputs.json#/scope/geography_1482_1705,retained_unverified,
+ann_f7ec24d95b4c9df3,MorisS-18-3,in_geography_1482_1705,no,author_curation,scripts/inputs/temporary_corpus_hold_2026-11-23.json,reviewed,
 ann_f7ee79a52cf3abed,bib-220,aud_surveyors_geometers_engineers,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/bib-220,retained_unverified,
 ann_f7eebbac480b8318,Paris_1644c,tp_general_benefit,no,source_reading_approved_scheme,scripts/inputs/semantic_review.json#/items/Paris_1644c/decisions/general_benefit,reviewed,Own complete legible printed title leaf inspected; no qualifying claim under this category. No Euclid name inferred from bibliographic Elements adaptation membership. Refraction theoretical subject no named operational application; abbreviated affiliation resolved by author.
 ann_f7f0c8ca8c91c3a2,MorisS-22-2,pat_ecclesiastical_patron,no,retained_matrix,scripts/inputs/research_inputs.json#/ecology/MorisS-22-2,retained_unverified,

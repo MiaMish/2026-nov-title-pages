@@ -18,8 +18,8 @@
     "outside_verified_text_scope": 43
   },
   "input_sha256": {
-    "curation.json": "9d631b063dbcc20d9469c1043f9177272d015a14ca29fe50898542ab6f3d5f9c",
-    "item_merges.json": "678b3e2b05c16852b7652313a882027169fcd9d4d65fe108716c1833c4e56bea",
+    "curation.json": "96ef6e2653de2ab687c8425b288211e6f85f79bad776400c3838ddd5ba7fd78e",
+    "item_merges.json": "588045d2a2b5242b8a973eaf239af4819de1d2598dc59adf24ac00a94b0198bf",
     "semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
     "approved_classification_scheme.json": "8c25140b108b1297d57e339efe5535038f0deb7a1d1aa455fed3160d7489a333",
     "source_comparison.json": "b989c287dcf0ba9e9e7f8c151d246ecca92e7f7cb8092ef335d4cee5d4330bfb"
@@ -32,5 +32,12 @@
   "scope_revision_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json",
   "text_verification_followup_reference": "scripts/inputs/eip_text_verification_followup_2026-11-23.json",
   "nonmathematical_exclusion_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json",
-  "item_counting_policy_reference": "scripts/inputs/item_counting_policy_2026-11-23.json"
+  "item_counting_policy_reference": "scripts/inputs/item_counting_policy_2026-11-23.json",
+  "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+  "active_corpus_counts": {
+    "total": 775,
+    "Elements": 278,
+    "other_mathematics": 497,
+    "Elements_geography": 278
+  }
 }

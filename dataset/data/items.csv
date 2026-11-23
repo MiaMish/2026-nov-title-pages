@@ -75,7 +75,7 @@ BCYM68,"La Perspective curieuse, ou Magie artificielle des effets merveilleux de
 BFI81M,"Della architettura libri due ne' quali con nuova simmetria, & facoltà si mostrano le giuste regole dei cinque ordini di detta architettura, & osservationi de' piu eccellenti architetti",1629,1629,4007830,other mathematical book,,Italian,,,
 BKH4JK,Operum mathematicorum Johannes Wallisi,1656,1656,3071409,other mathematical book,Quarto,Latin,,,
 Bamberg_1677,Cursus mathematicus,1677,1677,,Elements,Folio,Latin,1–6,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/Bamberg_1677
-Barcelona_1698,[Libro primero- sexto) de los elementos geometricos,1698,1698,5056679,other mathematical book,,Spanish,,,
+Barcelona_1698,[Libro primero- sexto) de los elementos geometricos,1698,1698,5056679,other mathematical book,,Spanish,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Basel_1533,ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ. Euclidis Elementa.,1533,1533,,Elements,Folio,"Greek, Latin",1-15,,
 Basel_1537,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1537,1537,,Elements,Folio,Latin,1-15,,
 Basel_1546,Euclidis Megarensis mathematici clarissimi elementorum geometricorum libri XV,1546,1546,,Elements,Folio,Latin,1-15,Basel_1537," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
@@ -134,7 +134,7 @@ EFXRG3,"Abrégé ou racourcy de la perspective par l'imitation, dans lequel est 
 EJGRZN,"Élémens de géométrie, où par une méthode courte & aisée l'on peut apprendre ce qu'il faut sçavoir d'Euclide, d'Archimède, d'Apollonius, & les plus belles inventions des anciens & des nouveaux géomètres",1671,1671,6164614,other mathematical book,,French,,,
 EN496R,Les Cinq rangs de l'architecture,1617,1617,1507693,other mathematical book,Folio,French,,,
 EW54CX,Soli deo gloria. Ein schoener kurtzer extract der geometriae unnd perspectiuae wie die perspectiua ohne geometria nicht sein kan hernacher wie die perspectiua in ihren wercken auff drey weg zuverstehen. Welches alles den alten authoribus zu ehren damit derselben nicht vergessen werde inn diesen extract von newem allen liebhabern dieser kunst zum besten verfast ist,1599,1599,694066,other mathematical book,Folio,German,,,
-FA6MQ0,"The Pathway to Knowledg, containing the First Principles of Geometrie",1551,1551,504669,Elements,Quarto,English,,,
+FA6MQ0,"The Pathway to Knowledg, containing the First Principles of Geometrie",1551,1551,504669,Elements,Quarto,English,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Ferrara_1587,Della nuova geometria,1587,1587,,other mathematical book,,Italian,,,
 Ferrara_1628,Euclidis Elementorum libri VI,1628,1628,,Elements,Duodecimo,Latin,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Ferrara_1628"
 Florence_1573,La prospettiva di Euclide,1573,1573,,Elements,Quarto,Italian,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Florence_1573"
@@ -161,9 +161,12 @@ Hamburg_1633,Euclides zes eerste Boekken,1633,1633,,Elements,Quarto,Dutch,1–6,
 Hamburg_1638,Euklides zes eerste Boekken,1638,1638,,Elements,Quarto,Dutch,1–6,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Hamburg_1638"
 Hardy-1,Refutation du libelle de I. Pujos,1643,1643,,other mathematical book,,French,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Hardy-1"
 Hardy-2,Refutation d’un libelle imprimé à Roüen en l’année 1642,1643,1643,,other mathematical book,,French,,,"Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata. Source: scripts/inputs/semantic_review.json#/items/Hardy-2"
-Hardy-4,"La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil",1643,1643,6041292,other mathematical book,Quarto,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6041292"
-Hardy-5,"Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict",1644,1644,6028221,other mathematical book,Quarto,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6028221"
-Hardy-6,"Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne",1641,1641,6030807,other mathematical book,Quarto,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6030807"
+Hardy-4,"La nullité, futilité, ou niaiserie, et fausseté de la prétendue quadratrice, mise au jour par Jacques Pujos en un libelle imprimé à Roüen en l'année 1642. chez Guillaume Loyselet, ruë Gantiere. Ou de plus il est monstré que cette quadratrice est une vieil",1643,1643,6041292,other mathematical book,Quarto,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
+ Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6041292"
+Hardy-5,"Troisieme refutation de la fausse quadrature du cercle de M. de Laleu, si souvent agitee depuis vingt-quatre ans. Où il est monstré par une demonstration lineaire, & independante de la quarante-septiesme du premier livre d'Euclide, que le quarré des huict",1644,1644,6028221,other mathematical book,Quarto,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
+ Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6028221"
+Hardy-6,"Seconde refutation de la prétendue quadrature du cercle. Remise au jour és page 130. & 131. du livre intitulé, Propositions mathematiques de monsieur de La Leu, demonstrées par J. Pujos, imprimé en l'an 1638. Où il est demonstré que le quarré des huict ne",1641,1641,6030807,other mathematical book,Quarto,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
+ Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6030807"
 I9PE2Y,Astronomia Nova,1609,1609,2119229,other mathematical book,Folio,Latin,,,
 IC4Y79,De expetendis et fugiendis rerum opus,1501,1501,861868,Elements,Folio,Latin,,,
 Ingolstadt_1617,Euclidis elementorum geometricorum libri sex priores,1617,1617,2133554,Elements,Octavo,Latin,1-6,,
@@ -192,7 +195,8 @@ Leiden_1692,,1692,1692,,Elements,Quarto,Latin,1-6 | 1–6,Leiden_1691," Suspecte
 Leiden_and_Amsterdam_1673,,1673,1673,,Elements,Sexto,Latin,1–6,,
 Leipzig_1549,"Euclidis elementorum geometricorum libri sex, conversi in Latinum sermonem",1549,1549,654436,Elements,Octavo,Latin,1-6,,
 Leipzig_1577,EUCLIDIS ELEMENTORUM GEOMETRICORUM LIBRI SEX conuersi in latinum sermonem à Ioach,1577,1577,,Elements,Octavo,Latin,,,
-Leipzig_1607,,1607,1607,,Elements,Octavo,Latin,,,no copies according to EiP
+Leipzig_1607,,1607,1607,,Elements,Octavo,Latin,,,"no copies according to EiP
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 London_1570,The elements of geometrie of the most ancient philosopher Euclide of Megara,1570,1570,,Elements,Folio,English,1-16,,
 London_1620,ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ἕγ. ELEMENTORVM EVCLIDIS LIBRI TREDECIM,1620,1620,3009476,Elements,Folio,"Greek, Latin",1-6,,
 London_1651,"Euclides Elements of geometry: the first VI books: in a compendious form contracted and demonstrated. By Captain Thomas Rudd, chiefe engineer to his late Majesty. Whereunto is added, the mathematicall preface of Mr. John Dee.",1651,1651,3067003,Elements,Quarto,English,1–6,,
@@ -245,7 +249,8 @@ MorisS-13-3,,1642,1642,,other mathematical book,,Latin,,,
 MorisS-13-4,,1646,1646,,other mathematical book,,Latin,,,
 MorisS-13-5,,1647,1647,,other mathematical book,,Latin,,,
 MorisS-15-1,,1630,1630,,other mathematical book,,French,,,
-MorisS-15-2,,1638,1638,,other mathematical book,,French,,,https://catalogue.bnf.fr/ark:/12148/cb39315281x
+MorisS-15-2,,1638,1638,,other mathematical book,,French,,,"https://catalogue.bnf.fr/ark:/12148/cb39315281x
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 MorisS-16-10,,1627,1627,,other mathematical book,,French,,,
 MorisS-16-11,,1630,1630,,other mathematical book,,French,,,
 MorisS-16-3,,1618,1618,,other mathematical book,,French,,,
@@ -255,7 +260,7 @@ MorisS-16-6,,1620,1620,,other mathematical book,,French,,,
 MorisS-16-7,,1623,1623,,other mathematical book,,French,,,
 MorisS-17-3,"Supplementum cursus mathematici, continens geometricas aequationum cubicarum... effectiones... par Pierre Herigone",1642,1642,,other mathematical book,,Latin,,,
 MorisS-18-1,,1651,1651,,other mathematical book,,Latin,,,
-MorisS-18-3,,1659,1659,,other mathematical book,,Latin,,,
+MorisS-18-3,,1659,1659,,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 MorisS-18-4,,1660,1660,,other mathematical book,,Latin,,,
 MorisS-2-1,,1636,1636,,other mathematical book,,Latin,,,
 MorisS-20-5,,1622,1622,,other mathematical book,,Latin,,,
@@ -265,7 +270,8 @@ MorisS-21-11,,1644,1644,,other mathematical book,,Latin,,,
 MorisS-21-12,,1647,1647,,other mathematical book,,Latin,,,
 MorisS-21-13,,1651,1651,,other mathematical book,,French,,,
 MorisS-21-2,,1627,1627,,other mathematical book,,French,,,
-MorisS-21-4,,1634,1634,,other mathematical book,,French,,,https://catalogue.bnf.fr/ark:/12148/cb33629088n
+MorisS-21-4,,1634,1634,,other mathematical book,,French,,,"https://catalogue.bnf.fr/ark:/12148/cb33629088n
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 MorisS-21-5,,1634,1634,,other mathematical book,,French,,,
 MorisS-21-6,"Les preludes de l’harmonie vniverselle, ou questions curieuses",1634,1634,,other mathematical book,,French,,,Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved. Source: scripts/inputs/research_assistant_findings.json#/items/MorisS-21-6
 MorisS-21-7,,1636,1636,,other mathematical book,,Latin,,,
@@ -281,7 +287,7 @@ MorisS-23-1,,1630,1630,,other mathematical book,,French,,,
 MorisS-23-2,,1631,1631,,other mathematical book,,Latin,,,
 MorisS-24-2,,1641,1641,,other mathematical book,,French,,,
 MorisS-25-3,,1665,1665,,other mathematical book,,French,,,
-MorisS-25-4,,1658,1658,,other mathematical book,,Latin,,,
+MorisS-25-4,,1658,1658,,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 MorisS-25-8,,1659,1659,,other mathematical book,,French,,,"Author accepts earlier printed-leaf date and later item/publication date as an intentional discrepancy: 1658 on leaf; 1659 item date. Earlier-printing/later-publication explanation is the assistant’s accepted assessment, not independently reconstructed issue history. Source: scripts/inputs/research_assistant_findings.json#/items/MorisS-25-8"
 MorisS-26-1,,1634,1634,,other mathematical book,,French,,,
 MorisS-26-2,,1665,1665,,other mathematical book,,French,,,
@@ -306,11 +312,13 @@ MorisS-5-2,,1639,1639,,other mathematical book,,Latin,,,
 MorisS-5-3,,1645,1645,,other mathematical book,,Latin,,,
 MorisS-5-4,,1657,1657,,other mathematical book,,Latin,,,
 MorisS-7-1,"Usage de la roue de proportion, sur laquelle on pratique promptement et facilement toutes les reigles de l'arithmétique",1647,1647,6040983,other mathematical book,Octavo,French,,,"https://catalogue.bnf.fr/ark:/12148/cb301766003
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
  Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/6040983"
-MorisS-8-2,"Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage",1636,1636,6033482,other mathematical book,,French,,,
-MorisS-8-3,Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan,1639,1639,6040449,other mathematical book,,French,,,
+MorisS-8-2,"Exemple de l'une des manieres universelles du S.G.D.L. touchant la pratique de la perspective sans emploier aucun tiers point, de distance ny d'autre nature, qui soit hors du champ de l'ouvrage",1636,1636,6033482,other mathematical book,,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+MorisS-8-3,Avec privilege. Brouillon project d'une Atteinte aux evenemens des rencontres du cone avec un plan,1639,1639,6040449,other mathematical book,,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 MorisS-9-3,,1637,1637,,other mathematical book,,French,,,
-N000JX,Cursus quattuor mathematicarum artium liberalium,1516,1516,335713,other mathematical book,Folio,Latin,,,"Listed as part of the library of Elie Vinet (Desgraves, Louis. Élie Vinet humaniste de Bordeaux :  1509-1587, vie, bibliographie, correspondance, bibliothèque. Travaux d’Humanisme et Renaissance 156. Droz [diffusion Minard] [diffusion Champion], 1977. http://gallica.bnf.fr/ark:/12148/bpt6k5620, p. 157)"
+N000JX,Cursus quattuor mathematicarum artium liberalium,1516,1516,335713,other mathematical book,Folio,Latin,,,"Listed as part of the library of Elie Vinet (Desgraves, Louis. Élie Vinet humaniste de Bordeaux :  1509-1587, vie, bibliographie, correspondance, bibliothèque. Travaux d’Humanisme et Renaissance 156. Droz [diffusion Minard] [diffusion Champion], 1977. http://gallica.bnf.fr/ark:/12148/bpt6k5620, p. 157)
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 N1D1J1,Ars magna lucis et umbrae in decem libros digesta,1646,1646,4036982,other mathematical book,,Latin,,,
 N61RR8,Troisieme volume des memoires mathematiques,1605,1605,,other mathematical book,,Dutch,,,
 NYJL4C,"Rabdologiæ, seu Numerationis per virgulas libri duo: cum appendice de expeditissimo multiplicationis promptuario. Quibus accessit & arithmeticæ localis liber vnus. Authore & inventore Ioanne Nepero, Barone Merchistonii, &c. Scoto.",1617,1617,3007428,other mathematical book,Duodecimo,Latin,,,
@@ -336,12 +344,12 @@ Paris_1507,,1507,1507,,Elements,Folio,Latin,,,
 Paris_1511,,1511,1511,,Elements,Folio,Latin,,Paris_1507," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1516,Euclidis Megarensis geometricorum elementorum libri XV,1516,1516,,Elements,Folio,Latin,1-15,,
 Paris_1516a,,1516,1516,,Elements,Folio,Latin,,Paris_1507," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
-Paris_1521,"Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Parisiensis Academiae illustratus, cum compositione annuli astronomici et geometria",1521,1521,145470,Elements,Folio,Latin,,,
+Paris_1521,"Textus de Sphaera, introductoria additione commentarioque ad utilitatem studentium philosophiae Parisiensis Academiae illustratus, cum compositione annuli astronomici et geometria",1521,1521,145470,Elements,Folio,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Paris_1527,,1527,1527,,Elements,Folio,Latin,,,
 Paris_1531,,1531,1531,,Elements,Folio,Latin,,Paris_1527," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1532,Protomathesis,1532,1532,,other mathematical book,,Latin,,,
-Paris_1534,,1534,1534,,Elements,Folio,Latin,,Paris_1527," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
-Paris_1534a,,1534,1534,,other mathematical book,,Latin,,,
+Paris_1534,,1534,1534,,Elements,Folio,Latin,,Paris_1527,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
+Paris_1534a,,1534,1534,,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Paris_1536,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1536,1536,182158,Elements,Folio,"Latin, Greek",1-6,,
 Paris_1538,,1538,1538,,Elements,Folio,Latin,,,
 Paris_1544,In sex priores libros geometricorum elementorum Euclidis Megarensis demonstrationes,1544,1544,,Elements,Folio,Latin,1-6,,
@@ -383,7 +391,8 @@ Paris_1625,,1625,1625,,Elements,Quarto,"Greek, Latin",,,
 Paris_1626,,1626,1626,,other mathematical book,Quarto,French,,Paris_1624," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
 Paris_1626a,,1626,1626,,Elements,Octavo,Latin,1–18,,
 Paris_1626b,,1626,1626,,Elements,Sexto,Latin,,,"Paris 1626a in EiP; no copies according to EiP
- Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json."
+Author expressly retains this work in Elements for this release; scripts/inputs/final_author_decisions_2026-11-22.json.
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Paris_1629,,1629,1629,,Elements,Quarto,French,1–9,,
 Paris_1630,"Les six premiers livres des Elemens d'Euclide, traduits de latin en françois, par D. Henrion",1630,1630,6003127,Elements,Octavo,French,1–6,,
 Paris_1631,"Les quinze livres des Éléments d’Euclide, traduits du latin en français",1631,1631,,Elements,Octavo,French,1-15,Paris_1621," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
@@ -413,7 +422,8 @@ Paris_1685,Les elemens de geometrie,1685,1685,,Elements,Octavo,French,1-5,,
 Paris_1689,"Nouveaux elemens des mathematiques, ou principes generaux de toutes les sciences qui ont les grandeurs pour objet",1689,1689,,other mathematical book,,French,,,
 Paris_1690,,1690,1690,6130081,Elements,Duodecimo,French,"1–6, 11–12",,
 Paris_1693,Cours de mathematique,1693,1693,6102823,Elements,Octavo,French,"1–6, 11–12",,"Ozanam's ""The Elemens"" is part of the ""Cours de mathematique"", which is a compendium of mathematical treatises forming parts of a course."
-Paris_1695,"Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône",1695,1695,6101501,other mathematical book,Duodecimo,French,,,https://catalogue.bnf.fr/ark:/12148/cb30730879p
+Paris_1695,"Les Élémens de géométrie ou de la mesure du corps, qui comprennent les Élémens d'Euclide et l'analise, les plus belles propositions d'Archimède touchant le cercle, la sphère, le cylindre et le cône",1695,1695,6101501,other mathematical book,Duodecimo,French,,,"https://catalogue.bnf.fr/ark:/12148/cb30730879p
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Paris_1697,,1697,1697,6165625,Elements,Octavo,"French, Latin","1–6, 11–12",,
 Pesaro_1572,Euclidis elementorum libri XV una cum scholiis antiquis,1572,1572,828478,Elements,Folio,Latin,1-15,,
 Pesaro_1619,,1619,1619,4026539,Elements,Folio,Latin,1–15,Pesaro_1572," Suspected reprint link oriented under the author-approved date rule; candidate relationship, not a verified textual genealogy."
@@ -450,7 +460,7 @@ Rouen_and_Paris_1685,"Les quinze livres des Elemens geometriques d'Euclide; et s
 S105XB,Des circkels unnd richtscheyts auch der perspectiua und proportion der menschen und rosse kurtze doch gruendtliche underweisung deß rechten gebrauchs,1564,1564,634990,other mathematical book,Folio,German,,,
 Seville_1576,Los seis libros primeros de la geometría de Euclides,1576,1576,336161,Elements,Quarto,Spanish,1-6,,
 Siena_1691,,1691,1691,1701936,Elements,Duodecimo,Latin,1–15,,
-Strasbourg_1529,"Elementale geometricum, ex Euclidis geometria",1529,1529,710249,other mathematical book,,Latin,,,
+Strasbourg_1529,"Elementale geometricum, ex Euclidis geometria",1529,1529,710249,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 Strasbourg_1538,ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ ἐκ τῶν τοῦ ΘΕΩΝΟΣ συνουσιῶν τὸ πρῶτον,1538,1538,,Elements,Quarto,"Greek, Latin",1,,
 Strasbourg_1557,,1557,1557,,Elements,Quarto,"Greek, Latin",,,
 Strasbourg_1559,ΕΥΚΛΕΙΔΟΥ ΤΩΝ ΠΕΝΤΕ ΚΑΙ ΔΕΚΑ ΣΤΟΙΧΕΙΩΝ ἐκ τῶν τοῦ Θέωνος συνουσιῶν τὸ πρῶτον,1559,1559,,Elements,Octavo,"Greek, Latin",1,,
@@ -523,7 +533,7 @@ X2T7PY,Fabrica et usus instrumenti ad horologiorum descriptionem,1586,1586,,othe
 X5YBIB,La practique de la geometrie,1586,1586,39209,other mathematical book,Quarto,French,,,
 XAFNOE,"Mechanischer Künste Kammer. Erster Theil, begreiffend die wahre fundamenta aller Machination",1629,1629,2059777,other mathematical book,Folio,German,,,
 XCQGKZ,"Avvertimenti, e regole circa l'architettura civile, scultura, pittura, prospettiua, et architettura militare per offesa, e difesa di fortezze di Pietr'Antonio Barca ..",1620,1620,4007828,other mathematical book,,Italian,,,
-XHZ2XV,"Arithmetica, musica et geometria: Procli sphaera",1592,1592,110639,other mathematical book,Duodecimo,Latin,,,
+XHZ2XV,"Arithmetica, musica et geometria: Procli sphaera",1592,1592,110639,other mathematical book,Duodecimo,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 XOIASP,"Perspective cilindrique et conique, ou Traicté des apparences veuës par le moyen des miroirs cilindriques & côniques, soient convexes ou concaves; ensemble la construction et position des figures objectées au mesmes miroirs, afin que leurs apparences soie",1630,1630,6032524,other mathematical book,Octavo,French,,,
 XP5WU4,De logistica libri tres,1573,1573,110030,other mathematical book,Octavo,Latin,,,"Arithmetic book; Mentioned in Rommevaux-Tani, Sabine. “Les ouvrages mathématiques d’Élie Vinet.” Revue française d’histoire du livre 145 (August 2024): 57–75. https://doi.org/10.47421/RFHL_145_57-75."
 XXI4KS,Von der kunnst perspectiva,1509,1509,703591,other mathematical book,Folio,German,,,A pirated German version of Viator 1505.
@@ -587,7 +597,7 @@ bib-136,,1634,1634,,other mathematical book,,French,,,
 bib-137,,1693,1693,,other mathematical book,,Latin,,,
 bib-138,,1641,1641,,other mathematical book,,Latin,,,
 bib-139,,1673,1673,,other mathematical book,,Dutch,,,
-bib-14,"Somma di arithmetica, geometria, proporzioni e proporzionalità",1494,1494,,other mathematical book,,Latin,,,
+bib-14,"Somma di arithmetica, geometria, proporzioni e proporzionalità",1494,1494,,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 bib-140,,1644,1644,,other mathematical book,,Dutch,,,
 bib-141,,1672,1672,,other mathematical book,,Dutch,,,
 bib-142,,1663,1663,,other mathematical book,,Dutch,,,
@@ -616,7 +626,7 @@ bib-162,"Analyse des infiniment petits, pour l'intelligence des lignes courbes",
 bib-167,,1511,1511,,other mathematical book,,Latin,,,
 bib-169,,1552,1552,,other mathematical book,,French,,,
 bib-17,De l'vsage de geometrie,1573,1573,,other mathematical book,,French,,,
-bib-170,"Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et usu facillimum",1526,1526,184559,other mathematical book,,Latin,,,
+bib-170,"Aequatorium planetarum unico instrumento comprehensum omnium antehac excogitatorum, et intellectu et usu facillimum",1526,1526,184559,other mathematical book,,Latin,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 bib-171,,1515,1515,,other mathematical book,,Latin,,,
 bib-174,"Epitome compendiosaque introductio in libros arithmeticos divi Severini Boetii, adjecto familiari commentario dilucidata. Praxis numerandi certis quibusdam regulis constricta. Introductio in geometriam sex libris distincta",1503,1503,142874,other mathematical book,,Latin,,,"There is a handwritten ""title"" in the facsimilie. Transcription:
 
@@ -638,6 +648,7 @@ Author retains as mathematical-education comparator: Testamentum publishes the e
 bib-182,,1626,1626,,other mathematical book,,Latin,,,
 bib-183,"Institutiones astronomicæ & geographicæ, Fondamentale ende grondelijcke onderwysinge van de sterrekonst, ende beschryvinghe der aerden",1614,1614,1010609,other mathematical book,,Dutch,,,
 bib-184,Arithmeticae et geometriæ practica,1611,1611,1010632,other mathematical book,Quarto,Latin,,,"Another edition? at USTC 1007091
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
  Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/1010632"
 bib-185,"Tafelen van interest, midtsgaders de constructie der selver",1582,1582,414590,other mathematical book,,Dutch,,,Mercantile manual; Simon Stevin; Explains how to calculate interest on profits/debts with practical examples and tables.
 bib-186,,1585,1585,,other mathematical book,,French,,,"Stevin’s Arithmetics; His novel notations; Interesting style (“rigorous” with definitions, theorems, etc; many examples; schematic trees). Just amazing."
@@ -677,7 +688,7 @@ bib-217,,1496,1496,,other mathematical book,,Latin,,,
 bib-218,,1634,1634,,other mathematical book,,English,,,
 bib-219,,1647,1647,,other mathematical book,,English,,,
 bib-22,,1504,1504,,other mathematical book,,Latin,,,
-bib-220,,1613,1613,,other mathematical book,,English,,,
+bib-220,,1613,1613,,other mathematical book,,English,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 bib-221,"Arithmeticall questions, tovching the buying or exchange of annuities; taking of leases for fines, or yearly rent; purchase of fee-simples; dealing for present or future possessions; and other bargains and accounts, wherein allowance for disbursing or forbearance of mony i intended: briefly resolved, by meanes of certain breviats. Calculated by R.W. of London, practitioner in the art of numbers. The second edition. To which are added sundry sorts of breviats after the rate of 8 per cent. per ann. By Thomas Fisher.",1634,1634,3017439,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/3017439"
 bib-222,"An introduction for to lerne to recken with the pen or with the counters, accordyng to the trewe cast of algorisme, in hole numbers or in broken",1546,1546,503714,other mathematical book,Octavo,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/503714"
 bib-223,,1572,1572,,other mathematical book,,German,,,
@@ -693,7 +704,8 @@ bib-23,,1556,1556,,other mathematical book,,Italian,,,
 bib-230,"Pratique curieuse, ou les Oracles des sibylles, sur chaque question proposée, tirée des manuscrits de la bibliothèque",1694,1694,6103042,other mathematical book,,French,,,Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
 bib-231,"Pratique curieuse, ou Les oracles des sibylles tirée des manuscrits de la biblotheque de mr. Comiers",1694,1694,1838602,other mathematical book,,French,,,Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json.
 bib-232,Rudimenta arithmetices,1527,1527,691615,other mathematical book,,Latin,,,"Specified in source"" referenced this as the link for some reason or by mistake: https://makingscience.royalsociety.org/items/clp_25/classified-papers-volume-25-concerning-politics-and-trades
-bib-233,""Traite de la parole, langue et ecritures contenant la steganographie impenetrable"
+bib-233,""Traite de la parole, langue et ecritures contenant la steganographie impenetrable
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 bib-234,"Mathematical elements, in III parts. The first being a discourse of practical geometry, the three parts of continued quantity lines, planes, and solids. The second a description and use of the coelestial and terrestrial globes. The third the delineation of the globe upon t plain of any great circle, according to the stereographick, or circular projection. By John Newton. M.A.",1660,1660,3075243,other mathematical book,Quarto,English,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/3075243"
 bib-235,,1702,1702,,other mathematical book,,English,,,
 bib-236,,1654,1654,,other mathematical book,,English,,,
@@ -723,12 +735,14 @@ bib-260,,1659,1659,,other mathematical book,,Dutch,,,Astronomy; Seems quasi-inte
 bib-261,,1683,1683,,other mathematical book,,English,,,"Mechanick exercises, or, The doctrine of handy-works : applied to the art of printing"
 bib-262,,1582,1582,,other mathematical book,,French,,,
 bib-263,L'arithmetique par les gects,1558,1558,23232,other mathematical book,Octavo,French,,,"https://catalogue.bnf.fr/ark:/12148/cb30449051z
+Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
  Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/23232"
 bib-264,"Livre d'arithmetique: contenant plusieurs belles questions et demandes, propres et utiles à tous ceux qui hantent la trafique de marchandise. Ensemble une ample declaration sur le fait des changes",1573,1573,75745,other mathematical book,,French,,,
 bib-265,,1609,1609,,other mathematical book,,French,,,
 bib-266,Arithmetique de M. Valentin Mennher,1563,1563,,other mathematical book,,French,,,
 bib-267,,1651,1651,,other mathematical book,,French,,,
-bib-268,"Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture",1625,1625,1009154,other mathematical book,Folio,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/1009154"
+bib-268,"Opera matematica, ou oeuures mathematiques, traictans de geometrie, perspective, architecture et fortification Ausquels sont aioints les fondaments de la perspective & architecture",1625,1625,1009154,other mathematical book,Folio,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
+ Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/1009154"
 bib-27,,1565,1565,,other mathematical book,,Italian,,,
 bib-270,,1668,1668,,other mathematical book,,Dutch,,,
 bib-271,,1645,1645,,other mathematical book,,Dutch,,,
@@ -748,12 +762,13 @@ bib-283,,1603,1603,,other mathematical book,,English,,,
 bib-284,,1687,1687,,other mathematical book,,English,,,
 bib-285,,1564,1564,,other mathematical book,,English,,,
 bib-29,,1582,1582,,other mathematical book,,French,,,
-bib-3,Petit traicte de geometrie et d'horologiographie pratique,1562,1562,23239,other mathematical book,Quarto,French,,," Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/23239"
+bib-3,Petit traicte de geometrie et d'horologiographie pratique,1562,1562,23239,other mathematical book,Quarto,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json
+ Unknown format filled from an explicit unanimous USTC-export format for the same identifier, year and place. Catalogue metadata, not a visual format measurement; original crawl date unknown. Source: scripts/inputs/catalogue_metadata_snapshot.json#/records/23239"
 bib-30,"Geometriae, Theoricae Et Practicae. XII. Bücher: Inn welchen die Geometrischen Fundament Euclidis, unnd der selben gebrauch, auff das kürtzest, unnd leichtest, als in einem Handbuch beschriben werden ; Allen Baw- und Kriegs verstendigen, Feldmessern, und",1627,1627,2046300,other mathematical book,,German,,,
 bib-31,"Geometriae Theoricae Et Practicae Oder Von dem Feldmässen 14. Bücher: In welchen die Fundament Euclidis und derselbigen gebrauch, im abmässen und visieren aller Längen, Flächen und Cörpern: mit dem Feld-Wein-Treit und Gwichtruhten begriffen ; Allen so sic",1646,1646,2102714,other mathematical book,,German,,, Merged duplicate identifier(s): bib-75; author decision and witness in scripts/inputs/item_merges.json. Historical inputs preserved.
 bib-33,"Del modo di misurare le distantie, le superficie, i corpi, le piante, le provincie, le prospettiue, & tutte le altre cose terrene, che possono occorrere a gli uomini, secondo le vere regole d'Euclide, & de gli altri più lodati scrittori",1564,1564,812411,other mathematical book,Quarto,Italian,,,
 bib-35,"Diversarum speculationum mathematicarum, & physicarum liber, quarum seriem sequens pagina indicabit",1585,1585,813589,other mathematical book,,Latin,,,
-bib-37,,1639,1639,,other mathematical book,,French,,,
+bib-37,,1639,1639,,other mathematical book,,French,,,"Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
 bib-38,,1673,1673,,other mathematical book,,German,,,
 bib-39,Della fortificatione delle città,1564,1564,,other mathematical book,,Italian,,,Related-item link from explicit two-member reprint cluster 2C8C5A; no chronological direction implied.
 bib-40,,1596,1596,,other mathematical book,,German,,,
