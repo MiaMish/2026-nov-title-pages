@@ -1,5 +1,19 @@
 # Changelog
 
+## 23 November 2026 — include all reprints and delete 1QQS64
+
+- Current comparison counts every retained item, including all 29 formerly nonrepresentative Elements editions. Legacy flag IDs are retained with explicit item-level labels and definitions.
+- Deleted 1QQS64 completely from current tables/media by author instruction. RH6KEE remains an other-mathematics item.
+- Restored ustc-38 as distinct from ustc-9 because retained publisher readings disagree (Melchior versus Matthieu Mondiere). Earlier duplicate judgments do not resolve that disagreement.
+- Duplicate removal requires matching year, publisher, adapter and printing place for the same work/edition. A different printing place means a separate item; reprint membership alone never authorizes removal or exclusion.
+- Current counts: 805 retained/comparison items, comprising 283 Elements and 522 other mathematics; geography includes all 283 Elements items, including Rome_1679. Historical report populations and lexical decisions are unchanged.
+
+## 23 November 2026 — remove nonmathematical witnesses
+
+- Removed all 14 formerly retained nonmathematical historical witnesses from current release tables and distributed media, at the author’s request. Historical imports and superseded decisions remain provenance only.
+- Retained items: 805. Comparison memberships remain 775 (254 Elements / 521 other mathematics); geography remains 282. Complete semantic reviews: 762 (740 image-based / 22 verified texts).
+- Remaining 30 items outside comparison are 29 Elements editions and one Stevin record marked nonrepresentative in the frozen reprint mapping; La castrametation is already represented in other mathematics by RH6KEE.
+
 ## 23 November 2026 — EiP text-verification follow-up
 
 - Accepted the existing Cambridge_1665 EiP title text under the author’s verification instruction; its dedication image remains rejected. Completed the 23-category reading from the verified text.

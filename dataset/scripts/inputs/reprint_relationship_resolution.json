@@ -1,33 +1,9 @@
 {
   "policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
-  "original_directed_links": 93,
-  "candidate_pairs": 53,
-  "exported_links": 51,
+  "original_directed_links": 91,
+  "candidate_pairs": 52,
+  "exported_links": 50,
   "decisions": [
-    {
-      "item_ids": [
-        "1QQS64",
-        "RH6KEE"
-      ],
-      "original_directions": [
-        [
-          "1QQS64",
-          "RH6KEE"
-        ],
-        [
-          "RH6KEE",
-          "1QQS64"
-        ]
-      ],
-      "outcome": "same_year_metadata_convention",
-      "item_id": "RH6KEE",
-      "earlier_item_id": "1QQS64",
-      "completeness_scores": {
-        "1QQS64": 4,
-        "RH6KEE": 4
-      },
-      "meaning": "Direction chosen by metadata completeness, then item ID; no within-year chronology inferred."
-    },
     {
       "item_ids": [
         "8DP4C1",

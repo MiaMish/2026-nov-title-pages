@@ -24,4 +24,4 @@ python3 research/scripts/check_dataset_boundary.py --validate
 
 Both read the original release. With `--validate`, existing standalone checks run in a temporary copy, including schema/evidence checks, audits and a second isolated byte-identical rebuild. Original dataset files and checksums are not rewritten.
 
-Historical report populations (909 title pages, 843 representatives, 286 Elements representatives and 320 geography items) differ from release populations (822 items, 777 comparison representatives, 256 Elements representatives and 285 geography items). Never substitute one for the other.
+Historical report populations (909 title pages, 843 representatives, 286 Elements representatives and 320 geography items) remain preserved. The current release counts every retained item, including reprints, under the author’s 23 November instruction: 805 comparison items (283 Elements / 522 other mathematics) and 283 Elements geography items. The original release baseline had 822 items and representative-based comparison counts; it is retained as a historical drift reference. Never substitute historical research populations for current release item memberships.

@@ -127,7 +127,7 @@ def main():
         require(items[key]["year_start"] == items[key]["year_end"] == year, "Author-selected date not applied: " + key)
         require("Source date" in items[key]["notes"], "Source-date note missing: " + key)
     require(items["Rome_1679"]["bibliographic_category"] == "Elements" and not items["Rome_1679"]["elements_books"], "Borelli author decision not applied")
-    for key in ["RH6KEE", "1QQS64"]:
+    for key in ["RH6KEE"]:
         require(items[key]["bibliographic_category"] == "other mathematical book", "Stevin author decision not applied")
     require(items["Alcala_1637"]["languages"] == "Spanish", "Carducci author decision not applied")
     metadata_corrections = json.loads((ROOT / "scripts/inputs/metadata_corrections.json").read_text())["items"]
@@ -366,7 +366,11 @@ def main():
         eligible = {k for k,p in title_pages.items() if p['source_comparison_status'] in {'matched','corrected','author_verified_text'}}
         require(set(semantic)==eligible, 'Frozen release has pending eligible leaf reviews')
         require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
-    require(memberships[("1QQS64", "in_geography_1482_1705")] == "no", "Stevin remains in Elements geography")
+    require("1QQS64" not in items, "Explicitly deleted Stevin record restored")
+    require(all(memberships[(key, "in_comparison_1482_1705")] == "yes" for key in items), "A retained item or reprint was excluded from the comparison")
+    policy = json.loads((ROOT / "scripts/inputs/item_counting_policy_2026-11-23.json").read_text())
+    require(set(policy["promoted_reprint_item_ids"]) <= set(items), "A retained reprint was removed")
+    require("ustc-38" in items and "ustc-9" in items, "Unresolved publisher-disagreement records merged")
     require(not any("bibliography_keys" in TABLES[t] or "translation_en" in TABLES[t] for t in TABLES), "Excluded columns reintroduced")
     require(package["licenses"][0]["name"] == "CC-BY-4.0" and package["x-code-license"]["name"] == "MIT", "Licence split differs from author instruction")
     print("Validated " + str(len(TABLES)) + " CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.")

@@ -249,19 +249,6 @@
       }
     },
     {
-      "alias_id": "ustc-38",
-      "item_id": "ustc-9",
-      "decision_source": "Author authorized bounded existing same-title/year duplicate audit; each pair independently inspected by assigned reviewer and root.",
-      "reason": "Same Wingate Arithmetique logarithmetique, Paris, Melchior Mondiere, 1626; same physical leaf/stamps.",
-      "witness_reference": "scripts/inputs/final_duplicate_decisions_2026-11-22.json#/cases/ustc-38",
-      "membership_effect": {
-        "retained_items": -1,
-        "comparison": -1,
-        "elements_representatives": 0,
-        "elements_geography": 0
-      }
-    },
-    {
       "alias_id": "ustc-31",
       "item_id": "ustc-2",
       "decision_source": "Author authorized bounded existing same-title/year duplicate audit; each pair independently inspected by assigned reviewer and root.",
@@ -276,10 +263,11 @@
     }
   ],
   "expected_populations": {
-    "items": 819,
-    "in_comparison_1482_1705": 775,
-    "in_geography_1482_1705": 282,
-    "in_elements_representatives_1482_1705": 254
+    "items": 805,
+    "in_comparison_1482_1705": 805,
+    "in_geography_1482_1705": 283,
+    "in_elements_representatives_1482_1705": 283
   },
-  "population_revision_reference": "chinese_edition_exclusions_2026-11-23.json"
+  "population_revision_reference": "scripts/inputs/item_counting_policy_2026-11-23.json",
+  "duplicate_policy_reference": "scripts/inputs/item_counting_policy_2026-11-23.json"
 }

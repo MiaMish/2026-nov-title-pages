@@ -140,42 +140,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "1QQS64",
-      "feature": "action_verbs",
-      "phrase": "Descrite",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "1QQS64",
-      "feature": "date_in_imprint",
-      "phrase": "1618",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "1QQS64",
-      "feature": "dedicatee_name",
-      "phrase": "TRESILLUSTRE. TRES- EXCELLENT PRINCE ET Seigneur MAURICE",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "1QQS64",
-      "feature": "editor_name",
-      "phrase": "Symon Stevin de Bruges",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "1QQS64",
-      "feature": "location_in_imprint",
-      "phrase": "ROTTERDAM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "1QQS64",
-      "feature": "publisher_in_imprint",
-      "phrase": "Chez Iean Waesbergue, au Marché, à l'enseigne de la Fame",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "22INUJ",
       "feature": "action_verbs",
       "phrase": "MISE AV IOVR",
@@ -10427,72 +10391,6 @@
       "item_id": "Hardy-2",
       "feature": "publisher_in_imprint",
       "phrase": "M. DC",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "action_verbs",
-      "phrase": "Composee",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "action_verbs",
-      "phrase": "Traduicte",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "date_in_imprint",
-      "phrase": "DC. XIII",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "destination_language",
-      "phrase": "en François",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "editor_description",
-      "phrase": "Parisien, aagé de neuf ans",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "editor_name",
-      "phrase": "CLAVDE HARDY",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "educational_authorities_references",
-      "phrase": "ERASME",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "location_in_imprint",
-      "phrase": "PARIS",
-      "alignment": "ambiguous"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "location_in_imprint",
-      "phrase": "ruë S. Iean de Beauuais, deuant les Escholes de Decret",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "origin_language",
-      "phrase": "en Latin",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "Hardy-3",
-      "feature": "publisher_in_imprint",
-      "phrase": "IEAN SARA",
       "alignment": "aligned"
     },
     {
@@ -42032,12 +41930,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-168",
-      "feature": "location_in_imprint",
-      "phrase": "aedibus Ascensianis",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-169",
       "feature": "action_verbs",
       "phrase": "composée",
@@ -42530,90 +42422,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-172",
-      "feature": "action_verbs",
-      "phrase": "pandit",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-173",
-      "feature": "audience",
-      "phrase": "juvenes",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-173",
-      "feature": "base_content",
-      "phrase": "LIBRI LOGICORUM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-173",
-      "feature": "content_description",
-      "phrase": "Ad archetypos recogniti, cum novis ad litteras com­menta­riis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-173",
-      "feature": "educational_authorities_references",
-      "phrase": "Aristotelico",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-173",
-      "feature": "enriched_with",
-      "phrase": "cum novis ad litteras com­menta­riis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "audience",
-      "phrase": "ad lectorem",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "base_content",
-      "phrase": "Primum volumen Contemplationum",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "bound_with",
-      "phrase": "Libellus Blaquerne de amico et amato",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "bound_with_minimal",
-      "phrase": "Libellus Blaquerne de amico et amato",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "content_description",
-      "phrase": "Remundi duos libros continens",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "dedicatee_name",
-      "phrase": "Beati Rhenani Alsatici",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "location_in_imprint",
-      "phrase": "Tenales habes in leone argenteo vici sancti Jacobi",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-175",
-      "feature": "publisher_in_imprint",
-      "phrase": "Iehan Petit",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-176",
       "feature": "action_verbs",
       "phrase": "RECENTER EMISSA EST",
@@ -42629,36 +42437,6 @@
       "item_id": "bib-176",
       "feature": "institutions",
       "phrase": "OFFICINA ASCENSIA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-177",
-      "feature": "date_in_imprint",
-      "phrase": "1543",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-177",
-      "feature": "editor_name",
-      "phrase": "Petri Rami",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-177",
-      "feature": "institutions",
-      "phrase": "Lutetiae   Parisiorum Aca­   demiam",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-177",
-      "feature": "location_in_imprint",
-      "phrase": "PARISIIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-177",
-      "feature": "publisher_in_imprint",
-      "phrase": "Iacobus Bogardus",
       "alignment": "aligned"
     },
     {
@@ -46928,72 +46706,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-254",
-      "feature": "action_verbs",
-      "phrase": "correctior",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "action_verbs",
-      "phrase": "auctior",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "action_verbs",
-      "phrase": "editus",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "audience",
-      "phrase": "OMNIBVS HISTORIARVM STVDIOSIS",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "base_content",
-      "phrase": "THESAVRVS PRINCIPVM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "date_in_imprint",
-      "phrase": "IƆ XCI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "edition_details",
-      "phrase": "LIBELLVS, IAM MULTIS LOCIS correctior & auctior quàm antea editus",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "editor_description",
-      "phrase": "AVSTRIACVM",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "editor_name",
-      "phrase": "MICHAELEM EYZINGER",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "location_in_imprint",
-      "phrase": "Apud Godefridum Kempensem",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-254",
-      "feature": "publisher_in_imprint",
-      "phrase": "Godefridum Kempensem",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-255",
       "feature": "action_verbs",
       "phrase": "aucta",
@@ -47345,48 +47057,6 @@
       "item_id": "bib-259",
       "feature": "publisher_in_imprint",
       "phrase": "Typographum Vniversitatis",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "action_verbs",
-      "phrase": "Tradotti",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "action_verbs",
-      "phrase": "parte corretti",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "date_in_imprint",
-      "phrase": "1568",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "edition_details",
-      "phrase": "Tradotti, & parte corretti",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "editor_name",
-      "phrase": "COSIMO BARTOLI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "location_in_imprint",
-      "phrase": "Venetia, appresso Francesco Franceschi, Sanese",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-26",
-      "feature": "publisher_in_imprint",
-      "phrase": "Francesco Franceschi",
       "alignment": "aligned"
     },
     {
@@ -49256,48 +48926,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-32",
-      "feature": "base_content",
-      "phrase": "Tvvoo Bookes of FRANCIS BACON",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "content_description",
-      "phrase": "Of the proficience and aduance­ment of Learning, diuine and humane",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "date_in_imprint",
-      "phrase": "1605",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "dedicatee_name",
-      "phrase": "the King",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "location_in_imprint",
-      "phrase": "LONDON",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "location_in_imprint",
-      "phrase": "Graies Inne Gate in Holborne",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-32",
-      "feature": "publisher_in_imprint",
-      "phrase": "Henrie Tomes",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-33",
       "feature": "base_content",
       "phrase": "le vere regole d’Euclide",
@@ -49352,72 +48980,6 @@
       "alignment": "aligned"
     },
     {
-      "item_id": "bib-34",
-      "feature": "base_content",
-      "phrase": "RAGIONAMENTI ACCADEMICI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "content_description",
-      "phrase": "SOPRA ALCVNI LVOGHI DIFFICILI DI DANTE",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "date_in_imprint",
-      "phrase": "1567",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "editor_description",
-      "phrase": "GENTIL’HUOMO ET Accademico Fiorentino",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "editor_name",
-      "phrase": "COSIMO BARTOLI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "enriched_with",
-      "phrase": "ALCVNE INVENTIONI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "enriched_with",
-      "phrase": "significati",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "enriched_with",
-      "phrase": "la Tauola di più cose notabili",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "location_in_imprint",
-      "phrase": "VENETIA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "printing_privilege",
-      "phrase": "CON PRIVILEGIO",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-34",
-      "feature": "publisher_in_imprint",
-      "phrase": "Appresso Francesco de Franceschi Sanese",
-      "alignment": "aligned"
-    },
-    {
       "item_id": "bib-35",
       "feature": "date_in_imprint",
       "phrase": "MDLXXXV",
@@ -49439,48 +49001,6 @@
       "item_id": "bib-35",
       "feature": "publisher_in_imprint",
       "phrase": "Apud Haeredem Nicolai Beuilaquae",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "action_verbs",
-      "phrase": "Tradotto",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "date_in_imprint",
-      "phrase": "1551",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "editor_description",
-      "phrase": "Gentil’huomo Fiorentino",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "editor_name",
-      "phrase": "Cosimo Barto­li",
-      "alignment": "unmatched"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "location_in_imprint",
-      "phrase": "Fiorenza appresso Lorenzo Torrentino",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "publisher_in_imprint",
-      "phrase": "Lorenzo Torrentino",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-36",
-      "feature": "publisher_in_imprint",
-      "phrase": "Impressor Ducale",
       "alignment": "aligned"
     },
     {
@@ -49865,78 +49385,6 @@
       "item_id": "bib-42",
       "feature": "publisher_in_imprint",
       "phrase": "PISAVRI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "action_verbs",
-      "phrase": "COMPVESTO",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "action_verbs",
-      "phrase": "DIRIGIDO",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "audience",
-      "phrase": "A LA MAGESTAD CATOLICA  del Rey Don Felipe III, nuestro señor",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "date_in_imprint",
-      "phrase": "M. DC. XI",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "dedicatee_name",
-      "phrase": "el Rey Don Felipe III, nuestro señor",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "destination_language",
-      "phrase": "CASTELLANA, O ESPAÑOLA",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "editor_description",
-      "phrase": "Capellán de su Magestad, Maestro Scuela y Canónigo de la Santa Iglesia de Cuenca, y Consultor del Santo Oficio de la Inquisición",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "editor_name",
-      "phrase": "Don Sebastián de Cobarruvias Orozco",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "institutions",
-      "phrase": "Santa Iglesia de Cuenca",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "institutions",
-      "phrase": "Santo Oficio de la Inquisición",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "location_in_imprint",
-      "phrase": "Madrid",
-      "alignment": "aligned"
-    },
-    {
-      "item_id": "bib-43",
-      "feature": "publisher_in_imprint",
-      "phrase": "Luis Sanchez, impressor del Rey N. S",
       "alignment": "aligned"
     },
     {
@@ -55139,6 +54587,54 @@
       "item_id": "ustc-36",
       "feature": "publisher_in_imprint",
       "phrase": "Chez MANASSEZ DE PREAVLX, deuant le portail des Libraires",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "action_verbs",
+      "phrase": "adiouſté",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "date_in_imprint",
+      "phrase": "DC. XXVI",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "editor_description",
+      "phrase": "Gentil-homme Anglois",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "editor_name",
+      "phrase": "EDMOND VVINGATE",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "enriched_with",
+      "phrase": "ce que nous auons adiouſté",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "location_in_imprint",
+      "phrase": "PARIS",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "location_in_imprint",
+      "phrase": "en l'Iſle du Palais, ruë de Harlay, aux deux Viperes",
+      "alignment": "aligned"
+    },
+    {
+      "item_id": "ustc-38",
+      "feature": "publisher_in_imprint",
+      "phrase": "MELCHIOR MONDIERE",
       "alignment": "aligned"
     },
     {

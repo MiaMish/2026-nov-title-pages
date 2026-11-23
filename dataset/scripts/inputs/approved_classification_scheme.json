@@ -341,6 +341,6 @@
       "clarifications": "Author counts Henrion’s algebra summary explicitly offered to facilitate interpretation of Euclid Book X as positive: the interpretive target is explicit. Not restricted to demonstrations. Author accepts Jeake’s Symbols, Characters and Abbreviations for Artificial Terms as symbolic language in a broad sense, even without an advertised mathematical procedure. Record terminology-aid subtype separately from procedure claims. Conventional calendrical notation qualifies by author decision; record subtype."
     }
   ],
-  "coverage_limitations": "Current release: 776 eligible own title texts assessed under 23 categories; 754 image-based and 22 complete author-verified EiP texts without matching images. Remaining 43 retained records have no usable verified title text or explicit absent/excluded leaves. Uncertainty is category-specific, not missing coverage.",
+  "coverage_limitations": "Current release: 762 eligible own title texts assessed under 23 categories; 740 image-based and 22 complete author-verified EiP texts without matching images. Remaining 43 retained records have no usable verified title text or explicit absent/excluded leaves. Uncertainty is category-specific, not missing coverage.",
   "approval_source": "Author approved the 20-case pilot and retained both narrow method categories provisionally in this research chat, 21 November 2026. Superseding author instruction on 21 November 2026 activates both method categories after approving the Reyher/Moore test cases."
 }

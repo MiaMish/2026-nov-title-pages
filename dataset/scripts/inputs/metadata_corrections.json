@@ -552,11 +552,6 @@
       "source_reference": "scripts/inputs/semantic_review.json#/items/Hardy-2",
       "note": "Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata."
     },
-    "Hardy-3": {
-      "short_title": "La civilité morale des enfans",
-      "source_reference": "scripts/inputs/semantic_review.json#/items/Hardy-3",
-      "note": "Previously empty short title supplied as a normalized, abbreviated identifying heading from this item’s inspected title leaf; not a new diplomatic transcription or a change to frozen historical metadata."
-    },
     "Innsbruck_1634": {
       "short_title": "Clavis mathematica",
       "source_reference": "scripts/inputs/semantic_review.json#/items/Innsbruck_1634",
@@ -600,11 +595,6 @@
     "Paris_1565a": {
       "short_title": "Le premier livre d’Archimede des choses egallement pesantes",
       "source_reference": "scripts/inputs/research_assistant_findings.json#/items/Paris_1565a",
-      "note": "Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved."
-    },
-    "Rome_1593": {
-      "short_title": "Iudicium de Nuæ militis Galli, Ioannis Bodini, Philippi Mornai, & Nicolai Machiauelli quibusdam scriptis",
-      "source_reference": "scripts/inputs/research_assistant_findings.json#/items/Rome_1593",
       "note": "Identifying short title reconciled with the selected title page by author-supplied assistant finding; stable key and original snapshot preserved."
     },
     "bib-13": {

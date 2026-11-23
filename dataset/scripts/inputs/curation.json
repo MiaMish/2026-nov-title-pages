@@ -127,11 +127,6 @@
       "elements_books": "",
       "note": "Classified as other mathematical book by author decision: Stevin's La castrametation; former representative-level Elements membership is not retained."
     },
-    "1QQS64": {
-      "bibliographic_category": "other mathematical book",
-      "elements_books": "",
-      "note": "Classified as other mathematical book by author decision: Stevin's La castrametation. Excluded from the Elements geography analysis; retained as a related-item witness for RH6KEE."
-    },
     "Alcala_1637": {
       "languages": [
         "Spanish"
@@ -161,18 +156,6 @@
         "short_title": "La practique de geometrie"
       },
       "note": "Mixed edition corrected to USTC 23464: Jean de Merliers, La practique de geometrie, Paris, Gilles Gourbin, 1575; quarto, ff. [4] 33 [1], signatures A-I4 K2. The selected page prints Gorbin; catalogue spelling Gourbin retained as catalogue information only. Source: scripts/inputs/research_assistant_findings.json."
-    },
-    "Rome_1593": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "elements_books": "",
-      "metadata": {
-        "city": "Lyon",
-        "short_title": "Iudicium de Nuæ militis Galli, Ioannis Bodini, Philippi Mornai, & Nicolai Machiauelli quibusdam scriptis",
-        "format": ""
-      },
-      "note": "Stable key retained, but author-selected title is Possevino, Iudicium, Lyon, Jean-Baptiste Buisson, 1593, rather than Bibliotheca selecta, Rome. Former folio format and Elements book coverage belonged to the superseded record and are cleared. Removed from Elements-only analysis scopes; retained outside release analyses following the author’s 22 November scope decision; earlier provisional comparison inclusion is superseded. Source: scripts/inputs/research_assistant_findings.json#/items/Rome_1593. Author excludes this nonmathematical work from release analyses while preserving source/correction history. Decision: scripts/inputs/release_decisions_2026-11-22.json.",
-      "related_item": "",
-      "exclude_from_analyses": true
     },
     "Paris_1565a": {
       "bibliographic_category": "other mathematical book",
@@ -242,11 +225,6 @@
       },
       "note": "Printing place corrected from Lyon to Leiden from the individually inspected title imprint LVGDVNI BATAVORVM (22 November 2026). Stable key and frozen input retained. This affects printing-place statistics, not corpus membership. Source: scripts/inputs/semantic_review.json#/items/Lyon_1603. Own-image digest is recorded in source_comparison.json and semantic_review.json."
     },
-    "Hardy-3": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes this nonmathematical work from release analyses while preserving source/correction history. Decision: scripts/inputs/release_decisions_2026-11-22.json."
-    },
     "Venice_1491": {
       "bibliographic_category": "other mathematical book",
       "elements_books": "",
@@ -272,66 +250,6 @@
     "9D1KT8": {
       "related_item": "bib-94",
       "note": "Author confirms 9D1KT8 is a reprint of bib-94 and they are not duplicates, 22 November 2026. This explicit author relationship supersedes the inferred two-member-cluster target bib-93; same-year relationship is not assigned a finer chronology."
-    },
-    "bib-168": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-175": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-178": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-173": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-177": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-172": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-34": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-26": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-32": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-254": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-36": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
-    },
-    "bib-43": {
-      "bibliographic_category": "nonmathematical historical witness",
-      "exclude_from_analyses": true,
-      "note": " Author excludes work from release analyses, retaining historical evidence; scripts/inputs/final_author_decisions_2026-11-22.json."
     },
     "Basel_1546a": {
       "bibliographic_category": "Elements",
@@ -368,6 +286,10 @@
     },
     "bib-231": {
       "note": "Author retains numerical salon game: personal questions are resolved through numerical calculations using weekday/lunar age and tables/numbered sibylline predictions. This content-based inclusion rationale is not an advertised semantic claim inferred on the title leaf. Source: scripts/inputs/final_author_decisions_2026-11-22.json."
+    },
+    "ustc-38": {
+      "bibliographic_category": "other mathematical book",
+      "note": "Restored as a separate item under the author’s same-year/publisher/adapter/place duplicate rule. Retained text names Melchior Mondiere, whereas ustc-9 names Matthieu Mondiere. Earlier same-leaf duplicate judgment is not sufficient to resolve this conflicting publisher evidence; no new facsimile inspection claimed. scripts/inputs/item_counting_policy_2026-11-23.json"
     }
   },
   "decision_source": "Author instructions in the dataset-preparation research chat, 21 November 2026.",
@@ -391,6 +313,66 @@
     "Beijing_1629": {
       "reason": "Chinese-language edition removed from the current release by explicit author instruction, 23 November 2026; historical inputs and readings retained as provenance.",
       "source_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
+    },
+    "Hardy-3": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "Rome_1593": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-168": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-172": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-173": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-175": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-177": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-178": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-254": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-26": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-32": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-34": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-36": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "bib-43": {
+      "reason": "Nonmathematical historical witness removed completely from the current release by explicit author instruction, 23 November 2026; no longer retained outside analyses. Original frozen input and decisions are provenance only.",
+      "source_reference": "scripts/inputs/nonmathematical_exclusions_2026-11-23.json"
+    },
+    "1QQS64": {
+      "reason": "Delete this record completely from the current dataset by explicit author instruction, 23 November 2026. Not an analysis-only exclusion.",
+      "source_reference": "scripts/inputs/item_counting_policy_2026-11-23.json#/explicit_deletions"
     }
   }
 }
