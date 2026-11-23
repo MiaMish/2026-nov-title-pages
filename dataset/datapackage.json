@@ -4106,6 +4106,16 @@
       "hash": "sha256:13236dcb25f01dc31c80a2b9992971db0530939a6370c35609cd3a478c1fa0e7"
     },
     {
+      "path": "scripts/inputs/annotation_provenance_2026-11-23.json",
+      "bytes": 8352,
+      "hash": "sha256:b34868b422075972662c242323cc8aa728072f58d8b2ae3480975b88505e67f3"
+    },
+    {
+      "path": "scripts/inputs/annotation_task_prompts_2026-11-23.json",
+      "bytes": 9236,
+      "hash": "sha256:41a79176585a2dadc2acb7d85900cff5e5ce3924a092f9726adeb23b0d7f423f"
+    },
+    {
       "path": "scripts/inputs/approved_classification_scheme.json",
       "bytes": 17187,
       "hash": "sha256:8c25140b108b1297d57e339efe5535038f0deb7a1d1aa455fed3160d7489a333"
@@ -5100,8 +5110,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical and analysis-membership definitions.",
-      "bytes": 70011,
-      "hash": "sha256:0c92ffcdeda15cd320101436446d11a681309876a56989d921c9c76ba7f3f3c4",
+      "bytes": 127829,
+      "hash": "sha256:4a773f43130924b7ade9135c00ca7409928d2c6bed6ca89cef44f59e6228e3a5",
       "x-row-count": 117,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5118,6 +5128,92 @@
             "name": "category_group",
             "type": "string",
             "description": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership."
+          },
+          {
+            "name": "annotation_performed",
+            "type": "string",
+            "description": "yes = an assessment or literal segment is recorded in the distributed tables; not_documented = no such record (not proof annotation never occurred). An unassessed placeholder is not a performed decision.",
+            "constraints": {
+              "enum": [
+                "yes",
+                "not_documented"
+              ]
+            }
+          },
+          {
+            "name": "annotated_by",
+            "type": "string",
+            "description": "Recoverable annotator, agent or computational process; uncertainty and mixed attribution are explicit. See annotation_provenance_reference."
+          },
+          {
+            "name": "annotation_when",
+            "type": "string",
+            "description": "Documented annotation date/period, or not recovered. Snapshot dates are explicitly distinguished from annotation dates; no file modification times are used."
+          },
+          {
+            "name": "annotation_model",
+            "type": "string",
+            "description": "Recovered or author-reported model identity, with attribution limits. Mixed phases and unknown models remain explicit; see provenance. Not the model writing this documentation."
+          },
+          {
+            "name": "annotation_reasoning_effort",
+            "type": "string",
+            "description": "Reported/recovered reasoning effort, with unknown earlier phases explicit; no inference from model identity."
+          },
+          {
+            "name": "annotation_prompt_status",
+            "type": "string",
+            "description": "recovered_task_request, partially_recovered, not_recovered, or not_documented. Recovery of a task request does not recover all context or follow-up decisions.",
+            "constraints": {
+              "enum": [
+                "recovered_task_request",
+                "partially_recovered",
+                "not_recovered",
+                "not_documented"
+              ]
+            }
+          },
+          {
+            "name": "annotation_prompt_reference",
+            "type": "string",
+            "description": "Bundled exact user task request(s), with JSON Pointer where applicable. Blank when not recovered; scheme definitions and reconstructed procedures are not substituted for original prompts."
+          },
+          {
+            "name": "annotation_provenance_reference",
+            "type": "string",
+            "description": "Bundled provenance group recording attribution evidence, source references and recovery limitations."
+          },
+          {
+            "name": "coverage_status",
+            "type": "string",
+            "description": "full = every item in coverage_scope has a recorded decision/span; partial = some scoped items lack records; unpopulated = no performed assessment/span recorded under this category. No claim about analytical usage or complete segment review.",
+            "constraints": {
+              "enum": [
+                "full",
+                "partial",
+                "unpopulated"
+              ]
+            }
+          },
+          {
+            "name": "coverage_items",
+            "type": "integer",
+            "description": "Distinct scoped items with recorded decisions (including uncertainty, excluding unassessed) or exported segments, according to coverage_basis. Held items are not counted."
+          },
+          {
+            "name": "coverage_total",
+            "type": "integer",
+            "description": "Explicit number of eligible items in coverage_scope. General categories use the 775 active corpus items; scoped exceptions are documented."
+          },
+          {
+            "name": "coverage_scope",
+            "type": "string",
+            "description": "Population used for coverage: active corpus by default, 52-item Euclid-use scope, active Elements for catalogue inclusion basis, or active retained historical eight-way input items. Not a prevalence denominator."
+          },
+          {
+            "name": "coverage_basis",
+            "type": "string",
+            "description": "For item categories: recorded assessed decisions. For segmentation: exported-span presence only; no negative decisions or whole-leaf completeness inferred."
           },
           {
             "name": "label",

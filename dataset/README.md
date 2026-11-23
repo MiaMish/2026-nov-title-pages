@@ -68,3 +68,23 @@ Research data, documentation and classifications are CC BY 4.0; code is MIT. Thi
 Creator: **Joskowicz, Mia**. First release version: **v1.0.0**. See `CITATION.cff`. The Zenodo DOI can be added when the author publishes the deposit; no DOI is invented here.
 
 Agent development history and manuscript wrap-up outputs are outside this folder. Catalogue-notification drafts remain in the agent archive and are unsent.
+
+## Reading the classification dictionary
+
+`data/classification_scheme.csv` records annotation provenance and coverage, without assigning analytical usage or currency. No category is labelled current, legacy or unused.
+
+| Columns | Meaning |
+|---|---|
+| `annotation_performed` | Whether an assessment/span is recorded. `not_documented` does not prove it was never annotated. |
+| `annotated_by`, `annotation_when` | Recoverable person/agent/process and dates; unknowns and snapshot-only dates are explicit. |
+| `annotation_model`, `annotation_reasoning_effort` | Model/effort where recoverable or author-reported; mixed phases and unknowns remain explicit. |
+| `annotation_prompt_status`, `annotation_prompt_reference` | Whether an exact task request was recovered, partly recovered or not recovered, and where it is preserved. |
+| `annotation_provenance_reference` | Attribution evidence, source records and limitations. |
+| `coverage_status` | `full`, `partial` or `unpopulated`, relative to the stated population and counting basis. |
+| `coverage_items`, `coverage_total`, `coverage_scope`, `coverage_basis` | Coverage numerator, denominator, population and what was counted. |
+
+General categories use the 775 active corpus items, excluding the fixed temporary holds. The nine Euclid-use categories use their fixed 52-item eligible population; catalogue inclusion basis uses active Elements; the eight-way historical categorization uses its retained active input subset. Thus the 23 `tp_` categories have partial active-corpus coverage (762/775), while each Euclid-use function has full coverage of its smaller scope (52/52). Neither fraction is a category-positive rate. Uncertain decisions count as assessments; unassessed placeholders do not.
+
+For segment categories, coverage counts only items with exported spans. A missing span does not establish an assessed absence, nor do exported spans establish a complete original segmentation pass. Unpopulated means no assessment/span is recorded under that category in the distributed tables, not that no one ever considered it.
+
+`annotations.csv` stores decisions, `segments.csv` stores literal passages, and `annotation_evidence.csv` links them. Annotation provenance is in `scripts/inputs/annotation_provenance_2026-11-23.json`; exact recovered user task requests are in `scripts/inputs/annotation_task_prompts_2026-11-23.json`. The recovered completion request covers only part of the 23-category review history; earlier pilot prompts/model identities are not recovered. The author supplied GPT-6.1 Sol / medium for identifiable Codex coding; that attribution is explicitly author-reported, not independently verified from run logs or projected onto earlier inputs. Task requests are preserved verbatim, without claiming recovery of all execution context or subsequent decisions.

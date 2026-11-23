@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
+from annotation_provenance import FIELDS as ANNOTATION_FIELDS, describe as describe_annotations
 from model import ENUMS, FOREIGN, PRIMARY, TABLES
 from historical_rules import evaluate, evidence_fields, eight_way
 from euclid_use import validate as validate_euclid_use
@@ -50,7 +51,7 @@ def main():
                     continue
                 if field in ENUMS:
                     require(value in ENUMS[field], name + ": invalid " + field + "=" + value)
-                if field in {"year_start", "year_end", "segment_order", "start_offset", "end_offset"}:
+                if field in {"year_start", "year_end", "segment_order", "start_offset", "end_offset", "coverage_items", "coverage_total"}:
                     require(value.isdigit(), name + ": invalid integer " + value)
                 if field == "rights_checked_date":
                     datetime.date.fromisoformat(value)
@@ -70,6 +71,17 @@ def main():
             for row in data[name]:
                 require(not row[field] or row[field] in values, name + ": broken foreign key " + field + "=" + row[field])
     schemes = {r["category_id"]: r for r in data["classification_scheme"]}
+    expected_annotation_metadata = describe_annotations(ROOT, data)
+    for category in schemes.values():
+        require({f: category[f] for f in ANNOTATION_FIELDS} == expected_annotation_metadata[category["category_id"]],
+                "Incorrect annotation provenance/coverage: " + category["category_id"])
+        for field in ("annotation_prompt_reference", "annotation_provenance_reference"):
+            reference = category[field]
+            if reference:
+                relative, _, pointer = reference.partition("#")
+                document = json.loads(local_path(relative).read_text())
+                for part in pointer.lstrip("/").split("/") if pointer else []:
+                    document = document[part.replace("~1", "/").replace("~0", "~")]
     source_cache = {}
     title_pages = {r["item_id"]: r for r in data["title_pages"]}
     require(indexes["items"]["item_id"] == indexes["title_pages"]["item_id"], "Item/title-page keys differ")

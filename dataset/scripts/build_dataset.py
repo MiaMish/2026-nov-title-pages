@@ -12,6 +12,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.dont_write_bytecode = True
+from annotation_provenance import describe as describe_annotations
 from model import DESCRIPTIONS, ENUMS, FIELD_NOTES, FOREIGN, PRIMARY, TABLES
 from historical_rules import evaluate, evidence_fields
 from align_segments import locate
@@ -694,6 +695,9 @@ def build(args):
     relationship_policy = json.loads((ROOT/'scripts/inputs/reprint_relationship_policy_2026-11-22.json').read_text())
     relationship_audit = orient_suspected_reprints(tables['items'],relationship_policy)
     (ROOT/'scripts/inputs/reprint_relationship_resolution.json').write_text(json.dumps(relationship_audit,ensure_ascii=False,indent=2)+'\n')
+    annotation_metadata = describe_annotations(ROOT, tables)
+    for entry in scheme:
+        entry.update(annotation_metadata[entry["category_id"]])
     for name, fields in TABLES.items():
         rows = sorted(tables[name], key=lambda r: tuple(str(r.get(k, "")) for k in PRIMARY[name]))
         with (ROOT / "data" / (name + ".csv")).open("w", encoding="utf-8", newline="") as handle:
@@ -722,7 +726,7 @@ def build(args):
         path = ROOT / "data" / (name + ".csv")
         schema_fields = []
         for field in fields:
-            numeric = field in {"year_start", "year_end", "segment_order", "start_offset", "end_offset"}
+            numeric = field in {"year_start", "year_end", "segment_order", "start_offset", "end_offset", "coverage_items", "coverage_total"}
             spec = {"name": field, "type": "integer" if numeric else "date" if field == "rights_checked_date" else "string", "description": FIELD_NOTES[field]}
             constraints = {}
             if field in PRIMARY[name]:

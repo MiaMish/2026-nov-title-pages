@@ -174,6 +174,19 @@ Primary key: `category_id`.
 |---|---|
 | `category_id` | Identifier defined in classification_scheme.csv. |
 | `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership. |
+| `annotation_performed` | yes = an assessment or literal segment is recorded in the distributed tables; not_documented = no such record (not proof annotation never occurred). An unassessed placeholder is not a performed decision. |
+| `annotated_by` | Recoverable annotator, agent or computational process; uncertainty and mixed attribution are explicit. See annotation_provenance_reference. |
+| `annotation_when` | Documented annotation date/period, or not recovered. Snapshot dates are explicitly distinguished from annotation dates; no file modification times are used. |
+| `annotation_model` | Recovered or author-reported model identity, with attribution limits. Mixed phases and unknown models remain explicit; see provenance. Not the model writing this documentation. |
+| `annotation_reasoning_effort` | Reported/recovered reasoning effort, with unknown earlier phases explicit; no inference from model identity. |
+| `annotation_prompt_status` | recovered_task_request, partially_recovered, not_recovered, or not_documented. Recovery of a task request does not recover all context or follow-up decisions. |
+| `annotation_prompt_reference` | Bundled exact user task request(s), with JSON Pointer where applicable. Blank when not recovered; scheme definitions and reconstructed procedures are not substituted for original prompts. |
+| `annotation_provenance_reference` | Bundled provenance group recording attribution evidence, source references and recovery limitations. |
+| `coverage_status` | full = every item in coverage_scope has a recorded decision/span; partial = some scoped items lack records; unpopulated = no performed assessment/span recorded under this category. No claim about analytical usage or complete segment review. |
+| `coverage_items` | Distinct scoped items with recorded decisions (including uncertainty, excluding unassessed) or exported segments, according to coverage_basis. Held items are not counted. |
+| `coverage_total` | Explicit number of eligible items in coverage_scope. General categories use the 775 active corpus items; scoped exceptions are documented. |
+| `coverage_scope` | Population used for coverage: active corpus by default, 52-item Euclid-use scope, active Elements for catalogue inclusion basis, or active retained historical eight-way input items. Not a prevalence denominator. |
+| `coverage_basis` | For item categories: recorded assessed decisions. For segmentation: exported-span presence only; no negative decisions or whole-leaf completeness inferred. |
 | `label` | Human-readable category name. |
 | `definition` | Meaning and scope of the category. |
 | `applies_to` | segment for segmentation categories; item for annotations. |
