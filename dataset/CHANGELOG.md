@@ -1,5 +1,11 @@
 # Changelog
 
+## 23 November 2026 — EiP text-verification follow-up
+
+- Accepted the existing Cambridge_1665 EiP title text under the author’s verification instruction; its dedication image remains rejected. Completed the 23-category reading from the verified text.
+- Removed stale unverified-text wording from current comparison notes for 21 previously verified EiP texts; original notes remain in the follow-up provenance.
+- Coverage is now 776 complete reviews (754 image-based / 22 author-verified texts); 43 items remain outside verified-text coverage. Memberships and item counts are unchanged.
+
 ## 23 November 2026 — author-requested Chinese-edition exclusion
 
 - Removed Beijing_1607, Beijing_1611 and Beijing_1629 from released tables and media; historical inputs and readings remain provenance.

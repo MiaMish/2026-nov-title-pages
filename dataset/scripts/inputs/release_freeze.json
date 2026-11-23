@@ -13,21 +13,22 @@
   "source_policy_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json",
   "reviewed_source_counts": {
     "image_inspected": 754,
-    "author_verified_eip_text": 21,
-    "full23_category_reviews": 775,
-    "outside_verified_text_scope": 44
+    "author_verified_eip_text": 22,
+    "full23_category_reviews": 776,
+    "outside_verified_text_scope": 43
   },
   "input_sha256": {
     "curation.json": "6dc41e9e4b06f184a02a7f2187ae80a769578a3eba5ed24480c15831e0185898",
     "item_merges.json": "b857e4825309e0ea22d1a8a850e7c100b8d09e53219ccf05d9b653ae9e7a5703",
-    "semantic_review.json": "f24a3c3b523d35d9cffb4b6687ef406fae1a7b1b7b8a1bd228daaf391df4f795",
-    "approved_classification_scheme.json": "b773c5e42c6f99a214f7dc33ace787ed25a0e0d3ffc722ac352e8495d86113cd",
-    "source_comparison.json": "27364c714266a2449bf42f7b77cd916482736454095f8f06b906731af5eb67e9"
+    "semantic_review.json": "48704d905b5dbc6931011f63cece16fcda9521607e45047068e24071e27f4624",
+    "approved_classification_scheme.json": "bdc29002868cc876b99d7c13452bbee9015c6e3135ec91ab473c4d343eccc428",
+    "source_comparison.json": "b989c287dcf0ba9e9e7f8c151d246ecca92e7f7cb8092ef335d4cee5d4330bfb"
   },
   "manuscript_source_sha256": "0a4bff35a645ba90499b180d209a95bc7ea97d1546248d77b6fbf6de29b14ed1",
   "scope": "First release before optional authority/metadata enrichment. Later versions may correct or extend the evidence. No external publication or notifications.",
   "credential_scope_reference": "scripts/inputs/credential_scope_review_2026-11-22.json",
   "relationship_policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
   "model_scope": "11 populated research tables; duplicate corrections remain JSON provenance. No person authority-link or regional scaffolding. Suspected reprint direction follows author-approved year/completeness policy.",
-  "scope_revision_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json"
+  "scope_revision_reference": "scripts/inputs/chinese_edition_exclusions_2026-11-23.json",
+  "text_verification_followup_reference": "scripts/inputs/eip_text_verification_followup_2026-11-23.json"
 }

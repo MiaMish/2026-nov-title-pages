@@ -6701,103 +6701,103 @@
       "item_id": "Cambridge_1665",
       "feature": "action_verbs",
       "phrase": "Accesserunt",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "base_content",
       "phrase": "EUCLIDIS SEX PRIMI ELEMENTORUM GEOMETRI- CORVM LIBRI",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "bound_with",
       "phrase": "Elementa Astronom-ica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "bound_with",
       "phrase": "Theodosii Tripolitæ Sphæricorum libri tres",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "bound_with_minimal",
       "phrase": "Elementa Astronom-ica",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "bound_with_minimal",
       "phrase": "Sphæricorum libri tres",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "content_description",
       "phrase": "Commodiùs demonstrati",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "date_in_imprint",
       "phrase": "MDCLXV",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "edition_details",
       "phrase": "Editio prioribus auctior atq; castigatior",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "editor_description",
       "phrase": "Matheseωs Professorem",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "editor_name",
       "phrase": "Johannem Baptistam Duhamel",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "educational_authorities_references",
       "phrase": "Theodosii Tripolitæ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "elements_designation",
       "phrase": "EUCLIDIS SEX PRIMI ELEMENTORUM GEOMETRI- CORVM LIBRI",
-      "alignment": "no_title_text"
+      "alignment": "unmatched"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "institutions",
       "phrase": "societate JESU",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "location_in_imprint",
       "phrase": "CANTABRIGIÆ",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "publisher_in_imprint",
       "phrase": "J. Field",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1665",
       "feature": "references_to_euclid",
       "phrase": "EUCLIDIS",
-      "alignment": "no_title_text"
+      "alignment": "aligned"
     },
     {
       "item_id": "Cambridge_1703",

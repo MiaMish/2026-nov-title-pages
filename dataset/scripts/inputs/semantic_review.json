@@ -1,5 +1,5 @@
 {
-  "method": "Item-specific source readings under the author-approved overlapping scheme; the original 20-case pilot was author-approved, subsequent readings are by the dataset agent. No keyword-only semantic classifier or representative inheritance. Source identity, transcription digest and wording recorded per item. Later author instruction accepts complete EiP title text as verified without a local image; these24 reviews explicitly record text-only verification and no image inspection.",
+  "method": "Item-specific source readings under the author-approved overlapping scheme; the original 20-case pilot was author-approved, subsequent readings are by the dataset agent. No keyword-only semantic classifier or representative inheritance. Source identity, transcription digest and wording recorded per item. Later author instruction accepts complete EiP title text as verified without a local image; current text-only reviews explicitly record text-only verification and no image inspection.",
   "scheme_reference": "scripts/inputs/approved_classification_scheme.json",
   "approval_source": "Author approved the 20-case pilot and retained both narrow method categories provisionally in this research chat, 21 November 2026.",
   "items": {
@@ -153116,7 +153116,7 @@
       "item_id": "Brussels_1701",
       "year": "1701",
       "languages": "Spanish",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -153329,7 +153329,7 @@
       "item_id": "Kiel_Hamburg_and_Leipzig_1697",
       "year": "1697",
       "languages": "German",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -153543,7 +153543,7 @@
       "item_id": "Lausanne_1683",
       "year": "1683",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -153750,7 +153750,7 @@
       "item_id": "London_1703",
       "year": "1703",
       "languages": "English",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -153983,7 +153983,7 @@
       "item_id": "Lyon_1646",
       "year": "1646",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -154196,7 +154196,7 @@
       "item_id": "Lyon_1660",
       "year": "1660",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -154414,7 +154414,7 @@
       "item_id": "Naples_1702",
       "year": "1702",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "source_url": "",
@@ -154612,7 +154612,7 @@
       "item_id": "Paris_1545",
       "year": "1545",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -154808,7 +154808,7 @@
       "item_id": "Paris_1552",
       "year": "1552",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -155022,7 +155022,7 @@
       "item_id": "Paris_1602",
       "year": "1602",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -155242,7 +155242,7 @@
       "item_id": "Paris_1626a",
       "year": "1626",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -155450,7 +155450,7 @@
       "item_id": "Paris_1630",
       "year": "1630",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -155657,7 +155657,7 @@
       "item_id": "Paris_1682",
       "year": "1682",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "witness": {
         "image_sha256": null,
         "image_inspected": false,
@@ -155880,7 +155880,7 @@
       "item_id": "Rome_1629",
       "year": "1629",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -156106,7 +156106,7 @@
       "item_id": "Rouen_1649",
       "year": "1649",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -156315,7 +156315,7 @@
       "item_id": "Rouen_and_Paris_1677",
       "year": "1677",
       "languages": "French",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -156524,7 +156524,7 @@
       "item_id": "Strasbourg_1599",
       "year": "1599",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -156736,7 +156736,7 @@
       "item_id": "Venice_1641",
       "year": "1641",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -156942,7 +156942,7 @@
       "item_id": "Wittenberg_1661",
       "year": "1661",
       "languages": "Latin",
-      "source_comparison_status": "no_local_image",
+      "source_comparison_status": "author_verified_text",
       "verification_basis": "author_verified_eip_text",
       "witness": {
         "image_sha256": null,
@@ -157350,7 +157350,8 @@
         "image_sha256": null,
         "transcription_sha256": "c5d2a84e0162846bb24f000e56c5447df37b23198128a248dd301a4e1d7cce31",
         "verification_basis": "author_verified_eip_text"
-      }
+      },
+      "source_comparison_status": "author_verified_text"
     },
     "Rouen_and_Paris_1685": {
       "item_id": "Rouen_and_Paris_1685",
@@ -157557,7 +157558,227 @@
         "image_sha256": null,
         "transcription_sha256": "66e66ddd8a03e436ee98e7e7d7f119b4ef1690da91abfbe6cb9f7353b82ee681",
         "verification_basis": "author_verified_eip_text"
-      }
+      },
+      "source_comparison_status": "author_verified_text"
+    },
+    "Cambridge_1665": {
+      "item_id": "Cambridge_1665",
+      "year": "1665",
+      "languages": "Latin",
+      "source_comparison_status": "author_verified_text",
+      "verification_basis": "author_verified_eip_text",
+      "witness": {
+        "source_url": "",
+        "facsimile_url": "",
+        "image_filename": null,
+        "image_sha256": null,
+        "image_inspected": false,
+        "verification_basis": "author_verified_eip_text",
+        "review_reference": "sources/transcriptions/Cambridge_1665.txt",
+        "text_sha256": "7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303",
+        "visual_method": "No title-page image inspected. Author verifies complete own EiP text; rejected dedication image remains historical evidence only.",
+        "image_redistributed": false
+      },
+      "transcription_sha256": "7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303",
+      "decisions": {
+        "euclid_named": {
+          "value": "yes",
+          "rationale": "Euclid explicitly named.",
+          "evidence": {
+            "wording": "EUCLIDIS",
+            "start_offset": 0,
+            "end_offset": 8,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "euclid_relation": {
+          "value": "primary_work",
+          "rationale": "Euclid Elements is the primary adapted work.",
+          "evidence": {
+            "wording": "EUCLIDIS SEX PRIMI ELEMENTORUM",
+            "start_offset": 0,
+            "end_offset": 30,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "translation": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "bilingual_presentation": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "commentary_explanation": {
+          "value": "no",
+          "rationale": "Demonstrations are advertised, with no distinct commentary, scholia or explanation claim.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "correction": {
+          "value": "yes",
+          "rationale": "Express claim of a more corrected edition.",
+          "evidence": {
+            "wording": "castigatior",
+            "start_offset": 333,
+            "end_offset": 344,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "restoration_claim": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "philological_method": {
+          "value": "no",
+          "rationale": "Correction is claimed, but no exemplar collation, manuscript evidence or variant treatment is advertised.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "addition": {
+          "value": "yes",
+          "rationale": "Astronomical elements expressly added; auctior also advertises enlargement.",
+          "evidence": {
+            "wording": "Accesserunt Elementa Astronom-ica",
+            "start_offset": 117,
+            "end_offset": 150,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "demonstration": {
+          "value": "yes",
+          "rationale": "Demonstrations expressly advertised; no novelty inferred.",
+          "evidence": {
+            "wording": "Commodiùs demonstrati",
+            "start_offset": 54,
+            "end_offset": 75,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "brevity": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "selection": {
+          "value": "yes",
+          "rationale": "Limited numbered coverage: first six Euclidean books; no claim of shortened propositions.",
+          "evidence": {
+            "wording": "SEX PRIMI",
+            "start_offset": 9,
+            "end_offset": 18,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "ease": {
+          "value": "yes",
+          "rationale": "More conveniently demonstrated expressly claims facilitation.",
+          "evidence": {
+            "wording": "Commodiùs demonstrati",
+            "start_offset": 54,
+            "end_offset": 75,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "general_benefit": {
+          "value": "no",
+          "rationale": "Commodiùs is assessed as facilitation; no separate benefit or usefulness claim is made.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "practical_application": {
+          "value": "no",
+          "rationale": "Astronomy, spherics and triangle resolution are named mathematical contents; no expressly practical subject, professional task or operational use is advertised.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "audience": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "institutional_audience": {
+          "value": "no",
+          "rationale": "Jesuit affiliation and a professorial credential do not identify an institution as intended user.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "institutional_credential": {
+          "value": "yes",
+          "rationale": "Fournier explicitly affiliated with the Society of Jesus. Duhamel also presented as mathematics professor, with institution unnamed.",
+          "evidence": {
+            "wording": "è societate JESU",
+            "start_offset": 99,
+            "end_offset": 115,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "jesuit_affiliation": {
+          "value": "yes",
+          "rationale": "Fournier explicitly identified as a Jesuit contributor.",
+          "evidence": {
+            "wording": "P. GEORG. FOURNIER è societate JESU",
+            "start_offset": 80,
+            "end_offset": 115,
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "other_religious_credential": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "dedication": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "algebraic_content": {
+          "value": "no",
+          "rationale": "Whole own author-verified title and imprint read; no qualifying wording under this category.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        },
+        "symbolic_method": {
+          "value": "no",
+          "rationale": "Triangle resolution does not explicitly advertise symbols, algebraic procedures or calendrical notation; Roman-numeral dating alone does not assert such a method.",
+          "evidence": {
+            "locator": "Whole own author-verified EiP title transcription, sources/transcriptions/Cambridge_1665.txt; no image inspection claimed."
+          }
+        }
+      },
+      "method_review": {
+        "scheme_version": "approved-2",
+        "date": "2026-11-23",
+        "image_sha256": null,
+        "text_sha256": "7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303",
+        "verification_basis": "author_verified_eip_text",
+        "notes": "Both methods assessed from complete own author-verified text; no related-edition inheritance."
+      },
+      "review_date": "2026-11-23"
     }
   }
 }

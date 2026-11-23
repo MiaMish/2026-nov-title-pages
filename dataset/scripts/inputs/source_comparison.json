@@ -323,12 +323,19 @@
       "withhold_local_image": true
     },
     "Cambridge_1665": {
-      "status": "missing_transcription",
-      "image_filename": "Cambridge_1665_tp_alt.jpeg",
-      "image_sha256": "175993397d557f7b631eeed4074343f7d1e2a53aec44fcc9f0e59c96c4ea17dc",
-      "notes": "Assistant reports no matching title-page image available. Wrong-work/dedication/opening-text image rejected; imported text remains withheld. This is unavailable evidence, not proof that the publication lacked a title page. Author supplied finding, 21 November 2026.",
+      "status": "author_verified_text",
+      "image_filename": "",
+      "image_sha256": "",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "availability_outcome": "no_matching_title_page_image_available",
-      "withhold_local_image": true
+      "withhold_local_image": true,
+      "text_verification": {
+        "basis": "author_verified_eip_text",
+        "source_reference": "scripts/inputs/eip_text_verification_followup_2026-11-23.json#/newly_verified_text",
+        "transcription_sha256": "7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303",
+        "complete_selected_title_text": true,
+        "image_inspected": false
+      }
     },
     "KLSGAN": {
       "status": "matched",
@@ -4845,7 +4852,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Brussels_1701. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Brussels_1701",
@@ -4880,7 +4887,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Florence_1690. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "transcription": "ELEMENTI PIANI, E SOLIDI D’EVCLIDE AGL’-ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI.\n\nIN FIRENZE, Da Cesare, e Francesco Bindi. 1690.\nPer il Carlieri all’Insegna di S. Luigi. Con Licenza de’ Superiori.",
       "text_verification": {
         "basis": "author_verified_eip_text",
@@ -4932,7 +4939,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Kiel_Hamburg_and_Leipzig_1697. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Kiel_Hamburg_and_Leipzig_1697",
@@ -4945,7 +4952,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lausanne_1683. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lausanne_1683",
@@ -4984,7 +4991,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/London_1703. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/London_1703",
@@ -4997,7 +5004,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1646. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lyon_1646",
@@ -5010,7 +5017,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Lyon_1660. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Lyon_1660",
@@ -5099,7 +5106,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Naples_1702. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Naples_1702",
@@ -5158,7 +5165,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1545. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1545",
@@ -5171,7 +5178,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1552. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1552",
@@ -5184,7 +5191,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1602. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1602",
@@ -5197,7 +5204,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1626a. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1626a",
@@ -5216,7 +5223,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1630. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1630",
@@ -5229,7 +5236,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Paris_1682. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Paris_1682",
@@ -5248,7 +5255,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rome_1629. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rome_1629",
@@ -5261,7 +5268,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_1649. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rouen_1649",
@@ -5274,7 +5281,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1677. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Rouen_and_Paris_1677",
@@ -5287,7 +5294,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Rouen_and_Paris_1685. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "transcription": "LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.\n\nImprimez à Roüen, & se vendent A PARIS, Chez\nJ. JOMBERT, prês des Augustins, à l’Image Notre Dame. M. DC. LXXXV.",
       "text_verification": {
         "basis": "author_verified_eip_text",
@@ -5307,7 +5314,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Strasbourg_1599. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Strasbourg_1599",
@@ -5374,7 +5381,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Venice_1641. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Venice_1641",
@@ -5405,7 +5412,7 @@
       "status": "author_verified_text",
       "image_filename": "",
       "image_sha256": "",
-      "notes": "No usable local title-page image available for visual comparison; imported transcription remains explicitly unverified. Bounded initial recorded-link, exact-year/person IA and general-web searches logged in scripts/inputs/source_search.json#/items/Wittenberg_1661. Outcome remains unverified; access failures/empty results do not prove absence. Author confirms EiP text verified without local image,22November2026. This verifies the retained text, not a new image examination; see eip_author_text_verification_2026-11-22.json.",
+      "notes": "Complete own EiP title-page text verified by author. No matching title-page image inspected or redistributed for this text-only reading. Prior image-search outcomes and superseded unverified-text wording are historical only; see scripts/inputs/eip_text_verification_followup_2026-11-23.json.",
       "text_verification": {
         "basis": "author_verified_eip_text",
         "source_reference": "scripts/inputs/eip_author_text_verification_2026-11-22.json#/items/Wittenberg_1661",

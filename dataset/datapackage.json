@@ -616,6 +616,11 @@
       "hash": "sha256:f12d8ba335bc044a1e701cb65954afe152eb3125e26068f773aaaf02bb31e882"
     },
     {
+      "path": "sources/transcriptions/Cambridge_1665.txt",
+      "bytes": 418,
+      "hash": "sha256:7c276bef85992dcab7057a894800bfa9ca4656d2200e94d4a006268df3af6303"
+    },
+    {
       "path": "sources/transcriptions/Cambridge_1703.txt",
       "bytes": 510,
       "hash": "sha256:dd4dfeb070178d088ff8af11981bf24be3582edc47215420d32e176a24d027ad"
@@ -4172,8 +4177,8 @@
     },
     {
       "path": "scripts/inputs/approved_classification_scheme.json",
-      "bytes": 17157,
-      "hash": "sha256:b773c5e42c6f99a214f7dc33ace787ed25a0e0d3ffc722ac352e8495d86113cd"
+      "bytes": 17187,
+      "hash": "sha256:bdc29002868cc876b99d7c13452bbee9015c6e3135ec91ab473c4d343eccc428"
     },
     {
       "path": "scripts/inputs/boulenger_merge_2026-11-22.json",
@@ -4224,6 +4229,11 @@
       "path": "scripts/inputs/eip_author_text_verification_2026-11-22.json",
       "bytes": 26319,
       "hash": "sha256:b88515712948a19ed91a4af9bb7dbce3a5ce181c3ca3e2471510915ff018900f"
+    },
+    {
+      "path": "scripts/inputs/eip_text_verification_followup_2026-11-23.json",
+      "bytes": 25965,
+      "hash": "sha256:6b6bdb8e089fc2df700cba04c001ce324d73289b1ba76a30905126a9327b17c5"
     },
     {
       "path": "scripts/inputs/final_author_decisions_2026-11-22.json",
@@ -4318,7 +4328,7 @@
     {
       "path": "scripts/inputs/recovered/replay_audit.json",
       "bytes": 6696,
-      "hash": "sha256:42a61e979d8f8748b7f0356ce91da201be83b03e6cfbf50afa4435ce89042783"
+      "hash": "sha256:3f1410ce9db52c19b5b6dd3aa8a30f904351070d5ec3c747857754348bcdd5b6"
     },
     {
       "path": "scripts/inputs/recovered/representative_features.json",
@@ -4342,8 +4352,8 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 1949,
-      "hash": "sha256:1e2f375f635ee5f4b5bbbf49f0682ef7af84ef93a26776a9c2c0440094175c03"
+      "bytes": 2056,
+      "hash": "sha256:1a9f89f6d64b9d64cfdcebb29b35a5108784ca8391abe4df853c26e0499915cc"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
@@ -4382,13 +4392,13 @@
     },
     {
       "path": "scripts/inputs/segmentation_audit.json",
-      "bytes": 1480882,
-      "hash": "sha256:95cb04797b1eb92a1813de3f55dc034e37094c788248d545d2186db45416946b"
+      "bytes": 1480784,
+      "hash": "sha256:4c5bfb612f2b5008eb47384f7d4454db95f11abec5fc4fbeb0916dd20847b4b8"
     },
     {
       "path": "scripts/inputs/semantic_review.json",
-      "bytes": 9702801,
-      "hash": "sha256:f24a3c3b523d35d9cffb4b6687ef406fae1a7b1b7b8a1bd228daaf391df4f795"
+      "bytes": 9713797,
+      "hash": "sha256:48704d905b5dbc6931011f63cece16fcda9521607e45047068e24071e27f4624"
     },
     {
       "path": "scripts/inputs/semantic_witness_alignment_2026-11-22.json",
@@ -4397,8 +4407,8 @@
     },
     {
       "path": "scripts/inputs/source_comparison.json",
-      "bytes": 450308,
-      "hash": "sha256:27364c714266a2449bf42f7b77cd916482736454095f8f06b906731af5eb67e9"
+      "bytes": 445730,
+      "hash": "sha256:b989c287dcf0ba9e9e7f8c151d246ecca92e7f7cb8092ef335d4cee5d4330bfb"
     },
     {
       "path": "scripts/inputs/source_evidence.json",
@@ -4571,8 +4581,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "One title-page record per item; selected image and transcription access.",
-      "bytes": 817628,
-      "hash": "sha256:4b7c85586da0cd949e98e2db88a7b65cfc191e6d8f5ea762c5189a1ecfa9baf6",
+      "bytes": 812609,
+      "hash": "sha256:bc1ccafb311ab5f47edf06c8513e3b9b932bb7a647d20384a125b6b3615860c7",
       "x-row-count": 819,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -4859,9 +4869,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3436614,
-      "hash": "sha256:c5b79a0f55a985a5c398c848f7af020483d437eb9c7f66b24f3536f26b06feb8",
-      "x-row-count": 12074,
+      "bytes": 3443543,
+      "hash": "sha256:79661a944a68e04898a507775a317871aaeb653534cafe4d831c0a62a14334b4",
+      "x-row-count": 12098,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4965,9 +4975,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11542389,
-      "hash": "sha256:c138a4ad11571f350b0528403fae54f2e8f3fd08ac6bc689c71558ac73b86bc5",
-      "x-row-count": 51303,
+      "bytes": 11555224,
+      "hash": "sha256:1556b0cdb2503699a72bf26a00f78f7f5dcee8e7f02f46b3dd81f7b11d1de3ea",
+      "x-row-count": 51366,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5061,9 +5071,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 340701,
-      "hash": "sha256:785394f565b63084433dfeb3ebc49c61564aa0c66e94cfc20685d47e6c40d8fb",
-      "x-row-count": 7406,
+      "bytes": 341667,
+      "hash": "sha256:bda04449094b9f54c2c381b684acc5a51d9a79146adef0104a2e6cb5b4de3995",
+      "x-row-count": 7427,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
