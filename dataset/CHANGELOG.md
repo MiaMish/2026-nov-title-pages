@@ -120,3 +120,14 @@ Initial incomplete development package.
 - Added separately sourced title/imprint transcriptions and copy-specific image-rights records.
 - Included only matching local images with recorded redistribution permission.
 - Added machine-readable schemas, provenance snapshots, validation and paper-number reproduction scripts.
+
+## 24 November 2026 — explicit Elements book-coverage feature
+
+- Added the author-requested `tp_book_coverage_explicit` schema category and own-item agent readings restricted to 278 active Elements items: 178 yes, 90 no, 4 uncertain, 6 unassessed. Held items and other mathematics receive no rows.
+- Preserved definitions, exact author request, source text hashes, prior witnesses, rationales and literal evidence spans/offsets in a separate reproducible extension. No new images, transcriptions, metadata corrections or membership changes.
+- Original 23-category core, Euclid-use functions and historical decisions are unchanged. Manuscript use and individual reading review remain pending. The full-corpus and binary denominators are separately documented.
+
+## 24 November 2026 — author resolves four book-coverage decisions
+
+- Set Lyon_1557, Geneva_1610 and Uppsala_1642 to yes, and Rome_1695 to no, by explicit author instruction. Preserved all four previous uncertain readings and their evidence in provenance, and clarified the feature definition.
+- Updated totals: 181 yes, 91 no, 0 uncertain, 6 unassessed; 181/272 = 66.5% among yes/no assessments and 181/278 = 65.1% of active Elements. Population and all other classifications unchanged.

@@ -1,0 +1,26 @@
+{
+  "category_id": "tp_book_coverage_explicit",
+  "active_elements_items": 278,
+  "counts": {
+    "yes": 181,
+    "no": 91,
+    "uncertain": 0,
+    "unassessed": 6
+  },
+  "binary_denominator": 272,
+  "positive_percent_binary": 66.54,
+  "positive_percent_all_active": 65.11,
+  "uncertain_item_ids": [],
+  "unassessed_item_ids": [
+    "70Q8M8",
+    "8DP4C1",
+    "Venice_1482",
+    "Vicenza_1491",
+    "ZNLALU",
+    "s.l_1650"
+  ],
+  "authored_input_sha256": {
+    "scheme.json": "cbb62cbc178106ff6212383c31db7a590b7204d6bb680e204014c2ffa0a93055",
+    "review.json": "31268589466abca365798a2fe6ca57969c624327e522a4d52a610b89593d1442"
+  }
+}

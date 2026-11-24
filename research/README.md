@@ -64,3 +64,7 @@ The [regenerated corpus tables and figure](results/current-corpus/METHODS.txt) u
 ## Functions of Euclid in other mathematical works
 
 The [completed scoped coding and tables](results/euclid-use/README.md) cover the 52 active other-mathematical items explicitly naming Euclid. Nine overlapping functions are preserved in `data/euclid-use/` and deliberately promoted as the separate `euclid_use_` dataset extension. Rebuild with `python3 research/scripts/build_euclid_use.py` from the repository root. This is agent semantic coding with explicit evidence and uncertainty; author item-level/manuscript review remains pending. The earlier [mediation baseline](results/euclid-mediation/README.md) remains a separate comparison of existing categories; the proposed refined mediation study has not been performed.
+
+## Explicit Elements book coverage
+
+The [active-Elements feature and results](results/book-coverage/README.md) assess whether the selected title explicitly specifies book counts, numbered books or identified ranges. The 278-item population excludes temporary holds and counts retained reprints separately. Authored inputs are in `data/book-coverage/`; the author-requested category and readings are explicitly promoted to the dataset as a separate scoped extension. Rebuild with `python3 research/scripts/build_book_coverage.py`.

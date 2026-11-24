@@ -33,16 +33,17 @@
     },
     "wording": {
       "annotated_by": "Dataset research agents/Codex; aligned evidence exported by build_dataset.py",
-      "annotation_when": "Evidence from documented 2026-11-21 to 2026-11-23 reviews; individual timestamps not recovered",
-      "annotation_model": "Mixed/partly recovered; see core and euclid_use groups",
-      "annotation_reasoning_effort": "Partly recovered; see core and euclid_use groups",
+      "annotation_when": "Evidence from documented 2026-11-21 to 2026-11-24 reviews; individual earlier timestamps not recovered",
+      "annotation_model": "Mixed/partly recovered; see core, euclid_use and book_coverage groups",
+      "annotation_reasoning_effort": "Partly recovered; see core, euclid_use and book_coverage groups",
       "annotation_prompt_status": "partially_recovered",
       "annotation_prompt_reference": "scripts/inputs/annotation_task_prompts_2026-11-23.json#/prompts",
       "sources": [
         "scripts/inputs/semantic_review.json",
-        "scripts/inputs/euclid_use_review_2026-11-23.json"
+        "scripts/inputs/euclid_use_review_2026-11-23.json",
+        "scripts/inputs/book_coverage_review_2026-11-24.json"
       ],
-      "notes": "Evidence spans support decisions in two review streams. Counts are items with exported spans, not whole-leaf review coverage."
+      "notes": "Evidence spans support decisions in two review streams. Counts are items with exported spans, not whole-leaf review coverage. The 24 November 2026 active-Elements book-coverage pass adds exact title-text spans; see book_coverage group for its separate provenance."
     },
     "roles": {
       "annotated_by": "Agent source reading; individual agent identity not recovered",
@@ -131,6 +132,19 @@
       "annotation_reasoning_effort": "not documented",
       "annotation_prompt_status": "not_documented",
       "annotation_prompt_reference": ""
+    },
+    "book_coverage": {
+      "annotated_by": "Codex agent; four initially uncertain readings resolved by author on 2026-11-24; remaining individual agent readings await author review",
+      "annotation_when": "2026-11-24",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/book_coverage_review_2026-11-24.json#/task_request",
+      "sources": [
+        "scripts/inputs/book_coverage_review_2026-11-24.json",
+        "scripts/inputs/book_coverage_scheme_2026-11-24.json"
+      ],
+      "notes": "272 existing complete title texts individually read; 6 missing/absent title witnesses remain unassessed. No fresh image inspection, independent human double coding or projection of prior model attribution. Author resolved Lyon_1557, Geneva_1610 and Uppsala_1642 as yes and Rome_1695 as no; previous readings and exact instruction retained in the book-coverage review input."
     }
   }
 }
