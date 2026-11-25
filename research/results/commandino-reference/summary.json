@@ -1,0 +1,29 @@
+{
+  "category_id": "has_commandino_reference",
+  "active_elements": 278,
+  "assessed_title_texts": 272,
+  "counts": {
+    "unassessed": 6,
+    "no": 263,
+    "yes": 9
+  },
+  "city_counts": {
+    "London": 2,
+    "Naples": 2,
+    "Oxford": 1,
+    "Pesaro": 3,
+    "Urbino": 1
+  },
+  "subtype_counts": {
+    "latin_version": 2,
+    "accompanying_work": 1,
+    "version_tradition": 2,
+    "own_translation_commentary": 2,
+    "commissioned_vernacularization": 1,
+    "translation_commission_revision": 1
+  },
+  "input_sha256": {
+    "research/data/commandino-reference/scheme.json": "a4f22b26a8885db4f1ce21c5cd7064dfcad5968aba7df31310280ed80efdd394",
+    "research/data/commandino-reference/review.json": "cb2627f29c9c816b95c06e816b016768cc7863c3e13840921b86853365c4112e"
+  }
+}

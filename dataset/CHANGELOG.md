@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-25 — explicit Commandino references
+
+Populated existing `has_commandino_reference` for 278 active Elements items: nine yes, 263 no, six unassessed. Broad scope follows the author-clarified Clavius policy, including own editions and accompanying works. Added nine exact evidence spans/links and nine person relationships to the existing Commandino identity. London_1661 concerns the accompanying Divisions treatise. Definitions, offsets, hashes, prior witnesses, subtypes and author request are bundled. No corpus membership or prior reading changed; individual readings await author review.
+
 ## 2026-11-25 — explicit Clavius references and source following
 
 Populated the existing `has_clavius_reference` category for active Elements: 13 yes, 259 no, six unassessed, including Clavius's own editions/collected work. Added `tp_clavius_source_following`: six yes, 266 no, six unassessed. Seven evidence-backed author_presenter and six source_author relationships point to the existing Clavius person. Literal evidence, offsets, hashes, prior witnesses, definitions and the author's broad-scope clarification are bundled. The author confirmed duplicate Rome 1629 citation keys identify one item. No corpus membership or prior reading changed. No fresh source inspection. Individual agent readings await author review.

@@ -4107,8 +4107,8 @@
     },
     {
       "path": "scripts/inputs/annotation_provenance_2026-11-23.json",
-      "bytes": 10871,
-      "hash": "sha256:805dd6cf254bd290ea5586706966c38abd95656e8e95de33abce9b508fb908f5"
+      "bytes": 12057,
+      "hash": "sha256:1f2e86c71b313cbfac829623ec92e526c255261c1be8839622563a61706681d3"
     },
     {
       "path": "scripts/inputs/annotation_task_prompts_2026-11-23.json",
@@ -4169,6 +4169,16 @@
       "path": "scripts/inputs/clavius_following_scheme_2026-11-25.json",
       "bytes": 3585,
       "hash": "sha256:a7754f673af7bc8b9d71303533605e6f37550f2377bddc02d97ac7bc22f3bd4f"
+    },
+    {
+      "path": "scripts/inputs/commandino_reference_review_2026-11-25.json",
+      "bytes": 338364,
+      "hash": "sha256:cb2627f29c9c816b95c06e816b016768cc7863c3e13840921b86853365c4112e"
+    },
+    {
+      "path": "scripts/inputs/commandino_reference_scheme_2026-11-25.json",
+      "bytes": 2236,
+      "hash": "sha256:a4f22b26a8885db4f1ce21c5cd7064dfcad5968aba7df31310280ed80efdd394"
     },
     {
       "path": "scripts/inputs/credential_scope_review_2026-11-22.json",
@@ -4865,9 +4875,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3516527,
-      "hash": "sha256:f383279ab25c5a5062acd05f52245b2d8ad57eff0bab9a31ab38d2a6cfc199cc",
-      "x-row-count": 12290,
+      "bytes": 3519890,
+      "hash": "sha256:fa55b09550cc2c757058588598544cfe75bfc9f152f2f2d18fbaf5cae6c1626c",
+      "x-row-count": 12299,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -4971,9 +4981,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11817688,
-      "hash": "sha256:11a73dcbbf65234eb5d90fa0f73b49f6b0f29a5f20fb9c88b1cabcdafd017003",
-      "x-row-count": 51824,
+      "bytes": 11901158,
+      "hash": "sha256:0f5d3bdd9129f473c1d1626bcfd850a6987ecae7a394f0b61cddc42a0204be92",
+      "x-row-count": 52102,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5067,9 +5077,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 353305,
-      "hash": "sha256:81caea93bf9c4b2302957678ac8aab1ee2bb906ee10b0384bfdc0430c2b1257b",
-      "x-row-count": 7680,
+      "bytes": 353719,
+      "hash": "sha256:579797244dc52ebb91b92b42a895121596f1d4c26006a252f94ab04616180da0",
+      "x-row-count": 7689,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5130,8 +5140,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical and analysis-membership definitions.",
-      "bytes": 132542,
-      "hash": "sha256:79268f8cb0047b5a84cdaa9640ca87101c9845fe33e9506413fa91788aa2f8b2",
+      "bytes": 133506,
+      "hash": "sha256:e2f838151cff3e61001c239f9485e9541acedbd256d7cfb26a403d47645f120c",
       "x-row-count": 119,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5336,9 +5346,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bibliographic person relationships and literal adapter-profile groupings.",
-      "bytes": 227405,
-      "hash": "sha256:be18c45cd71b7849da92a8a31da3b066792abaa3de9239f43108367c96d39138",
-      "x-row-count": 888,
+      "bytes": 232205,
+      "hash": "sha256:3c5731ae44336847c68cb4ce6c5d05499583bdab9435b6e414f4dbbb2054f862",
+      "x-row-count": 897,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

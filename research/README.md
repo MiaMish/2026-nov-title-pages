@@ -72,3 +72,7 @@ The [active-Elements feature and results](results/book-coverage/README.md) asses
 ## Explicit Clavius references
 
 The [traceable inventory](results/clavius-following/README.md) records 13 explicit Clavius references among 278 active Elements items, including his own editions, across six cities. A separate category records six stronger source-use claims. The author-requested categories and evidence-linked person relationships are deliberately promoted to the dataset; individual agent readings await author review. Rebuild with `python3 research/scripts/build_clavius_following.py`.
+
+## Explicit Commandino references
+
+The [traceable Commandino inventory](results/commandino-reference/README.md) applies the same author-requested broad reference policy to the 278 active Elements items: nine explicit references across five cities, including one accompanying-work reference. Readings and evidence-backed person links are deliberately promoted to the release; individual interpretations await author review. Rebuild with `python3 research/scripts/build_commandino_reference.py`.

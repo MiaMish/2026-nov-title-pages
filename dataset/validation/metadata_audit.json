@@ -1247,10 +1247,10 @@
   "relationship_direction_flags": [],
   "people": {
     "literal_person_records": 371,
-    "associations": 888,
+    "associations": 897,
     "review_status": {
       "unreviewed": 849,
-      "reviewed": 39
+      "reviewed": 48
     },
     "qualified_name_labels": [
       "Conrad Dasypodius (?)",

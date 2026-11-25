@@ -29,7 +29,7 @@ def describe(root, tables):
         scope, scope_label = active, 'Active corpus items, including retained reprints; temporary holds excluded'
         if cid.startswith('euclid_use_'):
             scope, scope_label = extension, '52 active other-mathematical items explicitly naming Euclid; fixed extension scope'
-        elif cid in {'tp_book_coverage_explicit', 'tp_clavius_source_following', 'has_clavius_reference'}:
+        elif cid in {'tp_book_coverage_explicit', 'tp_clavius_source_following', 'has_clavius_reference', 'has_commandino_reference'}:
             scope, scope_label = elements, '278 active Elements items only; retained reprints counted separately; temporary holds excluded'
         elif cid == 'elements_inclusion_basis':
             scope, scope_label = elements, 'Active Elements items'
@@ -37,6 +37,8 @@ def describe(root, tables):
             scope, scope_label = historical, 'Active retained items in the historical eight-way input; not the whole corpus'
         if not recorded:
             group = 'unpopulated'
+        elif cid == 'has_commandino_reference':
+            group = 'commandino_reference'
         elif cid in {'tp_clavius_source_following', 'has_clavius_reference'}:
             group = 'clavius_following'
         elif cid == 'tp_book_coverage_explicit':

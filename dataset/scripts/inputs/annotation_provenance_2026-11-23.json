@@ -158,6 +158,19 @@
         "scripts/inputs/clavius_following_review_2026-11-25.json"
       ],
       "notes": "Author clarified broad named references including own authorship. 272 accepted title texts screened; all 13 name candidates read in context and checked against prior semantic records. Broad: 13 yes, 259 no, six unassessed. Narrow source following: six yes, 266 no, six unassessed. All positives carry exact evidence/person links. Rome_1629 counted once after author confirmation of duplicate citation keys. No fresh images or textual genealogy assessment."
+    },
+    "commandino_reference": {
+      "annotated_by": "Codex agent; author requested the same broad reference policy as Clavius; individual readings await author review",
+      "annotation_when": "2026-11-25",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/commandino_reference_review_2026-11-25.json#/task_request",
+      "sources": [
+        "scripts/inputs/commandino_reference_scheme_2026-11-25.json",
+        "scripts/inputs/commandino_reference_review_2026-11-25.json"
+      ],
+      "notes": "272 accepted own-item title texts screened; ten candidates read in context, nine named Commandino references and one generic royal Command false positive. Prior own-item semantic review records checked for additional candidates. Broad references include own translations, commissioned/revised vernacularization, source versions and one accompanying work. Nine yes, 263 no, six unassessed. No fresh images/transcriptions or textual genealogy assessment."
     }
   }
 }
