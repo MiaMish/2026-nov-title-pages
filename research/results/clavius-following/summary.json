@@ -1,0 +1,34 @@
+{
+  "category_id": "has_clavius_reference",
+  "active_elements": 278,
+  "source_following_category_id": "tp_clavius_source_following",
+  "source_following_counts": {
+    "unassessed": 6,
+    "no": 266,
+    "yes": 6
+  },
+  "assessed_title_texts": 272,
+  "counts": {
+    "unassessed": 6,
+    "no": 259,
+    "yes": 13
+  },
+  "city_counts": {
+    "Amsterdam": 1,
+    "Cologne": 3,
+    "Frankfurt": 2,
+    "Graz": 1,
+    "Mainz": 1,
+    "Rome": 5
+  },
+  "subtype_counts": {
+    "translated_appended_book": 1,
+    "own_authorship": 7,
+    "collation_against_exemplars": 2,
+    "abridgment_from_commentaries": 3
+  },
+  "input_sha256": {
+    "research/data/clavius-following/scheme.json": "a7754f673af7bc8b9d71303533605e6f37550f2377bddc02d97ac7bc22f3bd4f",
+    "research/data/clavius-following/review.json": "74aedf8d669c3b703e02ded7923b3fda3dcb0bde713b02c19beb22ec216cd031"
+  }
+}

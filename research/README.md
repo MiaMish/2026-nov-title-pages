@@ -68,3 +68,7 @@ The [completed scoped coding and tables](results/euclid-use/README.md) cover the
 ## Explicit Elements book coverage
 
 The [active-Elements feature and results](results/book-coverage/README.md) assess whether the selected title explicitly specifies book counts, numbered books or identified ranges. The 278-item population excludes temporary holds and counts retained reprints separately. Authored inputs are in `data/book-coverage/`; the author-requested category and readings are explicitly promoted to the dataset as a separate scoped extension. Rebuild with `python3 research/scripts/build_book_coverage.py`.
+
+## Explicit Clavius references
+
+The [traceable inventory](results/clavius-following/README.md) records 13 explicit Clavius references among 278 active Elements items, including his own editions, across six cities. A separate category records six stronger source-use claims. The author-requested categories and evidence-linked person relationships are deliberately promoted to the dataset; individual agent readings await author review. Rebuild with `python3 research/scripts/build_clavius_following.py`.

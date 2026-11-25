@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-25 — explicit Clavius references and source following
+
+Populated the existing `has_clavius_reference` category for active Elements: 13 yes, 259 no, six unassessed, including Clavius's own editions/collected work. Added `tp_clavius_source_following`: six yes, 266 no, six unassessed. Seven evidence-backed author_presenter and six source_author relationships point to the existing Clavius person. Literal evidence, offsets, hashes, prior witnesses, definitions and the author's broad-scope clarification are bundled. The author confirmed duplicate Rome 1629 citation keys identify one item. No corpus membership or prior reading changed. No fresh source inspection. Individual agent readings await author review.
+
 ## 23 November 2026 — scoped Euclid-use functions
 
 Added nine author-requested overlapping functions for the 52 active other-mathematical items explicitly naming Euclid: 468 agent semantic decisions, with literal evidence, rationale, uncertainty and explicit prior image-only provenance. The `euclid_use_` extension is separate from the unchanged 23-category `tp_` core. No memberships, bibliographic classifications, transcriptions or source-verification statuses changed. The scope is 52 items, not all 497 other mathematical items. Author item-level and manuscript review remains pending. See `scripts/inputs/euclid_use_promotion_2026-11-23.json`.

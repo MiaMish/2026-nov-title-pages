@@ -145,6 +145,19 @@
         "scripts/inputs/book_coverage_scheme_2026-11-24.json"
       ],
       "notes": "272 existing complete title texts individually read; 6 missing/absent title witnesses remain unassessed. No fresh image inspection, independent human double coding or projection of prior model attribution. Author resolved Lyon_1557, Geneva_1610 and Uppsala_1642 as yes and Rome_1695 as no; previous readings and exact instruction retained in the book-coverage review input."
+    },
+    "clavius_following": {
+      "annotated_by": "Codex agent; author requested scoped category and traceable result; individual interpretations await author review",
+      "annotation_when": "2026-11-25",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/clavius_following_review_2026-11-25.json#/task_request",
+      "sources": [
+        "scripts/inputs/clavius_following_scheme_2026-11-25.json",
+        "scripts/inputs/clavius_following_review_2026-11-25.json"
+      ],
+      "notes": "Author clarified broad named references including own authorship. 272 accepted title texts screened; all 13 name candidates read in context and checked against prior semantic records. Broad: 13 yes, 259 no, six unassessed. Narrow source following: six yes, 266 no, six unassessed. All positives carry exact evidence/person links. Rome_1629 counted once after author confirmation of duplicate citation keys. No fresh images or textual genealogy assessment."
     }
   }
 }

@@ -13,6 +13,7 @@ from model import ENUMS, FOREIGN, PRIMARY, TABLES
 from historical_rules import evaluate, evidence_fields, eight_way
 from euclid_use import validate as validate_euclid_use
 from book_coverage import CID as BOOK_COVERAGE_CID, validate as validate_book_coverage
+from clavius_following import CID as CLAVIUS_CID, validate as validate_clavius_following, validate_reference as validate_clavius_reference
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -200,15 +201,19 @@ def main():
         annotation = annotations[row["annotation_id"]]
         key, cid = annotation["item_id"], annotation["category_id"]
         require(segment["item_id"] == key, "Evidence crosses items")
-        if cid.startswith("tp_") and cid != BOOK_COVERAGE_CID:
+        if cid.startswith("tp_") and cid not in {BOOK_COVERAGE_CID, CLAVIUS_CID}:
             require(annotation["value"] in {"yes", "primary_work", "named_component", "foundational_reference", "polemical_reference"}, "Reviewed evidence linked to a non-positive decision")
             require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Reviewed evidence differs from documented decision")
             require(annotation["review_status"] == segment["review_status"] == "reviewed", "Reviewed evidence lacks review status")
             continue
-        if cid == BOOK_COVERAGE_CID:
+        if cid in {BOOK_COVERAGE_CID, CLAVIUS_CID}:
             require(annotation["value"] in {"yes", "uncertain"}, "Invalid book-coverage evidence value")
             require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Book-coverage evidence differs from reading")
             require(annotation["review_status"] == segment["review_status"] == "reviewed", "Book-coverage evidence lacks review status")
+            continue
+        if cid == "has_clavius_reference":
+            require(annotation["value"] == "yes", "Broad reference evidence on non-positive annotation")
+            require(segment["source_reference"] == annotation["source_reference"], "Broad reference evidence source differs")
             continue
         if cid.startswith("euclid_use_"):
             require(annotation["value"] in {"yes", "no", "uncertain"}, "Invalid scoped evidence value")
@@ -268,7 +273,7 @@ def main():
         require(not title_pages[row["key"]]["image_path"], "Uncleared ProQuest image added to release media")
     semantic = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
     approved_categories = {c["category_id"]: c for c in json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())["categories"]}
-    reviewed_annotations = [a for a in data["annotations"] if a["category_id"].startswith("tp_") and a["category_id"] != BOOK_COVERAGE_CID]
+    reviewed_annotations = [a for a in data["annotations"] if a["category_id"].startswith("tp_") and a["category_id"] not in {BOOK_COVERAGE_CID, CLAVIUS_CID}]
     reviewed_by_item_category = {(a['item_id'],a['category_id']):a for a in reviewed_annotations}
     require(len(reviewed_by_item_category)==len(reviewed_annotations), 'Duplicate reviewed item/category assignment')
     require(len(reviewed_annotations) == sum(len(item["decisions"]) for item in semantic["items"].values()), "Unexpected source-reviewed assignments outside recorded reviews")
@@ -326,7 +331,7 @@ def main():
             require(local_path(row["transcription_path"]).read_text() == review["transcription"] + "\n", "Source-based transcription correction not applied")
         if row["title_page_status"] == "absent" or not row["transcription_path"]:
             require(not any(r["item_id"] == row["item_id"] for r in data["segments"]), "Segments exported without title-page text")
-            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] != "elements_inclusion_basis" and not (r["category_id"] == BOOK_COVERAGE_CID and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
+            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] != "elements_inclusion_basis" and not (r["category_id"] in {BOOK_COVERAGE_CID, CLAVIUS_CID, "has_clavius_reference"} and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
         for field in ["image_path", "transcription_path"]:
             if row[field]:
                 require(local_path(row[field]).is_file(), "Missing media file: " + row[field])
@@ -394,6 +399,8 @@ def main():
         require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
     validate_euclid_use(ROOT, data)
     validate_book_coverage(ROOT, data)
+    validate_clavius_following(ROOT, data)
+    validate_clavius_reference(ROOT, data)
     # Check author-promoted visual readings against their exact population and provenance.
     illustration = json.loads((ROOT / "scripts/inputs/illustration_review_2026-11-23.json").read_text())
     held_visual = set(json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())["item_ids"])
