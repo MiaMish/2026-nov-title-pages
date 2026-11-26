@@ -1,0 +1,6 @@
+printed_in,category_value,adapter_profiles,adapter_profiles_pct,items,items_pct,selected_examples
+Single city,single_city,89,74.2,141,50.7,Sacrobosco in Paris (1500–1538); Dasypodius in Strasbourg (1557–1572); Tartaglia in Venice (1543–1586); Forcadel in Paris (1564–1566)
+Several cities in one region,single_region,15,12.5,56,20.1,Dou in the Low Countries (1606–1701); Henrion in France (1615–1685); Commandino/Spacciuoli in Italy (1575–1619)
+Exactly two regions,two_regions,14,11.7,65,23.4,Magnien/Gracile in France and the German lands (1557–1627); Clavius in Italy and the German lands (1574–1654); Tacquet in the Low Countries and Italy (1654–1701)
+Three or more regions,three_plus_regions,1,0.8,13,4.7,"Dechales in France, England, the Low Countries and the Swiss lands (1660–1700)"
+Geographical extent unassessed,unassessed,1,0.8,3,1.1,Clavius/Grienberger profile: Rome 1629 and 1655 are known; s.l_1650 has an unknown printing place

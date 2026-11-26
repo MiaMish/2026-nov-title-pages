@@ -91,7 +91,7 @@ person_3e13c8604edc3c3b,William Alingham,Literal frozen bibliographic name; auth
 person_40cbbfe10aca8d69,Claude de Boissière,Literal frozen bibliographic name; authority disambiguation not established.
 person_415a4251662cb708,John Napier,Literal frozen bibliographic name; authority disambiguation not established.
 person_429c071d5812b22b,Bartholomaeus Keckermann,Literal frozen bibliographic name; authority disambiguation not established.
-person_42a26b8a7912260c,Josias Rihel (?),Literal frozen bibliographic name; authority disambiguation not established.
+person_42a26b8a7912260c,Josias Rihel (?),"Author-confirmed use of the uncertain literal label Josias Rihel (?); uncertainty retained, no authority disambiguation or verified editorial-role claim."
 person_436a784545cc1976,Honorat de Meynier,Literal frozen bibliographic name; authority disambiguation not established.
 person_44374c1a72d60f80,Abraham Bosse,Literal frozen bibliographic name; authority disambiguation not established.
 person_44fec511128bbb7d,Ignazio Danti,Literal frozen bibliographic name; authority disambiguation not established.
@@ -166,6 +166,7 @@ person_6b8d44f4ac882f1c,Edmund Wingate,Literal frozen bibliographic name; author
 person_6d8e08c37218e10c,Jacobo Kresa,Literal frozen bibliographic name; authority disambiguation not established.
 person_6ea7af957667ac19,Johann Lanz,Literal frozen bibliographic name; authority disambiguation not established.
 person_707c883347963fa9,Levinus Hulsius,Literal frozen bibliographic name; authority disambiguation not established.
+person_7220a77cfbe73289,Unidentified adapter (Basel Boethius 1546/1570),"Explicit anonymous grouping placeholder for Basel_1546a and Basel_1570 only, created by author instruction. Not an identified person, printed name or authority identity. Shared attribution is the author’s counting decision; no wider identity claim."
 person_726127e14d410495,Johannes de Sacrobosco,Literal frozen bibliographic name; authority disambiguation not established.
 person_735c391e1dacaa14,John Johnson,Literal frozen bibliographic name; authority disambiguation not established.
 person_7388c1716aa2b486,Albert Girard,Literal frozen bibliographic name; authority disambiguation not established.

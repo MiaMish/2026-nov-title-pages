@@ -171,6 +171,35 @@
         "scripts/inputs/commandino_reference_review_2026-11-25.json"
       ],
       "notes": "272 accepted own-item title texts screened; ten candidates read in context, nine named Commandino references and one generic royal Command false positive. Prior own-item semantic review records checked for additional candidates. Broad references include own translations, commissioned/revised vernacularization, source versions and one accompanying work. Nine yes, 263 no, six unassessed. No fresh images/transcriptions or textual genealogy assessment."
+    },
+    "adapter_geography": {
+      "annotated_by": "Codex agent authored fixed analytical city-region mapping; profile/item assignments deterministically computed from released metadata; author approved explicit row rules and joint-profile unit",
+      "annotation_when": "2026-11-26",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/adapter_geography_scheme_2026-11-26.json#/author_clarification",
+      "sources": [
+        "scripts/inputs/adapter_geography_scheme_2026-11-26.json",
+        "scripts/inputs/adapter_geography_review_2026-11-26.json",
+        "scripts/adapter_geography.py",
+        "scripts/inputs/adapter_profile_decisions_2026-11-26.json"
+      ],
+      "notes": "Bibliographic metadata-derived classification of 120 adapter profiles and all 278 active Elements items, with subsequent explicit author assignments. Josias Rihel (?) shared across Strasbourg 1538/1559; one scoped unidentified Basel 1546/1570 grouping; s.l_1650 receives only Rome_1629’s joint Clavius/Grienberger adapters. Its place and title evidence remain unknown/absent. 56 places assigned to eight fixed study regions, not dated sovereignties or modern countries. 275 items assessed geographically; three share a profile with incomplete place coverage. No new sources, authority disambiguation or membership changes."
+    },
+    "adapter_person_geography": {
+      "annotated_by": "Codex deterministic per-adapter metadata analysis requested by author; existing identities and region assignments preserved",
+      "annotation_when": "2026-11-26",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/adapter_person_geography_scheme_2026-11-26.json#/author_request",
+      "sources": [
+        "scripts/inputs/adapter_person_geography_scheme_2026-11-26.json",
+        "scripts/inputs/adapter_person_geography_review_2026-11-26.json",
+        "scripts/inputs/adapter_geography_scheme_2026-11-26.json"
+      ],
+      "notes": "Pool existing adapter person_id links across joint profiles. 125 recorded name identities plus one author-requested unidentified Basel grouping; 315 adapter-item associations over 278 distinct items. Each item records a mapping; mapping coverage does not mean every person’s full geography is known. Two adapters have unassessed full extent because of s.l_1650. No new identity disambiguation, place inference or title evidence; joint-profile analysis unchanged."
     }
   }
 }

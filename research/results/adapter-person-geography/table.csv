@@ -1,0 +1,6 @@
+printed_in,extent_value,adapter_entities,adapter_entities_pct,adapter_item_associations,associations_pct,distinct_items,distinct_items_pct_of_278,selected_examples
+Single city,single_city,91,72.2,144,45.7,135,48.6,Johannes de Sacrobosco: Paris (1500–1538); Conrad Dasypodius: Strasbourg (1557–1572); Niccolò Tartaglia: Venice (1543–1586); Pierre Forcadel: Paris (1560–1566)
+Several cities in one region,single_region,16,12.7,62,19.7,59,21.2,Jan Pietersz Dou: Low Countries (1606–1701); Denis Henrion: France (1615–1685); Federico Commandino: Italy (1572–1619)
+Exactly two regions,two_regions,15,11.9,70,22.2,60,21.6,"Jean Magnien: France, German lands (1557–1627); Georges Fournier: England, France (1643–1665); Bartolomeo Zamberti: Italy, Swiss lands (1505–1537)"
+Three or more regions,three_plus_regions,2,1.6,24,7.6,24,8.6,"Claude-François Milliet Dechales: England, France, Low Countries, Swiss lands (1660–1703); André Tacquet: England, Italy, Low Countries (1654–1703)"
+Full geographical extent unassessed,unassessed,2,1.6,15,4.8,11,4.0,"Christopher Clavius: German lands, Italy (1574–1655); plus unknown-place s.l_1650; Christoph Grienberger: German lands, Italy (1629–1655); plus unknown-place s.l_1650"

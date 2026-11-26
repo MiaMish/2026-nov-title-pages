@@ -1,0 +1,53 @@
+{
+  "category_id": "adapter_person_print_extents",
+  "active_elements_items": 278,
+  "adapter_entities": 126,
+  "recorded_name_identities": 125,
+  "unidentified_groups": 1,
+  "adapter_item_associations": 315,
+  "entity_counts": {
+    "single_city": 91,
+    "two_regions": 15,
+    "single_region": 16,
+    "unassessed": 2,
+    "three_plus_regions": 2
+  },
+  "association_counts": {
+    "single_city": 144,
+    "two_regions": 70,
+    "single_region": 62,
+    "unassessed": 15,
+    "three_plus_regions": 24
+  },
+  "distinct_items_per_row": {
+    "single_city": 135,
+    "single_region": 59,
+    "two_regions": 60,
+    "three_plus_regions": 24,
+    "unassessed": 11
+  },
+  "row_item_memberships": 289,
+  "cross_row_item_ids": [
+    "Amsterdam_1618",
+    "Amsterdam_1634",
+    "Cambridge_1703",
+    "Geneva_1611",
+    "Geneva_1628",
+    "Graz_1636",
+    "London_1685a",
+    "London_1703",
+    "Lyon_1690",
+    "Paris_1682a",
+    "Strasbourg_1566"
+  ],
+  "input_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "0d3ff1ae98a09a8da3477168c7836bb2b2e978187c06702783f31430b1df28b0",
+    "dataset/data/persons.csv": "0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
+    "dataset/data/places.csv": "b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+    "dataset/data/item_places.csv": "4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
+    "dataset/data/classification_scheme.csv": "797078329b589cc05415a0635493a2c7a101ede172342380e0e671753da983a6",
+    "dataset/data/annotation_evidence.csv": "579797244dc52ebb91b92b42a895121596f1d4c26006a252f94ab04616180da0"
+  }
+}

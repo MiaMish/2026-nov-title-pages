@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-26 — separate per-adapter printing geography
+
+Added author-requested `adapter_person_print_extents`, pooling existing recorded adapter IDs across joint profiles. 125 recorded name identities plus one scoped unidentified Basel group; 315 adapter–item associations over 278 distinct active Elements items. Category stores a separate person-to-extent mapping on each item. Row-distinct counts overlap, and this is explicit in outputs/provenance. Same geography rules/map as joint-profile analysis, which remains unchanged. No new identities, relationships, place inferences, sources or memberships.
+
+## 2026-11-26 — author adapter assignments and geography revision
+
+Assigned Josias Rihel (?) to Strasbourg 1538/1559 and recorded the author-confirmed reimpression link. Assigned the two Basel Boethius 1546/1570 items one shared explicitly unidentified adapter grouping. Assigned only Rome_1629’s joint Clavius/Grienberger adapters to s.l_1650; its place stays unknown and its other metadata, title evidence and semantic readings stay unchanged. Frozen curation/snapshots preserved through a separate author-decision overlay. All 278 active Elements now have one of 120 profiles. Geography profiles/items: 89/141 one city, 15/56 one region, 14/65 two regions, 1/13 three-plus, 1/3 unassessed full extent. Known Rome places remain recorded; the incomplete shared profile is not evidence for a Rome printing of s.l_1650. Earlier assignments and exact instructions preserved.
+
+## 2026-11-26 — current adapter-profile printing geography
+
+Added author-requested `adapter_profile_print_extent` over 278 active Elements items. Explicitly retained joint profiles and approved mutually exclusive one-city / one-region / two-region / three-plus-region rules. Counts: 89/140, 15/56, 14/65, 1/13 profiles/items; four missing-profile items unassessed. Bundled all 119 profile inventories, 278 item assignments and the fixed 56-place/eight-region analytical map with methods/provenance. No individual identity merge, dated sovereignty reconstruction, new source or membership change. Agent-authored regional assignments remain reviewable.
+
 ## 2026-11-25 — explicit Commandino references
 
 Populated existing `has_commandino_reference` for 278 active Elements items: nine yes, 263 no, six unassessed. Broad scope follows the author-clarified Clavius policy, including own editions and accompanying works. Added nine exact evidence spans/links and nine person relationships to the existing Commandino identity. London_1661 concerns the accompanying Divisions treatise. Definitions, offsets, hashes, prior witnesses, subtypes and author request are bundled. No corpus membership or prior reading changed; individual readings await author review.

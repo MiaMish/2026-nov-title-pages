@@ -28,6 +28,10 @@ The author-requested Clavius extension populates the existing has_clavius_refere
 
 The author-requested Commandino extension populates has_commandino_reference over 278 active Elements items, using the same broad named-reference policy as Clavius: nine yes, 263 no, six unassessed. Cities: Pesaro 3 (1572 and two distinct 1619 items), London 2 (1620, 1661), Naples 2 (1679, 1702), Urbino 1 (1575), Oxford 1 (1701). London_1661 concerns an advertised accompanying Divisions treatise, not an assertion that its Elements text follows Commandino. References include own translation/commentary, commissioned/revised vernacularization and source-version claims. Each positive has literal evidence, Unicode offsets, text hash, prior witness and an evidence-backed relationship to the existing Federico Commandino person (four author_presenter, four source_author, one editor). Definitions, author request, screening method, subtypes and readings are in scripts/inputs/commandino_reference_scheme_2026-11-25.json and commandino_reference_review_2026-11-25.json. No new image inspection, transcription, corpus membership change or assignment outside active Elements. Individual agent interpretations and manuscript wording await author review.
 
+The author-requested adapter_profile_print_extent category covers the 278 active Elements items. After explicit author adapter assignments, 120 complete metadata profiles cover all 278 items, including joint profiles and one scoped unidentified Basel Boethius 1546/1570 group. Josias Rihel (?) is assigned to Strasbourg 1538 and 1559. Only the Rome_1629 joint adapters Christopher Clavius and Christoph Grienberger are assigned to s.l_1650; its printing place, date, selected title evidence and all title-page semantic readings are preserved. Counts for one city, multiple cities/one region, exactly two regions, three-plus regions and unassessed full extent are respectively 89/141, 15/56, 14/65, 1/13 and 1/3 profiles/items. The last profile includes Rome_1629 and Rome_1655 with known Rome places and s.l_1650 with unknown place; no location is inferred for s.l_1650. The original missing-profile inventory and author adjustments remain traceable. Author decisions are in scripts/inputs/adapter_profile_decisions_2026-11-26.json, fixed 56-place/eight-region analytical mapping in adapter_geography_scheme_2026-11-26.json, and all profile/item inventories in adapter_geography_review_2026-11-26.json. These study regions are neither modern countries nor dated sovereignties. No new source witness, identity disambiguation, corpus membership change or title-page semantic inheritance; agent-authored regional assignments remain reviewable.
+
+A separate author-requested adapter_person_print_extents extension pools existing adapter person_id associations across joint profiles for the same 278 active Elements items. It records a canonical JSON person-ID-to-extent mapping per item, using the unchanged fixed study regions and full-extent rules. There are 125 recorded name identities plus the one explicitly unidentified Basel group (126 adapter entities), 315 adapter-item associations and 278 distinct items. Counts by one city / several cities in one region / two regions / three-plus regions / unassessed full extent are 91/144/135, 16/62/59, 15/70/60, 2/24/24 and 2/15/11 (entities / associations / distinct items). Distinct items are deduplicated within rows but rows overlap: 289 row memberships over 278 items. Tacquet pools the joint Cambridge attribution and spans three regions; Dechales has 16 associated items. Clavius and Grienberger have incomplete full extent because s.l_1650’s place is unknown; no location is inferred. Mapping coverage 278/278 means recorded associations, not full geographical assessment for every individual. Definitions, exact inventories, task context and methods are in scripts/inputs/adapter_person_geography_scheme_2026-11-26.json and adapter_person_geography_review_2026-11-26.json. This does not modify the separate joint-profile category, existing identities, relationships, places, source evidence, membership or title-page semantic readings. No new name disambiguation is claimed.
+
 The separate tp_book_coverage_explicit feature assesses only the 278 active Elements items. It records title-leaf counts, numbered books or identified ranges actually advertised, independently of metadata elements_books and tp_selection. Full fifteen-book counts and numbered appended books qualify; volume numbers, proposition counts, unrelated books and generic all/remaining books do not. The author resolved the four initial interpretive ambiguities: Lyon_1557, Geneva_1610 and Uppsala_1642 are yes; Rome_1695 is no. Six absent/unusable title witnesses remain unassessed. Definitions and per-item evidence, offsets, hashes, prior witnesses and the author request are in scripts/inputs/book_coverage_scheme_2026-11-24.json and book_coverage_review_2026-11-24.json. No fresh image inspection or transcription was performed. No assignments are exported outside active Elements. This is a separate scoped extension, not an expansion of the original 23-category core review population.
 
 ## Transcriptions and segments
@@ -146,7 +150,7 @@ Primary key: `segment_id`.
 
 ### annotations.csv
 
-Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.
+Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.
 
 Primary key: `annotation_id`.
 
@@ -174,14 +178,14 @@ Primary key: `annotation_id`, `segment_id`.
 
 ### classification_scheme.csv
 
-Segmentation, semantic, historical and analysis-membership definitions.
+Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.
 
 Primary key: `category_id`.
 
 | Column | Definition |
 |---|---|
 | `category_id` | Identifier defined in classification_scheme.csv. |
-| `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership. |
+| `category_group` | segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, bibliographic_geography, or analysis_membership. |
 | `annotation_performed` | yes = an assessment or literal segment is recorded in the distributed tables; not_documented = no such record (not proof annotation never occurred). An unassessed placeholder is not a performed decision. |
 | `annotated_by` | Recoverable annotator, agent or computational process; uncertainty and mixed attribution are explicit. See annotation_provenance_reference. |
 | `annotation_when` | Documented annotation date/period, or not recovered. Snapshot dates are explicitly distinguished from annotation dates; no file modification times are used. |
@@ -204,7 +208,7 @@ Primary key: `category_id`.
 
 ### persons.csv
 
-Literal bibliographic name identities; authority disambiguation is incomplete.
+Literal bibliographic name identities and explicitly labelled anonymous grouping placeholders; authority disambiguation is incomplete.
 
 Primary key: `person_id`.
 

@@ -1246,11 +1246,11 @@
   "same_image_year_place_candidates": [],
   "relationship_direction_flags": [],
   "people": {
-    "literal_person_records": 371,
-    "associations": 897,
+    "literal_person_records": 372,
+    "associations": 902,
     "review_status": {
-      "unreviewed": 849,
-      "reviewed": 48
+      "unreviewed": 848,
+      "reviewed": 54
     },
     "qualified_name_labels": [
       "Conrad Dasypodius (?)",

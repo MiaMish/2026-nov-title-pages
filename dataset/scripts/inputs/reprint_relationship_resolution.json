@@ -1,8 +1,8 @@
 {
   "policy_reference": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
-  "original_directed_links": 91,
-  "candidate_pairs": 52,
-  "exported_links": 50,
+  "original_directed_links": 92,
+  "candidate_pairs": 53,
+  "exported_links": 51,
   "decisions": [
     {
       "item_ids": [
@@ -750,6 +750,21 @@
         "Utrecht_1647": 3
       },
       "meaning": "Direction chosen by metadata completeness, then item ID; no within-year chronology inferred."
+    },
+    {
+      "item_ids": [
+        "Strasbourg_1538",
+        "Strasbourg_1559"
+      ],
+      "original_directions": [
+        [
+          "Strasbourg_1559",
+          "Strasbourg_1538"
+        ]
+      ],
+      "outcome": "oriented_later_to_earlier",
+      "item_id": "Strasbourg_1559",
+      "earlier_item_id": "Strasbourg_1538"
     },
     {
       "item_ids": [

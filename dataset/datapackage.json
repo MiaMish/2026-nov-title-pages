@@ -4106,9 +4106,34 @@
       "hash": "sha256:13236dcb25f01dc31c80a2b9992971db0530939a6370c35609cd3a478c1fa0e7"
     },
     {
+      "path": "scripts/inputs/adapter_geography_review_2026-11-26.json",
+      "bytes": 135584,
+      "hash": "sha256:45564d5c3c15bc3133a995098ede199c6d0bb0832a8ea2a5d3bc3529ae6c9453"
+    },
+    {
+      "path": "scripts/inputs/adapter_geography_scheme_2026-11-26.json",
+      "bytes": 20962,
+      "hash": "sha256:dc4727973506579ffd31d930d5c9110dbeda8cc6e522afbe3a31a961949c701c"
+    },
+    {
+      "path": "scripts/inputs/adapter_person_geography_review_2026-11-26.json",
+      "bytes": 94455,
+      "hash": "sha256:b89753d3fe26319abb5d06e8230d36aeefb1bd428087b79f1bebbe0b4e036dc3"
+    },
+    {
+      "path": "scripts/inputs/adapter_person_geography_scheme_2026-11-26.json",
+      "bytes": 2959,
+      "hash": "sha256:12c2cdb7474d51644a172db0abd463065831439b101c28019957ddef40f11cb6"
+    },
+    {
+      "path": "scripts/inputs/adapter_profile_decisions_2026-11-26.json",
+      "bytes": 11886,
+      "hash": "sha256:3c2618c6265ce57b13f92d6fa8659238c3300490cd1b483550d0341ab088a3fb"
+    },
+    {
       "path": "scripts/inputs/annotation_provenance_2026-11-23.json",
-      "bytes": 12057,
-      "hash": "sha256:1f2e86c71b313cbfac829623ec92e526c255261c1be8839622563a61706681d3"
+      "bytes": 14891,
+      "hash": "sha256:217cb6db1d3a1f36ebfddeb2033f619f8b569a31c584685bef3c9ba3d1fd0820"
     },
     {
       "path": "scripts/inputs/annotation_task_prompts_2026-11-23.json",
@@ -4367,8 +4392,8 @@
     },
     {
       "path": "scripts/inputs/reprint_relationship_resolution.json",
-      "bytes": 19528,
-      "hash": "sha256:e7ef3ce069fe279de6f3e6fe0f3cbe104fd87778984933caa657850345a2aca3"
+      "bytes": 19865,
+      "hash": "sha256:8890f185815a85adfce40abd5f5bbf82952437686f295589b41ddd278b8d1aca"
     },
     {
       "path": "scripts/inputs/research_assistant_completion_2026-11-22.json",
@@ -4475,8 +4500,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Included bibliographic items; item is a neutral research unit.",
-      "bytes": 174464,
-      "hash": "sha256:63444ddbfe73595582e6a8ab08431059c29b76481076fb0baedfbfb457e7972d",
+      "bytes": 176174,
+      "hash": "sha256:c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
       "x-row-count": 805,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -4980,10 +5005,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 11901158,
-      "hash": "sha256:0f5d3bdd9129f473c1d1626bcfd850a6987ecae7a394f0b61cddc42a0204be92",
-      "x-row-count": 52102,
+      "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.",
+      "bytes": 12136172,
+      "hash": "sha256:0d3ff1ae98a09a8da3477168c7836bb2b2e978187c06702783f31430b1df28b0",
+      "x-row-count": 52658,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5139,10 +5164,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Segmentation, semantic, historical and analysis-membership definitions.",
-      "bytes": 133506,
-      "hash": "sha256:e2f838151cff3e61001c239f9485e9541acedbd256d7cfb26a403d47645f120c",
-      "x-row-count": 119,
+      "description": "Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.",
+      "bytes": 137104,
+      "hash": "sha256:797078329b589cc05415a0635493a2c7a101ede172342380e0e671753da983a6",
+      "x-row-count": 121,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5157,7 +5182,7 @@
           {
             "name": "category_group",
             "type": "string",
-            "description": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, or analysis_membership."
+            "description": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, bibliographic_geography, or analysis_membership."
           },
           {
             "name": "annotation_performed",
@@ -5304,10 +5329,10 @@
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "Literal bibliographic name identities; authority disambiguation is incomplete.",
-      "bytes": 44146,
-      "hash": "sha256:d8d8038cdec20e0ba3c903cd2ec7b1e89955f4634b661159680f2a76defaac2a",
-      "x-row-count": 371,
+      "description": "Literal bibliographic name identities and explicitly labelled anonymous grouping placeholders; authority disambiguation is incomplete.",
+      "bytes": 44550,
+      "hash": "sha256:0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
+      "x-row-count": 372,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5346,9 +5371,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Bibliographic person relationships and literal adapter-profile groupings.",
-      "bytes": 232205,
-      "hash": "sha256:3c5731ae44336847c68cb4ce6c5d05499583bdab9435b6e414f4dbbb2054f862",
-      "x-row-count": 897,
+      "bytes": 235099,
+      "hash": "sha256:15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
+      "x-row-count": 902,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

@@ -1,0 +1,57 @@
+place_id,place_name,region_id,rationale,region_label
+place_0197a97f9d431f70,Florence,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_03bfe07684b6406a,Osnabrück,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_081812eaf9a38dc5,Ansbach,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_081df5729dc041e1,Douai,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_09309c7f804d4a4d,Lübeck,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_0bc21329679fa59d,Urbino,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_1418bff78e91d842,Oxford,england,Study grouping of these English printing centres.,England
+place_161311082323ac87,Padua,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_2032f2f8767db8fe,Paris,france,Study grouping for these French printing centres; not a reconstruction of borders at each publication date.,France
+place_21c66f1c684fc2da,Graz,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_251e36de143906c0,Brussels,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_280264e0b0e25bce,Mainz,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_29f3c927ed57ab61,Vicenza,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_2c8d33366efcc63c,Cologne,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_2fd95429758cb7f6,London,england,Study grouping of these English printing centres.,England
+place_3205a9fac41f067f,Amsterdam,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_37df49a3fde81854,Ingolstadt,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_3a5487d85516b7c1,Pisa,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_4608f473a0459978,Würzburg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_4e671d402bbcff03,Geneva,swiss_lands,"Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705.",Swiss lands
+place_5616bd51e21a027c,Le Mans,france,Study grouping for these French printing centres; not a reconstruction of borders at each publication date.,France
+place_5832aef5a9f6a6d6,Siena,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_5ec75af2b4a32ba1,Lausanne,swiss_lands,"Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705.",Swiss lands
+place_700d623a8572392b,Milan,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_76fab3abc2227ee8,Wittenberg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_79b341254a4dd285,Uppsala,scandinavia,Broad northern study grouping; Uppsala is the sole active place in this grouping.,Scandinavia
+place_7a2b92ab2d5cd541,Leipzig,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_7e7af850ce55340f,Seville,iberia,Broad Iberian printing geography; active places in this grouping are the listed Spanish centres.,Iberia
+place_7ef484480d540b97,Arnhem,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_81810fa93421a129,Rotterdam,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_821aea3f9607c908,Augsburg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_825f96d5ecdb8021,Leiden,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_85ce38bbf244f11c,Alcala,iberia,Broad Iberian printing geography; active places in this grouping are the listed Spanish centres.,Iberia
+place_a155812d6814063c,Madrid,iberia,Broad Iberian printing geography; active places in this grouping are the listed Spanish centres.,Iberia
+place_a93158e39133612a,Leuven,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_aba4380f0cdf7c6a,Lyon,france,Study grouping for these French printing centres; not a reconstruction of borders at each publication date.,France
+place_acdf3ddcba1b64b2,Nuremberg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_b66f033c7a4bfb35,Vienna,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_c34fbc0dd3d6a57d,Pesaro,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_c8b7d7846a861227,Utrecht,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_cb44cf392744d165,Rome,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_ccfb0935d5defa3a,Strasbourg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_d0732809d104cc18,Bologna,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_d5b4a27282994fef,Kiel,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_d868fedaeb7e1799,Antwerp,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_d87bbba40456f5a5,Bamberg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_dff939d093a51d77,Frankfurt,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_e43f23901930a2d2,Ferrara,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_e7bd6fbd5ec64616,The Hague,low_countries,"Broad Low Countries printing geography; explicitly includes Douai as a fixed analytical assignment across the study, not a dated sovereignty claim.",Low Countries
+place_ecefe9ccdcebc6a0,Messina,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_ee8cb716aec4df76,Cambridge,england,Study grouping of these English printing centres.,England
+place_f4caef00e98759b2,Naples,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_f7b86edd31804c39,Hamburg,german_lands,"Fixed broad study grouping explicitly including Graz, Vienna and Strasbourg; not modern Germany, a linguistic census or a reconstruction of political borders.",German lands
+place_f97bdbdda419ba8d,Venice,italy,Broad Italian printing geography; does not imply political unity.,Italy
+place_faa311f00af54684,Rouen,france,Study grouping for these French printing centres; not a reconstruction of borders at each publication date.,France
+place_fb2cdf9a194b394a,Basel,swiss_lands,"Fixed study grouping of Basel, Geneva and Lausanne; no assertion of shared sovereignty throughout 1482–1705.",Swiss lands

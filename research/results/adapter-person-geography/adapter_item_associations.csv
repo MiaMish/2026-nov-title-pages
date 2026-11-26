@@ -1,0 +1,316 @@
+person_id,name,item_id,extent_value,source_reference
+person_0025e77e83e2428b,Marinus Neapolitanus,T4DFPF,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/T4DFPF
+person_006f509ccb86c2c6,Georges Fournier,Cambridge_1665,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cambridge_1665
+person_006f509ccb86c2c6,Georges Fournier,London_1654,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1654
+person_006f509ccb86c2c6,Georges Fournier,Paris_1643b,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1643b
+person_006f509ccb86c2c6,Georges Fournier,Paris_1644a,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1644a
+person_006f509ccb86c2c6,Georges Fournier,Paris_1654,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1654
+person_006f509ccb86c2c6,Georges Fournier,Paris_1654a,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1654a
+person_023f7b967d4d8a6f,John Dee,London_1570,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1570
+person_02ca05911f284d3e,Giovanni Alfonso Borelli,Pisa_1658,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pisa_1658
+person_02ca05911f284d3e,Giovanni Alfonso Borelli,Rome_1679,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1679
+person_02ca05911f284d3e,Giovanni Alfonso Borelli,Rome_1695,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1695
+person_03452bcec3878656,Jonas Moore,London_1680–81,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1680–81
+person_043f8936afcf60a1,Claude Richard,Antwerp_1645,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Antwerp_1645
+person_0474618bde4a90f9,Pietro Antonio Cataldi,8DP4C1,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/8DP4C1
+person_05916625ad89aca6,Johannes Scheubel,Augsburg_1555,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Augsburg_1555
+person_05916625ad89aca6,Johannes Scheubel,Basel_1550,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1550
+person_080ec56cc52e0940,Simon Marius,Ansbach_1610,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Ansbach_1610
+person_0a88876712cb1bac,Pedro Ambrosio Ondériz,Madrid_1585,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Madrid_1585
+person_0a92b0c321d9b269,Valentin Naboth,Cologne_1556,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1556
+person_1038704807ac0242,Frans van Schooten,Amsterdam_1662,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1662
+person_1038704807ac0242,Frans van Schooten,Leiden_1617,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1617
+person_1211fc058c933fcc,Isaac Barrow,Cambridge_1655,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cambridge_1655
+person_1211fc058c933fcc,Isaac Barrow,Cambridge_1657,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cambridge_1657
+person_1211fc058c933fcc,Isaac Barrow,London_1659,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1659
+person_1211fc058c933fcc,Isaac Barrow,London_1660,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1660
+person_1211fc058c933fcc,Isaac Barrow,London_1678,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1678
+person_1211fc058c933fcc,Isaac Barrow,London_1685,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1685
+person_1211fc058c933fcc,Isaac Barrow,London_1686,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1686
+person_1211fc058c933fcc,Isaac Barrow,London_1687,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1687
+person_1211fc058c933fcc,Isaac Barrow,London_1705,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1705
+person_1211fc058c933fcc,Isaac Barrow,Osnabrück_1676,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Osnabrück_1676
+person_1331c45456c9289f,Giovanni Ricci,Bologna_1651,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bologna_1651
+person_1331c45456c9289f,Giovanni Ricci,Bologna_1651a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bologna_1651a
+person_1331c45456c9289f,Giovanni Ricci,Bologna_1686,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bologna_1686
+person_161ddc73b2d2826e,John Leeke,London_1661,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1661
+person_175dc400d01612fc,Florimond du Puy,Paris_1612,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1612
+person_17cb8bed2779eb92,Luca Pacioli,Venice_1509,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1509
+person_183f302ebb28fb04,Anton Ernst Burckhard von Pirckenstein,Lübeck_and_Frankfurt_1699,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lübeck_and_Frankfurt_1699
+person_183f302ebb28fb04,Anton Ernst Burckhard von Pirckenstein,Vienna_1694,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Vienna_1694
+person_1b7bca992ac9e7c1,Joannes Sthen,Wittenberg_1564,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Wittenberg_1564
+person_1ba8fb6fc81cc791,D. Joanni Franciso Polo,Bologna_1684,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bologna_1684
+person_1ec4284c6cd074e9,Albrecht Dürer,JTZKPV,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/JTZKPV
+person_1ff63b1e9927602a,Guiseppe Auria,Rome_1591,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1591
+person_1ff63b1e9927602a,Guiseppe Auria,Rome_1609,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1609
+person_209c19fc1ede4a4b,Johannes Vögelin,TTORPR,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/TTORPR
+person_2170937744cb15cd,Pedro Ciruelo,70Q8M8,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/70Q8M8
+person_22c4c56f2728b195,Claas Janszen Vooght,Amsterdam_1695,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1695
+person_2642ad4a63559af4,Nasir al-Din al-Tusi,Rome_1594,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1594
+person_2ba53ab1a42cb1c0,Christoph Grienberger,Graz_1636,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Graz_1636
+person_2ba53ab1a42cb1c0,Christoph Grienberger,Rome_1629,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1629
+person_2ba53ab1a42cb1c0,Christoph Grienberger,Rome_1655,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1655
+person_2ba53ab1a42cb1c0,Christoph Grienberger,s.l_1650,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/s.l_1650
+person_2f9eb7c03ae61e61,Gemma Frisius,ZNLALU,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/ZNLALU
+person_38a65e246e1e8824,Charles Malapert de Mons,Douai_1620,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Douai_1620
+person_38a65e246e1e8824,Charles Malapert de Mons,Douai_1625,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Douai_1625
+person_38a65e246e1e8824,Charles Malapert de Mons,Douai_1633,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Douai_1633
+person_3db93f24e8f469c6,Leonardo Fioravanti,Naples_1679,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Naples_1679
+person_42a26b8a7912260c,Josias Rihel (?),Strasbourg_1538,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1538
+person_42a26b8a7912260c,Josias Rihel (?),Strasbourg_1559,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1559
+person_436a784545cc1976,Honorat de Meynier,Paris_1624,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1624
+person_436a784545cc1976,Honorat de Meynier,Paris_1652,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1652
+person_44fec511128bbb7d,Ignazio Danti,Florence_1573,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Florence_1573
+person_474b0945d65fe662,Henry Briggs,London_1620,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1620
+person_486ae9061dfdb50d,George Serle,London_1661,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1661
+person_49261ee23e6abba5,Claude Clerselier,Paris_1682a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1682a
+person_49f52ef2354a4787,André Tacquet,Amsterdam_1683,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1683
+person_49f52ef2354a4787,André Tacquet,Amsterdam_1701b,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1701b
+person_49f52ef2354a4787,André Tacquet,Antwerp_1654,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Antwerp_1654
+person_49f52ef2354a4787,André Tacquet,Antwerp_1665,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Antwerp_1665
+person_49f52ef2354a4787,André Tacquet,Antwerp_1672,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Antwerp_1672
+person_49f52ef2354a4787,André Tacquet,Cambridge_1703,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cambridge_1703
+person_49f52ef2354a4787,André Tacquet,Padua_1694,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Padua_1694
+person_49f52ef2354a4787,André Tacquet,WWE4ON,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/WWE4ON
+person_4b69d8c4536d8c12,Pierre de Montdoré,Paris_1551a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1551a
+person_4b69d8c4536d8c12,Pierre de Montdoré,Paris_1552,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1552
+person_4ca23ad06fd2a65a,Claude Hardy,Paris_1625,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1625
+person_4e813f5e5c7b8dca,Ambrosius Lacher,Frankfurt_1506,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Frankfurt_1506
+person_50caecb58b49f900,Martinus Erici Gestrinius,Uppsala_1642,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Uppsala_1642
+person_513581cda04bb8ad,Amatus Varcin,Lyon_1690,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1690
+person_52055edf9eaa09ed,Sebastián Fernández de Medrano,Brussels_1688,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Brussels_1688
+person_52055edf9eaa09ed,Sebastián Fernández de Medrano,Brussels_1701,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Brussels_1701
+person_5277bab7369766d1,Leonardo Achati,Vicenza_1491,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Vicenza_1491
+person_536eecf07888b54f,Christian Herlin,Basel_1537,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1537
+person_536eecf07888b54f,Christian Herlin,Basel_1546,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1546
+person_536eecf07888b54f,Christian Herlin,Basel_1558,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1558
+person_536eecf07888b54f,Christian Herlin,Strasbourg_1566,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1566
+person_53bf141259e75f2c,Niccolò Tartaglia,Venice_1543,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1543
+person_53bf141259e75f2c,Niccolò Tartaglia,Venice_1565,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1565
+person_53bf141259e75f2c,Niccolò Tartaglia,Venice_1569,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1569
+person_53bf141259e75f2c,Niccolò Tartaglia,Venice_1585,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1585
+person_53bf141259e75f2c,Niccolò Tartaglia,Venice_1586,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1586
+person_5682224260ddec10,Pietro Paolo Caravaggi,Milan_1671,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Milan_1671
+person_5682224260ddec10,Pietro Paolo Caravaggi,Milan_1702,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Milan_1702
+person_578cb0634c7ac4e4,Antonio Possevino,Cologne_1607a,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1607a
+person_578cb0634c7ac4e4,Antonio Possevino,Venice_1603,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1603
+person_593b8eca1c0730e5,Christoffer Dybvad,Arnhem_1603,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Arnhem_1603
+person_593b8eca1c0730e5,Christoffer Dybvad,Arnhem_1605,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Arnhem_1605
+person_593b8eca1c0730e5,Christoffer Dybvad,Arnhem_1605a,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Arnhem_1605a
+person_593b8eca1c0730e5,Christoffer Dybvad,Lyon_1603,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1603
+person_5949e6bad6d0be99,Gilles François Gottignies,ZQA6JR,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/ZQA6JR
+person_5b47b806c7823b0c,Antonio de Nájera,Madrid_1665,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Madrid_1665
+person_5e072252dd7c4b35,Pierre Le Mardelé,Lyon_1645,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1645
+person_5e072252dd7c4b35,Pierre Le Mardelé,Lyon_1646,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1646
+person_5e072252dd7c4b35,Pierre Le Mardelé,Paris_1622,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1622
+person_5e072252dd7c4b35,Pierre Le Mardelé,Paris_1632a,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1632a
+person_5e6924890af4bc1f,Johann Alexander Brassicanus,TTORPR,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/TTORPR
+person_5ea16f1dd2b7cd0c,Vitale Giordano da Bitonto,Rome_1680,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1680
+person_5ebe3c489afea10b,John Keill,Oxford_1701,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Oxford_1701
+person_6212974ae0d32afc,Jean Prestet,Paris_1675,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1675
+person_647e29c1531b9ffd,Thomas Rudd,London_1651,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1651
+person_6781c40d25940b6a,Marin Mersenne (?),Paris_1626a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1626a
+person_6b4034040d02b135,Simon Grynaeus,Basel_1533,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1533
+person_6d8e08c37218e10c,Jacobo Kresa,Brussels_1689,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Brussels_1689
+person_6ea7af957667ac19,Johann Lanz,Bologna_1629,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bologna_1629
+person_6ea7af957667ac19,Johann Lanz,Ingolstadt_1617,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Ingolstadt_1617
+person_7220a77cfbe73289,Unidentified adapter (Basel Boethius 1546/1570),Basel_1546a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1546a
+person_7220a77cfbe73289,Unidentified adapter (Basel Boethius 1546/1570),Basel_1570,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1570
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1500,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1500
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1507,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1507
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1511,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1511
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1516a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1516a
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1527,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1527
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1531,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1531
+person_726127e14d410495,Johannes de Sacrobosco,Paris_1538,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1538
+person_7c71e75c1623e705,Jean Magnien,Cologne_1564,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1564
+person_7c71e75c1623e705,Jean Magnien,Cologne_1580,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1580
+person_7c71e75c1623e705,Jean Magnien,Cologne_1587,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1587
+person_7c71e75c1623e705,Jean Magnien,Cologne_1600,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1600
+person_7c71e75c1623e705,Jean Magnien,Cologne_1607,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1607
+person_7c71e75c1623e705,Jean Magnien,Cologne_1627,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1627
+person_7c71e75c1623e705,Jean Magnien,Paris_1557,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1557
+person_7c71e75c1623e705,Jean Magnien,Paris_1558,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1558
+person_7c71e75c1623e705,Jean Magnien,Paris_1573,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1573
+person_7c71e75c1623e705,Jean Magnien,Paris_1598,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1598
+person_7f20f749ab83db30,Caterino Doino,Ferrara_1628,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Ferrara_1628
+person_7f20f749ab83db30,Caterino Doino,Venice_1641,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1641
+person_7f20f749ab83db30,Caterino Doino,Venice_1647,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1647
+person_8119adeac4a42b9e,Georg Joachim Rhäticus,Leipzig_1549,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leipzig_1549
+person_81d07a9e7243110a,Jacobus Honoratus Durandus,Graz_1636,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Graz_1636
+person_85adbc27b58fc073,William Whiston,Cambridge_1703,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cambridge_1703
+person_881cd45e9a5c0b39,Gaspar Schott,Bamberg_1677,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Bamberg_1677
+person_881cd45e9a5c0b39,Gaspar Schott,Frankfurt_1674,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Frankfurt_1674
+person_881cd45e9a5c0b39,Gaspar Schott,Würzburg_1661,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Würzburg_1661
+person_8897745856e39b92,Denis Henrion,Paris_1615,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1615
+person_8897745856e39b92,Denis Henrion,Paris_1621,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1621
+person_8897745856e39b92,Denis Henrion,Paris_1623,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1623
+person_8897745856e39b92,Denis Henrion,Paris_1630,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1630
+person_8897745856e39b92,Denis Henrion,Paris_1631,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1631
+person_8897745856e39b92,Denis Henrion,Paris_1632,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1632
+person_8897745856e39b92,Denis Henrion,Rouen_1649,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rouen_1649
+person_8897745856e39b92,Denis Henrion,Rouen_1676,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rouen_1676
+person_8897745856e39b92,Denis Henrion,Rouen_and_Paris_1677,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rouen_and_Paris_1677
+person_8897745856e39b92,Denis Henrion,Rouen_and_Paris_1683,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rouen_and_Paris_1683
+person_8897745856e39b92,Denis Henrion,Rouen_and_Paris_1685,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rouen_and_Paris_1685
+person_9879ca6fb6374cf6,Pierre de la Ramée,Paris_1545,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1545
+person_9879ca6fb6374cf6,Pierre de la Ramée,Paris_1549,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1549
+person_9879ca6fb6374cf6,Pierre de la Ramée,Paris_1558a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1558a
+person_9d90490071497eb5,Jean de Tournes,Geneva_1611,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Geneva_1611
+person_9d90490071497eb5,Jean de Tournes,Geneva_1628,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Geneva_1628
+person_9dd939da86b42cfc,Henry Billingsley,London_1570,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1570
+person_9e5465f0ae46cd0f,François de Foix-Candale,Cologne_1602,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1602
+person_9e5465f0ae46cd0f,François de Foix-Candale,Paris_1566,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1566
+person_9e5465f0ae46cd0f,François de Foix-Candale,Paris_1578,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1578
+person_9e5465f0ae46cd0f,François de Foix-Candale,Paris_1602,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1602
+person_9ed8ddfd364d5841,Juan de la Rocha,Madrid_1665,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Madrid_1665
+person_a0ae96b3d0fb211c,Joachim Kammermeister,Leipzig_1549,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leipzig_1549
+person_a0ae96b3d0fb211c,Joachim Kammermeister,Leipzig_1577,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leipzig_1577
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1557,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1557
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1564,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1564
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1564a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1564a
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1564b,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1564b
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1566,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1566
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1570,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1570
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1570a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1570a
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1571,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1571
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1571a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1571a
+person_a6e287294b913e0d,Conrad Dasypodius,Strasbourg_1572,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1572
+person_a715b60e20a361ad,Porpora,Naples_1702,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Naples_1702
+person_a887d94f17ff3231,Jacob Willemsz,Amsterdam_1660,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1660
+person_a887d94f17ff3231,Jacob Willemsz,Hamburg_1633,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Hamburg_1633
+person_a887d94f17ff3231,Jacob Willemsz,Hamburg_1638,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Hamburg_1638
+person_a891a8331a828131,Samuel Reyher,Kiel_Hamburg_and_Leipzig_1697,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Kiel_Hamburg_and_Leipzig_1697
+person_a891a8331a828131,Samuel Reyher,Kiel_and_Leipzig_1699,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Kiel_and_Leipzig_1699
+person_ab48841d020c7e80,Pierre Bourdín,Paris_1643,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1643
+person_ae1ad648cf5c694b,Jacques-Alexandre Le Tenneur,Paris_1640,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1640
+person_aed756f3492c9333,Pierre Hérigone,Paris_1634,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1634
+person_aed756f3492c9333,Pierre Hérigone,Paris_1639,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1639
+person_aed756f3492c9333,Pierre Hérigone,Paris_1644,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1644
+person_aed756f3492c9333,Pierre Hérigone,Paris_1644b,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1644b
+person_af851c38a8082422,Bartolomeo Zamberti,GY5QLD,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/GY5QLD
+person_af851c38a8082422,Bartolomeo Zamberti,Venice_1505,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1505
+person_af851c38a8082422,Bartolomeo Zamberti,Venice_1510,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1510
+person_b0b98a93400a30a0,Jean de la Pène,Leiden_1599,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1599
+person_b0b98a93400a30a0,Jean de la Pène,Paris_1557a,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1557a
+person_b0b98a93400a30a0,Jean de la Pène,Paris_1557b,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1557b
+person_b0b98a93400a30a0,Jean de la Pène,Paris_1604,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1604
+person_b6c22f1b35c7716a,Jean Errard,Paris_1598a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1598a
+person_b6c22f1b35c7716a,Jean Errard,Paris_1605,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1605
+person_b6c22f1b35c7716a,Jean Errard,Paris_1629,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1629
+person_b6f77e32514423ea,Lucas Brunn,Nuremberg_1625,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Nuremberg_1625
+person_bc09c2034b5274fc,Rodorigo de Zamorano,Seville_1576,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Seville_1576
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1616,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1616
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1618,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1618
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1626,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1626
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1634,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1634
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1700b,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1700b
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Amsterdam_1701,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1701
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Leiden_1606,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1606
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Leiden_1607,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1607
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Rotterdam_1632,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rotterdam_1632
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Rotterdam_1647,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rotterdam_1647
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Rotterdam_1661,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rotterdam_1661
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Rotterdam_1681,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rotterdam_1681
+person_bdb80c88e192e4d9,Jan Pietersz Dou,Utrecht_1647,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Utrecht_1647
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Amsterdam_1700,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1700
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lausanne_1683,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lausanne_1683
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,London_1685a,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1685a
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,London_1696,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1696
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,London_1703,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1703
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lyon_1660,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1660
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lyon_1672,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1672
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lyon_1674,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1674
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lyon_1675,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1675
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Lyon_1690,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1690
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Oxford_1685,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Oxford_1685
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Oxford_London_1700,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Oxford_London_1700
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Paris_1677a,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1677a
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Paris_1682,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1682
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Paris_1683,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1683
+person_bdefa64e7e440dcb,Claude-François Milliet Dechales,Paris_1690,three_plus_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1690
+person_c07e8a6ba9d5c127,David Gregory,Oxford_1703,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Oxford_1703
+person_c3608b48b9b4eead,Christian Melder,Leiden_and_Amsterdam_1673,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_and_Amsterdam_1673
+person_c4c4019e4cb20a6a,Jacques Rohault,Paris_1682a,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1682a
+person_c4c4019e4cb20a6a,Jacques Rohault,The_Hague_1690,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/The_Hague_1690
+person_c5a69d414cf43249,Angelo Caiani,Rome_1545,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1545
+person_c5a69d414cf43249,Angelo Caiani,Rome_1545a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1545a
+person_c83614db19de1b3b,Sebastian Curtius,Amsterdam_1618,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1618
+person_c83614db19de1b3b,Sebastian Curtius,Amsterdam_1634,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1634
+person_ca1ff0c9662dda94,Francesco Maurolico,Messina_1558,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Messina_1558
+person_ca1ff0c9662dda94,Francesco Maurolico,Venice_1575,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1575
+person_cbcd7c40c364a570,Moritz Valentin Steinmetz,Leipzig_1577,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leipzig_1577
+person_cc6338e1e6a499f5,Joachim Camerarius,JTZKPV,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/JTZKPV
+person_cfebdf2d3a122b76,Wilhelm Xylander,Basel_1562,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Basel_1562
+person_d1fc6c755facb813,Giorgio Valla,IC4Y79,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/IC4Y79
+person_d1fc6c755facb813,Giorgio Valla,Venice_1498a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1498a
+person_d6e800899092f6d1,Thomas Bradwardine,70Q8M8,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/70Q8M8
+person_d8f27f832ac017a2,Christopher Clavius,Cologne_1591,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1591
+person_d8f27f832ac017a2,Christopher Clavius,Frankfurt_1607,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Frankfurt_1607
+person_d8f27f832ac017a2,Christopher Clavius,Frankfurt_1654,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Frankfurt_1654
+person_d8f27f832ac017a2,Christopher Clavius,Graz_1636,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Graz_1636
+person_d8f27f832ac017a2,Christopher Clavius,Mainz_1611_1612,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Mainz_1611_1612
+person_d8f27f832ac017a2,Christopher Clavius,Rome_1574,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1574
+person_d8f27f832ac017a2,Christopher Clavius,Rome_1589,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1589
+person_d8f27f832ac017a2,Christopher Clavius,Rome_1603,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1603
+person_d8f27f832ac017a2,Christopher Clavius,Rome_1629,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1629
+person_d8f27f832ac017a2,Christopher Clavius,Rome_1655,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Rome_1655
+person_d8f27f832ac017a2,Christopher Clavius,s.l_1650,unassessed,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/s.l_1650
+person_d909cd325ca4e1fe,Roland Fréart,Le_Mans_1663,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Le_Mans_1663
+person_daed339770d41d4d,Conrad Dasypodius (?),Strasbourg_1599,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Strasbourg_1599
+person_dbd8fcd23368f033,Marin Mersenne,Paris_1644c,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1644c
+person_dbda45d5ecc59e24,Didier Dounot,Paris_1609,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1609
+person_dbda45d5ecc59e24,Didier Dounot,Paris_1610,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1610
+person_dbda45d5ecc59e24,Didier Dounot,Paris_1613,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1613
+person_dc1c8b60cead8846,Erhard Ratdolt,Venice_1482,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Venice_1482
+person_dcbb7896f61fc399,Edmund Scarburgh,Oxford_1705,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Oxford_1705
+person_df8c27694379d2fa,Jacques Lefèvre d'Étaples,Paris_1516,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1516
+person_e0775d93cde364d4,Vincenzio Viviani,Florence_1690,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Florence_1690
+person_e1263869f089f463,Elias Astorinus,Naples_1701,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Naples_1701
+person_e1263869f089f463,Elias Astorinus,Siena_1691,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Siena_1691
+person_e583790def9891f3,Marcus Meibom,Amsterdam_1652,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1652
+person_e752467248d660a4,Federico Commandino,Pesaro_1572,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pesaro_1572
+person_e752467248d660a4,Federico Commandino,Pesaro_1619,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pesaro_1619
+person_e752467248d660a4,Federico Commandino,Pesaro_1619a,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pesaro_1619a
+person_e752467248d660a4,Federico Commandino,Urbino_1575,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Urbino_1575
+person_eabc4dc564634a2f,Ambrosius Rhode,Wittenberg_1609,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Wittenberg_1609
+person_eabc4dc564634a2f,Ambrosius Rhode,Wittenberg_1634,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Wittenberg_1634
+person_eabc4dc564634a2f,Ambrosius Rhode,Wittenberg_1661,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Wittenberg_1661
+person_ec0af3387e8536c2,Bernard Lamy,Paris_1685,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1685
+person_edec710e3ffdc4cf,Valerio Spacciuoli,Pesaro_1619,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pesaro_1619
+person_edec710e3ffdc4cf,Valerio Spacciuoli,Pesaro_1619a,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Pesaro_1619a
+person_edec710e3ffdc4cf,Valerio Spacciuoli,Urbino_1575,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Urbino_1575
+person_f085e71de8772993,Luis Carducci,Alcala_1637,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Alcala_1637
+person_f1aadefc0d719f7d,Jacques Ozanam,Amsterdam_1697,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1697
+person_f1aadefc0d719f7d,Jacques Ozanam,Paris_1693,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1693
+person_f1aadefc0d719f7d,Jacques Ozanam,Paris_1697,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1697
+person_f2a7a6313328c944,Pierre Forcadel,Paris_1564,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1564
+person_f2a7a6313328c944,Pierre Forcadel,Paris_1565,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1565
+person_f2a7a6313328c944,Pierre Forcadel,Paris_1566a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1566a
+person_f2a7a6313328c944,Pierre Forcadel,Paris_1566b,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1566b
+person_f2a7a6313328c944,Pierre Forcadel,ZNLALU,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/ZNLALU
+person_f2cb5f69ddcefed7,Honoré Fabri,Lyon_1669,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1669
+person_f4cd89c52bf7b404,Henrick Coets,Amsterdam_1702,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Amsterdam_1702
+person_f4cd89c52bf7b404,Henrick Coets,Leiden_1691,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1691
+person_f4cd89c52bf7b404,Henrick Coets,Leiden_1692,single_region,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Leiden_1692
+person_f4f1aacd9ac76df7,Antoine Arnauld,Paris_1667,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1667
+person_f775c8cc959c94c9,Reeve Williams,London_1685a,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1685a
+person_f775c8cc959c94c9,Reeve Williams,London_1703,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/London_1703
+person_f8f7c7f9bf892a02,Jacques Peletier,Geneva_1610,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Geneva_1610
+person_f8f7c7f9bf892a02,Jacques Peletier,Geneva_1611,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Geneva_1611
+person_f8f7c7f9bf892a02,Jacques Peletier,Geneva_1628,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Geneva_1628
+person_f8f7c7f9bf892a02,Jacques Peletier,Lyon_1557,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Lyon_1557
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1564,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1564
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1580,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1580
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1587,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1587
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1600,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1600
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1607,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1607
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1612,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1612
+person_f95849e0d20d4f65,Étienne Gracile,Cologne_1627,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Cologne_1627
+person_f95849e0d20d4f65,Étienne Gracile,Paris_1557,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1557
+person_f95849e0d20d4f65,Étienne Gracile,Paris_1558,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1558
+person_f95849e0d20d4f65,Étienne Gracile,Paris_1573,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1573
+person_f95849e0d20d4f65,Étienne Gracile,Paris_1598,two_regions,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1598
+person_fa30fa15f9eb7b3f,Oronce Finé,Paris_1536,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1536
+person_fa30fa15f9eb7b3f,Oronce Finé,Paris_1544,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1544
+person_fa30fa15f9eb7b3f,Oronce Finé,Paris_1551,single_city,scripts/inputs/adapter_person_geography_review_2026-11-26.json#/items/Paris_1551

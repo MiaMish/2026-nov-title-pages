@@ -17,6 +17,10 @@ from clavius_following import CID as CLAVIUS_CID, validate as validate_clavius_f
 
 from commandino_reference import validate as validate_commandino_reference
 
+from adapter_geography import CID as ADAPTER_GEOGRAPHY_CID, validate as validate_adapter_geography
+
+from adapter_person_geography import CID as ADAPTER_PERSON_CID, validate as validate_adapter_person_geography
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -333,7 +337,7 @@ def main():
             require(local_path(row["transcription_path"]).read_text() == review["transcription"] + "\n", "Source-based transcription correction not applied")
         if row["title_page_status"] == "absent" or not row["transcription_path"]:
             require(not any(r["item_id"] == row["item_id"] for r in data["segments"]), "Segments exported without title-page text")
-            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] != "elements_inclusion_basis" and not (r["category_id"] in {BOOK_COVERAGE_CID, CLAVIUS_CID, "has_clavius_reference", "has_commandino_reference"} and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
+            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] not in {"elements_inclusion_basis", ADAPTER_GEOGRAPHY_CID, ADAPTER_PERSON_CID} and not (r["category_id"] in {BOOK_COVERAGE_CID, CLAVIUS_CID, "has_clavius_reference", "has_commandino_reference"} and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
         for field in ["image_path", "transcription_path"]:
             if row[field]:
                 require(local_path(row[field]).is_file(), "Missing media file: " + row[field])
@@ -404,6 +408,8 @@ def main():
     validate_clavius_following(ROOT, data)
     validate_clavius_reference(ROOT, data)
     validate_commandino_reference(ROOT, data)
+    validate_adapter_geography(ROOT, data)
+    validate_adapter_person_geography(ROOT, data)
     # Check author-promoted visual readings against their exact population and provenance.
     illustration = json.loads((ROOT / "scripts/inputs/illustration_review_2026-11-23.json").read_text())
     held_visual = set(json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())["item_ids"])

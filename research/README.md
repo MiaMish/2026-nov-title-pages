@@ -76,3 +76,11 @@ The [traceable inventory](results/clavius-following/README.md) records 13 explic
 ## Explicit Commandino references
 
 The [traceable Commandino inventory](results/commandino-reference/README.md) applies the same author-requested broad reference policy to the 278 active Elements items: nine explicit references across five cities, including one accompanying-work reference. Readings and evidence-backed person links are deliberately promoted to the release; individual interpretations await author review. Rebuild with `python3 research/scripts/build_commandino_reference.py`.
+
+## Current adapter-profile printing geography
+
+The [current replacement table](results/adapter-geography/README.md) uses 278 active Elements items and 120 metadata adapter profiles after explicit author assignments, preserving joint strings and a scoped unidentified Basel group. The full extent of one three-item profile remains unassessed because s.l_1650 has no printing place. At the author’s explicit request, fixed study-region mappings, profile/item classifications and methods are promoted to the release as the separate `adapter_profile_print_extent` feature. Rebuild with `python3 research/scripts/build_adapter_geography.py`.
+
+## Printing geography by recorded adapter
+
+The [separate per-adapter analysis](results/adapter-person-geography/README.md) pools joint-profile credits by existing person ID: 125 recorded name identities plus one scoped unidentified group, 315 adapter–item associations over 278 distinct active Elements items. Outputs show overlapping row-distinct counts explicitly. The author-requested mapping category and methods are deliberately promoted to the dataset; the joint-profile table is preserved. Rebuild with `python3 research/scripts/build_adapter_person_geography.py`.

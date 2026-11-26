@@ -23,6 +23,10 @@ from clavius_following import add_scheme as add_clavius_scheme, add_readings as 
 
 from commandino_reference import add_scheme as add_commandino_scheme, add_readings as add_commandino_readings
 
+from adapter_geography import add_scheme as add_adapter_geography_scheme, add_readings as add_adapter_geography
+
+from adapter_person_geography import add_scheme as add_adapter_person_scheme, add_readings as add_adapter_person_geography
+
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = "scripts/inputs/research_inputs.json"
 
@@ -144,6 +148,7 @@ def build(args):
     comparison = json.loads((ROOT / "scripts/inputs/source_comparison.json").read_text())
     upstream = json.loads((ROOT / "scripts/inputs/upstream_assistant_commit_675d6cd.json").read_text())
     metadata_corrections = json.loads((ROOT / "scripts/inputs/metadata_corrections.json").read_text())["items"]
+    adapter_overrides = json.loads((ROOT / "scripts/inputs/adapter_profile_decisions_2026-11-26.json").read_text())["item_overrides"]
     ustc_verification = json.loads((ROOT / "scripts/inputs/ustc_verification.json").read_text())["items"]
     approved_scheme = json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())
     semantic_review = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
@@ -230,6 +235,8 @@ def build(args):
     add_book_coverage_scheme(ROOT, category)
     add_clavius_scheme(ROOT, category)
     add_commandino_scheme(ROOT, category)
+    add_adapter_geography_scheme(ROOT, category)
+    add_adapter_person_scheme(ROOT, category)
     category("reviewed_wording", "segmentation", "Source-reviewed wording", "Exact supporting wording for an approved item-level semantic interpretation.", "text", rule="Only literal spans from an identified, inspected matching title leaf; interpretation recorded separately.")
     category("contributor_role_wording", "segmentation", "Advertised contributor role wording", "Printed attribution or role wording; interpretation and limits recorded in item_reviews.json.", "text", rule="Visual reading of the identified title leaf, with exact transcription offsets; not external person authority disambiguation.")
     category("research_inclusion_rationale", "source_reviewed", "Research inclusion rationale", "Source-backed reason for retaining a mathematical research item, distinct from a final Elements/other category judgment.", "text", rule="Item-specific title reading in scripts/inputs/item_reviews.json; no catalogue-exception inference from an absent tag.")
@@ -265,7 +272,12 @@ def build(args):
             continue
         # Bibliographic identity corrections are explicit overlays, never edits
         # to the retained selected-input snapshot.
-        row = {**row, **curation["item_decisions"].get(key, {}).get("metadata", {})}
+        base_decision = curation["item_decisions"].get(key, {})
+        adapter_override = adapter_overrides.get(key, {})
+        decision = {**base_decision, **adapter_override}
+        if base_decision.get("metadata") or adapter_override.get("metadata"):
+            decision["metadata"] = {**base_decision.get("metadata", {}), **adapter_override.get("metadata", {})}
+        row = {**row, **decision.get("metadata", {})}
         dates = re.findall(r"\d{4}", row["year"])
         date_decision = curation["date_decisions"].get(key)
         if date_decision:
@@ -278,7 +290,6 @@ def build(args):
         representative = snapshot["representative_content"].get(key, {})
         is_elements = representative.get("is_metadata_elements_representative") == "True" if representative else key in snapshot["elements"]
         coverage = representative.get("elements_books", "") if is_elements and representative else snapshot["elements"].get(key, {}).get("elements_books", "")
-        decision = curation["item_decisions"].get(key, {})
         if "bibliographic_category" in decision:
             is_elements = decision["bibliographic_category"] == "Elements"
         if "elements_books" in decision:
@@ -345,14 +356,21 @@ def build(args):
             annotation(key, "jesuit_marked", value, "derived_union", ref("ecology", key))
 
         raw_people = row["author_or_editor"].strip()
-        metadata_reference = "scripts/inputs/curation.json#/item_decisions/" + key if decision.get("metadata") else ref("items", key)
+        metadata_reference = "scripts/inputs/curation.json#/item_decisions/" + key if base_decision.get("metadata") else ref("items", key)
+        adapter_reference = decision.get("adapter_decision_reference", metadata_reference)
         profile = ident("profile", raw_people) if raw_people else ""
         for name in dict.fromkeys(s.strip() for s in re.split(r"\s*(?:,|;|\band\b|\bet\b|&)\s*", raw_people) if s.strip()):
             pid = ident("person", unicodedata.normalize("NFC", name))
-            persons[pid] = dict(person_id=pid, preferred_name=name, identification_note="Literal source-corrected bibliographic name; authority disambiguation not established." if "author_or_editor" in decision.get("metadata", {}) else "Literal frozen bibliographic name; authority disambiguation not established.")
+            identity_note = ("Literal source-corrected bibliographic name; authority disambiguation not established."
+                             if "author_or_editor" in decision.get("metadata", {}) else
+                             "Literal frozen bibliographic name; authority disambiguation not established.")
+            if decision.get("adapter_decision_reference") and pid in persons:
+                identity_note = persons[pid]["identification_note"]
+            persons[pid] = dict(person_id=pid, preferred_name=name,
+                                identification_note=decision.get("adapter_identity_note", identity_note))
             tables["item_persons"].append(dict(item_id=key, person_id=pid, relationship_type="adapter", name_as_recorded=name,
                                                role_as_recorded="", adapter_profile_id=profile, adapter_profile_label=raw_people,
-                                               evidence_segment_id="", source_reference=metadata_reference, review_status="unreviewed", notes="Bibliographic author/editor association; exact historical role not inferred."))
+                                               evidence_segment_id="", source_reference=adapter_reference, review_status="reviewed" if decision.get("adapter_decision_reference") else "unreviewed", notes=decision.get("adapter_relationship_note", "Bibliographic author/editor association; exact historical role not inferred.")))
         for name in dict.fromkeys(s.strip() for s in row["city"].split(",") if s.strip()):
             canonical_name = curation["place_aliases"].get(name, name)
             pid = ident("place", unicodedata.normalize("NFC", canonical_name))
@@ -686,6 +704,8 @@ def build(args):
                 tables["item_persons"].append(relation)
             relation.update(role_as_recorded=role["role_as_recorded"], evidence_segment_id=sid, source_reference=source, review_status="reviewed", notes=role["interpretation"] + " " + role["identity_scope"])
     tables["persons"] = sorted(persons.values(), key=lambda row: row["person_id"])
+    add_adapter_geography(ROOT, tables, annotation)
+    add_adapter_person_geography(ROOT, tables, annotation)
     for key, reviewed in catalogue_inclusions["items"].items():
         if key in item_reviews["items"]:
             continue
@@ -768,6 +788,8 @@ def build(args):
                 "## Scoped Elements book-coverage feature", "",
                 'The author-requested Clavius extension populates the existing has_clavius_reference category for 278 active Elements items: 13 explicit named references, 259 negative findings and six absent/unusable title texts unassessed. Own editions and collected works count in this broad definition. Cities: Rome 5, Cologne 3, Frankfurt 2, Graz 1, Amsterdam 1, Mainz 1. The author confirmed two Rome 1629 citation keys refer to one item. A separate tp_clavius_source_following category records six explicit source-use claims (266 no, six unassessed), distinguishing collation, abridgment and Amsterdam’s appended-sixteenth-book translation. Positive references have evidence-backed author_presenter (seven own-author titles) or source_author (six source-use titles) relationships to the existing Christopher Clavius person. Exact wording, offsets, text hashes, prior witnesses, subtypes, author request/clarifications and screening methods are bundled in scripts/inputs/clavius_following_scheme_2026-11-25.json and clavius_following_review_2026-11-25.json. All 272 accepted own-item texts were screened and 13 name candidates read in context, with prior semantic records checked for additional evidence. No fresh image inspection, transcription or corpus expansion; individual agent interpretations and manuscript use await author review. No broad-reference assignments are exported outside active Elements.', "",
                 'The author-requested Commandino extension populates has_commandino_reference over 278 active Elements items, using the same broad named-reference policy as Clavius: nine yes, 263 no, six unassessed. Cities: Pesaro 3 (1572 and two distinct 1619 items), London 2 (1620, 1661), Naples 2 (1679, 1702), Urbino 1 (1575), Oxford 1 (1701). London_1661 concerns an advertised accompanying Divisions treatise, not an assertion that its Elements text follows Commandino. References include own translation/commentary, commissioned/revised vernacularization and source-version claims. Each positive has literal evidence, Unicode offsets, text hash, prior witness and an evidence-backed relationship to the existing Federico Commandino person (four author_presenter, four source_author, one editor). Definitions, author request, screening method, subtypes and readings are in scripts/inputs/commandino_reference_scheme_2026-11-25.json and commandino_reference_review_2026-11-25.json. No new image inspection, transcription, corpus membership change or assignment outside active Elements. Individual agent interpretations and manuscript wording await author review.', "",
+                'The author-requested adapter_profile_print_extent category covers the 278 active Elements items. After explicit author adapter assignments, 120 complete metadata profiles cover all 278 items, including joint profiles and one scoped unidentified Basel Boethius 1546/1570 group. Josias Rihel (?) is assigned to Strasbourg 1538 and 1559. Only the Rome_1629 joint adapters Christopher Clavius and Christoph Grienberger are assigned to s.l_1650; its printing place, date, selected title evidence and all title-page semantic readings are preserved. Counts for one city, multiple cities/one region, exactly two regions, three-plus regions and unassessed full extent are respectively 89/141, 15/56, 14/65, 1/13 and 1/3 profiles/items. The last profile includes Rome_1629 and Rome_1655 with known Rome places and s.l_1650 with unknown place; no location is inferred for s.l_1650. The original missing-profile inventory and author adjustments remain traceable. Author decisions are in scripts/inputs/adapter_profile_decisions_2026-11-26.json, fixed 56-place/eight-region analytical mapping in adapter_geography_scheme_2026-11-26.json, and all profile/item inventories in adapter_geography_review_2026-11-26.json. These study regions are neither modern countries nor dated sovereignties. No new source witness, identity disambiguation, corpus membership change or title-page semantic inheritance; agent-authored regional assignments remain reviewable.', "",
+                'A separate author-requested adapter_person_print_extents extension pools existing adapter person_id associations across joint profiles for the same 278 active Elements items. It records a canonical JSON person-ID-to-extent mapping per item, using the unchanged fixed study regions and full-extent rules. There are 125 recorded name identities plus the one explicitly unidentified Basel group (126 adapter entities), 315 adapter-item associations and 278 distinct items. Counts by one city / several cities in one region / two regions / three-plus regions / unassessed full extent are 91/144/135, 16/62/59, 15/70/60, 2/24/24 and 2/15/11 (entities / associations / distinct items). Distinct items are deduplicated within rows but rows overlap: 289 row memberships over 278 items. Tacquet pools the joint Cambridge attribution and spans three regions; Dechales has 16 associated items. Clavius and Grienberger have incomplete full extent because s.l_1650’s place is unknown; no location is inferred. Mapping coverage 278/278 means recorded associations, not full geographical assessment for every individual. Definitions, exact inventories, task context and methods are in scripts/inputs/adapter_person_geography_scheme_2026-11-26.json and adapter_person_geography_review_2026-11-26.json. This does not modify the separate joint-profile category, existing identities, relationships, places, source evidence, membership or title-page semantic readings. No new name disambiguation is claimed.', "",
                 "The separate tp_book_coverage_explicit feature assesses only the 278 active Elements items. It records title-leaf counts, numbered books or identified ranges actually advertised, independently of metadata elements_books and tp_selection. Full fifteen-book counts and numbered appended books qualify; volume numbers, proposition counts, unrelated books and generic all/remaining books do not. The author resolved the four initial interpretive ambiguities: Lyon_1557, Geneva_1610 and Uppsala_1642 are yes; Rome_1695 is no. Six absent/unusable title witnesses remain unassessed. Definitions and per-item evidence, offsets, hashes, prior witnesses and the author request are in scripts/inputs/book_coverage_scheme_2026-11-24.json and book_coverage_review_2026-11-24.json. No fresh image inspection or transcription was performed. No assignments are exported outside active Elements. This is a separate scoped extension, not an expansion of the original 23-category core review population.", "",
                 "## Transcriptions and segments", "",
                 "Imported transcription files concatenate title and imprint with a blank line and final newline. New visual transcriptions and copy-specific decisions are recorded in scripts/inputs/source_evidence.json. The separately recorded elements-dh commit 675d6cda51e876cf9610a685c7adf9a9f9e2a6bb supplies two recovered Girard title/imprint texts and exact source-copy deltas; see scripts/inputs/upstream_assistant_commit_675d6cd.json. Its two ProQuest images remain development evidence outside release media, and its English translations remain separately identified source data outside the release schema. Printed engraved title pages qualify even if a local filename says frontispiece; separate frontispieces and colophons are excluded. Long s and letter spacing are normalized only where the recorded method says so. Manuscript additions are excluded. On 22 November the author superseded the former handwritten-substitute decision for bib-174: it has no title page. The same author-confirmed absence applies to 70Q8M8 and OT231L. Together with s.l_1650 and the Book I opening of Venice_1482, these five remain bibliographic records excluded from title-page analysis. All other unverified cases remain explicit; a missing transcription does not mean no title page existed.", "",

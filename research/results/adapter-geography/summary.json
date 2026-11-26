@@ -1,0 +1,42 @@
+{
+  "category_id": "adapter_profile_print_extent",
+  "active_elements_items": 278,
+  "adapter_profiles": 120,
+  "profiled_items": 278,
+  "unassessed_geography_item_ids": [
+    "Rome_1629",
+    "Rome_1655",
+    "s.l_1650"
+  ],
+  "missing_profile_item_ids": [],
+  "profile_counts": {
+    "single_city": 89,
+    "two_regions": 14,
+    "single_region": 15,
+    "unassessed": 1,
+    "three_plus_regions": 1
+  },
+  "item_counts": {
+    "single_city": 141,
+    "single_region": 56,
+    "two_regions": 65,
+    "three_plus_regions": 13,
+    "unassessed": 3
+  },
+  "study_regions": 8,
+  "mapped_places": 56,
+  "input_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "938d2da3c8b5cf7c41923784fcc1ad65d6db3a8beb65bee7e2aca5f63e4accf2",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
+    "dataset/data/item_places.csv": "4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
+    "dataset/data/places.csv": "b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+    "dataset/data/classification_scheme.csv": "5bfc998682a953272ba4810a5228919fc467d2f0585c4f9f9bb326b4256e61f7",
+    "dataset/data/annotation_evidence.csv": "579797244dc52ebb91b92b42a895121596f1d4c26006a252f94ab04616180da0",
+    "dataset/data/title_pages.csv": "4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb"
+  },
+  "authored_input_sha256": {
+    "scheme": "dc4727973506579ffd31d930d5c9110dbeda8cc6e522afbe3a31a961949c701c",
+    "review": "45564d5c3c15bc3133a995098ede199c6d0bb0832a8ea2a5d3bc3529ae6c9453"
+  }
+}
