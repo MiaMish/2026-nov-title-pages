@@ -21,6 +21,9 @@ from adapter_geography import CID as ADAPTER_GEOGRAPHY_CID, validate as validate
 
 from adapter_person_geography import CID as ADAPTER_PERSON_CID, validate as validate_adapter_person_geography
 
+from credential_types import validate as validate_credential_types, PREFIX as CREDENTIAL_TYPES_PREFIX
+from credential_tables import validate as validate_credential_tables
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -207,6 +210,11 @@ def main():
         annotation = annotations[row["annotation_id"]]
         key, cid = annotation["item_id"], annotation["category_id"]
         require(segment["item_id"] == key, "Evidence crosses items")
+        if cid.startswith(CREDENTIAL_TYPES_PREFIX):
+            require(annotation["value"] in {"yes", "uncertain"}, "Invalid credential-type evidence value")
+            require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Credential-type evidence reference differs")
+            require(annotation["review_status"] == segment["review_status"] == "reviewed", "Credential-type evidence lacks agent review status")
+            continue
         if cid.startswith("tp_") and cid not in {BOOK_COVERAGE_CID, CLAVIUS_CID}:
             require(annotation["value"] in {"yes", "primary_work", "named_component", "foundational_reference", "polemical_reference"}, "Reviewed evidence linked to a non-positive decision")
             require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Reviewed evidence differs from documented decision")
@@ -404,6 +412,8 @@ def main():
         require(set(semantic)==eligible, 'Frozen release has pending eligible leaf reviews')
         require(all(d['value']!='unassessed' for r in semantic.values() for d in r['decisions'].values()), 'Frozen release has incomplete category readings')
     validate_euclid_use(ROOT, data)
+    validate_credential_types(ROOT, data)
+    validate_credential_tables(ROOT, data)
     validate_book_coverage(ROOT, data)
     validate_clavius_following(ROOT, data)
     validate_clavius_reference(ROOT, data)

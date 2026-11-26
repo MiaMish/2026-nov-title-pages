@@ -1,0 +1,21 @@
+{
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b"
+  },
+  "active_items": 775,
+  "decisions": {
+    "no": 450,
+    "yes": 312,
+    "unassessed": 13
+  },
+  "positive_existing_subtypes": {
+    "court or sovereign appointment": 15,
+    "Not recorded": 287,
+    "civic appointment": 7,
+    "academic office; institution unnamed": 2,
+    "religious-order affiliation": 1
+  }
+}

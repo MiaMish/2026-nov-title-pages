@@ -1,0 +1,863 @@
+item_id,bibliographic_category,language,credential,existing_subtype,evidence_wording,source_reference
+0CKY65,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/0CKY65/decisions/institutional_credential
+0NKS71,other mathematical book,French,yes,court or sovereign appointment,"Lecteur du
+Roy ez Mathe-
+matiques.",scripts/inputs/semantic_review.json#/items/0NKS71/decisions/institutional_credential
+10AUQ5,other mathematical book,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/10AUQ5/decisions/institutional_credential
+136K7I,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/136K7I/decisions/institutional_credential
+144JC3,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/144JC3/decisions/institutional_credential
+1496,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/1496/decisions/institutional_credential
+22INUJ,other mathematical book,French,yes,court or sovereign appointment,"ALEAVME, Ingenieur
+du ROY.",scripts/inputs/semantic_review.json#/items/22INUJ/decisions/institutional_credential
+2BRI1Z,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/2BRI1Z/decisions/institutional_credential
+2I9HSY,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/2I9HSY/decisions/institutional_credential
+35H84Y,other mathematical book,Latin,yes,,in publico Parmensi Gymnasio,scripts/inputs/semantic_review.json#/items/35H84Y/decisions/institutional_credential
+3WRC2Y,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/3WRC2Y/decisions/institutional_credential
+3WV6N7,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/3WV6N7/decisions/institutional_credential
+4C287U,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/4C287U/decisions/institutional_credential
+4ZSED7,other mathematical book,Latin,yes,,"Mathematum Professoris publici
+in Academia Lipsiensi.",scripts/inputs/semantic_review.json#/items/4ZSED7/decisions/institutional_credential
+5J1UUA,other mathematical book,French,yes,court or sovereign appointment,"LECTEVR DV
+ROY EZ MATHEMATIQVES.",scripts/inputs/semantic_review.json#/items/5J1UUA/decisions/institutional_credential
+5KCP5R,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/5KCP5R/decisions/institutional_credential
+5V691B,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/5V691B/decisions/institutional_credential
+5YK5ZF,other mathematical book,Latin,yes,,in Regio nationis Gallicanae Romano SS. Trinitatis montis Pincij Coenobio,scripts/inputs/semantic_review.json#/items/5YK5ZF/decisions/institutional_credential
+5ZF83O,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/5ZF83O/decisions/institutional_credential
+612FNN,other mathematical book,Italian,yes,,"Matematico dello
+Studio di Bologna",scripts/inputs/semantic_review.json#/items/612FNN/decisions/institutional_credential
+66HH5T,other mathematical book,French,unassessed,,,
+6AMYTJ,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/6AMYTJ/decisions/institutional_credential
+6MOFBH,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/6MOFBH/decisions/institutional_credential
+6PMNRZ,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/6PMNRZ/decisions/institutional_credential
+6X6R6Y,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/6X6R6Y/decisions/institutional_credential
+70Q8M8,Elements,Latin,unassessed,,,
+77RUJE,other mathematical book,Latin,unassessed,,,
+8DP4C1,Elements,Italian,unassessed,,,
+93LJS8,other mathematical book,Italian,yes,,Toscana Accademia del Disegno.,scripts/inputs/semantic_review.json#/items/93LJS8/decisions/institutional_credential
+93PZQ5,other mathematical book,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/93PZQ5/decisions/institutional_credential
+99CARP,other mathematical book,Latin,yes,,EX ORD. MINIM.,scripts/inputs/semantic_review.json#/items/99CARP/decisions/institutional_credential
+9D1KT8,other mathematical book,Italian,yes,,de’ Minori Conuentuali di S: Francesco,scripts/inputs/semantic_review.json#/items/9D1KT8/decisions/institutional_credential
+9TXK4F,other mathematical book,French,yes,court or sovereign appointment,"Ingenieur du Serennissime Prince de
+Galles",scripts/inputs/semantic_review.json#/items/9TXK4F/decisions/institutional_credential
+AVXGNJ,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/AVXGNJ/decisions/institutional_credential
+AWKSO4,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/AWKSO4/decisions/institutional_credential
+Alcala_1637,Elements,Spanish,yes,court or sovereign appointment,Mathematico de su Magestad,scripts/inputs/semantic_review.json#/items/Alcala_1637/decisions/institutional_credential
+Amsterdam_1616,Elements,Dutch,yes,civic appointment,der stadt Leyden Landtmeter ende Wijnroeyer,scripts/inputs/semantic_review.json#/items/Amsterdam_1616/decisions/institutional_credential
+Amsterdam_1618,Elements,German,yes,,Inspectorn vnd Visitatorn der Teütschen Schuln in Nürnberg,scripts/inputs/semantic_review.json#/items/Amsterdam_1618/decisions/institutional_credential
+Amsterdam_1626,Elements,Dutch,yes,civic appointment,der stadt Leyden Landtmeter ende Wijnroeyer,scripts/inputs/semantic_review.json#/items/Amsterdam_1626/decisions/institutional_credential
+Amsterdam_1634,Elements,"German, Latin",yes,,Inspectorn vnd Visitatorn der Teuschen Schuln in Nürnberg,scripts/inputs/semantic_review.json#/items/Amsterdam_1634/decisions/institutional_credential
+Amsterdam_1652,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1652/decisions/institutional_credential
+Amsterdam_1660,Elements,Dutch,no,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1660/decisions/institutional_credential
+Amsterdam_1660a,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1660a/decisions/institutional_credential
+Amsterdam_1662,Elements,Dutch,yes,,Professer Matheseos der Hooge School tot Leyden,scripts/inputs/semantic_review.json#/items/Amsterdam_1662/decisions/institutional_credential
+Amsterdam_1672,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1672/decisions/institutional_credential
+Amsterdam_1683,Elements,Latin,yes,,SOC. JESU,scripts/inputs/semantic_review.json#/items/Amsterdam_1683/decisions/institutional_credential
+Amsterdam_1695,Elements,Dutch,no,,Geswooren Landmeeter en Leermeester,scripts/inputs/semantic_review.json#/items/Amsterdam_1695/decisions/institutional_credential
+Amsterdam_1697,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1697/decisions/institutional_credential
+Amsterdam_1700,Elements,French,yes,,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Amsterdam_1700/decisions/institutional_credential
+Amsterdam_1700b,Elements,Dutch,yes,civic appointment,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,scripts/inputs/semantic_review.json#/items/Amsterdam_1700b/decisions/institutional_credential
+Amsterdam_1701,Elements,Dutch,yes,civic appointment,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,scripts/inputs/semantic_review.json#/items/Amsterdam_1701/decisions/institutional_credential
+Amsterdam_1701b,Elements,Latin,yes,,SOC. JESU,scripts/inputs/semantic_review.json#/items/Amsterdam_1701b/decisions/institutional_credential
+Amsterdam_1702,Elements,Dutch,yes,academic office; institution unnamed,Lector in de MATHESIS tot LEYDEN,scripts/inputs/semantic_review.json#/items/Amsterdam_1702/decisions/institutional_credential
+Ansbach_1610,Elements,"German, Latin",yes,court or sovereign appointment,Fürstlichen Brandenb: bestalten Mathematicum,scripts/inputs/semantic_review.json#/items/Ansbach_1610/decisions/institutional_credential
+Antwerp_1645,Elements,Latin,yes,,E Societate IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1645/decisions/institutional_credential
+Antwerp_1654,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1654/decisions/institutional_credential
+Antwerp_1665,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1665/decisions/institutional_credential
+Antwerp_1672,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1672/decisions/institutional_credential
+Arnhem_1603,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Arnhem_1603/decisions/institutional_credential
+Arnhem_1605,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Arnhem_1605/decisions/institutional_credential
+Arnhem_1605a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Arnhem_1605a/decisions/institutional_credential
+Arnhem_1620,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Arnhem_1620/decisions/institutional_credential
+Augsburg_1555,Elements,German,yes,,universitet zu Tübingen,scripts/inputs/semantic_review.json#/items/Augsburg_1555/decisions/institutional_credential
+B80KIT,other mathematical book,Italian,yes,,Della Compagnia di Giesù,scripts/inputs/semantic_review.json#/items/B80KIT/decisions/institutional_credential
+B9OW5O,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/B9OW5O/decisions/institutional_credential
+BCYM68,other mathematical book,French,yes,,de l’Ordre des Minimes,scripts/inputs/semantic_review.json#/items/BCYM68/decisions/institutional_credential
+BFI81M,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/BFI81M/decisions/institutional_credential
+BKH4JK,other mathematical book,Latin,yes,,Academia OXONIENSI,scripts/inputs/semantic_review.json#/items/BKH4JK/decisions/institutional_credential
+Bamberg_1677,Elements,Latin,yes,,"Gymnasio Mathe-
+seos Professoris",scripts/inputs/semantic_review.json#/items/Bamberg_1677/decisions/institutional_credential
+Basel_1533,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Basel_1533/decisions/institutional_credential
+Basel_1537,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1537/decisions/institutional_credential
+Basel_1546,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1546/decisions/institutional_credential
+Basel_1546a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1546a/decisions/institutional_credential
+Basel_1546b,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1546b/decisions/institutional_credential
+Basel_1550,Elements,Latin,yes,,Academia Tubingensi Euclidis professore ordinario,scripts/inputs/semantic_review.json#/items/Basel_1550/decisions/institutional_credential
+Basel_1558,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1558/decisions/institutional_credential
+Basel_1562,Elements,German,no,,,scripts/inputs/semantic_review.json#/items/Basel_1562/decisions/institutional_credential
+Basel_1570,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Basel_1570/decisions/institutional_credential
+Beaulieu-1,other mathematical book,French,yes,court or sovereign appointment,Arpenteur juré ordinaire de sa Majesté,scripts/inputs/semantic_review.json#/items/Beaulieu-1/decisions/institutional_credential
+Bologna_1620,other mathematical book,Italian,yes,,nello Studio di Bologna,scripts/inputs/semantic_review.json#/items/Bologna_1620/decisions/institutional_credential
+Bologna_1629,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Bologna_1629/decisions/institutional_credential
+Bologna_1629a,other mathematical book,Latin,yes,,publico Patriæ Archigymnasij Professore,scripts/inputs/semantic_review.json#/items/Bologna_1629a/decisions/institutional_credential
+Bologna_1651,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Bologna_1651/decisions/institutional_credential
+Bologna_1651a,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Bologna_1651a/decisions/institutional_credential
+Bologna_1663,other mathematical book,Italian,yes,,Studio di Messina,scripts/inputs/semantic_review.json#/items/Bologna_1663/decisions/institutional_credential
+Bologna_1684,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Bologna_1684/decisions/institutional_credential
+Bologna_1686,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Bologna_1686/decisions/institutional_credential
+Bologna_1693,other mathematical book,Latin,yes,,In Vniuersali Studio Bononiæ,scripts/inputs/semantic_review.json#/items/Bologna_1693/decisions/institutional_credential
+Brussels_1688,Elements,Spanish,yes,,"Maestro de
+Mathematicas por su Magestad en dicho Exercito",scripts/inputs/semantic_review.json#/items/Brussels_1688/decisions/institutional_credential
+Brussels_1689,Elements,Spanish,yes,,Cathedratico de Mathematicas en los Estudios Reales del Colegio Imperial de Madrid,scripts/inputs/semantic_review.json#/items/Brussels_1689/decisions/institutional_credential
+Brussels_1701,Elements,Spanish,yes,,Director de la Academia Real y Militar de los Payses-Bajos,scripts/inputs/semantic_review.json#/items/Brussels_1701/decisions/institutional_credential
+C8SLYQ,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/C8SLYQ/decisions/institutional_credential
+CG8KPH,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/CG8KPH/decisions/institutional_credential
+CYFAY3,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/CYFAY3/decisions/institutional_credential
+Cambridge_1655,Elements,Latin,yes,,Coll. TRIN. Soc.,scripts/inputs/semantic_review.json#/items/Cambridge_1655/decisions/institutional_credential
+Cambridge_1657,Elements,Latin,yes,,Coll. Trin. Soc.,scripts/inputs/semantic_review.json#/items/Cambridge_1657/decisions/institutional_credential
+Cambridge_1665,Elements,Latin,yes,,è societate JESU,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/institutional_credential
+Cambridge_1703,Elements,Latin,yes,,Professore LUCASIANO apud CANTABRIGIENSES,scripts/inputs/semantic_review.json#/items/Cambridge_1703/decisions/institutional_credential
+Cologne_1556,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1556/decisions/institutional_credential
+Cologne_1564,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1564/decisions/institutional_credential
+Cologne_1580,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1580/decisions/institutional_credential
+Cologne_1587,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1587/decisions/institutional_credential
+Cologne_1591,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Cologne_1591/decisions/institutional_credential
+Cologne_1600,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1600/decisions/institutional_credential
+Cologne_1602,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1602/decisions/institutional_credential
+Cologne_1607,Elements,Latin,yes,,è Societ. IESV,scripts/inputs/semantic_review.json#/items/Cologne_1607/decisions/institutional_credential
+Cologne_1607a,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Cologne_1607a/decisions/institutional_credential
+Cologne_1612,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Cologne_1612/decisions/institutional_credential
+Cologne_1627,Elements,Latin,yes,,è Societ. IESV,scripts/inputs/semantic_review.json#/items/Cologne_1627/decisions/institutional_credential
+D40ZCO,other mathematical book,German,yes,,Professoris Mathematici in der Universitet Jehna,scripts/inputs/semantic_review.json#/items/D40ZCO/decisions/institutional_credential
+DA54XK,other mathematical book,French,yes,,"Doyen
+de Nostre Dame d’Annecy",scripts/inputs/semantic_review.json#/items/DA54XK/decisions/institutional_credential
+DDUZGF,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/DDUZGF/decisions/institutional_credential
+DMOHT7,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/DMOHT7/decisions/institutional_credential
+Douai_1620,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1620/decisions/institutional_credential
+Douai_1625,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1625/decisions/institutional_credential
+Douai_1633,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1633/decisions/institutional_credential
+E4JQEB,other mathematical book,French,yes,court or sovereign appointment,Lecteur du Roy,scripts/inputs/semantic_review.json#/items/E4JQEB/decisions/institutional_credential
+E7J0Y4,other mathematical book,French,unassessed,,,
+E8K2CK,other mathematical book,Latin,yes,,Bonon. Archigymn. Mechanici,scripts/inputs/semantic_review.json#/items/E8K2CK/decisions/institutional_credential
+EFXRG3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/EFXRG3/decisions/institutional_credential
+EJGRZN,other mathematical book,French,yes,,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/EJGRZN/decisions/institutional_credential
+EN496R,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/EN496R/decisions/institutional_credential
+EW54CX,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/EW54CX/decisions/institutional_credential
+Ferrara_1587,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/Ferrara_1587/decisions/institutional_credential
+Ferrara_1628,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Ferrara_1628/decisions/institutional_credential
+Florence_1573,Elements,Italian,yes,court or sovereign appointment,Cosmografo del Seren. Gran Duca di Toscana,scripts/inputs/semantic_review.json#/items/Florence_1573/decisions/institutional_credential
+Florence_1674,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/Florence_1674/decisions/institutional_credential
+Florence_1690,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Florence_1690/decisions/institutional_credential
+Frankfurt_1506,Elements,Latin,yes,,"Mathematicum in
+Studio nouo Fra[n]kfordiano.",scripts/inputs/semantic_review.json#/items/Frankfurt_1506/decisions/institutional_credential
+Frankfurt_1607,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Frankfurt_1607/decisions/institutional_credential
+Frankfurt_1654,Elements,Latin,yes,,è Societate JESU,scripts/inputs/semantic_review.json#/items/Frankfurt_1654/decisions/institutional_credential
+Frankfurt_1674,Elements,Latin,yes,,in Herbipolitano Franconiæ,scripts/inputs/semantic_review.json#/items/Frankfurt_1674/decisions/institutional_credential
+G2T7OK,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/G2T7OK/decisions/institutional_credential
+G5IUDY,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/G5IUDY/decisions/institutional_credential
+GD0NV0,other mathematical book,Latin,yes,,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/institutional_credential
+GDC2CP,other mathematical book,Latin,yes,,regni Consiliis,scripts/inputs/semantic_review.json#/items/GDC2CP/decisions/institutional_credential
+GDIHEX,other mathematical book,Italian,yes,,Architetto del Serenissimo Duca,scripts/inputs/semantic_review.json#/items/GDIHEX/decisions/institutional_credential
+GGD02E,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/GGD02E/decisions/institutional_credential
+GY5QLD,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/GY5QLD/decisions/institutional_credential
+Geneva_1610,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Geneva_1610/decisions/institutional_credential
+Geneva_1611,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Geneva_1611/decisions/institutional_credential
+Geneva_1628,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Geneva_1628/decisions/institutional_credential
+Graz_1636,Elements,Latin,yes,,è SOCIETATE JESU,scripts/inputs/semantic_review.json#/items/Graz_1636/decisions/institutional_credential
+HFRLRC,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/HFRLRC/decisions/institutional_credential
+Hamburg_1633,Elements,Dutch,no,,,scripts/inputs/semantic_review.json#/items/Hamburg_1633/decisions/institutional_credential
+Hamburg_1638,Elements,Dutch,no,,,scripts/inputs/semantic_review.json#/items/Hamburg_1638/decisions/institutional_credential
+Hardy-1,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/Hardy-1/decisions/institutional_credential
+Hardy-2,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/Hardy-2/decisions/institutional_credential
+I9PE2Y,other mathematical book,Latin,yes,court or sovereign appointment,A S. C. Mᵗⁱˢ. S. Mathematico,scripts/inputs/semantic_review.json#/items/I9PE2Y/decisions/institutional_credential
+IC4Y79,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/IC4Y79/decisions/institutional_credential
+Ingolstadt_1617,Elements,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Ingolstadt_1617/decisions/institutional_credential
+Innsbruck_1634,other mathematical book,Latin,yes,religious-order affiliation,ANDREAS ARZET S. I.,scripts/inputs/semantic_review.json#/items/Innsbruck_1634/decisions/institutional_credential
+JT4H92,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/JT4H92/decisions/institutional_credential
+JTZKPV,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/JTZKPV/decisions/institutional_credential
+JXC181,other mathematical book,Italian,yes,,ELETTO PATRIARCA D’AQVILEIA,scripts/inputs/semantic_review.json#/items/JXC181/decisions/institutional_credential
+JZ3MT9,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/JZ3MT9/decisions/institutional_credential
+K7DERJ,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/K7DERJ/decisions/institutional_credential
+KLSGAN,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/KLSGAN/decisions/institutional_credential
+Kiel_Hamburg_and_Leipzig_1697,Elements,German,yes,,Holst. Universität Codic. und Mathematum Prof.,scripts/inputs/semantic_review.json#/items/Kiel_Hamburg_and_Leipzig_1697/decisions/institutional_credential
+Kiel_and_Leipzig_1699,Elements,German,yes,,Holst. Universität,scripts/inputs/semantic_review.json#/items/Kiel_and_Leipzig_1699/decisions/institutional_credential
+L3XLGB,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/L3XLGB/decisions/institutional_credential
+LQNZBJ,other mathematical book,French,yes,court or sovereign appointment,Lecteur du Roy,scripts/inputs/semantic_review.json#/items/LQNZBJ/decisions/institutional_credential
+Lausanne_1683,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Lausanne_1683/decisions/institutional_credential
+Le_Mans_1663,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Le_Mans_1663/decisions/institutional_credential
+Leiden_1599,Elements,Latin,yes,court or sovereign appointment,Regium Mathematicum,scripts/inputs/semantic_review.json#/items/Leiden_1599/decisions/institutional_credential
+Leiden_1606,Elements,Dutch,yes,civic appointment,der stadt Leyden Lantmeter,scripts/inputs/semantic_review.json#/items/Leiden_1606/decisions/institutional_credential
+Leiden_1607,Elements,Dutch,yes,civic appointment,der stadt Leyden Lantmeter ende Wijnroeyer,scripts/inputs/semantic_review.json#/items/Leiden_1607/decisions/institutional_credential
+Leiden_1615,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leiden_1615/decisions/institutional_credential
+Leiden_1617,Elements,Dutch,yes,academic office; institution unnamed,"Professor Matheseos tot
+Leyden",scripts/inputs/semantic_review.json#/items/Leiden_1617/decisions/institutional_credential
+Leiden_1691,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leiden_1691/decisions/institutional_credential
+Leiden_1692,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leiden_1692/decisions/institutional_credential
+Leiden_and_Amsterdam_1673,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leiden_and_Amsterdam_1673/decisions/institutional_credential
+Leipzig_1549,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leipzig_1549/decisions/institutional_credential
+Leipzig_1577,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Leipzig_1577/decisions/institutional_credential
+London_1570,Elements,English,no,,,scripts/inputs/semantic_review.json#/items/London_1570/decisions/institutional_credential
+London_1620,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/London_1620/decisions/institutional_credential
+London_1651,Elements,English,yes,court or sovereign appointment,Chiefe Engineer to his late Majesty,scripts/inputs/semantic_review.json#/items/London_1651/decisions/institutional_credential
+London_1654,Elements,Latin,yes,,è societate JESU,scripts/inputs/semantic_review.json#/items/London_1654/decisions/institutional_credential
+London_1659,Elements,Latin,yes,,Coll. TRIN. Soc.,scripts/inputs/semantic_review.json#/items/London_1659/decisions/institutional_credential
+London_1660,Elements,English,yes,,Fellow of Trinity Colledge in CAMBRIDGE,scripts/inputs/semantic_review.json#/items/London_1660/decisions/institutional_credential
+London_1661,Elements,English,no,,,scripts/inputs/semantic_review.json#/items/London_1661/decisions/institutional_credential
+London_1678,Elements,Latin,yes,,Coll. TRIN. Soc.,scripts/inputs/semantic_review.json#/items/London_1678/decisions/institutional_credential
+London_1678a,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/London_1678a/decisions/institutional_credential
+London_1680–81,Elements,English,yes,,Fellow of the ROYAL SOCIETY,scripts/inputs/semantic_review.json#/items/London_1680–81/decisions/institutional_credential
+London_1685,Elements,Latin,yes,,Coll. TRIN. Soc.,scripts/inputs/semantic_review.json#/items/London_1685/decisions/institutional_credential
+London_1685a,Elements,English,yes,,a Jesuite,scripts/inputs/semantic_review.json#/items/London_1685a/decisions/institutional_credential
+London_1686,Elements,English,yes,,Fellow of Trin-ity Colledge in CAMBRIDGE,scripts/inputs/semantic_review.json#/items/London_1686/decisions/institutional_credential
+London_1687,Elements,Latin,yes,,Coll. TRIN. Soc.,scripts/inputs/semantic_review.json#/items/London_1687/decisions/institutional_credential
+London_1695,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/London_1695/decisions/institutional_credential
+London_1696,Elements,English,yes,,Society of JESUS,scripts/inputs/semantic_review.json#/items/London_1696/decisions/institutional_credential
+London_1700,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/London_1700/decisions/institutional_credential
+London_1703,Elements,English,yes,,a Jesuite,scripts/inputs/semantic_review.json#/items/London_1703/decisions/institutional_credential
+London_1705,Elements,English,yes,,"Late Master of
+Trinity College in Cambridge",scripts/inputs/semantic_review.json#/items/London_1705/decisions/institutional_credential
+Lyon_1557,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Lyon_1557/decisions/institutional_credential
+Lyon_1603,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Lyon_1603/decisions/institutional_credential
+Lyon_1645,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Lyon_1645/decisions/institutional_credential
+Lyon_1646,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Lyon_1646/decisions/institutional_credential
+Lyon_1660,Elements,Latin,yes,,Societ. IESV,scripts/inputs/semantic_review.json#/items/Lyon_1660/decisions/institutional_credential
+Lyon_1669,Elements,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/Lyon_1669/decisions/institutional_credential
+Lyon_1672,Elements,French,yes,,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/Lyon_1672/decisions/institutional_credential
+Lyon_1674,Elements,Latin,yes,,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/Lyon_1674/decisions/institutional_credential
+Lyon_1675,Elements,Latin,yes,,Societ. JESU,scripts/inputs/semantic_review.json#/items/Lyon_1675/decisions/institutional_credential
+Lyon_1690,Elements,Latin,yes,,E SOCIETATE JESU,scripts/inputs/semantic_review.json#/items/Lyon_1690/decisions/institutional_credential
+Lübeck_and_Frankfurt_1699,Elements,German,no,,,scripts/inputs/semantic_review.json#/items/Lübeck_and_Frankfurt_1699/decisions/institutional_credential
+MIZPJ8,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/MIZPJ8/decisions/institutional_credential
+MM0YD0,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MM0YD0/decisions/institutional_credential
+MMJVXG,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MMJVXG/decisions/institutional_credential
+MYFHIS,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/MYFHIS/decisions/institutional_credential
+Madrid_1585,Elements,Spanish,yes,,su criado,scripts/inputs/semantic_review.json#/items/Madrid_1585/decisions/institutional_credential
+Madrid_1665,Elements,Spanish,yes,,"Au-
+gustino descalzo",scripts/inputs/semantic_review.json#/items/Madrid_1665/decisions/institutional_credential
+Mainz_1611_1612,Elements,Latin,yes,,E Societate IESV,scripts/inputs/semantic_review.json#/items/Mainz_1611_1612/decisions/institutional_credential
+Messina_1558,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Messina_1558/decisions/institutional_credential
+Milan_1671,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Milan_1671/decisions/institutional_credential
+Milan_1702,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Milan_1702/decisions/institutional_credential
+MorisS-1-1,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-1-1/decisions/institutional_credential
+MorisS-10-1,other mathematical book,Latin,yes,,Societatis Iesu,scripts/inputs/semantic_review.json#/items/MorisS-10-1/decisions/institutional_credential
+MorisS-10-3,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-10-3/decisions/institutional_credential
+MorisS-12-1,other mathematical book,Latin,yes,,in Academia Lugduno Batava Matheseos Professore,scripts/inputs/semantic_review.json#/items/MorisS-12-1/decisions/institutional_credential
+MorisS-13-1,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-13-1/decisions/institutional_credential
+MorisS-13-2,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-13-2/decisions/institutional_credential
+MorisS-13-3,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-13-3/decisions/institutional_credential
+MorisS-13-4,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-13-4/decisions/institutional_credential
+MorisS-13-5,other mathematical book,Latin,yes,,Regio Matheseos Professore,scripts/inputs/semantic_review.json#/items/MorisS-13-5/decisions/institutional_credential
+MorisS-15-1,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-15-1/decisions/institutional_credential
+MorisS-16-10,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-10/decisions/institutional_credential
+MorisS-16-11,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-11/decisions/institutional_credential
+MorisS-16-3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-3/decisions/institutional_credential
+MorisS-16-4,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-4/decisions/institutional_credential
+MorisS-16-5,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-5/decisions/institutional_credential
+MorisS-16-6,other mathematical book,French,yes,,"Ingenieur ordinaire
+de sa Majesté",scripts/inputs/semantic_review.json#/items/MorisS-16-6/decisions/institutional_credential
+MorisS-16-7,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-16-7/decisions/institutional_credential
+MorisS-17-3,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-17-3/decisions/institutional_credential
+MorisS-18-1,other mathematical book,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-18-1/decisions/institutional_credential
+MorisS-18-4,other mathematical book,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/institutional_credential
+MorisS-2-1,other mathematical book,Latin,yes,,A CONSILIIS SECRETISQVE,scripts/inputs/semantic_review.json#/items/MorisS-2-1/decisions/institutional_credential
+MorisS-20-5,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-20-5/decisions/institutional_credential
+MorisS-20-6,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-20-6/decisions/institutional_credential
+MorisS-21-1,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-21-1/decisions/institutional_credential
+MorisS-21-11,other mathematical book,Latin,yes,,MINIMI,scripts/inputs/semantic_review.json#/items/MorisS-21-11/decisions/institutional_credential
+MorisS-21-12,other mathematical book,Latin,yes,,MINIMI,scripts/inputs/semantic_review.json#/items/MorisS-21-12/decisions/institutional_credential
+MorisS-21-13,other mathematical book,French,yes,,MINIME,scripts/inputs/semantic_review.json#/items/MorisS-21-13/decisions/institutional_credential
+MorisS-21-2,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-21-2/decisions/institutional_credential
+MorisS-21-5,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-21-5/decisions/institutional_credential
+MorisS-21-6,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-21-6/decisions/institutional_credential
+MorisS-21-7,other mathematical book,Latin,yes,,ORDINIS MINIM.,scripts/inputs/semantic_review.json#/items/MorisS-21-7/decisions/institutional_credential
+MorisS-21-8,other mathematical book,French,yes,,de l’Ordre des Minimes,scripts/inputs/semantic_review.json#/items/MorisS-21-8/decisions/institutional_credential
+MorisS-21-9,other mathematical book,French,yes,,DV DVC DE FLORENCE,scripts/inputs/semantic_review.json#/items/MorisS-21-9/decisions/institutional_credential
+MorisS-22-2,other mathematical book,Latin,yes,,Regio Parisiis Mathematum Professore,scripts/inputs/semantic_review.json#/items/MorisS-22-2/decisions/institutional_credential
+MorisS-22-3,other mathematical book,Latin,yes,,"Regio
+Parisiis Mathematicarum Professore",scripts/inputs/semantic_review.json#/items/MorisS-22-3/decisions/institutional_credential
+MorisS-22-4,other mathematical book,Latin,yes,,"Regio
+Mathematicum Professore",scripts/inputs/semantic_review.json#/items/MorisS-22-4/decisions/institutional_credential
+MorisS-22-5,other mathematical book,French,yes,,"Professeur du Roy aux Mathematiques
+à Paris",scripts/inputs/semantic_review.json#/items/MorisS-22-5/decisions/institutional_credential
+MorisS-22-6,other mathematical book,French,yes,,Professeur du Roy aux Mathematiques à Paris,scripts/inputs/semantic_review.json#/items/MorisS-22-6/decisions/institutional_credential
+MorisS-22-7,other mathematical book,Latin,yes,,Parisiis Regii Mathematum Professoris,scripts/inputs/semantic_review.json#/items/MorisS-22-7/decisions/institutional_credential
+MorisS-23-1,other mathematical book,French,yes,,"Conseiller du Roy, & Tresorier de France",scripts/inputs/semantic_review.json#/items/MorisS-23-1/decisions/institutional_credential
+MorisS-23-2,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-23-2/decisions/institutional_credential
+MorisS-24-2,other mathematical book,French,yes,,Secretaire du grand Duc de Toscane,scripts/inputs/semantic_review.json#/items/MorisS-24-2/decisions/institutional_credential
+MorisS-25-3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-25-3/decisions/institutional_credential
+MorisS-25-8,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-25-8/decisions/institutional_credential
+MorisS-26-1,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-26-1/decisions/institutional_credential
+MorisS-26-2,other mathematical book,French,yes,,Intendant des Fortifications,scripts/inputs/semantic_review.json#/items/MorisS-26-2/decisions/institutional_credential
+MorisS-27-1,other mathematical book,French,yes,,"Professeur Royal és Mathemati-
+ques au College de Maistre Gervais",scripts/inputs/semantic_review.json#/items/MorisS-27-1/decisions/institutional_credential
+MorisS-27-2,other mathematical book,Latin,yes,,"in Collegio Regio
+Franciæ Professoris",scripts/inputs/semantic_review.json#/items/MorisS-27-2/decisions/institutional_credential
+MorisS-28-1,other mathematical book,French,yes,,Chastellain pour sa Majesté au Chasteau Dornans,scripts/inputs/semantic_review.json#/items/MorisS-28-1/decisions/institutional_credential
+MorisS-3-1,other mathematical book,French,yes,,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/MorisS-3-1/decisions/institutional_credential
+MorisS-3-2,other mathematical book,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-2/decisions/institutional_credential
+MorisS-3-3,other mathematical book,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-3/decisions/institutional_credential
+MorisS-3-4,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-3-4/decisions/institutional_credential
+MorisS-3-5,other mathematical book,Latin,yes,,"Societatis
+IESV",scripts/inputs/semantic_review.json#/items/MorisS-3-5/decisions/institutional_credential
+MorisS-3-6,other mathematical book,Latin,yes,,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-6/decisions/institutional_credential
+MorisS-4-1,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-1/decisions/institutional_credential
+MorisS-4-2,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-2/decisions/institutional_credential
+MorisS-4-3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-3/decisions/institutional_credential
+MorisS-4-4,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-4/decisions/institutional_credential
+MorisS-4-5,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-5/decisions/institutional_credential
+MorisS-4-6,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-6/decisions/institutional_credential
+MorisS-4-7,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-4-7/decisions/institutional_credential
+MorisS-5-1,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-5-1/decisions/institutional_credential
+MorisS-5-2,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-5-2/decisions/institutional_credential
+MorisS-5-3,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-5-3/decisions/institutional_credential
+MorisS-5-4,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/MorisS-5-4/decisions/institutional_credential
+MorisS-9-3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/MorisS-9-3/decisions/institutional_credential
+N1D1J1,other mathematical book,Latin,yes,,in Romano Collegio Professoris ordinarij,scripts/inputs/semantic_review.json#/items/N1D1J1/decisions/institutional_credential
+N61RR8,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/N61RR8/decisions/institutional_credential
+NYJL4C,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/NYJL4C/decisions/institutional_credential
+Naples_1679,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Naples_1679/decisions/institutional_credential
+Naples_1701,Elements,Latin,yes,,CARMELITAM CONSENTINUM,scripts/inputs/semantic_review.json#/items/Naples_1701/decisions/institutional_credential
+Naples_1702,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Naples_1702/decisions/institutional_credential
+Nuremberg_1539,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/Nuremberg_1539/decisions/institutional_credential
+Nuremberg_1625,Elements,German,yes,,Churf. Sächs.,scripts/inputs/semantic_review.json#/items/Nuremberg_1625/decisions/institutional_credential
+OGXS5A,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/OGXS5A/decisions/institutional_credential
+OQBIL8,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/OQBIL8/decisions/institutional_credential
+OQE4ZD,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/OQE4ZD/decisions/institutional_credential
+OT231L,other mathematical book,Latin,unassessed,,,
+Osnabrück_1676,Elements,Latin,yes,,COLL. TRIN. SOC.,scripts/inputs/semantic_review.json#/items/Osnabrück_1676/decisions/institutional_credential
+Oxford_1685,Elements,English,yes,,of the So-ciety of JESUS,scripts/inputs/semantic_review.json#/items/Oxford_1685/decisions/institutional_credential
+Oxford_1701,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Oxford_1701/decisions/institutional_credential
+Oxford_1703,Elements,"Greek, Latin",yes,,"Astronomiae Professoris Saviliani, & R. S. S.",scripts/inputs/semantic_review.json#/items/Oxford_1703/decisions/institutional_credential
+Oxford_1705,Elements,English,yes,,Prebendary of SARUM,scripts/inputs/semantic_review.json#/items/Oxford_1705/decisions/institutional_credential
+Oxford_London_1700,Elements,English,yes,,of the Society of JESUS,scripts/inputs/semantic_review.json#/items/Oxford_London_1700/decisions/institutional_credential
+P3JCQH,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/P3JCQH/decisions/institutional_credential
+Padua_1694,Elements,Latin,yes,,"SOCIETATIS JESV Sacerdote,
+& Matheseos Professore.",scripts/inputs/semantic_review.json#/items/Padua_1694/decisions/institutional_credential
+Paris_1500,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1500/decisions/institutional_credential
+Paris_1507,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1507/decisions/institutional_credential
+Paris_1511,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1511/decisions/institutional_credential
+Paris_1516,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1516/decisions/institutional_credential
+Paris_1516a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1516a/decisions/institutional_credential
+Paris_1527,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1527/decisions/institutional_credential
+Paris_1531,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1531/decisions/institutional_credential
+Paris_1532,other mathematical book,Latin,yes,,"PROFESSO-
+RIS REGII",scripts/inputs/semantic_review.json#/items/Paris_1532/decisions/institutional_credential
+Paris_1536,Elements,"Greek, Latin",yes,,REGII Mathematicarum professoris,scripts/inputs/semantic_review.json#/items/Paris_1536/decisions/institutional_credential
+Paris_1538,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1538/decisions/institutional_credential
+Paris_1544,Elements,Latin,yes,,"REGII MATHEMATI-
+CARVM LVTETIAE PROFESSORIS",scripts/inputs/semantic_review.json#/items/Paris_1544/decisions/institutional_credential
+Paris_1545,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1545/decisions/institutional_credential
+Paris_1549,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1549/decisions/institutional_credential
+Paris_1551,Elements,Latin,yes,,REGII MATHEMAticarum Lutetiæ professoris,scripts/inputs/semantic_review.json#/items/Paris_1551/decisions/institutional_credential
+Paris_1551a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1551a/decisions/institutional_credential
+Paris_1552,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1552/decisions/institutional_credential
+Paris_1557,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1557/decisions/institutional_credential
+Paris_1557a,Elements,Latin,yes,,Regium Mathematicum,scripts/inputs/semantic_review.json#/items/Paris_1557a/decisions/institutional_credential
+Paris_1557b,Elements,"Greek, Latin",yes,,Regio Mathematico,scripts/inputs/semantic_review.json#/items/Paris_1557b/decisions/institutional_credential
+Paris_1558,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1558/decisions/institutional_credential
+Paris_1558a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1558a/decisions/institutional_credential
+Paris_1564,Elements,French,yes,,"Lecteur ordi-
+naire du Roy",scripts/inputs/semantic_review.json#/items/Paris_1564/decisions/institutional_credential
+Paris_1565,Elements,French,yes,,"lecteur ordinaire
+du Roy",scripts/inputs/semantic_review.json#/items/Paris_1565/decisions/institutional_credential
+Paris_1565a,other mathematical book,French,yes,,"lecteur ordi-
+naire du Roy",scripts/inputs/semantic_review.json#/items/Paris_1565a/decisions/institutional_credential
+Paris_1566,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1566/decisions/institutional_credential
+Paris_1566a,Elements,French,yes,,"Lecteur du Roy és Ma-
+thematiques",scripts/inputs/semantic_review.json#/items/Paris_1566a/decisions/institutional_credential
+Paris_1566b,Elements,French,yes,,lecteur du Roy,scripts/inputs/semantic_review.json#/items/Paris_1566b/decisions/institutional_credential
+Paris_1573,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1573/decisions/institutional_credential
+Paris_1578,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1578/decisions/institutional_credential
+Paris_1598,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1598/decisions/institutional_credential
+Paris_1598a,Elements,French,yes,,"Ingenieur du Tres
+-chrestien ROY",scripts/inputs/semantic_review.json#/items/Paris_1598a/decisions/institutional_credential
+Paris_1602,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1602/decisions/institutional_credential
+Paris_1604,Elements,Latin,yes,,Mathematicum Regium,scripts/inputs/semantic_review.json#/items/Paris_1604/decisions/institutional_credential
+Paris_1605,Elements,French,yes,court or sovereign appointment,Ingenieur du Tres-chrestien ROY,scripts/inputs/semantic_review.json#/items/Paris_1605/decisions/institutional_credential
+Paris_1609,Elements,French,yes,,"Professeur en la diuine Mathematique
+aux Academies du Roy",scripts/inputs/semantic_review.json#/items/Paris_1609/decisions/institutional_credential
+Paris_1610,Elements,French,yes,,"Professeur en la diuine Mathematique
+aux Academies du Roy",scripts/inputs/semantic_review.json#/items/Paris_1610/decisions/institutional_credential
+Paris_1612,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1612/decisions/institutional_credential
+Paris_1613,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1613/decisions/institutional_credential
+Paris_1615,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1615/decisions/institutional_credential
+Paris_1621,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1621/decisions/institutional_credential
+Paris_1622,Elements,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/Paris_1622/decisions/institutional_credential
+Paris_1623,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1623/decisions/institutional_credential
+Paris_1624,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1624/decisions/institutional_credential
+Paris_1625,Elements,"Greek, Latin",yes,,in supremâ Parisiensi Curiâ Aduocatus,scripts/inputs/semantic_review.json#/items/Paris_1625/decisions/institutional_credential
+Paris_1626,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1626/decisions/institutional_credential
+Paris_1626a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Paris_1626a/decisions/institutional_credential
+Paris_1629,Elements,French,yes,,"Ingenieur du Tres-
+Chrestien Roy de France & de Nauarre",scripts/inputs/semantic_review.json#/items/Paris_1629/decisions/institutional_credential
+Paris_1630,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1630/decisions/institutional_credential
+Paris_1631,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1631/decisions/institutional_credential
+Paris_1632,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1632/decisions/institutional_credential
+Paris_1632a,Elements,French,yes,,Professeur es Mathematiques,scripts/inputs/semantic_review.json#/items/Paris_1632a/decisions/institutional_credential
+Paris_1634,Elements,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/Paris_1634/decisions/institutional_credential
+Paris_1639,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1639/decisions/institutional_credential
+Paris_1640,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1640/decisions/institutional_credential
+Paris_1643,Elements,French,yes,,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/Paris_1643/decisions/institutional_credential
+Paris_1643b,Elements,Latin,yes,,è societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/institutional_credential
+Paris_1644,Elements,French,yes,,Professeur és Mathematiques,scripts/inputs/semantic_review.json#/items/Paris_1644/decisions/institutional_credential
+Paris_1644a,Elements,Latin,yes,,è societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1644a/decisions/institutional_credential
+Paris_1644b,Elements,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/Paris_1644b/decisions/institutional_credential
+Paris_1644c,Elements,Latin,yes,,F. M. MERSENNI M.,scripts/inputs/semantic_review.json#/items/Paris_1644c/decisions/institutional_credential
+Paris_1652,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1652/decisions/institutional_credential
+Paris_1654,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1654/decisions/institutional_credential
+Paris_1654a,Elements,French,yes,,"de la
+Compagnie de IESVS",scripts/inputs/semantic_review.json#/items/Paris_1654a/decisions/institutional_credential
+Paris_1661,other mathematical book,French,yes,,de la Compagnie de Iesvs,scripts/inputs/semantic_review.json#/items/Paris_1661/decisions/institutional_credential
+Paris_1667,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1667/decisions/institutional_credential
+Paris_1675,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1675/decisions/institutional_credential
+Paris_1677a,Elements,French,yes,,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/institutional_credential
+Paris_1682,Elements,French,yes,,"Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS",scripts/inputs/semantic_review.json#/items/Paris_1682/decisions/institutional_credential
+Paris_1682a,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Paris_1682a/decisions/institutional_credential
+Paris_1683,Elements,French,yes,,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1683/decisions/institutional_credential
+Paris_1685,Elements,French,yes,,Prêtre de l’Oratoire,scripts/inputs/semantic_review.json#/items/Paris_1685/decisions/institutional_credential
+Paris_1689,other mathematical book,French,yes,,dans les Universitez d’Angers & de Nantes,scripts/inputs/semantic_review.json#/items/Paris_1689/decisions/institutional_credential
+Paris_1690,Elements,French,yes,,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1690/decisions/institutional_credential
+Paris_1693,Elements,French,yes,,Professeur des Mathematiques,scripts/inputs/semantic_review.json#/items/Paris_1693/decisions/institutional_credential
+Paris_1697,Elements,"French, Latin",no,,,scripts/inputs/semantic_review.json#/items/Paris_1697/decisions/institutional_credential
+Pesaro_1572,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Pesaro_1572/decisions/institutional_credential
+Pesaro_1619,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Pesaro_1619/decisions/institutional_credential
+Pesaro_1619a,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Pesaro_1619a/decisions/institutional_credential
+Pisa_1658,Elements,Latin,yes,,"in Messanensi pridem, nunc verò in Pisana
+Academia",scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/institutional_credential
+Q4F538,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/Q4F538/decisions/institutional_credential
+QR4DDA,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/QR4DDA/decisions/institutional_credential
+QWCWLH,other mathematical book,"French, Italian",yes,,"son
+Architecte de Fontainebleau",scripts/inputs/semantic_review.json#/items/QWCWLH/decisions/institutional_credential
+RH6KEE,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/RH6KEE/decisions/institutional_credential
+Rome_1545,Elements,Greek,no,,,scripts/inputs/semantic_review.json#/items/Rome_1545/decisions/institutional_credential
+Rome_1545a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Rome_1545a/decisions/institutional_credential
+Rome_1574,Elements,Latin,yes,,SOCI-ETATIS IESV,scripts/inputs/semantic_review.json#/items/Rome_1574/decisions/institutional_credential
+Rome_1589,Elements,Latin,yes,,È SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/Rome_1589/decisions/institutional_credential
+Rome_1591,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Rome_1591/decisions/institutional_credential
+Rome_1594,Elements,"Arabic, Latin",no,,,scripts/inputs/semantic_review.json#/items/Rome_1594/decisions/institutional_credential
+Rome_1603,Elements,Latin,yes,,e Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1603/decisions/institutional_credential
+Rome_1609,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Rome_1609/decisions/institutional_credential
+Rome_1629,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1629/decisions/institutional_credential
+Rome_1655,Elements,Latin,yes,,è Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1655/decisions/institutional_credential
+Rome_1679,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Rome_1679/decisions/institutional_credential
+Rome_1680,Elements,Italian,yes,,Lettore delle Matematiche nella Reale Accademia,scripts/inputs/semantic_review.json#/items/Rome_1680/decisions/institutional_credential
+Rome_1695,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Rome_1695/decisions/institutional_credential
+Rotterdam_1632,Elements,Dutch,yes,,der stadt Leyden Lant-meter ende Wijnroeyer,scripts/inputs/semantic_review.json#/items/Rotterdam_1632/decisions/institutional_credential
+Rotterdam_1647,Elements,Dutch,yes,,der stadt Leyden Lant-meter ende Wijnroyer,scripts/inputs/semantic_review.json#/items/Rotterdam_1647/decisions/institutional_credential
+Rotterdam_1661,Elements,Dutch,yes,,Wijn-roeyer der Stadt LEYDEN,scripts/inputs/semantic_review.json#/items/Rotterdam_1661/decisions/institutional_credential
+Rotterdam_1681,Elements,Dutch,yes,,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,scripts/inputs/semantic_review.json#/items/Rotterdam_1681/decisions/institutional_credential
+Rouen_1649,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Rouen_1649/decisions/institutional_credential
+Rouen_1676,Elements,French,yes,,Professeur és Mathematiques,scripts/inputs/semantic_review.json#/items/Rouen_1676/decisions/institutional_credential
+Rouen_and_Paris_1677,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1677/decisions/institutional_credential
+Rouen_and_Paris_1683,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1683/decisions/institutional_credential
+Rouen_and_Paris_1685,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1685/decisions/institutional_credential
+S105XB,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/S105XB/decisions/institutional_credential
+Seville_1576,Elements,Spanish,yes,,Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla,scripts/inputs/semantic_review.json#/items/Seville_1576/decisions/institutional_credential
+Siena_1691,Elements,Latin,yes,,Carmelitam,scripts/inputs/semantic_review.json#/items/Siena_1691/decisions/institutional_credential
+Strasbourg_1538,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1538/decisions/institutional_credential
+Strasbourg_1557,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1557/decisions/institutional_credential
+Strasbourg_1559,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1559/decisions/institutional_credential
+Strasbourg_1564,Elements,"Greek, Latin",yes,,Scholæ Argentinensis professore,scripts/inputs/semantic_review.json#/items/Strasbourg_1564/decisions/institutional_credential
+Strasbourg_1564a,Elements,"Greek, Latin",yes,,"scholae Argentinæ=
+ſis Professorem",scripts/inputs/semantic_review.json#/items/Strasbourg_1564a/decisions/institutional_credential
+Strasbourg_1564b,Elements,Latin,yes,,scholæ Argentinensis professorem,scripts/inputs/semantic_review.json#/items/Strasbourg_1564b/decisions/institutional_credential
+Strasbourg_1566,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1566/decisions/institutional_credential
+Strasbourg_1570,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1570/decisions/institutional_credential
+Strasbourg_1570a,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1570a/decisions/institutional_credential
+Strasbourg_1571,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1571/decisions/institutional_credential
+Strasbourg_1571a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1571a/decisions/institutional_credential
+Strasbourg_1572,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1572/decisions/institutional_credential
+Strasbourg_1599,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1599/decisions/institutional_credential
+Strasbourg_1625,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1625/decisions/institutional_credential
+T4DFPF,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/T4DFPF/decisions/institutional_credential
+TDJC06,other mathematical book,Latin,yes,,E Societate IESV,scripts/inputs/semantic_review.json#/items/TDJC06/decisions/institutional_credential
+TJONV6,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/TJONV6/decisions/institutional_credential
+TMVVZN,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/TMVVZN/decisions/institutional_credential
+TTORPR,Elements,Latin,yes,,"Colle-
+ga ciuilis collegij Viennẽsis",scripts/inputs/semantic_review.json#/items/TTORPR/decisions/institutional_credential
+The_Hague_1690,Elements,French,no,,,scripts/inputs/semantic_review.json#/items/The_Hague_1690/decisions/institutional_credential
+Tours_1593,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Tours_1593/decisions/institutional_credential
+Turin_1671,other mathematical book,Latin,yes,,eiusdem R. C. Mathematico,scripts/inputs/semantic_review.json#/items/Turin_1671/decisions/institutional_credential
+UEIZFO,other mathematical book,French,yes,,LECTEVR DV ROY,scripts/inputs/semantic_review.json#/items/UEIZFO/decisions/institutional_credential
+UQI2BV,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/UQI2BV/decisions/institutional_credential
+UX662Y,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/UX662Y/decisions/institutional_credential
+Uppsala_1642,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Uppsala_1642/decisions/institutional_credential
+Urbino_1575,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Urbino_1575/decisions/institutional_credential
+Utrecht_1647,Elements,Dutch,yes,,der stadt Leyden Lant-meter ende Wijnroyer,scripts/inputs/semantic_review.json#/items/Utrecht_1647/decisions/institutional_credential
+V3JZK3,other mathematical book,German,unassessed,,,
+VQDBOK,other mathematical book,French,yes,,"Conseiller du Roy, & Tresorier
+general de France en Picardie",scripts/inputs/semantic_review.json#/items/VQDBOK/decisions/institutional_credential
+VRHOHN,other mathematical book,French,yes,,"CONSEILLER ET AVMOSNIER
+ORDINAIRE DV ROY",scripts/inputs/semantic_review.json#/items/VRHOHN/decisions/institutional_credential
+VT5JVX,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/VT5JVX/decisions/institutional_credential
+VWMZ7L,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/VWMZ7L/decisions/institutional_credential
+Valencia_1569,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Valencia_1569/decisions/institutional_credential
+Valencia_1673,other mathematical book,Latin,yes,,"Matheseos Professore
+Regio",scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/institutional_credential
+Venice_1482,Elements,Latin,unassessed,,,
+Venice_1491,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1491/decisions/institutional_credential
+Venice_1498a,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1498a/decisions/institutional_credential
+Venice_1505,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1505/decisions/institutional_credential
+Venice_1509,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1509/decisions/institutional_credential
+Venice_1510,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1510/decisions/institutional_credential
+Venice_1543,Elements,Italian,no,,,scripts/inputs/semantic_review.json#/items/Venice_1543/decisions/institutional_credential
+Venice_1565,Elements,Latin,yes,,professore di tal Scientie,scripts/inputs/semantic_review.json#/items/Venice_1565/decisions/institutional_credential
+Venice_1569,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1569/decisions/institutional_credential
+Venice_1575,Elements,Latin,yes,,ABBATIS MESSANENSIS,scripts/inputs/semantic_review.json#/items/Venice_1575/decisions/institutional_credential
+Venice_1585,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1585/decisions/institutional_credential
+Venice_1586,Elements,Latin,yes,,professore di tal Scientie,scripts/inputs/semantic_review.json#/items/Venice_1586/decisions/institutional_credential
+Venice_1603,Elements,Latin,yes,,Societatis Iesu,scripts/inputs/semantic_review.json#/items/Venice_1603/decisions/institutional_credential
+Venice_1641,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1641/decisions/institutional_credential
+Venice_1647,Elements,Latin,no,,,scripts/inputs/semantic_review.json#/items/Venice_1647/decisions/institutional_credential
+Vicenza_1491,Elements,Latin,unassessed,,,
+Vienna_1694,Elements,German,no,,,scripts/inputs/semantic_review.json#/items/Vienna_1694/decisions/institutional_credential
+WHEESV,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/WHEESV/decisions/institutional_credential
+WNYVAP,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/WNYVAP/decisions/institutional_credential
+WOQG2Q,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/WOQG2Q/decisions/institutional_credential
+WWE4ON,Elements,Latin,yes,,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/WWE4ON/decisions/institutional_credential
+Wittenberg_1564,Elements,"Greek, Latin",no,,,scripts/inputs/semantic_review.json#/items/Wittenberg_1564/decisions/institutional_credential
+Wittenberg_1609,Elements,Latin,yes,,Mathematum Professore extraordinario in Academia Leucorea,scripts/inputs/semantic_review.json#/items/Wittenberg_1609/decisions/institutional_credential
+Wittenberg_1634,Elements,Latin,yes,,Professore publico in Academia Leucorea,scripts/inputs/semantic_review.json#/items/Wittenberg_1634/decisions/institutional_credential
+Wittenberg_1661,Elements,Latin,yes,,Professore publico in Academia Leucorea,scripts/inputs/semantic_review.json#/items/Wittenberg_1661/decisions/institutional_credential
+Würzburg_1661,Elements,Latin,yes,,Gymnasio Matheseos Professoris,scripts/inputs/semantic_review.json#/items/Würzburg_1661/decisions/institutional_credential
+X2T7PY,other mathematical book,Latin,yes,,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/X2T7PY/decisions/institutional_credential
+X5YBIB,other mathematical book,French,yes,,lecteur du Roy és Mathematiques,scripts/inputs/semantic_review.json#/items/X5YBIB/decisions/institutional_credential
+XAFNOE,other mathematical book,German,yes,,Medicum & Mathematicum Hassiacum,scripts/inputs/semantic_review.json#/items/XAFNOE/decisions/institutional_credential
+XCQGKZ,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/XCQGKZ/decisions/institutional_credential
+XOIASP,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/XOIASP/decisions/institutional_credential
+XP5WU4,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/XP5WU4/decisions/institutional_credential
+XXI4KS,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/XXI4KS/decisions/institutional_credential
+YB32U5,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/YB32U5/decisions/institutional_credential
+YBCWZV,other mathematical book,French,yes,,"lecteur du
+Roy",scripts/inputs/semantic_review.json#/items/YBCWZV/decisions/institutional_credential
+YCXMIJ,other mathematical book,French,yes,,"lecteur ordinaire du Roy
+és Mathematiques en
+l'vniuerfité de
+Paris",scripts/inputs/semantic_review.json#/items/YCXMIJ/decisions/institutional_credential
+YPQYIR,other mathematical book,French,yes,,"lecteur ordinaire du Roy es
+Mathematiques en l'V-
+niuerfité de
+Paris",scripts/inputs/semantic_review.json#/items/YPQYIR/decisions/institutional_credential
+YSF4K5,other mathematical book,Latin,yes,,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/YSF4K5/decisions/institutional_credential
+YUHFFF,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/YUHFFF/decisions/institutional_credential
+Z0K13S,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/Z0K13S/decisions/institutional_credential
+Z26G13,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/Z26G13/decisions/institutional_credential
+ZGOHUR,other mathematical book,Latin,yes,,Societatis IESU,scripts/inputs/semantic_review.json#/items/ZGOHUR/decisions/institutional_credential
+ZN24V0,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/ZN24V0/decisions/institutional_credential
+ZNLALU,Elements,French,unassessed,,,
+ZQA6JR,Elements,Latin,yes,,"In Collegio Romano Mathe-
+seos professore",scripts/inputs/semantic_review.json#/items/ZQA6JR/decisions/institutional_credential
+ZQIHYL,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/ZQIHYL/decisions/institutional_credential
+ZYVGSH,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/ZYVGSH/decisions/institutional_credential
+bib-1,other mathematical book,French,unassessed,,,
+bib-10,other mathematical book,French,yes,,cteur du Roy és Mathematiques,scripts/inputs/semantic_review.json#/items/bib-10/decisions/institutional_credential
+bib-100,other mathematical book,Italian,yes,,"MATEM:
+DI
+S. A. R.",scripts/inputs/semantic_review.json#/items/bib-100/decisions/institutional_credential
+bib-101,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-101/decisions/institutional_credential
+bib-102,other mathematical book,German,yes,,"PRO-
+FESSORIS MATHEMA-",scripts/inputs/semantic_review.json#/items/bib-102/decisions/institutional_credential
+bib-103,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-103/decisions/institutional_credential
+bib-104,other mathematical book,Latin,yes,,Seminarii Romani,scripts/inputs/semantic_review.json#/items/bib-104/decisions/institutional_credential
+bib-105,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-105/decisions/institutional_credential
+bib-106,other mathematical book,Latin,yes,,"in celeberrimo Gymnasio Dan-
+tiscano propositum",scripts/inputs/semantic_review.json#/items/bib-106/decisions/institutional_credential
+bib-107,other mathematical book,Latin,yes,,Gymnasio Dantiscano,scripts/inputs/semantic_review.json#/items/bib-107/decisions/institutional_credential
+bib-108,other mathematical book,Latin,yes,,"Philosophiæ
+Professore",scripts/inputs/semantic_review.json#/items/bib-108/decisions/institutional_credential
+bib-110,other mathematical book,French,yes,,Prêtre de l’Oratoire,scripts/inputs/semantic_review.json#/items/bib-110/decisions/institutional_credential
+bib-111,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-111/decisions/institutional_credential
+bib-112,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-112/decisions/institutional_credential
+bib-113,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-113/decisions/institutional_credential
+bib-114,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-114/decisions/institutional_credential
+bib-115,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-115/decisions/institutional_credential
+bib-116,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-116/decisions/institutional_credential
+bib-117,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-117/decisions/institutional_credential
+bib-119,other mathematical book,Dutch,yes,,Profess. ordin. binnen Franeker,scripts/inputs/semantic_review.json#/items/bib-119/decisions/institutional_credential
+bib-12,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-12/decisions/institutional_credential
+bib-120,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-120/decisions/institutional_credential
+bib-121,other mathematical book,Latin,yes,,"quondam Collegii Regalis
+in CANTABRIGIA Socii",scripts/inputs/semantic_review.json#/items/bib-121/decisions/institutional_credential
+bib-122,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-122/decisions/institutional_credential
+bib-123,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-123/decisions/institutional_credential
+bib-124,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-124/decisions/institutional_credential
+bib-125,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-125/decisions/institutional_credential
+bib-126,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-126/decisions/institutional_credential
+bib-127,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-127/decisions/institutional_credential
+bib-128,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-128/decisions/institutional_credential
+bib-129,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-129/decisions/institutional_credential
+bib-13,other mathematical book,French,yes,,PROFESSEVR DV ROY,scripts/inputs/semantic_review.json#/items/bib-13/decisions/institutional_credential
+bib-130,other mathematical book,Latin,yes,,Professoris Regii,scripts/inputs/semantic_review.json#/items/bib-130/decisions/institutional_credential
+bib-131,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-131/decisions/institutional_credential
+bib-132,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-132/decisions/institutional_credential
+bib-133,other mathematical book,English,yes,,"chief
+Engineer to his late MAJESTY",scripts/inputs/semantic_review.json#/items/bib-133/decisions/institutional_credential
+bib-134,other mathematical book,German,yes,,"Profes-
+sorem Altdorphinum",scripts/inputs/semantic_review.json#/items/bib-134/decisions/institutional_credential
+bib-135,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-135/decisions/institutional_credential
+bib-136,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-136/decisions/institutional_credential
+bib-137,other mathematical book,Latin,yes,,Philos. Natur. & Mathem. P. P.,scripts/inputs/semantic_review.json#/items/bib-137/decisions/institutional_credential
+bib-138,other mathematical book,Latin,yes,,SOCtIS IESV MAT: PROFESSORE,scripts/inputs/semantic_review.json#/items/bib-138/decisions/institutional_credential
+bib-139,other mathematical book,Dutch,yes,,Mathematicus der Stadt Nymegen,scripts/inputs/semantic_review.json#/items/bib-139/decisions/institutional_credential
+bib-140,other mathematical book,Dutch,yes,,Organist der Stadt Niuemegen,scripts/inputs/semantic_review.json#/items/bib-140/decisions/institutional_credential
+bib-141,other mathematical book,Dutch,yes,,"Mathem.
+der Stadt Nymegen",scripts/inputs/semantic_review.json#/items/bib-141/decisions/institutional_credential
+bib-142,other mathematical book,Dutch,yes,,Organist der Stadt Nymegen,scripts/inputs/semantic_review.json#/items/bib-142/decisions/institutional_credential
+bib-143,other mathematical book,Latin,yes,,CLERICO REGULARI,scripts/inputs/semantic_review.json#/items/bib-143/decisions/institutional_credential
+bib-144,other mathematical book,Latin,yes,,"Clerico Regulari,
+vulgo Theatino",scripts/inputs/semantic_review.json#/items/bib-144/decisions/institutional_credential
+bib-145,other mathematical book,Spanish,yes,,Cathedratico,scripts/inputs/semantic_review.json#/items/bib-145/decisions/institutional_credential
+bib-146,other mathematical book,Spanish,yes,,"Mathematicas en los Estudios
+Reales del Imperial de
+Madrid",scripts/inputs/semantic_review.json#/items/bib-146/decisions/institutional_credential
+bib-147,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-147/decisions/institutional_credential
+bib-148,other mathematical book,French,yes,,"CAPITAINE INGENIEVR
+DV ROY",scripts/inputs/semantic_review.json#/items/bib-148/decisions/institutional_credential
+bib-149,other mathematical book,"Italian, Latin",yes,,Ingegnere del Real’ Essercito,scripts/inputs/semantic_review.json#/items/bib-149/decisions/institutional_credential
+bib-15,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-15/decisions/institutional_credential
+bib-150,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-150/decisions/institutional_credential
+bib-151,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-151/decisions/institutional_credential
+bib-152,other mathematical book,Italian,yes,,Ingegniero del Christianiss. Re di Francia,scripts/inputs/semantic_review.json#/items/bib-152/decisions/institutional_credential
+bib-153,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-153/decisions/institutional_credential
+bib-154,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-154/decisions/institutional_credential
+bib-155,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-155/decisions/institutional_credential
+bib-156,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-156/decisions/institutional_credential
+bib-157,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-157/decisions/institutional_credential
+bib-158,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-158/decisions/institutional_credential
+bib-159,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-159/decisions/institutional_credential
+bib-16,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-16/decisions/institutional_credential
+bib-160,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-160/decisions/institutional_credential
+bib-161,other mathematical book,Latin,yes,,Consiliarii Regii,scripts/inputs/semantic_review.json#/items/bib-161/decisions/institutional_credential
+bib-162,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-162/decisions/institutional_credential
+bib-167,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-167/decisions/institutional_credential
+bib-169,other mathematical book,French,yes,,"lecteur Mathematicien du tres-
+chrestien Roy de France en l’université
+de Paris",scripts/inputs/semantic_review.json#/items/bib-169/decisions/institutional_credential
+bib-17,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-17/decisions/institutional_credential
+bib-171,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-171/decisions/institutional_credential
+bib-174,other mathematical book,Latin,unassessed,,,
+bib-176,other mathematical book,Latin,yes,,NICOLAI CUSÆ CARD.,scripts/inputs/semantic_review.json#/items/bib-176/decisions/institutional_credential
+bib-179,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-179/decisions/institutional_credential
+bib-18,other mathematical book,Spanish,no,,,scripts/inputs/semantic_review.json#/items/bib-18/decisions/institutional_credential
+bib-180,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-180/decisions/institutional_credential
+bib-181,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-181/decisions/institutional_credential
+bib-182,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-182/decisions/institutional_credential
+bib-183,other mathematical book,Dutch,yes,,Professorem in de Universiteit van Friesland,scripts/inputs/semantic_review.json#/items/bib-183/decisions/institutional_credential
+bib-185,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-185/decisions/institutional_credential
+bib-186,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-186/decisions/institutional_credential
+bib-187,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-187/decisions/institutional_credential
+bib-188,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-188/decisions/institutional_credential
+bib-189,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-189/decisions/institutional_credential
+bib-19,other mathematical book,Spanish,no,,,scripts/inputs/semantic_review.json#/items/bib-19/decisions/institutional_credential
+bib-190,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-190/decisions/institutional_credential
+bib-191,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-191/decisions/institutional_credential
+bib-193,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-193/decisions/institutional_credential
+bib-194,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-194/decisions/institutional_credential
+bib-195,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-195/decisions/institutional_credential
+bib-197,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-197/decisions/institutional_credential
+bib-198,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-198/decisions/institutional_credential
+bib-199,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-199/decisions/institutional_credential
+bib-2,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-2/decisions/institutional_credential
+bib-20,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-20/decisions/institutional_credential
+bib-202,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-202/decisions/institutional_credential
+bib-203,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-203/decisions/institutional_credential
+bib-204,other mathematical book,Dutch,yes,,"Reken-meester ’s Lants ende Graeffelijckheydts
+van ZEELANT",scripts/inputs/semantic_review.json#/items/bib-204/decisions/institutional_credential
+bib-205,other mathematical book,Dutch,yes,,"Reekenmr. ’s Lands en Graefs-
+lyckheyt van Zeelandt",scripts/inputs/semantic_review.json#/items/bib-205/decisions/institutional_credential
+bib-206,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-206/decisions/institutional_credential
+bib-207,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-207/decisions/institutional_credential
+bib-208,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-208/decisions/institutional_credential
+bib-209,other mathematical book,Dutch,yes,,geadmitteert Lantmeeter by den Hove,scripts/inputs/semantic_review.json#/items/bib-209/decisions/institutional_credential
+bib-210,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-210/decisions/institutional_credential
+bib-211,other mathematical book,Dutch,yes,,"Canonick van
+Noyon",scripts/inputs/semantic_review.json#/items/bib-211/decisions/institutional_credential
+bib-212,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-212/decisions/institutional_credential
+bib-213,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-213/decisions/institutional_credential
+bib-214,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-214/decisions/institutional_credential
+bib-215,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-215/decisions/institutional_credential
+bib-216,other mathematical book,English,yes,,"School-master at
+St. Georges Church in Southwark",scripts/inputs/semantic_review.json#/items/bib-216/decisions/institutional_credential
+bib-217,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-217/decisions/institutional_credential
+bib-218,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-218/decisions/institutional_credential
+bib-219,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-219/decisions/institutional_credential
+bib-22,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-22/decisions/institutional_credential
+bib-221,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-221/decisions/institutional_credential
+bib-222,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-222/decisions/institutional_credential
+bib-223,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-223/decisions/institutional_credential
+bib-224,other mathematical book,German,yes,,priester,scripts/inputs/semantic_review.json#/items/bib-224/decisions/institutional_credential
+bib-225,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-225/decisions/institutional_credential
+bib-226,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-226/decisions/institutional_credential
+bib-227,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-227/decisions/institutional_credential
+bib-228,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-228/decisions/institutional_credential
+bib-229,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-229/decisions/institutional_credential
+bib-23,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-23/decisions/institutional_credential
+bib-230,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-230/decisions/institutional_credential
+bib-231,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-231/decisions/institutional_credential
+bib-234,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-234/decisions/institutional_credential
+bib-235,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-235/decisions/institutional_credential
+bib-236,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-236/decisions/institutional_credential
+bib-237,other mathematical book,English,yes,,"Professor of Astronomy
+in Gresham Colledge",scripts/inputs/semantic_review.json#/items/bib-237/decisions/institutional_credential
+bib-239,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-239/decisions/institutional_credential
+bib-24,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-24/decisions/institutional_credential
+bib-247,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-247/decisions/institutional_credential
+bib-248,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-248/decisions/institutional_credential
+bib-25,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-25/decisions/institutional_credential
+bib-250,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-250/decisions/institutional_credential
+bib-251,other mathematical book,Latin,yes,,"REGIVM ET DV-  
+CIS SABAVDIAE MATHEMATICVM",scripts/inputs/semantic_review.json#/items/bib-251/decisions/institutional_credential
+bib-252,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-252/decisions/institutional_credential
+bib-253,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-253/decisions/institutional_credential
+bib-255,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-255/decisions/institutional_credential
+bib-256,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-256/decisions/institutional_credential
+bib-257,other mathematical book,English,yes,,Master of the Mathematick School,scripts/inputs/semantic_review.json#/items/bib-257/decisions/institutional_credential
+bib-258,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-258/decisions/institutional_credential
+bib-259,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-259/decisions/institutional_credential
+bib-260,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-260/decisions/institutional_credential
+bib-261,other mathematical book,English,yes,,"Member of the Royal  
+Society",scripts/inputs/semantic_review.json#/items/bib-261/decisions/institutional_credential
+bib-262,other mathematical book,French,yes,,"professeur ordinaire des Mathe-  
+matiques",scripts/inputs/semantic_review.json#/items/bib-262/decisions/institutional_credential
+bib-264,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-264/decisions/institutional_credential
+bib-265,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-265/decisions/institutional_credential
+bib-266,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-266/decisions/institutional_credential
+bib-267,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-267/decisions/institutional_credential
+bib-27,other mathematical book,Italian,yes,,"Academico
+Fiorentino",scripts/inputs/semantic_review.json#/items/bib-27/decisions/institutional_credential
+bib-270,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-270/decisions/institutional_credential
+bib-271,other mathematical book,Dutch,no,,,scripts/inputs/semantic_review.json#/items/bib-271/decisions/institutional_credential
+bib-272,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-272/decisions/institutional_credential
+bib-273,other mathematical book,French,yes,,Maistre de Mathématiques des Pages de la petite Ecurie de Sa Majesté,scripts/inputs/semantic_review.json#/items/bib-273/decisions/institutional_credential
+bib-274,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-274/decisions/institutional_credential
+bib-275,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-275/decisions/institutional_credential
+bib-276,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-276/decisions/institutional_credential
+bib-277,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-277/decisions/institutional_credential
+bib-278,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-278/decisions/institutional_credential
+bib-279,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-279/decisions/institutional_credential
+bib-28,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-28/decisions/institutional_credential
+bib-280,other mathematical book,French,yes,,Ingenieur du Treschrestien Roy,scripts/inputs/semantic_review.json#/items/bib-280/decisions/institutional_credential
+bib-282,other mathematical book,French,yes,,professeur des Mathematiques,scripts/inputs/semantic_review.json#/items/bib-282/decisions/institutional_credential
+bib-283,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-283/decisions/institutional_credential
+bib-284,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-284/decisions/institutional_credential
+bib-285,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-285/decisions/institutional_credential
+bib-29,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-29/decisions/institutional_credential
+bib-30,other mathematical book,German,yes,civic appointment,der Loblichen Statt Zürich bestelten Ingenieur,scripts/inputs/semantic_review.json#/items/bib-30/decisions/institutional_credential
+bib-31,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-31/decisions/institutional_credential
+bib-33,other mathematical book,Italian,yes,,ACCADEMICO FIORENTINO,scripts/inputs/semantic_review.json#/items/bib-33/decisions/institutional_credential
+bib-35,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-35/decisions/institutional_credential
+bib-38,other mathematical book,German,yes,,"Universität
+Altdorff Professorem",scripts/inputs/semantic_review.json#/items/bib-38/decisions/institutional_credential
+bib-39,other mathematical book,Italian,yes,,Ingegniero del Christianiss. Re di Francia,scripts/inputs/semantic_review.json#/items/bib-39/decisions/institutional_credential
+bib-40,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-40/decisions/institutional_credential
+bib-41,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-41/decisions/institutional_credential
+bib-42,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-42/decisions/institutional_credential
+bib-44,other mathematical book,French,yes,,"Conseillier, et Aumonier ordinaire du Roy",scripts/inputs/semantic_review.json#/items/bib-44/decisions/institutional_credential
+bib-45,other mathematical book,Italian,yes,,Academico Fiorentino,scripts/inputs/semantic_review.json#/items/bib-45/decisions/institutional_credential
+bib-47,other mathematical book,French,yes,,Vallet de chambre du Roy,scripts/inputs/semantic_review.json#/items/bib-47/decisions/institutional_credential
+bib-48,other mathematical book,Italian,yes,,"Valletto di Camera
+del Re di Francia",scripts/inputs/semantic_review.json#/items/bib-48/decisions/institutional_credential
+bib-49,other mathematical book,French,yes,,Vallet de chambre du Roy,scripts/inputs/semantic_review.json#/items/bib-49/decisions/institutional_credential
+bib-50,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-50/decisions/institutional_credential
+bib-51,other mathematical book,French,yes,,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/bib-51/decisions/institutional_credential
+bib-52,other mathematical book,Latin,yes,,Bononiensi Gymnasio professoris,scripts/inputs/semantic_review.json#/items/bib-52/decisions/institutional_credential
+bib-53,other mathematical book,German,yes,,Lohnherren in Basel,scripts/inputs/semantic_review.json#/items/bib-53/decisions/institutional_credential
+bib-54,other mathematical book,French,yes,,"de la Compagnie
+de Jesus",scripts/inputs/semantic_review.json#/items/bib-54/decisions/institutional_credential
+bib-55,other mathematical book,French,yes,,MINIME,scripts/inputs/semantic_review.json#/items/bib-55/decisions/institutional_credential
+bib-57,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-57/decisions/institutional_credential
+bib-58,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-58/decisions/institutional_credential
+bib-59,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-59/decisions/institutional_credential
+bib-6,other mathematical book,Latin,yes,,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/bib-6/decisions/institutional_credential
+bib-60,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-60/decisions/institutional_credential
+bib-61,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-61/decisions/institutional_credential
+bib-62,other mathematical book,German,yes,,Professoren der Mathematica zu Altdorf,scripts/inputs/semantic_review.json#/items/bib-62/decisions/institutional_credential
+bib-63,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-63/decisions/institutional_credential
+bib-64,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-64/decisions/institutional_credential
+bib-66,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-66/decisions/institutional_credential
+bib-67,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-67/decisions/institutional_credential
+bib-68,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-68/decisions/institutional_credential
+bib-69,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-69/decisions/institutional_credential
+bib-7,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-7/decisions/institutional_credential
+bib-70,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/bib-70/decisions/institutional_credential
+bib-71,other mathematical book,Latin,yes,,"ELECTI PATRIARCHAE
+AQVILEIENSIS",scripts/inputs/semantic_review.json#/items/bib-71/decisions/institutional_credential
+bib-72,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-72/decisions/institutional_credential
+bib-73,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-73/decisions/institutional_credential
+bib-74,other mathematical book,English,no,,,scripts/inputs/semantic_review.json#/items/bib-74/decisions/institutional_credential
+bib-76,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-76/decisions/institutional_credential
+bib-77,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-77/decisions/institutional_credential
+bib-78,other mathematical book,French,yes,,De l’Academie Royale des Sciences,scripts/inputs/semantic_review.json#/items/bib-78/decisions/institutional_credential
+bib-79,other mathematical book,Italian,yes,,Lettore di Filosofia nello Studio di PADOVA,scripts/inputs/semantic_review.json#/items/bib-79/decisions/institutional_credential
+bib-8,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-8/decisions/institutional_credential
+bib-80,other mathematical book,French,yes,,Lecteur ordinaire du Roy,scripts/inputs/semantic_review.json#/items/bib-80/decisions/institutional_credential
+bib-82,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-82/decisions/institutional_credential
+bib-83,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-83/decisions/institutional_credential
+bib-84,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-84/decisions/institutional_credential
+bib-85,other mathematical book,Italian,yes,,DELLA COMPAGNIA DI GIESU,scripts/inputs/semantic_review.json#/items/bib-85/decisions/institutional_credential
+bib-86,other mathematical book,Latin,yes,,della Compagnia di GIESU,scripts/inputs/semantic_review.json#/items/bib-86/decisions/institutional_credential
+bib-87,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-87/decisions/institutional_credential
+bib-88,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-88/decisions/institutional_credential
+bib-89,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-89/decisions/institutional_credential
+bib-9,other mathematical book,Latin,yes,,disciplinarum Professoris regij,scripts/inputs/semantic_review.json#/items/bib-9/decisions/institutional_credential
+bib-90,other mathematical book,French,yes,,l'Vniuersité de Paris,scripts/inputs/semantic_review.json#/items/bib-90/decisions/institutional_credential
+bib-91,other mathematical book,Italian,no,,,scripts/inputs/semantic_review.json#/items/bib-91/decisions/institutional_credential
+bib-92,other mathematical book,Italian,yes,,"Rasonato publico della Magnifica
+Città",scripts/inputs/semantic_review.json#/items/bib-92/decisions/institutional_credential
+bib-93,other mathematical book,Italian,yes,,De Minori conventuali di S. Franc.,scripts/inputs/semantic_review.json#/items/bib-93/decisions/institutional_credential
+bib-94,other mathematical book,Italian,yes,,Minori Conuentuali di S. Francesco,scripts/inputs/semantic_review.json#/items/bib-94/decisions/institutional_credential
+bib-95,other mathematical book,Latin,yes,,SOC. JESU,scripts/inputs/semantic_review.json#/items/bib-95/decisions/institutional_credential
+bib-96,other mathematical book,Latin,yes,,SOCIET. JESU,scripts/inputs/semantic_review.json#/items/bib-96/decisions/institutional_credential
+bib-97,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-97/decisions/institutional_credential
+bib-98,other mathematical book,Latin,no,,,scripts/inputs/semantic_review.json#/items/bib-98/decisions/institutional_credential
+bib-99,other mathematical book,German,no,,,scripts/inputs/semantic_review.json#/items/bib-99/decisions/institutional_credential
+s.l_1650,Elements,Latin,unassessed,,,
+ustc-10,other mathematical book,French,yes,,Ingenieur du feu Serenissime Archiduc Albert,scripts/inputs/semantic_review.json#/items/ustc-10/decisions/institutional_credential
+ustc-11,other mathematical book,French,yes,,Lecteur du Roy,scripts/inputs/semantic_review.json#/items/ustc-11/decisions/institutional_credential
+ustc-12,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-12/decisions/institutional_credential
+ustc-13,other mathematical book,French,yes,,"Confeiller du Roy, & Treforier
+de France en Picardie",scripts/inputs/semantic_review.json#/items/ustc-13/decisions/institutional_credential
+ustc-14,other mathematical book,French,yes,,Lecteur & Profeſſeur du Roy,scripts/inputs/semantic_review.json#/items/ustc-14/decisions/institutional_credential
+ustc-15,other mathematical book,French,yes,,"LECTEVR ORDINAIRE
+DV ROY",scripts/inputs/semantic_review.json#/items/ustc-15/decisions/institutional_credential
+ustc-16,other mathematical book,French,yes,,"Bachelier
+en la faculté de Medecine à Paris",scripts/inputs/semantic_review.json#/items/ustc-16/decisions/institutional_credential
+ustc-17,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-17/decisions/institutional_credential
+ustc-18,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-18/decisions/institutional_credential
+ustc-19,other mathematical book,French,yes,,"Cosmogra-
+phe ordinaire du Roy",scripts/inputs/semantic_review.json#/items/ustc-19/decisions/institutional_credential
+ustc-2,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-2/decisions/institutional_credential
+ustc-20,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-20/decisions/institutional_credential
+ustc-21,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-21/decisions/institutional_credential
+ustc-23,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-23/decisions/institutional_credential
+ustc-24,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-24/decisions/institutional_credential
+ustc-25,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-25/decisions/institutional_credential
+ustc-26,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-26/decisions/institutional_credential
+ustc-27,other mathematical book,French,yes,court or sovereign appointment,l'vn des Gardes de Monseigneur le Duc de Longueuille,scripts/inputs/semantic_review.json#/items/ustc-27/decisions/institutional_credential
+ustc-28,other mathematical book,French,yes,,en l’V niuerßité de Paris,scripts/inputs/semantic_review.json#/items/ustc-28/decisions/institutional_credential
+ustc-29,other mathematical book,French,yes,,"Ingenieur ordinaire
+de ſa Maieſté",scripts/inputs/semantic_review.json#/items/ustc-29/decisions/institutional_credential
+ustc-3,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-3/decisions/institutional_credential
+ustc-32,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-32/decisions/institutional_credential
+ustc-33,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-33/decisions/institutional_credential
+ustc-35,other mathematical book,French,yes,,Le&eur ordinaire du Roy,scripts/inputs/semantic_review.json#/items/ustc-35/decisions/institutional_credential
+ustc-36,other mathematical book,French,yes,,en l'Vniuersité de Paris,scripts/inputs/semantic_review.json#/items/ustc-36/decisions/institutional_credential
+ustc-38,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-38/decisions/institutional_credential
+ustc-39,other mathematical book,French,yes,,"Ingenieur ordinaire
+de sa Majesté",scripts/inputs/semantic_review.json#/items/ustc-39/decisions/institutional_credential
+ustc-4,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-4/decisions/institutional_credential
+ustc-40,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-40/decisions/institutional_credential
+ustc-41,other mathematical book,French,yes,,"Conseiller du Roy, & Tréso-
+rier general de France en Picardie",scripts/inputs/semantic_review.json#/items/ustc-41/decisions/institutional_credential
+ustc-42,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-42/decisions/institutional_credential
+ustc-44,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-44/decisions/institutional_credential
+ustc-45,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-45/decisions/institutional_credential
+ustc-46,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-46/decisions/institutional_credential
+ustc-47,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-47/decisions/institutional_credential
+ustc-48,other mathematical book,French,yes,,"DES REQVESTES
+ORD. DE L'HOSTEL DV
+ROY",scripts/inputs/semantic_review.json#/items/ustc-48/decisions/institutional_credential
+ustc-49,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-49/decisions/institutional_credential
+ustc-50,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-50/decisions/institutional_credential
+ustc-53,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-53/decisions/institutional_credential
+ustc-54,other mathematical book,French,yes,,Lecteur & Profeſſeur du Roy,scripts/inputs/semantic_review.json#/items/ustc-54/decisions/institutional_credential
+ustc-55,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-55/decisions/institutional_credential
+ustc-56,other mathematical book,French,yes,,Professeur es Mathematiques,scripts/inputs/semantic_review.json#/items/ustc-56/decisions/institutional_credential
+ustc-57,other mathematical book,French,yes,,"Ingenieur
+ordinaire de sa Majesté",scripts/inputs/semantic_review.json#/items/ustc-57/decisions/institutional_credential
+ustc-58,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-58/decisions/institutional_credential
+ustc-6,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-6/decisions/institutional_credential
+ustc-60,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-60/decisions/institutional_credential
+ustc-63,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-63/decisions/institutional_credential
+ustc-7,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-7/decisions/institutional_credential
+ustc-8,other mathematical book,French,yes,,Lecteur & Professeur du Roy,scripts/inputs/semantic_review.json#/items/ustc-8/decisions/institutional_credential
+ustc-9,other mathematical book,French,no,,,scripts/inputs/semantic_review.json#/items/ustc-9/decisions/institutional_credential

@@ -1,0 +1,30 @@
+scope,language,positive_credential_items,typed_items,type_unresolved,academic_educational,academic_educational_uncertain,learned_society_academy,learned_society_academy_uncertain,religious_ecclesiastical,religious_ecclesiastical_uncertain,court_household,court_household_uncertain,civic_public_administration,civic_public_administration_uncertain,military_naval,military_naval_uncertain
+Elements,Dutch,14,14,0,3,0,0,0,0,0,0,0,11,0,0,0
+Elements,English,11,11,0,3,0,1,0,6,0,2,0,0,0,2,0
+Elements,French,22,22,0,10,0,0,2,9,0,3,0,0,0,0,0
+Elements,German,5,5,0,4,0,0,0,0,0,1,0,0,0,0,0
+Elements,"German, Latin",2,2,0,1,0,0,0,0,0,1,0,0,0,0,0
+Elements,"Greek, Latin",6,6,0,4,0,1,0,1,0,1,0,1,0,0,0
+Elements,Italian,2,2,0,1,0,0,0,0,0,1,0,0,0,0,0
+Elements,Latin,68,67,1,32,1,0,0,45,0,3,0,0,1,0,0
+Elements,Spanish,7,7,0,4,0,0,0,2,0,2,0,1,0,3,0
+other mathematical book,Dutch,10,10,0,2,0,0,0,1,0,0,0,7,0,0,0
+other mathematical book,English,5,5,0,3,0,1,0,1,0,2,0,0,0,1,0
+other mathematical book,French,69,69,0,33,0,1,0,16,0,27,0,9,0,4,1
+other mathematical book,"French, Italian",1,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+other mathematical book,German,9,8,1,5,0,0,0,1,0,0,1,2,1,0,0
+other mathematical book,Italian,20,20,0,4,0,4,0,8,0,5,0,1,0,2,1
+other mathematical book,"Italian, Latin",1,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+other mathematical book,Latin,58,58,0,28,0,0,0,32,0,6,0,4,0,0,0
+other mathematical book,Spanish,2,2,0,2,0,0,0,2,0,1,0,2,0,0,0
+All active positives,Dutch,24,24,0,5,0,0,0,1,0,0,0,18,0,0,0
+All active positives,English,16,16,0,6,0,2,0,7,0,4,0,0,0,3,0
+All active positives,French,91,91,0,43,0,1,2,25,0,30,0,9,0,4,1
+All active positives,"French, Italian",1,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+All active positives,German,14,13,1,9,0,0,0,1,0,1,1,2,1,0,0
+All active positives,"German, Latin",2,2,0,1,0,0,0,0,0,1,0,0,0,0,0
+All active positives,"Greek, Latin",6,6,0,4,0,1,0,1,0,1,0,1,0,0,0
+All active positives,Italian,22,22,0,5,0,4,0,8,0,6,0,1,0,2,1
+All active positives,"Italian, Latin",1,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+All active positives,Latin,126,125,1,60,1,0,0,77,0,9,0,4,1,0,0
+All active positives,Spanish,9,9,0,6,0,0,0,4,0,3,0,3,0,3,0

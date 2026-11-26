@@ -1,0 +1,31 @@
+corpus,language,existing_subtype,count
+Elements,Dutch,Not recorded,6
+Elements,Dutch,academic office; institution unnamed,2
+Elements,Dutch,civic appointment,6
+Elements,English,Not recorded,10
+Elements,English,court or sovereign appointment,1
+Elements,French,Not recorded,21
+Elements,French,court or sovereign appointment,1
+Elements,German,Not recorded,5
+Elements,"German, Latin",Not recorded,1
+Elements,"German, Latin",court or sovereign appointment,1
+Elements,"Greek, Latin",Not recorded,6
+Elements,Italian,Not recorded,1
+Elements,Italian,court or sovereign appointment,1
+Elements,Latin,Not recorded,67
+Elements,Latin,court or sovereign appointment,1
+Elements,Spanish,Not recorded,6
+Elements,Spanish,court or sovereign appointment,1
+other mathematical book,Dutch,Not recorded,10
+other mathematical book,English,Not recorded,5
+other mathematical book,French,Not recorded,61
+other mathematical book,French,court or sovereign appointment,8
+other mathematical book,"French, Italian",Not recorded,1
+other mathematical book,German,Not recorded,8
+other mathematical book,German,civic appointment,1
+other mathematical book,Italian,Not recorded,20
+other mathematical book,"Italian, Latin",Not recorded,1
+other mathematical book,Latin,Not recorded,56
+other mathematical book,Latin,court or sovereign appointment,1
+other mathematical book,Latin,religious-order affiliation,1
+other mathematical book,Spanish,Not recorded,2

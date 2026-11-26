@@ -27,6 +27,9 @@ from adapter_geography import add_scheme as add_adapter_geography_scheme, add_re
 
 from adapter_person_geography import add_scheme as add_adapter_person_scheme, add_readings as add_adapter_person_geography
 
+from credential_types import add_scheme as add_credential_types_scheme, add_readings as add_credential_types_readings
+from credential_tables import write as write_credential_tables
+
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = "scripts/inputs/research_inputs.json"
 
@@ -232,6 +235,7 @@ def build(args):
         category(entry["category_id"], "source_reviewed", entry["label"],
                  entry["definition"] + " Exclusions: " + entry["exclusions"], "enum", entry["allowed_values"],
                  "Scoped overlapping agent reading under euclid-use-1. Only active other mathematical items explicitly naming Euclid are eligible. Outside-scope missing rows are not negatives. See scripts/inputs/euclid_use_review_2026-11-23.json; no representative inheritance or new image inspection.")
+    add_credential_types_scheme(ROOT, category)
     add_book_coverage_scheme(ROOT, category)
     add_clavius_scheme(ROOT, category)
     add_commandino_scheme(ROOT, category)
@@ -674,6 +678,7 @@ def build(args):
                 review_status="reviewed", source_reference=reference,
                 notes="Agent semantic reading from verified transcription; no new image inspection. Scope and prior witness in the extension input."))
             reviewed_evidence.add((ident("ann", key, cid), sid))
+    add_credential_types_readings(ROOT, tables, annotation, ident, reviewed_evidence)
     add_book_coverage_readings(ROOT, tables, annotation, ident, reviewed_evidence)
     add_clavius_readings(ROOT, tables, annotation, ident, reviewed_evidence, persons)
     add_clavius_references(ROOT, tables, annotation, ident, reviewed_evidence, persons)
@@ -735,8 +740,9 @@ def build(args):
             writer.writeheader()
             writer.writerows(rows)
         counts[name] = len(rows)
+    write_credential_tables(ROOT, tables)
     assets = []
-    for folder in ["sources/images", "sources/transcriptions", "scripts/inputs", "LICENSES"]:
+    for folder in ["sources/images", "sources/transcriptions", "scripts/inputs", "LICENSES", "results/credentials"]:
         for path in sorted((ROOT / folder).rglob("*")):
             if path.is_file():
                 assets.append({"path": path.relative_to(ROOT).as_posix(), "bytes": path.stat().st_size, "hash": "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest()})
@@ -802,6 +808,7 @@ def build(args):
                 "The reason included in 'Euclid in print' catalog is assigned from explicit origin_eip_csv membership in the imported corpus metadata. Absence of that provenance tag does not establish that an item is absent from the catalogue. Other inclusion rationales remain unassigned until documented. See the catalogue reference in README.md.", "",
                 "## Image rights", "",
                 "Rights are interpreted per source-copy row. Public-domain/no-copyright declarations and explicit CC BY 4.0 statements can qualify a matching local image for inclusion. Restrictive, qualified, unknown or absent statements are not automatically cleared. The selected permitted image is copied byte-for-byte in its original format. Other copies retain their source links and statements even when no image is distributed. Explicit new examinations and rights checks are recorded in source_evidence.json. The reproducible OCR coverage screen in source_screen.json is a triage aid, not visual verification or proof of source-copy alignment. Known wrong-work images and dedication leaves are excluded from title-page use with the reason retained on their source rows. Eleven replacement images supplied with the assistant findings were inspected and retained in the development review directory, without inferring permission to redistribute them in the release media. The additional supplied Venice_1491 image matches the already accepted image byte-for-byte. Five further images supplied on 22 November are preserved unchanged in the research repository’s agent-work/dataset-preparation/review-archive/research_assistant_2026-11-22/images/ (outside the dataset); source links, hashes, metadata replacements and outcomes are in research_assistant_completion_2026-11-22.json. No new image redistribution permission is inferred.", "",
+                'The author-requested credential_type_ extension adds six overlapping institution types only for the 312 active tp_institutional_credential=yes items (137 Elements / 175 other mathematics). The 1,872 decisions include eight uncertain type assignments across six items; 310 items have a definite type and TTORPR/XAFNOE remain unresolved. Academic/educational, learned/artistic society or academy, religious/ecclesiastical, court/sovereign or elite household, civic/public administration and military/naval are distinct labels. Positive counts are 139, 8, 124, 56, 38 and 13, respectively. Outside-scope absence is not a negative. Definitions, item-specific evidence, text hashes, prior witnesses, rationale, user requests and promotion are in scripts/inputs/credential_types_scheme_2026-11-26.json and credential_types_review_2026-11-26.json. Tables in results/credentials/ are rebuilt by scripts/credential_tables.py: presence percentages use yes/(yes+no), while type percentages use the fixed credential-positive denominators 137/175/312. Types overlap; the total row counts distinct positive title pages including unresolved types. Language is bibliographic metadata, with exclusive multilingual combinations. No original credential decision, metadata, membership, transcription or source witness changed; no new image inspection or person/institution authority reconstruction. Agent item-level and manuscript review remains pending.', "",
                 "## Tables and columns", ""]
     for name, fields in TABLES.items():
         codebook.extend(["### " + name + ".csv", "", DESCRIPTIONS[name], "", "Primary key: " + ", ".join("`" + k + "`" for k in PRIMARY[name]) + ".", "", "| Column | Definition |", "|---|---|"])

@@ -1,0 +1,37 @@
+scope,language,total,yes,no,uncertain,unassessed,binary_denominator,yes_pct_binary
+All active,"Arabic, Latin",1,0,1,0,0,1,0.0
+All active,Dutch,49,24,25,0,0,49,49.0
+All active,English,55,16,39,0,0,55,29.1
+All active,French,231,91,136,0,4,227,40.1
+All active,"French, Italian",1,1,0,0,0,1,100.0
+All active,"French, Latin",6,0,6,0,0,6,0.0
+All active,German,49,14,34,0,1,48,29.2
+All active,"German, Latin",2,2,0,0,0,2,100.0
+All active,Greek,1,0,1,0,0,1,0.0
+All active,"Greek, Latin",15,6,9,0,0,15,40.0
+All active,Italian,59,22,36,0,1,58,37.9
+All active,"Italian, Latin",1,1,0,0,0,1,100.0
+All active,Latin,294,126,161,0,7,287,43.9
+All active,Spanish,11,9,2,0,0,11,81.8
+Elements,"Arabic, Latin",1,0,1,0,0,1,0.0
+Elements,Dutch,18,14,4,0,0,18,77.8
+Elements,English,13,11,2,0,0,13,84.6
+Elements,French,49,22,26,0,1,48,45.8
+Elements,"French, Latin",4,0,4,0,0,4,0.0
+Elements,German,8,5,3,0,0,8,62.5
+Elements,"German, Latin",2,2,0,0,0,2,100.0
+Elements,Greek,1,0,1,0,0,1,0.0
+Elements,"Greek, Latin",15,6,9,0,0,15,40.0
+Elements,Italian,12,2,9,0,1,11,18.2
+Elements,Latin,148,68,76,0,4,144,47.2
+Elements,Spanish,7,7,0,0,0,7,100.0
+other mathematical book,Dutch,31,10,21,0,0,31,32.3
+other mathematical book,English,42,5,37,0,0,42,11.9
+other mathematical book,French,182,69,110,0,3,179,38.5
+other mathematical book,"French, Italian",1,1,0,0,0,1,100.0
+other mathematical book,"French, Latin",2,0,2,0,0,2,0.0
+other mathematical book,German,41,9,31,0,1,40,22.5
+other mathematical book,Italian,47,20,27,0,0,47,42.6
+other mathematical book,"Italian, Latin",1,1,0,0,0,1,100.0
+other mathematical book,Latin,146,58,85,0,3,143,40.6
+other mathematical book,Spanish,4,2,2,0,0,4,50.0

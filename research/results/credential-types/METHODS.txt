@@ -1,0 +1,112 @@
+Institution types of advertised contributor credentials, 26 November 2026
+
+Purpose and scope
+The author requested a consistent institution-type scheme and labeling of the
+existing positive credential entries. This is a new, explicitly requested scoped
+semantic classification begun in research/. It is not routine dataset cleanup
+or a refresh of the historical research matrices. On 26 November the author
+explicitly requested promotion; the six types, evidence and two presentation
+tables are now bundled in dataset/. The original research scheme/readings and
+their input hashes remain preserved; promotion_manifest.json records the change.
+
+Inputs and denominators
+Current dataset/data/items.csv and annotations.csv define 775 active corpus items
+(278 Elements / 497 other mathematics). Of these, 762 have decisive credential
+readings: 312 yes / 450 no; 13 remain unassessed. The 30 held items are excluded.
+This study assesses ONLY the 312 existing yes items (137 Elements / 175 other
+mathematics), retaining all their reprints as separate items. It does not screen
+the negative or unassessed items for additional credentials. Source hashes are
+in research/data/credential-types/review.json. Retained own-item title texts and
+their hashes, prior exact wording, witness metadata and annotation references
+are recorded per item. No new image inspection or transcription was performed.
+
+Scheme
+The complete definitions and decision rules are in
+research/data/credential-types/scheme.json. Six overlapping types distinguish:
+academic/educational; learned/artistic societies and academies;
+religious/ecclesiastical; court/sovereign or elite household;
+civic/public administration; military/naval.
+
+University Academia is educational, not automatically a learned society.
+Named non-university academy membership can be learned/artistic. A military
+academy is educational and military, not automatically a learned society.
+Professor or lecturer without a named institution remains educational under
+the existing author-approved credential policy; that label does not establish
+an identifiable institution. Royal professor/lecturer alone is educational and
+does not automatically create a household-service label. A royal mathematician
+with no teaching designation is sovereign service, without reconstructing a
+professorship from biography. Court means a household/sovereign setting; courts
+of justice belong under public administration. Royal judicial/financial offices
+can receive both labels. Religious teaching institutions may receive religious
+and educational labels; order membership alone does not establish teaching.
+Explicit military rank, forces, military academy, fortification or ordnance
+office qualifies as military; royal engineer or a military subject alone does
+not. Court authorization of a surveyor is public regulation, not proof that the
+surveyor was employed by the government. Named-faculty degrees qualify as
+educational credentials; generic degrees without an institution do not.
+
+The unit remains a title page with an advertised contributor credential, as in
+the existing measure. It includes source authors and contributors to appended
+works, not exclusively the principal adapter. Multiple labels on a page can
+belong to different people. Dedicatees, imprint offices, intended users and
+merely discussed opponents are excluded. No person authority reconstruction,
+institutional authority lookup, or broader biographical claim is made.
+
+Coding and provenance
+Agent item-by-item semantic reading, recorded as explicit decisions in
+research/data/credential-types/review.json. The exact user request is retained
+there. Model/version and reasoning effort are not exposed by this session and
+are not retrospectively attributed. The reproduction script performs no new
+semantic classification or keyword assignment. It checks the authored decisions
+against the active positive population, source hashes, prior evidence and exact
+newly selected title-text spans, then writes the tables. Prior image-based
+wording is identified as prior evidence, including where defective current text
+cannot align it exactly. Imported multi-volume texts supply no cross-leaf
+additional credentials: the selected first-volume contributor wording is used.
+These are agent readings pending author review, not independent human double
+coding or author-acknowledged manuscript findings. Earlier partial subtypes and
+the original tp_institutional_credential decisions remain intact.
+
+Each of six labels has yes, no or uncertain. No means no qualifying evidence
+identified in this scoped reading, not proof of biographical non-affiliation.
+310 items have at least one definite type; two have unresolved types (TTORPR,
+XAFNOE). Four additional items have uncertainty about one extra type
+(Paris_1609, Paris_1610, bib-79, ustc-27). Eight uncertain decisions across six
+items are reported separately and never added to positive counts. The original
+binary credential-positive count stays 312.
+
+Outputs
+item_labels.csv: one row per positive item; six yes/no/uncertain columns,
+positive and uncertain type lists, original evidence/subtype, scope notes and
+the review pointer. decisions.csv: all 1,872 item-type decisions with rationale.
+evidence.csv: literal supporting evidence, source basis/reference and exact
+Unicode offsets for newly selected text excerpts. uncertain_cases.csv: all
+eight uncertain type decisions, not missing overall credential assessments.
+summary.csv: counts by type for Elements, other mathematics and the pooled
+positive population. Its percentages use 137, 175 and 312 respectively, keeping
+uncertain types inside these fixed positive-item denominators.
+by_language.csv: language-by-type counts for the same three scopes, including
+the number of positive credential items and type-unresolved items per row.
+Each type counts an item once; types overlap, so row sums may exceed the number
+of positive items. Counts of uncertain type assignments have separate columns.
+Language is bibliographic languages metadata, not a fresh audit of each leaf's
+or credential phrase's language. Multilingual combinations are alphabetically
+normalized exclusive rows. Rows partition each scope; types do not.
+validation.json: reviewed-input, evidence-span and scope checks, code/input hashes.
+
+Reproduction
+From repository root: python3 research/scripts/build_credential_types.py
+Then: python3 research/scripts/check_base_keys.py
+The builder writes only research/results/credential-types/.
+
+Manuscript and release
+No manuscript files, existing report claims or frozen populations were modified.
+The author explicitly requested release promotion on 26 November 2026. The
+standalone implementation, definitions, original readings/evidence and two
+requested presentation tables are in dataset/scripts/credential_types.py,
+dataset/scripts/inputs/credential_types_*_2026-11-26.json and
+dataset/results/credentials/. Individual readings and manuscript use remain
+pending author review. Original credential decisions and partial subtypes are
+unchanged. The research builder accepts the additive promotion only by checking
+that removing credential_type_ rows exactly reproduces the original annotation
+file hash; it does not refresh the historical reviewed-input boundary.

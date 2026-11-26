@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-26 — institution types of advertised credentials
+
+Promoted six author-requested overlapping `credential_type_` categories over the 312 existing active credential-positive title pages (137 Elements / 175 other mathematics): 1,872 decisions with item-specific wording, rationale, hashes, prior witnesses and explicit uncertainty. 310 items have definite types; TTORPR and XAFNOE remain type-unresolved. Eight uncertain decisions across six items remain separate from yes counts. Added the two requested presentation tables and standalone reproduction/validation. Table 1 uses assessed yes-plus-no denominators; Table 2 uses fixed credential-positive denominators. Existing 23-category decisions, partial credential subtypes, bibliographic metadata, corpus memberships, transcriptions and source witnesses are unchanged. No new image inspection. Agent item-level/manuscript review remains pending.
+
 ## 2026-11-26 — separate per-adapter printing geography
 
 Added author-requested `adapter_person_print_extents`, pooling existing recorded adapter IDs across joint profiles. 125 recorded name identities plus one scoped unidentified Basel group; 315 adapter–item associations over 278 distinct active Elements items. Category stores a separate person-to-extent mapping on each item. Row-distinct counts overlap, and this is explicit in outputs/provenance. Same geography rules/map as joint-profile analysis, which remains unchanged. No new identities, relationships, place inferences, sources or memberships.

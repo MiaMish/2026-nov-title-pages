@@ -4132,8 +4132,8 @@
     },
     {
       "path": "scripts/inputs/annotation_provenance_2026-11-23.json",
-      "bytes": 14891,
-      "hash": "sha256:217cb6db1d3a1f36ebfddeb2033f619f8b569a31c584685bef3c9ba3d1fd0820"
+      "bytes": 16086,
+      "hash": "sha256:3453bc44cd390982dd5f13892185ab35d0db5f38169d30b21a5bc6487539c03e"
     },
     {
       "path": "scripts/inputs/annotation_task_prompts_2026-11-23.json",
@@ -4209,6 +4209,16 @@
       "path": "scripts/inputs/credential_scope_review_2026-11-22.json",
       "bytes": 21800,
       "hash": "sha256:1a4b24286b2cbf0bfc19d0203b78d40c86e2ac84940c590fdc67d4b7e3fa2f18"
+    },
+    {
+      "path": "scripts/inputs/credential_types_review_2026-11-26.json",
+      "bytes": 1148768,
+      "hash": "sha256:83832261b181298e55a55320e57d177e69101b8e304622a3c0f153af4a4f89b8"
+    },
+    {
+      "path": "scripts/inputs/credential_types_scheme_2026-11-26.json",
+      "bytes": 6456,
+      "hash": "sha256:825a2a45b2c0e20da42d3873468e45801a4d4850878f2f48d852ea1d13721ff1"
     },
     {
       "path": "scripts/inputs/curation.json",
@@ -4489,6 +4499,21 @@
       "path": "LICENSES/MIT.txt",
       "bytes": 1070,
       "hash": "sha256:ebdfb4e399cb09b16edaee81fc31565d6f4116a4d36851b958ffcb566c34840f"
+    },
+    {
+      "path": "results/credentials/METHODS.txt",
+      "bytes": 3763,
+      "hash": "sha256:9c9bcc5d8e4f06747c44be2be77d25f5d9f968abe9d96b6cfcd2c16588a96ef1"
+    },
+    {
+      "path": "results/credentials/table_1_credential_presence_by_language.csv",
+      "bytes": 892,
+      "hash": "sha256:ebbeea38009585a174c2a2be34cd4abe897c3670e70d40629ef2abdea891fcf4"
+    },
+    {
+      "path": "results/credentials/table_2_credential_types.csv",
+      "bytes": 1115,
+      "hash": "sha256:fe1379eb23975f90fe6c4476477e2ed146c9b541dfcf13fafc8c49f0b20b7808"
     }
   ],
   "x-recovered-provenance": "scripts/inputs/recovered/provenance.json",
@@ -4900,9 +4925,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3519890,
-      "hash": "sha256:fa55b09550cc2c757058588598544cfe75bfc9f152f2f2d18fbaf5cae6c1626c",
-      "x-row-count": 12299,
+      "bytes": 3688138,
+      "hash": "sha256:c4be3ab19e6f684082a5306c6e1f1688fe7caaae1299a39f986228c0a3c91d00",
+      "x-row-count": 12675,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5006,9 +5031,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 12136172,
-      "hash": "sha256:0d3ff1ae98a09a8da3477168c7836bb2b2e978187c06702783f31430b1df28b0",
-      "x-row-count": 52658,
+      "bytes": 12962304,
+      "hash": "sha256:c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+      "x-row-count": 54530,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5102,9 +5127,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 353719,
-      "hash": "sha256:579797244dc52ebb91b92b42a895121596f1d4c26006a252f94ab04616180da0",
-      "x-row-count": 7689,
+      "bytes": 371015,
+      "hash": "sha256:08912459ad4a240b9b13fefa526a1bdf5afb04b00b1d9ad60a3486ca405cc281",
+      "x-row-count": 8065,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5165,9 +5190,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.",
-      "bytes": 137104,
-      "hash": "sha256:797078329b589cc05415a0635493a2c7a101ede172342380e0e671753da983a6",
-      "x-row-count": 121,
+      "bytes": 144976,
+      "hash": "sha256:8674ea6a35888afb362e2e14580dee1fbe12d37da7ee60bcb9574d80c161a980",
+      "x-row-count": 127,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

@@ -1,0 +1,30 @@
+Adapter institutional credentials by language
+
+Inputs: current dataset/data/items.csv and annotations.csv, with existing
+subtypes/evidence from dataset/scripts/inputs/semantic_review.json. Input hashes
+are in provenance.json. Rebuild: python3 research/scripts/build_credential_language_table.py
+
+Population: 775 active items (278 Elements, 497 other mathematics), selected by
+in_comparison_1482_1705=yes. The 30 temporary holds are excluded. Retained reprints
+count separately. Each item represents its selected title leaf; no new reading,
+classification, transcription, or release change is made.
+
+Measure: tp_institutional_credential. The approved definition concerns a named
+contributor presented through institutional office or affiliation; includes
+court/sovereign and civic appointments and academic offices without named
+institutions. Occupational descriptions alone do not qualify. This is not a
+measure of institutional audience or actual book use. It is not newly restricted
+to a particular contributor role beyond the existing annotation definition.
+
+Language is the bibliographic languages field, not a separately verified language
+of every credential phrase or selected title leaf. Combinations are normalized
+alphabetically and kept as exclusive rows. Percentages use yes/(yes+no), excluding
+uncertain and unassessed. Missing coverage is not a negative decision.
+
+The subtype table only copies explicitly stored subtypes for positive decisions.
+Not recorded means no subtype supplied, not no institutional credential.
+These partial labels are not an exhaustive academic/military/religious taxonomy;
+there is no new inference from evidence wording or other category flags.
+The item inventory preserves existing wording and annotation source references.
+This is a new tabulation of existing annotations; it does not update the retained
+historical report or the release package. No manuscript claim is changed.

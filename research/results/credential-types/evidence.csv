@@ -1,0 +1,520 @@
+item_id,type_id,value,basis,wording,start_offset,end_offset,source_reference
+0NKS71,academic_educational,yes,prior_own_item_credential_reading,"Lecteur du
+Roy ez Mathe-
+matiques.",,,scripts/inputs/semantic_review.json#/items/0NKS71/decisions/institutional_credential
+22INUJ,court_household,yes,prior_own_item_credential_reading,"ALEAVME, Ingenieur
+du ROY.",,,scripts/inputs/semantic_review.json#/items/22INUJ/decisions/institutional_credential
+35H84Y,academic_educational,yes,prior_own_item_credential_reading,in publico Parmensi Gymnasio,,,scripts/inputs/semantic_review.json#/items/35H84Y/decisions/institutional_credential
+35H84Y,religious_ecclesiastical,yes,retained_own_item_title_text,E SOC. IESV,886,897,dataset/sources/transcriptions/35H84Y.txt
+4ZSED7,academic_educational,yes,prior_own_item_credential_reading,"Mathematum Professoris publici
+in Academia Lipsiensi.",,,scripts/inputs/semantic_review.json#/items/4ZSED7/decisions/institutional_credential
+5J1UUA,academic_educational,yes,prior_own_item_credential_reading,"LECTEVR DV
+ROY EZ MATHEMATIQVES.",,,scripts/inputs/semantic_review.json#/items/5J1UUA/decisions/institutional_credential
+5YK5ZF,academic_educational,yes,retained_own_item_title_text,Sacrae Theologiae Professore.,1101,1130,dataset/sources/transcriptions/5YK5ZF.txt
+5YK5ZF,religious_ecclesiastical,yes,prior_own_item_credential_reading,in Regio nationis Gallicanae Romano SS. Trinitatis montis Pincij Coenobio,,,scripts/inputs/semantic_review.json#/items/5YK5ZF/decisions/institutional_credential
+612FNN,academic_educational,yes,prior_own_item_credential_reading,"Matematico dello
+Studio di Bologna",,,scripts/inputs/semantic_review.json#/items/612FNN/decisions/institutional_credential
+612FNN,religious_ecclesiastical,yes,retained_own_item_title_text,"dell'ordine de
+Predicatori",114,140,dataset/sources/transcriptions/612FNN.txt
+93LJS8,learned_society_academy,yes,prior_own_item_credential_reading,Toscana Accademia del Disegno.,,,scripts/inputs/semantic_review.json#/items/93LJS8/decisions/institutional_credential
+99CARP,religious_ecclesiastical,yes,prior_own_item_credential_reading,EX ORD. MINIM.,,,scripts/inputs/semantic_review.json#/items/99CARP/decisions/institutional_credential
+9D1KT8,religious_ecclesiastical,yes,prior_own_item_credential_reading,de’ Minori Conuentuali di S: Francesco,,,scripts/inputs/semantic_review.json#/items/9D1KT8/decisions/institutional_credential
+9TXK4F,court_household,yes,prior_own_item_credential_reading,"Ingenieur du Serennissime Prince de
+Galles",,,scripts/inputs/semantic_review.json#/items/9TXK4F/decisions/institutional_credential
+Alcala_1637,court_household,yes,prior_own_item_credential_reading,Mathematico de su Magestad,,,scripts/inputs/semantic_review.json#/items/Alcala_1637/decisions/institutional_credential
+Amsterdam_1616,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Landtmeter ende Wijnroeyer,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1616/decisions/institutional_credential
+Amsterdam_1618,academic_educational,yes,prior_own_item_credential_reading,Inspectorn vnd Visitatorn der Teütschen Schuln in Nürnberg,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1618/decisions/institutional_credential
+Amsterdam_1626,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Landtmeter ende Wijnroeyer,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1626/decisions/institutional_credential
+Amsterdam_1634,academic_educational,yes,prior_own_item_credential_reading,Inspectorn vnd Visitatorn der Teuschen Schuln in Nürnberg,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1634/decisions/institutional_credential
+Amsterdam_1662,academic_educational,yes,prior_own_item_credential_reading,Professer Matheseos der Hooge School tot Leyden,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1662/decisions/institutional_credential
+Amsterdam_1683,academic_educational,yes,retained_own_item_title_text,Sacerdote & Matheseos Professore.,119,152,dataset/sources/transcriptions/Amsterdam_1683.txt
+Amsterdam_1683,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOC. JESU,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1683/decisions/institutional_credential
+Amsterdam_1700,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de JESUS,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1700/decisions/institutional_credential
+Amsterdam_1700b,civic_public_administration,yes,prior_own_item_credential_reading,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1700b/decisions/institutional_credential
+Amsterdam_1701,civic_public_administration,yes,prior_own_item_credential_reading,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1701/decisions/institutional_credential
+Amsterdam_1701b,academic_educational,yes,retained_own_item_title_text,Sacerd. & Matheseos Professore.,120,151,dataset/sources/transcriptions/Amsterdam_1701b.txt
+Amsterdam_1701b,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOC. JESU,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1701b/decisions/institutional_credential
+Amsterdam_1702,academic_educational,yes,prior_own_item_credential_reading,Lector in de MATHESIS tot LEYDEN,,,scripts/inputs/semantic_review.json#/items/Amsterdam_1702/decisions/institutional_credential
+Ansbach_1610,court_household,yes,prior_own_item_credential_reading,Fürstlichen Brandenb: bestalten Mathematicum,,,scripts/inputs/semantic_review.json#/items/Ansbach_1610/decisions/institutional_credential
+Antwerp_1645,academic_educational,yes,retained_own_item_title_text,& Regius Mathematicarum Professor:,590,624,dataset/sources/transcriptions/Antwerp_1645.txt
+Antwerp_1645,religious_ecclesiastical,yes,prior_own_item_credential_reading,E Societate IESV,,,scripts/inputs/semantic_review.json#/items/Antwerp_1645/decisions/institutional_credential
+Antwerp_1654,academic_educational,yes,retained_own_item_title_text,Matheseos Professore.,136,157,dataset/sources/transcriptions/Antwerp_1654.txt
+Antwerp_1654,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Antwerp_1654/decisions/institutional_credential
+Antwerp_1665,academic_educational,yes,retained_own_item_title_text,Sacerdote & Matheseos Professore.,124,157,dataset/sources/transcriptions/Antwerp_1665.txt
+Antwerp_1665,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Antwerp_1665/decisions/institutional_credential
+Antwerp_1672,academic_educational,yes,retained_own_item_title_text,Matheseos Professore.,136,157,dataset/sources/transcriptions/Antwerp_1672.txt
+Antwerp_1672,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Antwerp_1672/decisions/institutional_credential
+Augsburg_1555,academic_educational,yes,prior_own_item_credential_reading,universitet zu Tübingen,,,scripts/inputs/semantic_review.json#/items/Augsburg_1555/decisions/institutional_credential
+B80KIT,religious_ecclesiastical,yes,prior_own_item_credential_reading,Della Compagnia di Giesù,,,scripts/inputs/semantic_review.json#/items/B80KIT/decisions/institutional_credential
+BCYM68,religious_ecclesiastical,yes,prior_own_item_credential_reading,de l’Ordre des Minimes,,,scripts/inputs/semantic_review.json#/items/BCYM68/decisions/institutional_credential
+BKH4JK,academic_educational,yes,prior_own_item_credential_reading,Academia OXONIENSI,,,scripts/inputs/semantic_review.json#/items/BKH4JK/decisions/institutional_credential
+Bamberg_1677,academic_educational,yes,prior_own_item_credential_reading,"Gymnasio Mathe-
+seos Professoris",,,scripts/inputs/semantic_review.json#/items/Bamberg_1677/decisions/institutional_credential
+Bamberg_1677,religious_ecclesiastical,yes,retained_own_item_title_text,E SOCIETATE JESU.,35,52,dataset/sources/transcriptions/Bamberg_1677.txt
+Basel_1550,academic_educational,yes,prior_own_item_credential_reading,Academia Tubingensi Euclidis professore ordinario,,,scripts/inputs/semantic_review.json#/items/Basel_1550/decisions/institutional_credential
+Beaulieu-1,court_household,yes,prior_own_item_credential_reading,Arpenteur juré ordinaire de sa Majesté,,,scripts/inputs/semantic_review.json#/items/Beaulieu-1/decisions/institutional_credential
+Bologna_1620,academic_educational,yes,prior_own_item_credential_reading,nello Studio di Bologna,,,scripts/inputs/semantic_review.json#/items/Bologna_1620/decisions/institutional_credential
+Bologna_1629,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Bologna_1629/decisions/institutional_credential
+Bologna_1629a,academic_educational,yes,prior_own_item_credential_reading,publico Patriæ Archigymnasij Professore,,,scripts/inputs/semantic_review.json#/items/Bologna_1629a/decisions/institutional_credential
+Bologna_1663,academic_educational,yes,prior_own_item_credential_reading,Studio di Messina,,,scripts/inputs/semantic_review.json#/items/Bologna_1663/decisions/institutional_credential
+Bologna_1693,academic_educational,yes,prior_own_item_credential_reading,In Vniuersali Studio Bononiæ,,,scripts/inputs/semantic_review.json#/items/Bologna_1693/decisions/institutional_credential
+Brussels_1688,academic_educational,yes,retained_own_item_title_text,"Maestro de
+Mathematicas por su Magestad en dicho Exercito.",317,375,dataset/sources/transcriptions/Brussels_1688.txt
+Brussels_1688,military_naval,yes,prior_own_item_credential_reading,"Maestro de
+Mathematicas por su Magestad en dicho Exercito",,,scripts/inputs/semantic_review.json#/items/Brussels_1688/decisions/institutional_credential
+Brussels_1688,military_naval,yes,retained_own_item_title_text,"Por el Capitan DON SEBASTIAN FERNANDEZ DE MEDRANO, Maestro de
+Mathematicas por su Magestad en dicho Exercito.",266,375,dataset/sources/transcriptions/Brussels_1688.txt
+Brussels_1689,academic_educational,yes,prior_own_item_credential_reading,Cathedratico de Mathematicas en los Estudios Reales del Colegio Imperial de Madrid,,,scripts/inputs/semantic_review.json#/items/Brussels_1689/decisions/institutional_credential
+Brussels_1689,religious_ecclesiastical,yes,retained_own_item_title_text,"DE LA COMPAñIA DE JESVS,",209,233,dataset/sources/transcriptions/Brussels_1689.txt
+Brussels_1689,military_naval,yes,retained_own_item_title_text,y en interin en la Armada Real en Cadiz.,318,358,dataset/sources/transcriptions/Brussels_1689.txt
+Brussels_1701,academic_educational,yes,prior_own_item_credential_reading,Director de la Academia Real y Militar de los Payses-Bajos,,,scripts/inputs/semantic_review.json#/items/Brussels_1701/decisions/institutional_credential
+Brussels_1701,military_naval,yes,retained_own_item_title_text,"Por el Sargento General de Batalla Don SEBASTIAN FERNANDEZ DE MEDRANO, Director de la Academia Real y Militar de los Payses-Bajos.",150,280,dataset/sources/transcriptions/Brussels_1701.txt
+Cambridge_1655,academic_educational,yes,prior_own_item_credential_reading,Coll. TRIN. Soc.,,,scripts/inputs/semantic_review.json#/items/Cambridge_1655/decisions/institutional_credential
+Cambridge_1657,academic_educational,yes,prior_own_item_credential_reading,Coll. Trin. Soc.,,,scripts/inputs/semantic_review.json#/items/Cambridge_1657/decisions/institutional_credential
+Cambridge_1665,academic_educational,yes,retained_own_item_title_text,"Johannem Baptistam Duhamel, Matheseωs Professorem.",252,302,dataset/sources/transcriptions/Cambridge_1665.txt
+Cambridge_1665,religious_ecclesiastical,yes,prior_own_item_credential_reading,è societate JESU,,,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/institutional_credential
+Cambridge_1703,academic_educational,yes,prior_own_item_credential_reading,Professore LUCASIANO apud CANTABRIGIENSES,,,scripts/inputs/semantic_review.json#/items/Cambridge_1703/decisions/institutional_credential
+Cambridge_1703,religious_ecclesiastical,yes,retained_own_item_title_text,"V. CL. ANDREÆ TACQUET SOC. JESU Sacerdotis,",0,43,dataset/sources/transcriptions/Cambridge_1703.txt
+Cologne_1591,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Cologne_1591/decisions/institutional_credential
+Cologne_1607,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societ. IESV,,,scripts/inputs/semantic_review.json#/items/Cologne_1607/decisions/institutional_credential
+Cologne_1607a,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Cologne_1607a/decisions/institutional_credential
+Cologne_1627,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societ. IESV,,,scripts/inputs/semantic_review.json#/items/Cologne_1627/decisions/institutional_credential
+D40ZCO,academic_educational,yes,prior_own_item_credential_reading,Professoris Mathematici in der Universitet Jehna,,,scripts/inputs/semantic_review.json#/items/D40ZCO/decisions/institutional_credential
+DA54XK,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Doyen
+de Nostre Dame d’Annecy",,,scripts/inputs/semantic_review.json#/items/DA54XK/decisions/institutional_credential
+Douai_1620,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Douai_1620/decisions/institutional_credential
+Douai_1625,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Douai_1625/decisions/institutional_credential
+Douai_1633,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Douai_1633/decisions/institutional_credential
+E4JQEB,academic_educational,yes,prior_own_item_credential_reading,Lecteur du Roy,,,scripts/inputs/semantic_review.json#/items/E4JQEB/decisions/institutional_credential
+E8K2CK,academic_educational,yes,prior_own_item_credential_reading,Bonon. Archigymn. Mechanici,,,scripts/inputs/semantic_review.json#/items/E8K2CK/decisions/institutional_credential
+EJGRZN,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de JESUS,,,scripts/inputs/semantic_review.json#/items/EJGRZN/decisions/institutional_credential
+Florence_1573,court_household,yes,prior_own_item_credential_reading,Cosmografo del Seren. Gran Duca di Toscana,,,scripts/inputs/semantic_review.json#/items/Florence_1573/decisions/institutional_credential
+Frankfurt_1506,academic_educational,yes,prior_own_item_credential_reading,"Mathematicum in
+Studio nouo Fra[n]kfordiano.",,,scripts/inputs/semantic_review.json#/items/Frankfurt_1506/decisions/institutional_credential
+Frankfurt_1607,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Frankfurt_1607/decisions/institutional_credential
+Frankfurt_1654,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate JESU,,,scripts/inputs/semantic_review.json#/items/Frankfurt_1654/decisions/institutional_credential
+Frankfurt_1674,academic_educational,yes,prior_own_item_credential_reading,in Herbipolitano Franconiæ,,,scripts/inputs/semantic_review.json#/items/Frankfurt_1674/decisions/institutional_credential
+Frankfurt_1674,religious_ecclesiastical,yes,retained_own_item_title_text,E SOCIET. JESU,33,47,dataset/sources/transcriptions/Frankfurt_1674.txt
+GD0NV0,religious_ecclesiastical,yes,prior_own_item_credential_reading,E SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/institutional_credential
+GDC2CP,court_household,yes,prior_own_item_credential_reading,regni Consiliis,,,scripts/inputs/semantic_review.json#/items/GDC2CP/decisions/institutional_credential
+GDC2CP,civic_public_administration,yes,retained_own_item_title_text,"sanctiori-
+busque regni Consiliis",185,218,dataset/sources/transcriptions/GDC2CP.txt
+GDIHEX,court_household,yes,prior_own_item_credential_reading,Architetto del Serenissimo Duca,,,scripts/inputs/semantic_review.json#/items/GDIHEX/decisions/institutional_credential
+Graz_1636,religious_ecclesiastical,yes,prior_own_item_credential_reading,è SOCIETATE JESU,,,scripts/inputs/semantic_review.json#/items/Graz_1636/decisions/institutional_credential
+I9PE2Y,court_household,yes,prior_own_item_credential_reading,A S. C. Mᵗⁱˢ. S. Mathematico,,,scripts/inputs/semantic_review.json#/items/I9PE2Y/decisions/institutional_credential
+Ingolstadt_1617,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Ingolstadt_1617/decisions/institutional_credential
+Innsbruck_1634,religious_ecclesiastical,yes,prior_own_item_credential_reading,ANDREAS ARZET S. I.,,,scripts/inputs/semantic_review.json#/items/Innsbruck_1634/decisions/institutional_credential
+JXC181,religious_ecclesiastical,yes,prior_own_item_credential_reading,ELETTO PATRIARCA D’AQVILEIA,,,scripts/inputs/semantic_review.json#/items/JXC181/decisions/institutional_credential
+Kiel_Hamburg_and_Leipzig_1697,academic_educational,yes,prior_own_item_credential_reading,Holst. Universität Codic. und Mathematum Prof.,,,scripts/inputs/semantic_review.json#/items/Kiel_Hamburg_and_Leipzig_1697/decisions/institutional_credential
+Kiel_and_Leipzig_1699,academic_educational,yes,prior_own_item_credential_reading,Holst. Universität,,,scripts/inputs/semantic_review.json#/items/Kiel_and_Leipzig_1699/decisions/institutional_credential
+LQNZBJ,academic_educational,yes,prior_own_item_credential_reading,Lecteur du Roy,,,scripts/inputs/semantic_review.json#/items/LQNZBJ/decisions/institutional_credential
+Leiden_1599,court_household,yes,prior_own_item_credential_reading,Regium Mathematicum,,,scripts/inputs/semantic_review.json#/items/Leiden_1599/decisions/institutional_credential
+Leiden_1606,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Lantmeter,,,scripts/inputs/semantic_review.json#/items/Leiden_1606/decisions/institutional_credential
+Leiden_1607,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Lantmeter ende Wijnroeyer,,,scripts/inputs/semantic_review.json#/items/Leiden_1607/decisions/institutional_credential
+Leiden_1617,academic_educational,yes,prior_own_item_credential_reading,"Professor Matheseos tot
+Leyden",,,scripts/inputs/semantic_review.json#/items/Leiden_1617/decisions/institutional_credential
+London_1651,court_household,yes,prior_own_item_credential_reading,Chiefe Engineer to his late Majesty,,,scripts/inputs/semantic_review.json#/items/London_1651/decisions/institutional_credential
+London_1651,military_naval,yes,retained_own_item_title_text,"By Captain THOMAS RUDD, Chiefe Engineer to his late Majesty.",102,162,dataset/sources/transcriptions/London_1651.txt
+London_1654,religious_ecclesiastical,yes,prior_own_item_credential_reading,è societate JESU,,,scripts/inputs/semantic_review.json#/items/London_1654/decisions/institutional_credential
+London_1659,academic_educational,yes,prior_own_item_credential_reading,Coll. TRIN. Soc.,,,scripts/inputs/semantic_review.json#/items/London_1659/decisions/institutional_credential
+London_1660,academic_educational,yes,prior_own_item_credential_reading,Fellow of Trinity Colledge in CAMBRIDGE,,,scripts/inputs/semantic_review.json#/items/London_1660/decisions/institutional_credential
+London_1678,academic_educational,yes,prior_own_item_credential_reading,Coll. TRIN. Soc.,,,scripts/inputs/semantic_review.json#/items/London_1678/decisions/institutional_credential
+London_1680–81,learned_society_academy,yes,prior_own_item_credential_reading,Fellow of the ROYAL SOCIETY,,,scripts/inputs/semantic_review.json#/items/London_1680–81/decisions/institutional_credential
+London_1680–81,military_naval,yes,retained_own_item_title_text,"Late Surveyor General of His MAJESTY’S Ordnance,",903,951,dataset/sources/transcriptions/London_1680–81.txt
+London_1685,academic_educational,yes,prior_own_item_credential_reading,Coll. TRIN. Soc.,,,scripts/inputs/semantic_review.json#/items/London_1685/decisions/institutional_credential
+London_1685a,religious_ecclesiastical,yes,prior_own_item_credential_reading,a Jesuite,,,scripts/inputs/semantic_review.json#/items/London_1685a/decisions/institutional_credential
+London_1686,academic_educational,yes,prior_own_item_credential_reading,Fellow of Trin-ity Colledge in CAMBRIDGE,,,scripts/inputs/semantic_review.json#/items/London_1686/decisions/institutional_credential
+London_1687,academic_educational,yes,prior_own_item_credential_reading,Coll. TRIN. Soc.,,,scripts/inputs/semantic_review.json#/items/London_1687/decisions/institutional_credential
+London_1696,religious_ecclesiastical,yes,prior_own_item_credential_reading,Society of JESUS,,,scripts/inputs/semantic_review.json#/items/London_1696/decisions/institutional_credential
+London_1703,religious_ecclesiastical,yes,prior_own_item_credential_reading,a Jesuite,,,scripts/inputs/semantic_review.json#/items/London_1703/decisions/institutional_credential
+London_1705,academic_educational,yes,prior_own_item_credential_reading,"Late Master of
+Trinity College in Cambridge",,,scripts/inputs/semantic_review.json#/items/London_1705/decisions/institutional_credential
+Lyon_1660,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societ. IESV,,,scripts/inputs/semantic_review.json#/items/Lyon_1660/decisions/institutional_credential
+Lyon_1669,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/Lyon_1669/decisions/institutional_credential
+Lyon_1672,religious_ecclesiastical,yes,prior_own_item_credential_reading,Compagnie de IESVS,,,scripts/inputs/semantic_review.json#/items/Lyon_1672/decisions/institutional_credential
+Lyon_1674,religious_ecclesiastical,yes,prior_own_item_credential_reading,E SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/Lyon_1674/decisions/institutional_credential
+Lyon_1675,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societ. JESU,,,scripts/inputs/semantic_review.json#/items/Lyon_1675/decisions/institutional_credential
+Lyon_1690,religious_ecclesiastical,yes,prior_own_item_credential_reading,E SOCIETATE JESU,,,scripts/inputs/semantic_review.json#/items/Lyon_1690/decisions/institutional_credential
+Madrid_1585,court_household,yes,prior_own_item_credential_reading,su criado,,,scripts/inputs/semantic_review.json#/items/Madrid_1585/decisions/institutional_credential
+Madrid_1665,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Au-
+gustino descalzo",,,scripts/inputs/semantic_review.json#/items/Madrid_1665/decisions/institutional_credential
+Mainz_1611_1612,religious_ecclesiastical,yes,prior_own_item_credential_reading,E Societate IESV,,,scripts/inputs/semantic_review.json#/items/Mainz_1611_1612/decisions/institutional_credential
+MorisS-10-1,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis Iesu,,,scripts/inputs/semantic_review.json#/items/MorisS-10-1/decisions/institutional_credential
+MorisS-12-1,academic_educational,yes,prior_own_item_credential_reading,in Academia Lugduno Batava Matheseos Professore,,,scripts/inputs/semantic_review.json#/items/MorisS-12-1/decisions/institutional_credential
+MorisS-13-5,academic_educational,yes,prior_own_item_credential_reading,Regio Matheseos Professore,,,scripts/inputs/semantic_review.json#/items/MorisS-13-5/decisions/institutional_credential
+MorisS-16-6,court_household,yes,prior_own_item_credential_reading,"Ingenieur ordinaire
+de sa Majesté",,,scripts/inputs/semantic_review.json#/items/MorisS-16-6/decisions/institutional_credential
+MorisS-18-1,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/MorisS-18-1/decisions/institutional_credential
+MorisS-18-4,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/institutional_credential
+MorisS-2-1,court_household,yes,prior_own_item_credential_reading,A CONSILIIS SECRETISQVE,,,scripts/inputs/semantic_review.json#/items/MorisS-2-1/decisions/institutional_credential
+MorisS-2-1,civic_public_administration,yes,retained_own_item_title_text,"REGNOQVE, AC AERARIO
+SANCTIORI A CONSILIIS SECRETISQVE",43,97,dataset/sources/transcriptions/MorisS-2-1.txt
+MorisS-21-11,religious_ecclesiastical,yes,prior_own_item_credential_reading,MINIMI,,,scripts/inputs/semantic_review.json#/items/MorisS-21-11/decisions/institutional_credential
+MorisS-21-12,religious_ecclesiastical,yes,prior_own_item_credential_reading,MINIMI,,,scripts/inputs/semantic_review.json#/items/MorisS-21-12/decisions/institutional_credential
+MorisS-21-13,religious_ecclesiastical,yes,prior_own_item_credential_reading,MINIME,,,scripts/inputs/semantic_review.json#/items/MorisS-21-13/decisions/institutional_credential
+MorisS-21-7,religious_ecclesiastical,yes,prior_own_item_credential_reading,ORDINIS MINIM.,,,scripts/inputs/semantic_review.json#/items/MorisS-21-7/decisions/institutional_credential
+MorisS-21-8,religious_ecclesiastical,yes,prior_own_item_credential_reading,de l’Ordre des Minimes,,,scripts/inputs/semantic_review.json#/items/MorisS-21-8/decisions/institutional_credential
+MorisS-21-9,court_household,yes,prior_own_item_credential_reading,DV DVC DE FLORENCE,,,scripts/inputs/semantic_review.json#/items/MorisS-21-9/decisions/institutional_credential
+MorisS-22-2,academic_educational,yes,prior_own_item_credential_reading,Regio Parisiis Mathematum Professore,,,scripts/inputs/semantic_review.json#/items/MorisS-22-2/decisions/institutional_credential
+MorisS-22-3,academic_educational,yes,prior_own_item_credential_reading,"Regio
+Parisiis Mathematicarum Professore",,,scripts/inputs/semantic_review.json#/items/MorisS-22-3/decisions/institutional_credential
+MorisS-22-4,academic_educational,yes,prior_own_item_credential_reading,"Regio
+Mathematicum Professore",,,scripts/inputs/semantic_review.json#/items/MorisS-22-4/decisions/institutional_credential
+MorisS-22-5,academic_educational,yes,prior_own_item_credential_reading,"Professeur du Roy aux Mathematiques
+à Paris",,,scripts/inputs/semantic_review.json#/items/MorisS-22-5/decisions/institutional_credential
+MorisS-22-6,academic_educational,yes,prior_own_item_credential_reading,Professeur du Roy aux Mathematiques à Paris,,,scripts/inputs/semantic_review.json#/items/MorisS-22-6/decisions/institutional_credential
+MorisS-22-7,academic_educational,yes,prior_own_item_credential_reading,Parisiis Regii Mathematum Professoris,,,scripts/inputs/semantic_review.json#/items/MorisS-22-7/decisions/institutional_credential
+MorisS-23-1,court_household,yes,prior_own_item_credential_reading,"Conseiller du Roy, & Tresorier de France",,,scripts/inputs/semantic_review.json#/items/MorisS-23-1/decisions/institutional_credential
+MorisS-23-1,civic_public_administration,yes,retained_own_item_title_text,"Conseiller du Roy, & Tréso-
+rier general de France en Picardie.",252,315,dataset/sources/transcriptions/MorisS-23-1.txt
+MorisS-24-2,court_household,yes,prior_own_item_credential_reading,Secretaire du grand Duc de Toscane,,,scripts/inputs/semantic_review.json#/items/MorisS-24-2/decisions/institutional_credential
+MorisS-26-2,military_naval,yes,prior_own_item_credential_reading,Intendant des Fortifications,,,scripts/inputs/semantic_review.json#/items/MorisS-26-2/decisions/institutional_credential
+MorisS-27-1,academic_educational,yes,prior_own_item_credential_reading,"Professeur Royal és Mathemati-
+ques au College de Maistre Gervais",,,scripts/inputs/semantic_review.json#/items/MorisS-27-1/decisions/institutional_credential
+MorisS-27-2,academic_educational,yes,prior_own_item_credential_reading,"in Collegio Regio
+Franciæ Professoris",,,scripts/inputs/semantic_review.json#/items/MorisS-27-2/decisions/institutional_credential
+MorisS-28-1,court_household,yes,prior_own_item_credential_reading,Chastellain pour sa Majesté au Chasteau Dornans,,,scripts/inputs/semantic_review.json#/items/MorisS-28-1/decisions/institutional_credential
+MorisS-28-1,civic_public_administration,yes,retained_own_item_title_text,"Conseillier, & General de ses Monnoyes,
+au Comté de Bourgongne.",507,570,dataset/sources/transcriptions/MorisS-28-1.txt
+MorisS-28-1,military_naval,yes,retained_own_item_title_text,"Capitaine &
+Chastellain pour sa Majesté au Chasteau Dornans,",446,506,dataset/sources/transcriptions/MorisS-28-1.txt
+MorisS-3-1,religious_ecclesiastical,yes,prior_own_item_credential_reading,Compagnie de IESVS,,,scripts/inputs/semantic_review.json#/items/MorisS-3-1/decisions/institutional_credential
+MorisS-3-2,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/MorisS-3-2/decisions/institutional_credential
+MorisS-3-3,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/MorisS-3-3/decisions/institutional_credential
+MorisS-3-5,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Societatis
+IESV",,,scripts/inputs/semantic_review.json#/items/MorisS-3-5/decisions/institutional_credential
+MorisS-3-6,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESV,,,scripts/inputs/semantic_review.json#/items/MorisS-3-6/decisions/institutional_credential
+N1D1J1,academic_educational,yes,prior_own_item_credential_reading,in Romano Collegio Professoris ordinarij,,,scripts/inputs/semantic_review.json#/items/N1D1J1/decisions/institutional_credential
+N1D1J1,religious_ecclesiastical,yes,retained_own_item_title_text,E SOC. IESV PRESBYTERI;,38,61,dataset/sources/transcriptions/N1D1J1.txt
+Naples_1701,religious_ecclesiastical,yes,prior_own_item_credential_reading,CARMELITAM CONSENTINUM,,,scripts/inputs/semantic_review.json#/items/Naples_1701/decisions/institutional_credential
+Nuremberg_1625,court_household,yes,prior_own_item_credential_reading,Churf. Sächs.,,,scripts/inputs/semantic_review.json#/items/Nuremberg_1625/decisions/institutional_credential
+Osnabrück_1676,academic_educational,yes,prior_own_item_credential_reading,COLL. TRIN. SOC.,,,scripts/inputs/semantic_review.json#/items/Osnabrück_1676/decisions/institutional_credential
+Oxford_1685,religious_ecclesiastical,yes,prior_own_item_credential_reading,of the So-ciety of JESUS,,,scripts/inputs/semantic_review.json#/items/Oxford_1685/decisions/institutional_credential
+Oxford_1703,academic_educational,yes,prior_own_item_credential_reading,"Astronomiae Professoris Saviliani, & R. S. S.",,,scripts/inputs/semantic_review.json#/items/Oxford_1703/decisions/institutional_credential
+Oxford_1703,learned_society_academy,yes,retained_own_item_title_text,& R. S. S.,128,138,dataset/sources/transcriptions/Oxford_1703.txt
+Oxford_1705,religious_ecclesiastical,yes,prior_own_item_credential_reading,Prebendary of SARUM,,,scripts/inputs/semantic_review.json#/items/Oxford_1705/decisions/institutional_credential
+Oxford_1705,court_household,yes,retained_own_item_title_text,Chaplain to his Grace the Duke of BUCKINGHAMSHIRE,159,208,dataset/sources/transcriptions/Oxford_1705.txt
+Oxford_London_1700,religious_ecclesiastical,yes,prior_own_item_credential_reading,of the Society of JESUS,,,scripts/inputs/semantic_review.json#/items/Oxford_London_1700/decisions/institutional_credential
+Padua_1694,academic_educational,yes,prior_own_item_credential_reading,"SOCIETATIS JESV Sacerdote,
+& Matheseos Professore.",,,scripts/inputs/semantic_review.json#/items/Padua_1694/decisions/institutional_credential
+Padua_1694,academic_educational,yes,retained_own_item_title_text,& Matheseos Professore.,135,158,dataset/sources/transcriptions/Padua_1694.txt
+Padua_1694,religious_ecclesiastical,yes,retained_own_item_title_text,SOCIETATIS JESV,108,123,dataset/sources/transcriptions/Padua_1694.txt
+Paris_1532,academic_educational,yes,prior_own_item_credential_reading,"PROFESSO-
+RIS REGII",,,scripts/inputs/semantic_review.json#/items/Paris_1532/decisions/institutional_credential
+Paris_1536,academic_educational,yes,prior_own_item_credential_reading,REGII Mathematicarum professoris,,,scripts/inputs/semantic_review.json#/items/Paris_1536/decisions/institutional_credential
+Paris_1544,academic_educational,yes,prior_own_item_credential_reading,"REGII MATHEMATI-
+CARVM LVTETIAE PROFESSORIS",,,scripts/inputs/semantic_review.json#/items/Paris_1544/decisions/institutional_credential
+Paris_1551,academic_educational,yes,prior_own_item_credential_reading,REGII MATHEMAticarum Lutetiæ professoris,,,scripts/inputs/semantic_review.json#/items/Paris_1551/decisions/institutional_credential
+Paris_1557a,court_household,yes,prior_own_item_credential_reading,Regium Mathematicum,,,scripts/inputs/semantic_review.json#/items/Paris_1557a/decisions/institutional_credential
+Paris_1557b,court_household,yes,prior_own_item_credential_reading,Regio Mathematico,,,scripts/inputs/semantic_review.json#/items/Paris_1557b/decisions/institutional_credential
+Paris_1564,academic_educational,yes,prior_own_item_credential_reading,"Lecteur ordi-
+naire du Roy",,,scripts/inputs/semantic_review.json#/items/Paris_1564/decisions/institutional_credential
+Paris_1565,academic_educational,yes,prior_own_item_credential_reading,"lecteur ordinaire
+du Roy",,,scripts/inputs/semantic_review.json#/items/Paris_1565/decisions/institutional_credential
+Paris_1565a,academic_educational,yes,prior_own_item_credential_reading,"lecteur ordi-
+naire du Roy",,,scripts/inputs/semantic_review.json#/items/Paris_1565a/decisions/institutional_credential
+Paris_1566a,academic_educational,yes,prior_own_item_credential_reading,"Lecteur du Roy és Ma-
+thematiques",,,scripts/inputs/semantic_review.json#/items/Paris_1566a/decisions/institutional_credential
+Paris_1566b,academic_educational,yes,prior_own_item_credential_reading,lecteur du Roy,,,scripts/inputs/semantic_review.json#/items/Paris_1566b/decisions/institutional_credential
+Paris_1598a,court_household,yes,prior_own_item_credential_reading,"Ingenieur du Tres
+-chrestien ROY",,,scripts/inputs/semantic_review.json#/items/Paris_1598a/decisions/institutional_credential
+Paris_1604,court_household,yes,prior_own_item_credential_reading,Mathematicum Regium,,,scripts/inputs/semantic_review.json#/items/Paris_1604/decisions/institutional_credential
+Paris_1605,court_household,yes,prior_own_item_credential_reading,Ingenieur du Tres-chrestien ROY,,,scripts/inputs/semantic_review.json#/items/Paris_1605/decisions/institutional_credential
+Paris_1609,academic_educational,yes,prior_own_item_credential_reading,"Professeur en la diuine Mathematique
+aux Academies du Roy",,,scripts/inputs/semantic_review.json#/items/Paris_1609/decisions/institutional_credential
+Paris_1609,learned_society_academy,uncertain,retained_own_item_title_text,aux Academies du Roy.,290,311,dataset/sources/transcriptions/Paris_1609.txt
+Paris_1610,academic_educational,yes,prior_own_item_credential_reading,"Professeur en la diuine Mathematique
+aux Academies du Roy",,,scripts/inputs/semantic_review.json#/items/Paris_1610/decisions/institutional_credential
+Paris_1610,learned_society_academy,uncertain,retained_own_item_title_text,aux Academies du Roy.,290,311,dataset/sources/transcriptions/Paris_1610.txt
+Paris_1625,civic_public_administration,yes,prior_own_item_credential_reading,in supremâ Parisiensi Curiâ Aduocatus,,,scripts/inputs/semantic_review.json#/items/Paris_1625/decisions/institutional_credential
+Paris_1629,court_household,yes,prior_own_item_credential_reading,"Ingenieur du Tres-
+Chrestien Roy de France & de Nauarre",,,scripts/inputs/semantic_review.json#/items/Paris_1629/decisions/institutional_credential
+Paris_1632a,academic_educational,yes,prior_own_item_credential_reading,Professeur es Mathematiques,,,scripts/inputs/semantic_review.json#/items/Paris_1632a/decisions/institutional_credential
+Paris_1643,religious_ecclesiastical,yes,prior_own_item_credential_reading,Compagnie de IESVS,,,scripts/inputs/semantic_review.json#/items/Paris_1643/decisions/institutional_credential
+Paris_1643b,religious_ecclesiastical,yes,prior_own_item_credential_reading,è societate IESV,,,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/institutional_credential
+Paris_1644,academic_educational,yes,prior_own_item_credential_reading,Professeur és Mathematiques,,,scripts/inputs/semantic_review.json#/items/Paris_1644/decisions/institutional_credential
+Paris_1644a,religious_ecclesiastical,yes,prior_own_item_credential_reading,è societate IESV,,,scripts/inputs/semantic_review.json#/items/Paris_1644a/decisions/institutional_credential
+Paris_1644c,religious_ecclesiastical,yes,prior_own_item_credential_reading,F. M. MERSENNI M.,,,scripts/inputs/semantic_review.json#/items/Paris_1644c/decisions/institutional_credential
+Paris_1654,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Paris_1654/decisions/institutional_credential
+Paris_1654a,religious_ecclesiastical,yes,prior_own_item_credential_reading,"de la
+Compagnie de IESVS",,,scripts/inputs/semantic_review.json#/items/Paris_1654a/decisions/institutional_credential
+Paris_1661,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de Iesvs,,,scripts/inputs/semantic_review.json#/items/Paris_1661/decisions/institutional_credential
+Paris_1677a,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de JESUS,,,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/institutional_credential
+Paris_1682,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS",,,scripts/inputs/semantic_review.json#/items/Paris_1682/decisions/institutional_credential
+Paris_1683,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de JESUS,,,scripts/inputs/semantic_review.json#/items/Paris_1683/decisions/institutional_credential
+Paris_1685,religious_ecclesiastical,yes,prior_own_item_credential_reading,Prêtre de l’Oratoire,,,scripts/inputs/semantic_review.json#/items/Paris_1685/decisions/institutional_credential
+Paris_1689,academic_educational,yes,prior_own_item_credential_reading,dans les Universitez d’Angers & de Nantes,,,scripts/inputs/semantic_review.json#/items/Paris_1689/decisions/institutional_credential
+Paris_1689,religious_ecclesiastical,yes,retained_own_item_title_text,"Par JEAN PRESTET, Prêtre,",463,488,dataset/sources/transcriptions/Paris_1689.txt
+Paris_1690,religious_ecclesiastical,yes,prior_own_item_credential_reading,de la Compagnie de JESUS,,,scripts/inputs/semantic_review.json#/items/Paris_1690/decisions/institutional_credential
+Paris_1693,academic_educational,yes,prior_own_item_credential_reading,Professeur des Mathematiques,,,scripts/inputs/semantic_review.json#/items/Paris_1693/decisions/institutional_credential
+Pisa_1658,academic_educational,yes,prior_own_item_credential_reading,"in Messanensi pridem, nunc verò in Pisana
+Academia",,,scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/institutional_credential
+QWCWLH,court_household,yes,prior_own_item_credential_reading,"son
+Architecte de Fontainebleau",,,scripts/inputs/semantic_review.json#/items/QWCWLH/decisions/institutional_credential
+Rome_1574,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCI-ETATIS IESV,,,scripts/inputs/semantic_review.json#/items/Rome_1574/decisions/institutional_credential
+Rome_1589,religious_ecclesiastical,yes,prior_own_item_credential_reading,È SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/Rome_1589/decisions/institutional_credential
+Rome_1603,religious_ecclesiastical,yes,prior_own_item_credential_reading,e Societate IESV,,,scripts/inputs/semantic_review.json#/items/Rome_1603/decisions/institutional_credential
+Rome_1629,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Rome_1629/decisions/institutional_credential
+Rome_1655,religious_ecclesiastical,yes,prior_own_item_credential_reading,è Societate IESV,,,scripts/inputs/semantic_review.json#/items/Rome_1655/decisions/institutional_credential
+Rome_1680,academic_educational,yes,prior_own_item_credential_reading,Lettore delle Matematiche nella Reale Accademia,,,scripts/inputs/semantic_review.json#/items/Rome_1680/decisions/institutional_credential
+Rotterdam_1632,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Lant-meter ende Wijnroeyer,,,scripts/inputs/semantic_review.json#/items/Rotterdam_1632/decisions/institutional_credential
+Rotterdam_1647,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Lant-meter ende Wijnroyer,,,scripts/inputs/semantic_review.json#/items/Rotterdam_1647/decisions/institutional_credential
+Rotterdam_1661,civic_public_administration,yes,prior_own_item_credential_reading,Wijn-roeyer der Stadt LEYDEN,,,scripts/inputs/semantic_review.json#/items/Rotterdam_1661/decisions/institutional_credential
+Rotterdam_1681,civic_public_administration,yes,prior_own_item_credential_reading,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,,,scripts/inputs/semantic_review.json#/items/Rotterdam_1681/decisions/institutional_credential
+Rouen_1676,academic_educational,yes,prior_own_item_credential_reading,Professeur és Mathematiques,,,scripts/inputs/semantic_review.json#/items/Rouen_1676/decisions/institutional_credential
+Seville_1576,academic_educational,yes,prior_own_item_credential_reading,Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla,,,scripts/inputs/semantic_review.json#/items/Seville_1576/decisions/institutional_credential
+Seville_1576,civic_public_administration,yes,retained_own_item_title_text,Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla,131,216,dataset/sources/transcriptions/Seville_1576.txt
+Siena_1691,religious_ecclesiastical,yes,prior_own_item_credential_reading,Carmelitam,,,scripts/inputs/semantic_review.json#/items/Siena_1691/decisions/institutional_credential
+Strasbourg_1564,academic_educational,yes,prior_own_item_credential_reading,Scholæ Argentinensis professore,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564/decisions/institutional_credential
+Strasbourg_1564a,academic_educational,yes,prior_own_item_credential_reading,"scholae Argentinæ=
+ſis Professorem",,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564a/decisions/institutional_credential
+Strasbourg_1564a,religious_ecclesiastical,yes,retained_own_item_title_text,Barlaam monachi,295,310,dataset/sources/transcriptions/Strasbourg_1564a.txt
+Strasbourg_1564b,academic_educational,yes,prior_own_item_credential_reading,scholæ Argentinensis professorem,,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564b/decisions/institutional_credential
+TDJC06,religious_ecclesiastical,yes,prior_own_item_credential_reading,E Societate IESV,,,scripts/inputs/semantic_review.json#/items/TDJC06/decisions/institutional_credential
+TTORPR,academic_educational,uncertain,prior_own_item_credential_reading,"Colle-
+ga ciuilis collegij Viennẽsis",,,scripts/inputs/semantic_review.json#/items/TTORPR/decisions/institutional_credential
+TTORPR,civic_public_administration,uncertain,prior_own_item_credential_reading,"Colle-
+ga ciuilis collegij Viennẽsis",,,scripts/inputs/semantic_review.json#/items/TTORPR/decisions/institutional_credential
+Turin_1671,religious_ecclesiastical,yes,retained_own_item_title_text,"C. R. THÉATINO,",585,600,dataset/sources/transcriptions/Turin_1671.txt
+Turin_1671,court_household,yes,prior_own_item_credential_reading,eiusdem R. C. Mathematico,,,scripts/inputs/semantic_review.json#/items/Turin_1671/decisions/institutional_credential
+UEIZFO,academic_educational,yes,prior_own_item_credential_reading,LECTEVR DV ROY,,,scripts/inputs/semantic_review.json#/items/UEIZFO/decisions/institutional_credential
+Utrecht_1647,civic_public_administration,yes,prior_own_item_credential_reading,der stadt Leyden Lant-meter ende Wijnroyer,,,scripts/inputs/semantic_review.json#/items/Utrecht_1647/decisions/institutional_credential
+VQDBOK,court_household,yes,prior_own_item_credential_reading,"Conseiller du Roy, & Tresorier
+general de France en Picardie",,,scripts/inputs/semantic_review.json#/items/VQDBOK/decisions/institutional_credential
+VQDBOK,civic_public_administration,yes,retained_own_item_title_text,"Conseiller du Roy, & Tresorier
+general de France en Picardie.",252,313,dataset/sources/transcriptions/VQDBOK.txt
+VRHOHN,religious_ecclesiastical,yes,retained_own_item_title_text,"ET ABBÉ DE
+sainct Serge lez Angers.",79,114,dataset/sources/transcriptions/VRHOHN.txt
+VRHOHN,court_household,yes,prior_own_item_credential_reading,"CONSEILLER ET AVMOSNIER
+ORDINAIRE DV ROY",,,scripts/inputs/semantic_review.json#/items/VRHOHN/decisions/institutional_credential
+VRHOHN,civic_public_administration,yes,retained_own_item_title_text,"CONSEILLER ET AVMOSNIER
+ORDINAIRE DV ROY,",37,78,dataset/sources/transcriptions/VRHOHN.txt
+Valencia_1673,academic_educational,yes,prior_own_item_credential_reading,"Matheseos Professore
+Regio",,,scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/institutional_credential
+Valencia_1673,religious_ecclesiastical,yes,retained_own_item_title_text,E SOCIETATE IESV.,87,104,dataset/sources/transcriptions/Valencia_1673.txt
+Valencia_1673,civic_public_administration,yes,retained_own_item_title_text,"In Suprema Hispaniarum Inquisitione propositionum Fidei censore,",105,169,dataset/sources/transcriptions/Valencia_1673.txt
+Venice_1565,academic_educational,yes,prior_own_item_credential_reading,professore di tal Scientie,,,scripts/inputs/semantic_review.json#/items/Venice_1565/decisions/institutional_credential
+Venice_1575,religious_ecclesiastical,yes,prior_own_item_credential_reading,ABBATIS MESSANENSIS,,,scripts/inputs/semantic_review.json#/items/Venice_1575/decisions/institutional_credential
+Venice_1586,academic_educational,yes,prior_own_item_credential_reading,professore di tal Scientie,,,scripts/inputs/semantic_review.json#/items/Venice_1586/decisions/institutional_credential
+Venice_1603,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis Iesu,,,scripts/inputs/semantic_review.json#/items/Venice_1603/decisions/institutional_credential
+WWE4ON,academic_educational,yes,prior_own_item_credential_reading,E SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/WWE4ON/decisions/institutional_credential
+WWE4ON,academic_educational,yes,retained_own_item_title_text,Matheseos Professore.,85,106,dataset/sources/transcriptions/WWE4ON.txt
+WWE4ON,religious_ecclesiastical,yes,retained_own_item_title_text,E SOCIETATE IESV,68,84,dataset/sources/transcriptions/WWE4ON.txt
+Wittenberg_1609,academic_educational,yes,prior_own_item_credential_reading,Mathematum Professore extraordinario in Academia Leucorea,,,scripts/inputs/semantic_review.json#/items/Wittenberg_1609/decisions/institutional_credential
+Wittenberg_1634,academic_educational,yes,prior_own_item_credential_reading,Professore publico in Academia Leucorea,,,scripts/inputs/semantic_review.json#/items/Wittenberg_1634/decisions/institutional_credential
+Wittenberg_1661,academic_educational,yes,prior_own_item_credential_reading,Professore publico in Academia Leucorea,,,scripts/inputs/semantic_review.json#/items/Wittenberg_1661/decisions/institutional_credential
+Würzburg_1661,academic_educational,yes,prior_own_item_credential_reading,Gymnasio Matheseos Professoris,,,scripts/inputs/semantic_review.json#/items/Würzburg_1661/decisions/institutional_credential
+X2T7PY,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIETATIS IESV,,,scripts/inputs/semantic_review.json#/items/X2T7PY/decisions/institutional_credential
+X5YBIB,academic_educational,yes,prior_own_item_credential_reading,lecteur du Roy és Mathematiques,,,scripts/inputs/semantic_review.json#/items/X5YBIB/decisions/institutional_credential
+XAFNOE,court_household,uncertain,prior_own_item_credential_reading,Medicum & Mathematicum Hassiacum,,,scripts/inputs/semantic_review.json#/items/XAFNOE/decisions/institutional_credential
+XAFNOE,civic_public_administration,uncertain,prior_own_item_credential_reading,Medicum & Mathematicum Hassiacum,,,scripts/inputs/semantic_review.json#/items/XAFNOE/decisions/institutional_credential
+YBCWZV,academic_educational,yes,prior_own_item_credential_reading,"lecteur du
+Roy",,,scripts/inputs/semantic_review.json#/items/YBCWZV/decisions/institutional_credential
+YCXMIJ,academic_educational,yes,prior_own_item_credential_reading,"lecteur ordinaire du Roy
+és Mathematiques en
+l'vniuerfité de
+Paris",,,scripts/inputs/semantic_review.json#/items/YCXMIJ/decisions/institutional_credential
+YPQYIR,academic_educational,yes,prior_own_item_credential_reading,"lecteur ordinaire du Roy es
+Mathematiques en l'V-
+niuerfité de
+Paris",,,scripts/inputs/semantic_review.json#/items/YPQYIR/decisions/institutional_credential
+YSF4K5,religious_ecclesiastical,yes,prior_own_item_credential_reading,E SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/YSF4K5/decisions/institutional_credential
+ZGOHUR,religious_ecclesiastical,yes,prior_own_item_credential_reading,Societatis IESU,,,scripts/inputs/semantic_review.json#/items/ZGOHUR/decisions/institutional_credential
+ZQA6JR,academic_educational,yes,prior_own_item_credential_reading,"In Collegio Romano Mathe-
+seos professore",,,scripts/inputs/semantic_review.json#/items/ZQA6JR/decisions/institutional_credential
+ZQA6JR,religious_ecclesiastical,yes,retained_own_item_title_text,SOC. IESV,80,89,dataset/sources/transcriptions/ZQA6JR.txt
+bib-10,academic_educational,yes,prior_own_item_credential_reading,cteur du Roy és Mathematiques,,,scripts/inputs/semantic_review.json#/items/bib-10/decisions/institutional_credential
+bib-100,religious_ecclesiastical,yes,prior_own_item_credential_reading,"MATEM:
+DI
+S. A. R.",,,scripts/inputs/semantic_review.json#/items/bib-100/decisions/institutional_credential
+bib-100,religious_ecclesiastical,yes,retained_own_item_title_text,"C. R.
+TEATINO",51,64,dataset/sources/transcriptions/bib-100.txt
+bib-100,court_household,yes,retained_own_item_title_text,"TEATINO MATEM:
+DI
+S. A. R.",57,83,dataset/sources/transcriptions/bib-100.txt
+bib-102,academic_educational,yes,prior_own_item_credential_reading,"PRO-
+FESSORIS MATHEMA-",,,scripts/inputs/semantic_review.json#/items/bib-102/decisions/institutional_credential
+bib-104,academic_educational,yes,prior_own_item_credential_reading,Seminarii Romani,,,scripts/inputs/semantic_review.json#/items/bib-104/decisions/institutional_credential
+bib-104,religious_ecclesiastical,yes,retained_own_item_title_text,A CANONICO PAVLO IOVIO,273,295,dataset/sources/transcriptions/bib-104.txt
+bib-106,academic_educational,yes,prior_own_item_credential_reading,"in celeberrimo Gymnasio Dan-
+tiscano propositum",,,scripts/inputs/semantic_review.json#/items/bib-106/decisions/institutional_credential
+bib-107,academic_educational,yes,prior_own_item_credential_reading,Gymnasio Dantiscano,,,scripts/inputs/semantic_review.json#/items/bib-107/decisions/institutional_credential
+bib-108,academic_educational,yes,prior_own_item_credential_reading,"Philosophiæ
+Professore",,,scripts/inputs/semantic_review.json#/items/bib-108/decisions/institutional_credential
+bib-110,religious_ecclesiastical,yes,prior_own_item_credential_reading,Prêtre de l’Oratoire,,,scripts/inputs/semantic_review.json#/items/bib-110/decisions/institutional_credential
+bib-119,academic_educational,yes,prior_own_item_credential_reading,Profess. ordin. binnen Franeker,,,scripts/inputs/semantic_review.json#/items/bib-119/decisions/institutional_credential
+bib-121,academic_educational,yes,prior_own_item_credential_reading,"quondam Collegii Regalis
+in CANTABRIGIA Socii",,,scripts/inputs/semantic_review.json#/items/bib-121/decisions/institutional_credential
+bib-13,academic_educational,yes,prior_own_item_credential_reading,PROFESSEVR DV ROY,,,scripts/inputs/semantic_review.json#/items/bib-13/decisions/institutional_credential
+bib-130,academic_educational,yes,prior_own_item_credential_reading,Professoris Regii,,,scripts/inputs/semantic_review.json#/items/bib-130/decisions/institutional_credential
+bib-133,court_household,yes,prior_own_item_credential_reading,"chief
+Engineer to his late MAJESTY",,,scripts/inputs/semantic_review.json#/items/bib-133/decisions/institutional_credential
+bib-133,military_naval,yes,retained_own_item_title_text,"By Captain THOMAS RUDD, chief
+Engineer to his late MAJESTY.",568,627,dataset/sources/transcriptions/bib-133.txt
+bib-134,academic_educational,yes,prior_own_item_credential_reading,"Profes-
+sorem Altdorphinum",,,scripts/inputs/semantic_review.json#/items/bib-134/decisions/institutional_credential
+bib-137,academic_educational,yes,prior_own_item_credential_reading,Philos. Natur. & Mathem. P. P.,,,scripts/inputs/semantic_review.json#/items/bib-137/decisions/institutional_credential
+bib-138,academic_educational,yes,prior_own_item_credential_reading,SOCtIS IESV MAT: PROFESSORE,,,scripts/inputs/semantic_review.json#/items/bib-138/decisions/institutional_credential
+bib-138,religious_ecclesiastical,yes,retained_own_item_title_text,SOCtIS IESV,161,172,dataset/sources/transcriptions/bib-138.txt
+bib-139,civic_public_administration,yes,prior_own_item_credential_reading,Mathematicus der Stadt Nymegen,,,scripts/inputs/semantic_review.json#/items/bib-139/decisions/institutional_credential
+bib-140,civic_public_administration,yes,prior_own_item_credential_reading,Organist der Stadt Niuemegen,,,scripts/inputs/semantic_review.json#/items/bib-140/decisions/institutional_credential
+bib-141,civic_public_administration,yes,prior_own_item_credential_reading,"Mathem.
+der Stadt Nymegen",,,scripts/inputs/semantic_review.json#/items/bib-141/decisions/institutional_credential
+bib-142,civic_public_administration,yes,prior_own_item_credential_reading,Organist der Stadt Nymegen,,,scripts/inputs/semantic_review.json#/items/bib-142/decisions/institutional_credential
+bib-143,religious_ecclesiastical,yes,prior_own_item_credential_reading,CLERICO REGULARI,,,scripts/inputs/semantic_review.json#/items/bib-143/decisions/institutional_credential
+bib-144,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Clerico Regulari,
+vulgo Theatino",,,scripts/inputs/semantic_review.json#/items/bib-144/decisions/institutional_credential
+bib-145,academic_educational,yes,prior_own_item_credential_reading,Cathedratico,,,scripts/inputs/semantic_review.json#/items/bib-145/decisions/institutional_credential
+bib-145,religious_ecclesiastical,yes,retained_own_item_title_text,"de la Compañía de Iesvs, Calificador de la Su-
+prema Inquisicion,",119,184,dataset/sources/transcriptions/bib-145.txt
+bib-145,court_household,yes,retained_own_item_title_text,"Maestro de Mathematicas de su Mag.
+Carlos II.",351,396,dataset/sources/transcriptions/bib-145.txt
+bib-145,civic_public_administration,yes,retained_own_item_title_text,"de la Real Junta de Minas,",322,348,dataset/sources/transcriptions/bib-145.txt
+bib-146,academic_educational,yes,prior_own_item_credential_reading,"Mathematicas en los Estudios
+Reales del Imperial de
+Madrid",,,scripts/inputs/semantic_review.json#/items/bib-146/decisions/institutional_credential
+bib-146,religious_ecclesiastical,yes,retained_own_item_title_text,"de la Compañía
+de Iesus, Calificador del Santo Oficio,",96,150,dataset/sources/transcriptions/bib-146.txt
+bib-146,civic_public_administration,yes,retained_own_item_title_text,"Secretario del
+Santo Oficio.",448,476,dataset/sources/transcriptions/bib-146.txt
+bib-148,court_household,yes,prior_own_item_credential_reading,"CAPITAINE INGENIEVR
+DV ROY",,,scripts/inputs/semantic_review.json#/items/bib-148/decisions/institutional_credential
+bib-148,military_naval,yes,retained_own_item_title_text,"CAPITAINE INGENIEVR
+DV ROY.",32,59,dataset/sources/transcriptions/bib-148.txt
+bib-149,military_naval,yes,prior_own_item_credential_reading,Ingegnere del Real’ Essercito,,,scripts/inputs/semantic_review.json#/items/bib-149/decisions/institutional_credential
+bib-152,court_household,yes,prior_own_item_credential_reading,Ingegniero del Christianiss. Re di Francia,,,scripts/inputs/semantic_review.json#/items/bib-152/decisions/institutional_credential
+bib-152,military_naval,yes,retained_own_item_title_text,"CAPITAN IACOMO CASTRIOTTO,",62,88,dataset/sources/transcriptions/bib-152.txt
+bib-161,academic_educational,yes,prior_own_item_credential_reading,Consiliarii Regii,,,scripts/inputs/semantic_review.json#/items/bib-161/decisions/institutional_credential
+bib-161,academic_educational,yes,retained_own_item_title_text,"in Academiâ Lugduno-Batavâ, Mathefeos
+Professoris,",240,290,dataset/sources/transcriptions/bib-161.txt
+bib-161,court_household,yes,retained_own_item_title_text,"In Curiâ Blesensi Consiliarii Regii,",98,134,dataset/sources/transcriptions/bib-161.txt
+bib-161,civic_public_administration,yes,retained_own_item_title_text,"In Curiâ Blesensi Consiliarii Regii,",98,134,dataset/sources/transcriptions/bib-161.txt
+bib-169,academic_educational,yes,prior_own_item_credential_reading,"lecteur Mathematicien du tres-
+chrestien Roy de France en l’université
+de Paris",,,scripts/inputs/semantic_review.json#/items/bib-169/decisions/institutional_credential
+bib-176,religious_ecclesiastical,yes,prior_own_item_credential_reading,NICOLAI CUSÆ CARD.,,,scripts/inputs/semantic_review.json#/items/bib-176/decisions/institutional_credential
+bib-183,academic_educational,yes,prior_own_item_credential_reading,Professorem in de Universiteit van Friesland,,,scripts/inputs/semantic_review.json#/items/bib-183/decisions/institutional_credential
+bib-204,civic_public_administration,yes,prior_own_item_credential_reading,"Reken-meester ’s Lants ende Graeffelijckheydts
+van ZEELANT",,,scripts/inputs/semantic_review.json#/items/bib-204/decisions/institutional_credential
+bib-205,civic_public_administration,yes,prior_own_item_credential_reading,"Reekenmr. ’s Lands en Graefs-
+lyckheyt van Zeelandt",,,scripts/inputs/semantic_review.json#/items/bib-205/decisions/institutional_credential
+bib-209,civic_public_administration,yes,prior_own_item_credential_reading,geadmitteert Lantmeeter by den Hove,,,scripts/inputs/semantic_review.json#/items/bib-209/decisions/institutional_credential
+bib-211,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Canonick van
+Noyon",,,scripts/inputs/semantic_review.json#/items/bib-211/decisions/institutional_credential
+bib-216,academic_educational,yes,prior_own_item_credential_reading,"School-master at
+St. Georges Church in Southwark",,,scripts/inputs/semantic_review.json#/items/bib-216/decisions/institutional_credential
+bib-216,religious_ecclesiastical,yes,retained_own_item_title_text,"School-master at
+St. Georges Church in Southwark.",974,1023,dataset/sources/transcriptions/bib-216.txt
+bib-224,religious_ecclesiastical,yes,prior_own_item_credential_reading,priester,,,scripts/inputs/semantic_review.json#/items/bib-224/decisions/institutional_credential
+bib-237,academic_educational,yes,prior_own_item_credential_reading,"Professor of Astronomy
+in Gresham Colledge",,,scripts/inputs/semantic_review.json#/items/bib-237/decisions/institutional_credential
+bib-251,court_household,yes,prior_own_item_credential_reading,"REGIVM ET DV-  
+CIS SABAVDIAE MATHEMATICVM",,,scripts/inputs/semantic_review.json#/items/bib-251/decisions/institutional_credential
+bib-257,academic_educational,yes,prior_own_item_credential_reading,Master of the Mathematick School,,,scripts/inputs/semantic_review.json#/items/bib-257/decisions/institutional_credential
+bib-261,learned_society_academy,yes,retained_own_item_title_text,"Member of the Royal  
+Society,",135,165,dataset/sources/transcriptions/bib-261.txt
+bib-261,court_household,yes,prior_own_item_credential_reading,"Member of the Royal  
+Society",,,scripts/inputs/semantic_review.json#/items/bib-261/decisions/institutional_credential
+bib-261,court_household,yes,retained_own_item_title_text,"Hydrographer to the King’s  
+Most Excellent Majesty.",170,222,dataset/sources/transcriptions/bib-261.txt
+bib-262,academic_educational,yes,prior_own_item_credential_reading,"professeur ordinaire des Mathe-  
+matiques",,,scripts/inputs/semantic_review.json#/items/bib-262/decisions/institutional_credential
+bib-27,learned_society_academy,yes,prior_own_item_credential_reading,"Academico
+Fiorentino",,,scripts/inputs/semantic_review.json#/items/bib-27/decisions/institutional_credential
+bib-273,academic_educational,yes,prior_own_item_credential_reading,Maistre de Mathématiques des Pages de la petite Ecurie de Sa Majesté,,,scripts/inputs/semantic_review.json#/items/bib-273/decisions/institutional_credential
+bib-273,court_household,yes,retained_own_item_title_text,"Maistre de Mathématiques des Pages de la petite Ecurie de Sa Majesté,",675,744,dataset/sources/transcriptions/bib-273.txt
+bib-273,military_naval,yes,retained_own_item_title_text,cy-devant Ingenieur & Sergent Major d’Artillerie en Portugal.,745,806,dataset/sources/transcriptions/bib-273.txt
+bib-280,court_household,yes,prior_own_item_credential_reading,Ingenieur du Treschrestien Roy,,,scripts/inputs/semantic_review.json#/items/bib-280/decisions/institutional_credential
+bib-282,academic_educational,yes,prior_own_item_credential_reading,professeur des Mathematiques,,,scripts/inputs/semantic_review.json#/items/bib-282/decisions/institutional_credential
+bib-30,civic_public_administration,yes,prior_own_item_credential_reading,der Loblichen Statt Zürich bestelten Ingenieur,,,scripts/inputs/semantic_review.json#/items/bib-30/decisions/institutional_credential
+bib-33,learned_society_academy,yes,prior_own_item_credential_reading,ACCADEMICO FIORENTINO,,,scripts/inputs/semantic_review.json#/items/bib-33/decisions/institutional_credential
+bib-38,academic_educational,yes,prior_own_item_credential_reading,"Universität
+Altdorff Professorem",,,scripts/inputs/semantic_review.json#/items/bib-38/decisions/institutional_credential
+bib-39,court_household,yes,prior_own_item_credential_reading,Ingegniero del Christianiss. Re di Francia,,,scripts/inputs/semantic_review.json#/items/bib-39/decisions/institutional_credential
+bib-39,military_naval,yes,retained_own_item_title_text,"CAPITAN IACOMO CASTRIOTTO,",63,89,dataset/sources/transcriptions/bib-39.txt
+bib-44,religious_ecclesiastical,yes,prior_own_item_credential_reading,"Conseillier, et Aumonier ordinaire du Roy",,,scripts/inputs/semantic_review.json#/items/bib-44/decisions/institutional_credential
+bib-44,court_household,yes,retained_own_item_title_text,"AUMO
+nier ordinaire du Roy,",76,103,dataset/sources/transcriptions/bib-44.txt
+bib-44,civic_public_administration,yes,retained_own_item_title_text,"CON
+SEILLIER, ET AUMO
+nier ordinaire du Roy,",59,103,dataset/sources/transcriptions/bib-44.txt
+bib-45,learned_society_academy,yes,prior_own_item_credential_reading,Academico Fiorentino,,,scripts/inputs/semantic_review.json#/items/bib-45/decisions/institutional_credential
+bib-47,court_household,yes,prior_own_item_credential_reading,Vallet de chambre du Roy,,,scripts/inputs/semantic_review.json#/items/bib-47/decisions/institutional_credential
+bib-48,court_household,yes,prior_own_item_credential_reading,"Valletto di Camera
+del Re di Francia",,,scripts/inputs/semantic_review.json#/items/bib-48/decisions/institutional_credential
+bib-49,court_household,yes,prior_own_item_credential_reading,Vallet de chambre du Roy,,,scripts/inputs/semantic_review.json#/items/bib-49/decisions/institutional_credential
+bib-51,religious_ecclesiastical,yes,prior_own_item_credential_reading,Compagnie de IESVS,,,scripts/inputs/semantic_review.json#/items/bib-51/decisions/institutional_credential
+bib-52,academic_educational,yes,prior_own_item_credential_reading,Bononiensi Gymnasio professoris,,,scripts/inputs/semantic_review.json#/items/bib-52/decisions/institutional_credential
+bib-53,civic_public_administration,yes,prior_own_item_credential_reading,Lohnherren in Basel,,,scripts/inputs/semantic_review.json#/items/bib-53/decisions/institutional_credential
+bib-54,religious_ecclesiastical,yes,prior_own_item_credential_reading,"de la Compagnie
+de Jesus",,,scripts/inputs/semantic_review.json#/items/bib-54/decisions/institutional_credential
+bib-55,religious_ecclesiastical,yes,prior_own_item_credential_reading,MINIME,,,scripts/inputs/semantic_review.json#/items/bib-55/decisions/institutional_credential
+bib-6,religious_ecclesiastical,yes,prior_own_item_credential_reading,E SOCIETATE IESV,,,scripts/inputs/semantic_review.json#/items/bib-6/decisions/institutional_credential
+bib-62,academic_educational,yes,prior_own_item_credential_reading,Professoren der Mathematica zu Altdorf,,,scripts/inputs/semantic_review.json#/items/bib-62/decisions/institutional_credential
+bib-71,religious_ecclesiastical,yes,prior_own_item_credential_reading,"ELECTI PATRIARCHAE
+AQVILEIENSIS",,,scripts/inputs/semantic_review.json#/items/bib-71/decisions/institutional_credential
+bib-78,academic_educational,yes,retained_own_item_title_text,"Professeur &
+Directeur de l’Academie Royale d’Architecture,",268,327,dataset/sources/transcriptions/bib-78.txt
+bib-78,learned_society_academy,yes,prior_own_item_credential_reading,De l’Academie Royale des Sciences,,,scripts/inputs/semantic_review.json#/items/bib-78/decisions/institutional_credential
+bib-78,court_household,yes,retained_own_item_title_text,"Conseiller Lecteur &
+Professeur du Roy en Mathematique,",212,267,dataset/sources/transcriptions/bib-78.txt
+bib-78,civic_public_administration,yes,retained_own_item_title_text,"Conseiller Lecteur &
+Professeur du Roy en Mathematique,",212,267,dataset/sources/transcriptions/bib-78.txt
+bib-79,academic_educational,yes,prior_own_item_credential_reading,Lettore di Filosofia nello Studio di PADOVA,,,scripts/inputs/semantic_review.json#/items/bib-79/decisions/institutional_credential
+bib-79,military_naval,uncertain,retained_own_item_title_text,"delle Matematiche Militari nella sodetta
+ACCADEMIA.",278,329,dataset/sources/transcriptions/bib-79.txt
+bib-80,academic_educational,yes,prior_own_item_credential_reading,Lecteur ordinaire du Roy,,,scripts/inputs/semantic_review.json#/items/bib-80/decisions/institutional_credential
+bib-85,religious_ecclesiastical,yes,prior_own_item_credential_reading,DELLA COMPAGNIA DI GIESU,,,scripts/inputs/semantic_review.json#/items/bib-85/decisions/institutional_credential
+bib-86,religious_ecclesiastical,yes,prior_own_item_credential_reading,della Compagnia di GIESU,,,scripts/inputs/semantic_review.json#/items/bib-86/decisions/institutional_credential
+bib-9,academic_educational,yes,prior_own_item_credential_reading,disciplinarum Professoris regij,,,scripts/inputs/semantic_review.json#/items/bib-9/decisions/institutional_credential
+bib-90,academic_educational,yes,prior_own_item_credential_reading,l'Vniuersité de Paris,,,scripts/inputs/semantic_review.json#/items/bib-90/decisions/institutional_credential
+bib-92,civic_public_administration,yes,prior_own_item_credential_reading,"Rasonato publico della Magnifica
+Città",,,scripts/inputs/semantic_review.json#/items/bib-92/decisions/institutional_credential
+bib-93,religious_ecclesiastical,yes,prior_own_item_credential_reading,De Minori conventuali di S. Franc.,,,scripts/inputs/semantic_review.json#/items/bib-93/decisions/institutional_credential
+bib-94,religious_ecclesiastical,yes,prior_own_item_credential_reading,Minori Conuentuali di S. Francesco,,,scripts/inputs/semantic_review.json#/items/bib-94/decisions/institutional_credential
+bib-95,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOC. JESU,,,scripts/inputs/semantic_review.json#/items/bib-95/decisions/institutional_credential
+bib-96,religious_ecclesiastical,yes,prior_own_item_credential_reading,SOCIET. JESU,,,scripts/inputs/semantic_review.json#/items/bib-96/decisions/institutional_credential
+ustc-10,court_household,yes,prior_own_item_credential_reading,Ingenieur du feu Serenissime Archiduc Albert,,,scripts/inputs/semantic_review.json#/items/ustc-10/decisions/institutional_credential
+ustc-11,academic_educational,yes,prior_own_item_credential_reading,Lecteur du Roy,,,scripts/inputs/semantic_review.json#/items/ustc-11/decisions/institutional_credential
+ustc-13,court_household,yes,prior_own_item_credential_reading,"Confeiller du Roy, & Treforier
+de France en Picardie",,,scripts/inputs/semantic_review.json#/items/ustc-13/decisions/institutional_credential
+ustc-13,civic_public_administration,yes,retained_own_item_title_text,"Confeiller du Roy, & Treforier
+de France en Picardie.",252,305,dataset/sources/transcriptions/ustc-13.txt
+ustc-14,academic_educational,yes,prior_own_item_credential_reading,Lecteur & Profeſſeur du Roy,,,scripts/inputs/semantic_review.json#/items/ustc-14/decisions/institutional_credential
+ustc-14,court_household,yes,retained_own_item_title_text,"IEAN BVLLANT ARCHITECTE DE
+haut & puissant Seigneur, Monſeigneur le Duc de
+Montmorancy,",113,200,dataset/sources/transcriptions/ustc-14.txt
+ustc-15,academic_educational,yes,prior_own_item_credential_reading,"LECTEVR ORDINAIRE
+DV ROY",,,scripts/inputs/semantic_review.json#/items/ustc-15/decisions/institutional_credential
+ustc-16,academic_educational,yes,prior_own_item_credential_reading,"Bachelier
+en la faculté de Medecine à Paris",,,scripts/inputs/semantic_review.json#/items/ustc-16/decisions/institutional_credential
+ustc-19,court_household,yes,prior_own_item_credential_reading,"Cosmogra-
+phe ordinaire du Roy",,,scripts/inputs/semantic_review.json#/items/ustc-19/decisions/institutional_credential
+ustc-27,court_household,yes,prior_own_item_credential_reading,l'vn des Gardes de Monseigneur le Duc de Longueuille,,,scripts/inputs/semantic_review.json#/items/ustc-27/decisions/institutional_credential
+ustc-27,military_naval,uncertain,retained_own_item_title_text,"l'vn des Gardes de Monseigneur le Duc de Longueuille,",553,606,dataset/sources/transcriptions/ustc-27.txt
+ustc-27,military_naval,uncertain,retained_own_item_title_text,l'vn des Gardes de Monseigneur le Duc de Longueuille,553,605,dataset/sources/transcriptions/ustc-27.txt
+ustc-28,academic_educational,yes,prior_own_item_credential_reading,en l’V niuerßité de Paris,,,scripts/inputs/semantic_review.json#/items/ustc-28/decisions/institutional_credential
+ustc-29,court_household,yes,prior_own_item_credential_reading,"Ingenieur ordinaire
+de ſa Maieſté",,,scripts/inputs/semantic_review.json#/items/ustc-29/decisions/institutional_credential
+ustc-35,academic_educational,yes,prior_own_item_credential_reading,Le&eur ordinaire du Roy,,,scripts/inputs/semantic_review.json#/items/ustc-35/decisions/institutional_credential
+ustc-36,academic_educational,yes,prior_own_item_credential_reading,en l'Vniuersité de Paris,,,scripts/inputs/semantic_review.json#/items/ustc-36/decisions/institutional_credential
+ustc-39,court_household,yes,prior_own_item_credential_reading,"Ingenieur ordinaire
+de sa Majesté",,,scripts/inputs/semantic_review.json#/items/ustc-39/decisions/institutional_credential
+ustc-41,court_household,yes,prior_own_item_credential_reading,"Conseiller du Roy, & Tréso-
+rier general de France en Picardie",,,scripts/inputs/semantic_review.json#/items/ustc-41/decisions/institutional_credential
+ustc-41,civic_public_administration,yes,retained_own_item_title_text,"Conseiller du Roy, & Tréso-
+rier general de France en Picardie.",251,314,dataset/sources/transcriptions/ustc-41.txt
+ustc-48,court_household,yes,prior_own_item_credential_reading,"DES REQVESTES
+ORD. DE L'HOSTEL DV
+ROY",,,scripts/inputs/semantic_review.json#/items/ustc-48/decisions/institutional_credential
+ustc-48,civic_public_administration,yes,retained_own_item_title_text,"Mr
+DES REQVESTES
+ORD. DE L'HOSTEL DV
+ROY.",31,72,dataset/sources/transcriptions/ustc-48.txt
+ustc-54,academic_educational,yes,prior_own_item_credential_reading,Lecteur & Profeſſeur du Roy,,,scripts/inputs/semantic_review.json#/items/ustc-54/decisions/institutional_credential
+ustc-54,religious_ecclesiastical,yes,retained_own_item_title_text,Chanoin de Noyon.,80,97,dataset/sources/transcriptions/ustc-54.txt
+ustc-56,academic_educational,yes,prior_own_item_credential_reading,Professeur es Mathematiques,,,scripts/inputs/semantic_review.json#/items/ustc-56/decisions/institutional_credential
+ustc-57,court_household,yes,prior_own_item_credential_reading,"Ingenieur
+ordinaire de sa Majesté",,,scripts/inputs/semantic_review.json#/items/ustc-57/decisions/institutional_credential
+ustc-8,academic_educational,yes,prior_own_item_credential_reading,Lecteur & Professeur du Roy,,,scripts/inputs/semantic_review.json#/items/ustc-8/decisions/institutional_credential
+ustc-8,religious_ecclesiastical,yes,retained_own_item_title_text,Chanoine de Noyon.,81,99,dataset/sources/transcriptions/ustc-8.txt

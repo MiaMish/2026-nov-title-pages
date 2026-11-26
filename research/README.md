@@ -84,3 +84,7 @@ The [current replacement table](results/adapter-geography/README.md) uses 278 ac
 ## Printing geography by recorded adapter
 
 The [separate per-adapter analysis](results/adapter-person-geography/README.md) pools joint-profile credits by existing person ID: 125 recorded name identities plus one scoped unidentified group, 315 adapter–item associations over 278 distinct active Elements items. Outputs show overlapping row-distinct counts explicitly. The author-requested mapping category and methods are deliberately promoted to the dataset; the joint-profile table is preserved. Rebuild with `python3 research/scripts/build_adapter_person_geography.py`.
+
+## Advertised institutional credentials by language and type
+
+The [credential language table](results/credential-language/METHODS.txt) tabulates the existing annotation across the 775 active items. The author-requested [institution-type coding](results/credential-types/METHODS.txt) adds six overlapping types for the 312 positive title pages (137 Elements / 175 other mathematics), with evidence, uncertainty and language tables. Authored scheme/readings are in `data/credential-types/`; the author explicitly requested their release promotion on 26 November. The six scoped categories, evidence and two requested presentation tables are now bundled in `dataset/`, while individual agent interpretations and manuscript use remain pending author review. Rebuild with `python3 research/scripts/build_credential_language_table.py` and `python3 research/scripts/build_credential_types.py`.

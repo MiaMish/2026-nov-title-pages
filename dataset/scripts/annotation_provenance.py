@@ -27,7 +27,10 @@ def describe(root, tables):
         cid = category['category_id']
         recorded = populated.get(cid, set())
         scope, scope_label = active, 'Active corpus items, including retained reprints; temporary holds excluded'
-        if cid.startswith('euclid_use_'):
+        if cid.startswith('credential_type_'):
+            scope = {r['item_id'] for r in tables['annotations'] if r['category_id'] == 'tp_institutional_credential' and r['value'] == 'yes'} & active
+            scope_label = '312 active credential-positive items only (137 Elements / 175 other mathematics); retained reprints counted separately; outside-scope absence is not negative'
+        elif cid.startswith('euclid_use_'):
             scope, scope_label = extension, '52 active other-mathematical items explicitly naming Euclid; fixed extension scope'
         elif cid in {'tp_book_coverage_explicit', 'tp_clavius_source_following', 'has_clavius_reference', 'has_commandino_reference', 'adapter_profile_print_extent', 'adapter_person_print_extents'}:
             scope, scope_label = elements, '278 active Elements items only; retained reprints counted separately; temporary holds excluded'
@@ -37,6 +40,8 @@ def describe(root, tables):
             scope, scope_label = historical, 'Active retained items in the historical eight-way input; not the whole corpus'
         if not recorded:
             group = 'unpopulated'
+        elif cid.startswith('credential_type_'):
+            group = 'credential_types'
         elif cid == 'adapter_person_print_extents':
             group = 'adapter_person_geography'
         elif cid == 'adapter_profile_print_extent':

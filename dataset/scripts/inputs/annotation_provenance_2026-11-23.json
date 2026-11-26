@@ -200,6 +200,21 @@
         "scripts/inputs/adapter_geography_scheme_2026-11-26.json"
       ],
       "notes": "Pool existing adapter person_id links across joint profiles. 125 recorded name identities plus one author-requested unidentified Basel grouping; 315 adapter-item associations over 278 distinct items. Each item records a mapping; mapping coverage does not mean every person’s full geography is known. Two adapters have unassessed full extent because of s.l_1650. No new identity disambiguation, place inference or title evidence; joint-profile analysis unchanged."
+    },
+    "credential_types": {
+      "annotated_by": "Codex agent; author requested scheme, labeling and release inclusion; individual readings await author review",
+      "annotation_when": "2026-11-26",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/credential_types_review_2026-11-26.json#/user_request",
+      "sources": [
+        "scripts/inputs/credential_types_scheme_2026-11-26.json",
+        "scripts/inputs/credential_types_review_2026-11-26.json",
+        "scripts/credential_types.py",
+        "scripts/credential_tables.py"
+      ],
+      "notes": "Six overlapping types; 1,872 yes/no/uncertain decisions over the fixed 312 active positive credential items. Eight uncertain decisions across six items; two type-unresolved items. Existing own-item wording and prior witness evidence only. No fresh images/transcriptions, biography-based reconstruction or reprint inheritance. Publication in dataset authorized; item-level and manuscript review pending."
     }
   }
 }

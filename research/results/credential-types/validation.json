@@ -1,0 +1,20 @@
+{
+  "scope": "312 existing positive credential items; 137 Elements / 175 other mathematics",
+  "active_items": 775,
+  "coded_items": 312,
+  "decisions": 1872,
+  "evidence_rows": 393,
+  "typing_status": {
+    "typed": 306,
+    "typed_with_uncertainty": 4,
+    "type_unresolved": 2
+  },
+  "uncertain_decisions": 8,
+  "source_hashes_checked": true,
+  "exact_new_evidence_spans_checked": true,
+  "review_sha256": "9bb286c8082ad04bc8cf3f5341355dc55b186c42044302651cdb3e070cb9f42f",
+  "scheme_sha256": "614ddca8310f0c006ea4f222e516a702ba88b9b8eab05a43e7599a84d4eeba53",
+  "builder_sha256": "115cfcaadfa6f3af06f1cd0955c311a5966bee4f7800a76d83a4150a3ae52618",
+  "research_builder_changes_release": false,
+  "author_item_review": "pending"
+}

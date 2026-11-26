@@ -1,0 +1,19 @@
+scope,type_id,label,positive_credential_items,yes,no,uncertain,yes_pct_positive_items
+Elements,academic_educational,Academic / educational,137,62,74,1,45.3
+Elements,learned_society_academy,Learned / artistic society or academy,137,2,133,2,1.5
+Elements,religious_ecclesiastical,Religious / ecclesiastical,137,63,74,0,46.0
+Elements,court_household,Court / sovereign or elite household,137,14,123,0,10.2
+Elements,civic_public_administration,Civic / public administration,137,13,123,1,9.5
+Elements,military_naval,Military / naval,137,5,132,0,3.6
+other mathematical book,academic_educational,Academic / educational,175,77,98,0,44.0
+other mathematical book,learned_society_academy,Learned / artistic society or academy,175,6,169,0,3.4
+other mathematical book,religious_ecclesiastical,Religious / ecclesiastical,175,61,114,0,34.9
+other mathematical book,court_household,Court / sovereign or elite household,175,42,132,1,24.0
+other mathematical book,civic_public_administration,Civic / public administration,175,25,149,1,14.3
+other mathematical book,military_naval,Military / naval,175,8,165,2,4.6
+All active positives,academic_educational,Academic / educational,312,139,172,1,44.6
+All active positives,learned_society_academy,Learned / artistic society or academy,312,8,302,2,2.6
+All active positives,religious_ecclesiastical,Religious / ecclesiastical,312,124,188,0,39.7
+All active positives,court_household,Court / sovereign or elite household,312,56,255,1,17.9
+All active positives,civic_public_administration,Civic / public administration,312,38,272,2,12.2
+All active positives,military_naval,Military / naval,312,13,297,2,4.2
