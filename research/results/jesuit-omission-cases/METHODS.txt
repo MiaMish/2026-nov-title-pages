@@ -1,0 +1,73 @@
+JESUIT AFFILIATION NOT PRINTED: ILLUSTRATIVE CASEBOOK
+
+Research only; checked 27 November 2026.
+Rebuild CSV/provenance: python3 research/scripts/build_jesuit_omission_cases.py
+
+The user requested examples like Lausanne_1683: a known Jesuit contributor
+whose title leaf does not explicitly identify the Society of Jesus. Starting
+with Elements, the search also checked the wider active mathematical corpus.
+These five selected cases are illustrative, not an exhaustive independently
+verified census of every Jesuit identity in the corpus.
+
+Membership uses in_comparison_1482_1705=yes, excluding the fixed 30 temporary
+holds. Existing item_persons associations are joined by person_id and role;
+existing tp_jesuit_affiliation=no identifies the unmarked leaf. A positive
+elsewhere in an adapter's metadata portfolio is only a candidate generator,
+not evidence that the adapter is Jesuit: the named Jesuit can instead be a
+different contributor, source author or interlocutor. For example, Magnien
+and Gracile's Cologne 1607/1627 items qualify through Clavius, not through
+proof that Magnien or Gracile were Jesuits. Gassendi's positive source-person
+case likewise cannot identify Gassendi as a Jesuit.
+
+Existing distributed transcriptions and semantic rationale were read for
+selected candidates. Cases distinguish: a named principal adapter (Lausanne),
+a named source author (Amsterdam 1662), a pseudonymous author (Fabri), and
+anonymous printed title leaves (Billy and Du Breuil). The latter three are
+other mathematical books, not Elements. None should be relabelled as a new
+Jesuit-marked title page based on external biography.
+
+All five negative decisions already exist in the release; all comparison
+positives already exist. Exact current text, annotation rationale, role and
+contrast evidence are copied into cases.csv. Input/text hashes are recorded
+in provenance.json. No fresh transcription, source witness, image inspection,
+person authority assignment, schema category or release change is made.
+
+External catalogue and bibliography checks support selected attributions:
+Fabri's WorldCat entity lists the Opusculum under Antimo Farbio:
+https://entities.oclc.org/worldcat/entity/E39PBJfRCkF68mMvBvWkhyCqQq.html
+Search result accessible; direct entity-page fetch failed in this session.
+Sophie Roux's study also explicitly identifies the sinus work's pseudonym:
+https://www.academia.edu/167046779/La_philosophie_naturelle_d_Honor%C3%A9_Fabri_1607_1688_
+Search excerpt accessible; direct page fetch failed.
+
+Royal Society historical library catalogue attributes the 1658 Tractatus to
+Billy, independently of the anonymous title text:
+https://darwin-online.org.uk/converted/pdf/1839_RoySocLibrary_A3238.pdf
+An early bibliography also names Billy with Society of Jesus affiliation:
+https://www.e-rara.ch/download/pdf/3131833.pdf
+
+BnF's Du Breuil catalogue lists Diverses methodes (1642), and separately
+identifies his Perspective pratique as by a religious of the Society of Jesus:
+https://catalogue.bnf.fr/rechercher.do?index=TOUS3&numNotice=12133779&typeNotice=p
+The title's record link observed there is:
+https://catalogue.bnf.fr/ark:/12148/cb333528559
+
+Leurechon-linked Recreations records were not accepted as clean additional
+examples. Imported adapter attribution alone is insufficient, especially for
+anonymous and composite works. Authorship of the Recreations is contested:
+https://backoffice.biblio.ugent.be/download/4115264/4115265
+No such attribution is corrected or adjudicated by this casebook.
+
+Interpretation: omission describes absent printed identification, not proven
+deliberate suppression, censorship, confession of a publisher, or a change of
+the contributor's religious status. Comparison titles are not necessarily
+editions of the same work. Only Dechales's Lausanne/Amsterdam pair concerns
+the same Elements adaptation here. Amsterdam 1662 credits Clavius's appended
+sixteenth book; it does not make Clavius the principal adapter of the volume.
+
+Checks: script verifies active membership, existing negative and positive
+classifications, recorded case-person roles and unchanged source hashes.
+check_base_keys.py passes. Before/after release-boundary reports are identical
+and show pre-existing historical baseline drift; the baseline is not reset.
+No manuscript or release package is modified. Case interpretation remains
+reviewable research output, not a promoted classification extension.

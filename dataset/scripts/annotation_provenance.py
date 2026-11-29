@@ -52,6 +52,8 @@ def describe(root, tables):
             group = 'clavius_following'
         elif cid == 'tp_book_coverage_explicit':
             group = 'book_coverage'
+        elif cid == 'tp_ancient_scholar_authority':
+            group = 'ancient_authority'
         elif cid.startswith('tp_'):
             group = 'core'
         elif cid.startswith('euclid_use_'):

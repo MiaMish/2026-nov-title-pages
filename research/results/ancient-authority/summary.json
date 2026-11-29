@@ -1,0 +1,25 @@
+{
+  "All active": {
+    "no": 673,
+    "yes": 80,
+    "uncertain": 9,
+    "unassessed": 13
+  },
+  "Elements": {
+    "unassessed": 6,
+    "no": 213,
+    "yes": 55,
+    "uncertain": 4
+  },
+  "other mathematical book": {
+    "no": 460,
+    "yes": 25,
+    "uncertain": 5,
+    "unassessed": 7
+  },
+  "assessment_bases": {
+    "semantic_candidate_reading": 395,
+    "full_text_negative_screen": 367,
+    "unavailable": 13
+  }
+}

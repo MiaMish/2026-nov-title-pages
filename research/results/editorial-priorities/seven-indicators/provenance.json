@@ -1,0 +1,20 @@
+{
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "6a1ade5b9fcba7c1a562ee9c5b73af529812b715adb5b77b3e8b9847e97854cb",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e"
+  },
+  "active_elements": 278,
+  "assessed_elements": 272,
+  "period_assessed": [
+    30,
+    60,
+    81,
+    101
+  ],
+  "rates": "yes/(yes+no); uncertain excluded explicitly; n/N shown",
+  "total_column": "All periods for indicator_table.csv/table.tex; assessed pages in period_table.csv; categories are never summed",
+  "tests": "Two-sided publication-year logistic trend with adapter-profile cluster sandwich errors; same fitted models as prior analysis",
+  "multiple_testing": "BH across these seven reviewed Elements indicators only; earlier wider-scan q-values retained separately and not overwritten",
+  "limitation": "Associations across the complete time range, not necessarily monotonic changes in each period; no city/language adjustment, no causal or actual reader-demand inference."
+}

@@ -1,0 +1,93 @@
+INVOCATION OF ANCIENT OR BYZANTINE SCHOLARLY AUTHORITY
+
+Category: tp_ancient_scholar_authority, separate extension dated 27 November 2026.
+Author explicitly requested schema addition and assessment of the full active
+corpus. The author confirmed inclusion of advertised reliance on ancient
+commentary/exposition, with simple names and book lists excluded.
+
+Scope: all 775 active items (278 Elements, 497 other mathematics); fixed 30
+temporary holds excluded, all other reprints separately retained. Existing
+coverage supplies 762 accepted own-item title texts and prior witness records;
+13 active items have no accepted usable title evidence and remain unassessed.
+
+Definition and complete exclusions: research/data/ancient-authority/scheme.json,
+promoted as dataset/scripts/inputs/ancient_authority_scheme_2026-11-27.json.
+Greek, Roman and late-antique scholars and Byzantine learned traditions are
+eligible. Byzantine scholars are included explicitly even when medieval; this
+does not redefine every medieval Western or Arabic scholar as ancient. No new
+nationality/person-authority taxonomy is assigned. Mere ancient authorship,
+Greek source language, restoration, or a list of accompanying works is no.
+Qualifying reliance includes ancient commentary/scholia and explicit methods,
+definitions or proof standards; explicit intellectual praise, relevant
+mathematical maxims/lineages, and named exemplar warrants also qualify.
+
+Method and review limits
+All 762 accepted own-item texts were screened in full for ancient names,
+collective scholarly terms, Euclid, praise/reliance phrases and relevant
+extraction/prior-review evidence. Candidate retrieval is deliberately broad:
+it includes translation-language terms, generic according-to clauses and
+false positives from modern names, printers and ancient objects. Positive
+decisions are contextual interpretations, not keyword assignments. 395
+candidate items received contextual assessment; 367 negative records arise
+from the full-text negative screen. These two assessment bases remain
+distinguishable in every reading. This is not independent human double coding
+of all pages or a newly inspected image census; absence findings depend on
+the retained accepted text and prior own-item source coverage.
+
+Original text was not rewritten. No classification is copied from a reprint
+representative or another item. Each positive/uncertain record has exact own-
+item Unicode wording/offsets and a text hash, or explicitly referenced prior
+own-item visual evidence. Four prior Euclid exemplar/proposition warrants
+(6PMNRZ, bib-12, bib-155, bib-275) reuse previously documented image-only
+readings with matching own-witness hashes. No fresh image inspection or
+invented text coordinates. Two Elements leaves explicitly advertise Euclid's
+effigy in their own title wording; this codes the advertised named portrait.
+
+Results (yes / no / uncertain / unassessed):
+All active: 80 / 673 / 9 / 13.
+Elements: 55 / 213 / 4 / 6.
+Other mathematics: 25 / 460 / 5 / 7.
+Binary rates: 80/753=10.6%; 55/268=20.5%; 25/485=5.2%.
+Uncertainty is assessed ambiguity (authority function, identity, corrupt retained
+wording), not missing coverage. Its cases are fully exposed in the inventory.
+
+Examples: Theon's explicit order/exposition; Proclus's praised commentary;
+Boethius as prince of philosophers; Psellus as a distinguished scholar;
+Euclid's stated normative or demonstrative role; named mathematical exemplars.
+Excluded examples: Tacquet's bare appended Archimedes theorem lists, generic
+Greek-to-vernacular transfer, and titles listing ancient works without an
+additional appeal. Mere claims of improving on the ancients do not qualify.
+Rome 1655's Isaac-the-monk attribution remains uncertain rather than being
+silently identified with a Byzantine scholar. Paris 1558's corrupted Greek
+epigram and bib-239's corrupted attribution likewise remain uncertain.
+
+Traceability/reproduction
+Authored case judgments: research/data/ancient-authority/authored_candidates.json.
+Rebuild full readings and research tables:
+python3 research/scripts/build_ancient_authority_review.py
+The script keeps whole-text-screen negatives separate from semantic candidates;
+the curated candidate map supplies exact evidence matching each own title.
+It does not infer positives from the retrieval patterns.
+Scheme and review inputs are bundled in dataset/scripts/inputs/; the dataset
+module is dataset/scripts/ancient_authority.py. No research path is a dataset
+rebuild dependency. Original 23-category core and all earlier decisions stay
+unchanged. Agent item-level interpretation/manuscript use remain for author
+review; this is not a claim that the author acknowledged every decision.
+
+Promotion was explicitly authorised, staged independently and reviewed by full
+CSV row comparison before application. It adds one category, 775 annotations,
+85 literal segments and 85 evidence links. No existing CSV row is removed or
+modified; no metadata, source witness/media, text, population or classification
+is replaced. Four prior visual warrants remain in bundled provenance without
+fabricated literal segments. Original release baseline remains unchanged.
+Standalone validation and byte-identical independent rebuild pass. Corruption
+checks reject omitted active readings, altered offsets, invented visual
+coordinates and treating missing evidence as no. Full audit artifacts are
+promotion_validation.json and integrity_checks.json. Frozen-key checks pass.
+
+Relation to manuscript claim
+This category measures advertised ancient scholarly authority, not fidelity to
+Greek source texts, prominence within title layout, actual classroom demand
+or proven textual transmission. The temporal companion analysis is separate:
+research/results/editorial-priorities/. Corpus labels are the retained metadata
+categories; historical non-Elements Euclidean witnesses are not reclassified.

@@ -1,0 +1,113 @@
+ADVERTISED EDITORIAL PRIORITIES OVER TIME
+27 November 2026
+
+Rebuild: python3 research/scripts/analyze_editorial_priorities.py
+Dependencies: NumPy and SciPy. Input hashes: provenance.json.
+Population: 775 active items, separately 278 metadata-defined Elements and
+497 other mathematics. Retained reprints count separately; fixed holds are
+excluded. No source, metadata, classification or corpus scope is changed.
+The Elements label is the retained corpus classification, not a new literal-
+work reclassification. Do not silently substitute a different denominator.
+
+Question: which existing indicators support a shift from restorative ideals
+toward clarity, accessibility and innovation? The analysis tests associations
+of advertised claims with publication year. It does not assume the quoted
+manuscript statement is true or combine distinct indicators into one category.
+
+Measure mapping
+tp_restoration_claim: direct advertised restoration/integrity rhetoric.
+tp_philological_method: explicit collation, manuscript/variant or other
+textual-critical procedure; not necessarily fidelity to Greek specifically.
+tp_ease: direct clarity/ease/intelligibility/facilitation claims.
+tp_brevity: concise presentation; a distinct accessibility-related claim,
+not automatic evidence of actual easier learning or shorter propositions.
+tp_commentary_explanation: explanatory intervention; not necessarily ease.
+tp_practical_application: advertised task/application; not actual readership.
+tp_ancient_scholar_authority: new full-active-corpus extension, distinct from
+restoration, philological method and fidelity to a Greek source text.
+claim_novelty_modernity_invention: retained historical keyword marker only;
+not a newly source-reviewed census of substantive innovation, and it can
+include edition-level novelty rhetoric. Its separate provenance is exposed.
+Other possible source fields: explicit_source_language and bilingual-presentation
+spans can help retrieve Greek wording, but they are partial evidence, not
+complete source-fidelity measurements. tp_translation does not imply Greek
+source fidelity. There is no reviewed general substantive-innovation category.
+
+Rates: category-specific yes/(yes+no); uncertainty/unknown and unassessed shown
+separately in by_period.csv. Core Elements coverage is 272, but philological
+method has 270 binary decisions and the new authority feature 268. The old
+novelty marker has only 243 binary Elements decisions, not the core denominator.
+Periods: 1482–1549, 1550–1599, 1600–1649, 1650–1705. All groups and full item
+inventory are saved, including other mathematics rather than a pooled contrast.
+
+Elements period counts, ordered as above:
+Restoration: 3/30, 7/60, 7/81, 5/101 = 10.0%,11.7%,8.6%,5.0%.
+Philological method: 5/30, 4/59, 2/80, 1/101 = 16.7%,6.8%,2.5%,1.0%.
+Clarity/ease: 2/30,18/60,26/81,36/101 = 6.7%,30.0%,32.1%,35.6%.
+Brevity: 1/30,4/60,23/81,27/101 = 3.3%,6.7%,28.4%,26.7%.
+Ancient scholarly authority: 12/30,22/57,13/81,8/100 = 40.0%,38.6%,16.0%,8.0%.
+Historical novelty: 0/25,1/51,7/69,16/98 = 0%,2.0%,10.1%,16.3%; heuristic only.
+
+Statistical method
+Exploratory binary logistic models with publication year in centuries and an
+intercept. No data-driven breakpoint chosen. Odds ratios are per century,
+not risk ratios. To address repeated publications, uncertainty uses a one-way
+cluster sandwich covariance on complete recorded adapter-person-ID profiles;
+joint profiles stay joint, unidentified/no-adapter items have singleton
+clusters. This is a limited dependence sensitivity, not verified textual-family
+independence or personal identity reconstruction. Elements models have about
+113–115 clusters. Usual G/(G-1)*(N-1)/(N-K) covariance correction, normal Wald
+tests and intervals. Ordinary nonclustered p-values are retained for comparison,
+not selected as the headline when more favourable. Of 16 displayed models,
+15 have estimable trends and enter the BH correction; other-mathematics
+philological method has zero positives and no estimable odds ratio or p-value.
+The old novelty marker stays labelled.
+Implementation uses SciPy optimisation of the logistic likelihood and analytic
+score/Hessian, with convergence/gradient checks; no external API or model fit.
+
+Method references (not corpus sources):
+https://www.statsmodels.org/dev/generated/statsmodels.stats.sandwich_covariance.cov_cluster.html
+https://www.statsmodels.org/dev/generated/statsmodels.genmod.families.family.Binomial.html
+
+Elements exploratory results:
+Restoration: OR 0.51/century, clustered 95% CI 0.18–1.46, p=.208, BH q=.284.
+Philological method: OR 0.16, CI 0.035–0.696, p=.0149, q=.0372.
+Clarity/ease: OR 1.99, CI 0.82–4.82, p=.127, q=.190.
+Brevity: OR 2.83, CI 1.25–6.40, p=.0127, q=.0372.
+Ancient scholarly authority: OR 0.23, CI 0.095–0.556, p=.00111, q=.00832.
+Historical novelty: OR 6.59, p=.00020, q=.00301; the statistical association
+does not remedy the heuristic's semantic limitations.
+
+Interpretation
+The data support a qualified changing-balance description: concise-presentation
+claims become more frequent and explicit textual-critical procedure claims
+less frequent. Ancient scholarly authority also declines under the new scheme.
+Ease has a clear descriptive increase, but its year trend is not statistically
+robust to adapter-profile clustering. Restoration remains visible; its rate
+does not decline monotonically, and its fitted decline is imprecise. It is not
+defensible to report a statistically verified steady disappearance of the
+restorative ideal. Four of five late restoration-positive metadata-Elements
+items also advertise ease or brevity. Fourteen of all 22 restoration-positive
+items have at least one of these claims. Restoration and accessibility-related
+promises can coexist; Giordano's Rome 1680 title says Ristaurati, e facilitati.
+
+Limits
+This is selected surviving title-page evidence, not a census of mathematical
+printing. No adjustment for city, language or format composition, no causal
+effect or reader-demand measurement. Known language metadata discrepancies
+are separately logged and are not silently corrected for these models. Sparse
+positive outcomes (especially philological method and other-corpus restoration)
+make inference fragile. The new ancient-authority coding is agent-authored,
+with explicit ambiguity and screen-negative bases and author item review pending.
+No title-layout/word prominence or centrality has been coded. The models do
+not establish that Greek fidelity was displaced by innovation or actual demand.
+
+Suggested qualified manuscript wording:
+In the later portion of this corpus, title pages more often promise brevity
+and ease, while explicit philological-method claims are less frequent.
+Restoration continues to be advertised and sometimes appears alongside those
+same promises. These patterns suggest a changing balance of advertised
+priorities, rather than a straightforward replacement of restoration.
+
+No manuscript file has been edited. The source counts, binary denominators,
+uncertainties, both-corpus trends and co-occurrence counts remain inspectable.

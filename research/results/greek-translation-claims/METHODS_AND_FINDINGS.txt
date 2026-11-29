@@ -1,0 +1,86 @@
+EXPLICIT TRANSLATION FROM GREEK: ELEMENTS TITLE PAGES
+27 November 2026
+
+Rebuild: python3 research/scripts/count_greek_translation_claims.py
+Standard-library Python. Input hashes and counts: provenance.json.
+
+Schema basis
+Population uses in_comparison_1482_1705=yes and bibliographic_category=Elements:
+278 active items, excluding the fixed temporary holds and retaining all other
+reprints. Existing tp_translation decisions are 106 yes, 162 no, four uncertain
+and six unassessed. No missing decision is treated as no.
+
+tp_translation is labelled Explicit linguistic transfer. Definition: Wording
+claims translating or rendering text into another language; record languages
+only when supplied. Exclusions: A vernacular label or Graece et Latine alone
+does not assert translation.
+
+There is no separate schema category or structured annotation value identifying
+Greek as the source language. The current result is a research-only tabulation
+of existing item-specific evidence/rationale, checked against distributed own
+title texts, not a direct sum of an existing from-Greek flag. The bibliographic
+languages field is not source-language evidence. tp_bilingual_presentation is
+not substituted for a transfer claim; tp_philological_method, restoration and
+Greek source references alone are not substituted for translation direction.
+
+Procedure
+Existing review records for all active Elements metadata items were screened
+for Greek-source wording. All available title texts were also screened for
+normalized Greek-language terms, including ae ligatures and common Latin,
+French, German, English and Dutch forms. Forty-two candidate texts were read
+in context. The CSV preserves each candidate text and screening outcome.
+Exact direct source-language phrases qualify: di Greco tradotti, de Grec en
+Francois, auss Griechischer ... uebergesetzet, e Graeco versa, etc. Claims are
+advertised translation claims, not historical verification of actual sources.
+No fresh transcription or image inspection is claimed.
+
+Strict result for the Elements text itself: eight retained items
+Rome_1545a: DI GRECO TRADOTTI IN LINGVA THOSCANA.
+Basel_1562: Auß Griechischer sprach in die Teütsch gebracht.
+Ansbach_1610: auss Griechischer in vnsere Hohe deutsche Sprach übergesetzet.
+Paris_1622 and Paris_1632a: Traduicts de Grec en François.
+Lyon_1645 and Lyon_1646: Traduits de Grec en François.
+Oxford_1705: Translated out of the GREEK.
+
+Scope distinction: 13 strict claims in the entire retained metadata subset
+The current 278-item metadata-defined Elements population also includes title
+witnesses advertising other Euclidean works. Five additional explicit Greek-
+source claims concern those works, not translation of the Elements:
+Le_Mans_1663: Perspective/Optics.
+Leiden_1599 and Paris_1604: Optics and Catoptrics.
+Rome_1591 and Rome_1609: Phaenomena.
+All five have tp_translation=yes and literal from-Greek wording. Thus a count
+across the complete metadata-defined subset is 13, whereas the strict count
+of claims referring to translation of the Elements is eight. The category and
+membership of all records remain unchanged; this is a claim-target distinction,
+not a broad reclassification or an alteration to the 278-item corpus.
+No percentage for a newly redefined literal-Elements population is calculated.
+Manuscript use should specify which of these two meanings of Elements is meant.
+
+Contextual cases excluded from the strict count
+Paris_1536, Paris_1544 and Paris_1551 explicitly pair the Greek Elements text
+with Zamberti's Latin interpretation, but do not directly state a from-Greek
+transfer. Venice_1505 and Venice_1510 advertise material taken from a Greek
+reading and name Zamberti as interpreter, but the Greek phrase describes
+supplementation rather than directly stating translation direction. These
+five Elements-related texts could inform a separately defined broader count;
+they are not silently combined with the eight direct claims here.
+Paris_1557a, Paris_1557b, Paris_1625 and Strasbourg_1557 concern other Euclidean
+works and juxtapose Greek presentation with translation/interpreter wording;
+they are also kept outside this strict count. Greek/Latin presentation alone
+and calling Euclid a Greek philosopher do not establish translation from Greek.
+
+Outputs
+explicit_claims.csv records all 13 strict claims, exact wording, source
+references, languages, years and target work. Eight target the Elements.
+screened_greek_wording.csv records all 42 candidates and the bounded reading
+outcome; these are research screening labels, not promoted dataset categories.
+provenance.json hashes all analytical inputs and distributed texts read.
+
+Validation and boundary
+Script asserts current membership and translation counts, exact evidence in
+the item's own text, eight Elements-target and five other-work claims, and
+unchanged input hashes. check_base_keys.py passes. Release-boundary reports
+before/after are identical and retain pre-existing historical baseline drift.
+No release records, annotations, source witnesses, frozen research populations,
+baseline or manuscript have been changed. No release promotion is performed.

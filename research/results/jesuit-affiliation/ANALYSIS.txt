@@ -1,0 +1,81 @@
+FINDINGS: EXPLICIT JESUIT AFFILIATION
+
+Language
+Latin is the strongest sizeable general language association: 42/144 Elements
+(29.2%) and 22/143 other mathematics (15.4%). Compare French 8/48 (16.7%) and
+8/179 (4.5%). The Latin association is present within both later broad periods:
+1600–1649: Elements Latin 17/38 vs French 1/22; other Latin 11/60 vs French 5/108.
+1650–1705: Elements Latin 22/43 vs French 7/21; other Latin 9/32 vs French 3/34.
+It therefore cannot be explained only by mixing early and late publications,
+though time, place and edition-family composition are not fully disentangled.
+
+English is the distinctive Elements exception: 5/13 (38.5%) vs 0/42 other books.
+All five positives have the recorded adapter Claude-François Milliet Dechales:
+Oxford_1685, London_1685a, London_1696, Oxford_London_1700, London_1703.
+This is a repeated textual/translation family, not five independent Jesuit
+authors or proof of an English-language-wide tendency. In 1650–1705 alone the
+contrast is 5/12 Elements vs 0/26 other mathematics.
+
+Dutch 0/49 and German 0/48 are consistent negative findings in both corpora.
+These are not just early populations: after 1600 they remain 0/45 and 0/27.
+Spanish is 3/11 overall, but only 1/7 Elements and 2/4 other books: too small
+for a general ranking. The Elements positive is Brussels_1689, outside Iberia.
+
+Time
+First retained positive: Rome_1574. No positive before 1570 (0/139 assessed).
+Broad-period rates rise in both corpora, from 3/60 and 2/113 in 1550–1599,
+to 18/81 and 16/217 in 1600–1649, to 35/101 and 16/125 in 1650–1705.
+Before 1550 both have zero (0/30 and 0/35); early absences are descriptive,
+not comparable opportunities to observe later Jesuit title-page conventions.
+
+Largest overall decadal count: 1640s, 14/73 (19.2%).
+Highest overall decadal share: 1670s, 13/39 (33.3%); 1660s 12/41 (29.3%).
+Elements peak at 7/16 (43.8%) in both 1650s and 1670s; 1660s are 6/15 (40%).
+Other mathematics peaks in 1670s 6/23 (26.1%), followed by 1660s 6/26 (23.1%).
+After 1680 the series diverge: Elements 6/20, 4/18, 5/16 in 1680s, 1690s,
+1700–1705; other mathematics 1/15, 0/23, 0/9. This is reduced visibility in
+these selected title leaves, not evidence of disappearance of Jesuit mathematics.
+
+Place and combinations
+Pure-region groups: Elements vs other mathematics rates are England 8/25 vs
+1/49; Low Countries 12/43 vs 2/71; German lands 12/50 vs 2/61; France 15/86
+vs 17/211; Italy 9/49 vs 9/77. Iberia has only 0/4 vs 3/6, too sparse for a
+general exception. Swiss lands have 0/14 vs 0/8. Regional rankings are unstable
+under corpus, time and language composition and are not religious explanations.
+
+Paris supplies the most marked items (19), but a low overall share (19/249,
+7.6%). Rome is a stronger proportional centre (11/28, 39.3%) in both corpora:
+6/14 Elements and 5/14 others. All 11 Roman positives are Latin, 11/20 among
+Latin-only Roman items. Lyon 7/21, Antwerp 5/12, Bologna 5/14, Cologne 4/13
+are additional concentrations, often from small denominators.
+
+Latin sharply splits cities: Antwerp Latin 5/6 but all other language groups
+combined 0/6; Lyon Latin 6/12 versus French 1/9. After 1600 all five assessed
+Antwerp items are positive, four Elements and one other; seven pre-1600 Antwerp
+items are negative. This is an especially sharp time-language-place cluster,
+but its five-item later denominator is small.
+
+France rises late: 0/63 in 1550–1599; 11/147 in 1600–1649; 21/64 in 1650–1705.
+The later rise occurs in both corpora: Elements 12/24; others 9/40. France in
+1670s is 7/11, split Elements 4/7 and others 3/4. Four of the seven positives
+have recorded Dechales associations (three Lyon Elements, one Paris Elements);
+the other three are Pardies, Dechales and Gautruche other-mathematics items,
+so five of the seven positives in total have a recorded Dechales association.
+This is a family-heavy cluster. French-language titles across all places also
+rise from 6/130 in 1600–1649 to 10/55 in 1650–1705.
+
+Negative city clusters: Leiden 0/27, including 0/23 after 1600; Nuremberg 0/20;
+Strasbourg 0/17; Basel 0/16. Early composition matters for the latter three.
+London has 4/16 Elements but 0/43 other books; one further English Elements
+positive belongs to the separate London; Oxford combination. Broad German
+lands have 14/55 marked Latin-only items but 0/56 across all other language
+groups combined. The 0/48 German-language corpus is a separate cross-region
+comparison. Place and language must not be substituted for one another.
+
+Interpretation
+Strongest defensible account: a broad Latin association shared by both corpora,
+greater overall visibility in Elements, a mid/late seventeenth-century rise,
+and concentrated title/adapter families. English Dechales editions, later
+French printing, and Latin Antwerp/Rome are especially useful close-reading
+clusters. Negative findings are absence of explicit marking, not proof that
+no Jesuit contributed to, taught from or read the books.

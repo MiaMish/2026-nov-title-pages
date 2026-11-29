@@ -1,0 +1,82 @@
+LATIN VS VERNACULAR JESUIT MARKING, EXACT YEAR-PLACE MATCHING
+27 November 2026
+
+Rebuild: python3 research/scripts/test_jesuit_language_matched.py
+Dependencies: NumPy, SciPy. Statistics and input hashes: statistics.json.
+
+Scope follows the preceding Elements analysis: 278 active Elements items,
+selected by bibliographic_category=Elements and in_comparison_1482_1705=yes.
+The fixed temporary holds are excluded. All other retained reprints count
+separately; there is no representative filtering or recoding.
+
+Outcome: existing tp_jesuit_affiliation=yes vs no. Six unassessed items are
+excluded, not treated as negative. Explicit marking is not equivalent to
+Jesuit authorship, readership or institutional use.
+
+Exposure: Latin-only bibliographic language metadata versus vernacular-only
+metadata (French, Italian, Spanish, English, German, Dutch; combinations of
+these would qualify). Twenty-three assessed Greek/mixed Latin language records
+are excluded rather than assigned arbitrarily to either group. The recorded
+bibliographic language is not the independently verified language of each
+Jesuit credential phrase.
+
+Matching: exact year_start=year_end and identical nonempty sets of normalized
+printing-place IDs. Coimprints are matched only to the identical city set;
+they are not duplicated across cities. Of 249 assessed eligible items, 18
+belong to eight year-city strata with at least one Latin and one vernacular
+item. No nearest-year, decade or region substitution is performed. Unequal
+group sizes are preserved, not converted to arbitrary pairs. All actual
+matched strata have a single city; all matched vernacular titles are French,
+Italian, English or Dutch. No Spanish/German item has an eligible exact match.
+
+Hypotheses: the user's expectation is formally the directional alternative
+H1: common conditional odds ratio Latin/vernacular > 1. The null of no language
+association is OR=1 (the boundary of the one-sided composite H0: OR<=1).
+
+Method: exact conditional fixed-margin stratified test. Within each year-city
+stratum, condition on language-group sizes and the total number of marked
+items. Under OR=1 the Latin-positive count has a hypergeometric distribution.
+Convolve the stratum distributions to obtain the distribution of the total
+Latin-positive count. The primary one-sided p-value is the probability of a
+total at least as large as observed. The supplementary two-sided p-value sums
+probabilities no larger than that of the observed total (probability ordering).
+This is the exact conditional approach for stratified 2x2 tables, rather than
+a pooled Fisher test, an asymptotic chi-square test or a test of arbitrary pairs.
+
+The common conditional odds-ratio MLE uses exponential tilting of the exact
+distribution. The two-sided 95% CI inverts the two one-sided inclusive tail
+probabilities at alpha/2=0.025 (equal-tailed exact interval). The MH estimate
+is also recorded separately; it is not the conditional MLE.
+
+Reference methods:
+https://www.stat.math.ethz.ch/R-manual/R-devel/library/stats/html/mantelhaen.test.html
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.hypergeom.html
+These document the standard method, not this corpus or its results. Our script
+implements the exact convolution; R is not installed and was not used. Integer
+convolution is independently verified by direct Cartesian enumeration of the
+stratum outcomes; the exact null tail is asserted to equal 7/12.
+
+Limitations: only three strata (seven items) have conditional variation in
+marking and contribute information about the language association. Five strata
+are uniformly marked or uniformly unmarked. The common-OR model assumes a
+shared language association and conditionally independent items; the sparse
+data cannot assess heterogeneity or model repeated edition-family dependence.
+Retained reprints are counted as required; exactness addresses small-sample
+distributional approximation, not potential edition-family dependence.
+Matching controls exact year and place only, not adapter, textual family,
+publisher or format. The hypothesis follows earlier corpus exploration, so
+this is a targeted exploratory follow-up rather than an independently
+preregistered confirmatory test. The matched subset is not representative of
+all 278 Elements, nor of all early modern print.
+
+Outputs: item_inventory.csv includes all 278 Elements with eligibility and
+matching flags; matched_items.csv lists the 18 retained items;
+matched_strata.csv contains the eight 2x2 tables and exact item IDs;
+statistics.json preserves estimates, confidence interval, p-values, the exact
+null distribution, denominators and input hashes.
+
+Validation: active memberships, table sizes, exact null probabilities and
+unchanged input hashes are asserted by the script. check_base_keys.py passes.
+Release-boundary check run before/after reports the existing baseline drift;
+no release files, classifications, witnesses, frozen inputs or manuscript are
+changed, and the historical baseline is not reset.

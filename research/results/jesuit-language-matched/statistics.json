@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-27",
+  "scope": "Active Elements only",
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+    "dataset/data/item_places.csv": "4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
+    "dataset/data/places.csv": "b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b"
+  },
+  "active_elements": 278,
+  "all_elements_language_outcomes": {
+    "Latin": {
+      "unassessed": 4,
+      "no": 102,
+      "yes": 42
+    },
+    "Vernacular": {
+      "unassessed": 2,
+      "no": 91,
+      "yes": 14
+    },
+    "Excluded language combination": {
+      "no": 23
+    }
+  },
+  "eligible": 249,
+  "matched_items": 18,
+  "matched_strata": 8,
+  "informative_strata": 3,
+  "informative_items": 7,
+  "matched_counts": {
+    "Latin": {
+      "yes": 4,
+      "no": 5
+    },
+    "Vernacular": {
+      "no": 6,
+      "yes": 3
+    }
+  },
+  "observed_latin_positives": 4,
+  "null_distribution": {
+    "2": 0.08333333333333333,
+    "3": 0.3333333333333333,
+    "4": 0.4166666666666667,
+    "5": 0.16666666666666666
+  },
+  "alternative": "Higher odds of explicit Jesuit marking in Latin within exact year-place strata",
+  "exact_one_sided_p": 0.5833333333333334,
+  "exact_one_sided_fraction": "7/12",
+  "exact_two_sided_probability_ordering_p": 1.0,
+  "conditional_common_odds_ratio_mle": 1.6180339887498931,
+  "conditional_equal_tail_95_ci": [
+    0.08110815689102258,
+    98.29554350619065
+  ],
+  "mantel_haenszel_odds_ratio": 1.6666666666666665,
+  "method": "Exact fixed-margin stratified conditional test; common odds ratio model; no asymptotic chi-square",
+  "verification": "Integer convolution independently checked by direct enumeration"
+}

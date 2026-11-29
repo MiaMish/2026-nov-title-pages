@@ -1,0 +1,208 @@
+item_id,year,metadata_languages,existing_value,existing_evidence,existing_rationale,transcription,source_reference
+Amsterdam_1652,1652,Latin,yes,Restituit,"Explicit restitution rhetoric; no exemplars, collation, variants or manuscript procedure is specified.","ANTIQVÆ
+MVSICÆ
+AVCTORES
+SEPTEM.
+GRÆCE ET LATINE.
+MARCVS MEIBOMIVS
+Restituit ac Notis explicavit.
+VOLVMEN I.
+NE EXTRA OLEAS
+
+AMSTELODAMI,
+Apud Ludovicum Elzevirium,
+CIƆ IƆC LII.
+",scripts/inputs/semantic_review.json#/items/Amsterdam_1652/decisions/restoration_claim
+Basel_1546a,1546,Latin,yes,suo pristino nitori restituit,Glarean’s restoration of arithmetic and music to former lustre explicitly advertised.,"ANITII MANLII SEVERINI BOETHI IN OMNIBVS PHILO-
+SOPHIAE PARTIBVS INTER LAtinos & Græcos autores principis OPERA, quæ extant, omnia, non solum liberalium disciplinarum, sed maiorum facultatum studiosis etiam utilissima. sine quibus Aristoteles in præcipuis locis intellegi non potest. Quare summi uiri rectè censebant, uerè studiosum non esse in cuius bibliotheca hic autor non erat. Porrò, infinitis locis non aliquot uoces, sed longas periodos quæ in prioribus æditionibus desiderabantur, emendauimus, adiuti praesidio uetustissimorum manuscriptorum exemplarium, & auxilio doctissimorum uirorum: Inter quos in omni literarum genere summus uir HENRICHVS LORITVS GLAREANVS Arithmeticam & Musicam demonstrationibus & figuris auctiorem redditam suo pristino nitori restituit, cui exemplar aureum uenerandæque uetustatis fuit ex monasterio S. Georgij. Et MARTIANVS ROTA opus de tota differendi ratione, hoc est, organum, Dialecticæ & Rhetoricæ studiosis necessarium, illustrauit. Et huius autoris uitam certis coniecturis, cum ex alijs, tum ex Boëthi monumentis collectam, bona fide descripsit.
+
+BASILEAE APVD HENRICHVM PETRVM.
+",scripts/inputs/semantic_review.json#/items/Basel_1546a/decisions/restoration_claim
+Basel_1570,1570,Latin,yes,suo pristino nitori restituit,Explicit restoration claim for Glarean’s arithmetic/music work.,"ANITII MANLII SEVERINI BOETHI, PHILOSOPHORVM
+ET THEOLOGORVM PRINCIPIS OPERA omnia, quorum alia antè impressa, nunc denuò per doctos uiros recognita: alia, quæ hactenus latuerunt, nunc primùm emendatiss. in lucem prodeunt. In quibus præter uniuersæ philosophiæ exactissimam doctrinam, pluri-morum in diuinis mysteriorum, & diiciliorum locorum in Platone, Aristotele alijsque Græcis & Latinis autoribus luculentissimæ expli-cationes reperiuntur. PRAETEREA IAM ACCESSERVNT, Ioannis Murmelij in v. Lib. De Consolatione Philosophiæ commentaria. Et in eosdem Rodolphi Agricolæ Enarrationes. Item, Gilberti Porretæ, Episcopi Pictauiensis in IIII. Lib. de Trinitate commentarij, antè nun-quam æditi.  Præter reliquos doctiss. uiros, HENRICVS LORITVS
+GLAREANVS, Arithmeticam & Musicam demonstrationibus & figuris auctiorem redditam, suo pristino nitori restituit: Cui exemplar aureum uenerandæque uetustatis fuit ex monasterio S. Georgij. Et MAR-TIANVS ROTA, opus de tota differendi ratione, hoc est, organum, Dialecticæ & Rhetoricæ studiosis necessarium, illustrauit. Et huius autoris uitam, cùm ex alijs, tum ex Boëthi munumentis collectam, bona fide descripsit.
+
+Cum Cæs. Maiest. Gratia & Priuilegio. BASILEAE, EX OFFICINA HENRICPETRINA.
+",scripts/inputs/semantic_review.json#/items/Basel_1570/decisions/restoration_claim
+Cologne_1602,1602,Latin,yes,RESTITUTA,Restoration from damage over time explicitly advertised.,"EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIAM, E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITUTA, ADIMPLETIS PRAETER
+MAIORVM SPEM, QUAE HACTEnus deerant, solidorum regu-larium conferentijs ac inscriptionibus. Accessit decimussextus liber, ac solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori editioni quodammodo polliciti, de componendorum, inscribendo-rum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. FRANCISCO FLVSSATE CAN-DALLA. AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM
+REGEM.
+
+COLONIAE VBIORVM, ANNO 1602.
+",scripts/inputs/semantic_review.json#/items/Cologne_1602/decisions/restoration_claim
+London_1620,1620,"Greek, Latin",yes,SECVNDVM VETERA exemplaria restituti,Restored according to old exemplars explicitly claimed.,"ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛΙΑ ἕγ. ELEMENTORVM EVCLIDIS LIBRI TREDECIM. SECVNDVM VETERA exemplaria restituti. EX VERSIONE LATINA FEDERICI COMMANDINI
+aliquam multis in locis castigata.
+
+LONDINI, Excudebat Gulielmus Iones. M.DC.XX.
+",scripts/inputs/semantic_review.json#/items/London_1620/decisions/restoration_claim
+Paris_1566,1566,Latin,yes,restituta,Explicit restoration from lapses accumulated through time.,"EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA GEOMETRICA, LIBRIS XV. AD GERMANAM
+GEOMETRIAE INTELligentiam è diuersis lapsibus temporis iniuria contractis restituta, adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. His accessit decimus sextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus, tum etiam cœptum opusculum de Com-positis regularibus solidis planè peragendum. AVTHORE Francisco Flussate Candalla. AD Carolum IX. Christianissimum Galliarum Regem.
+
+PARISIIS, Apud Iohannem Royerium typographum Regium. Ex iussu & priuilegio Regis. 1566.
+",scripts/inputs/semantic_review.json#/items/Paris_1566/decisions/restoration_claim
+Paris_1578,1578,Latin,yes,lapsibus temporis iniuria contractis restituta,Explicit restoration from faults contracted over time.,"EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOmetriæ intel-
+ligentiam è diuersis lapsibus temporis iniuria contractis restituta, Adimpletis præter maiorum spem, quæ hactenus deerant, solidorum regularium conferentiis ac inscriptionibus. Accessit decimussextus liber, de solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori edi-tione quodammodo polliciti, de componendorum, inscribendorum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. Francisco Flussate Candalla. AD CAROLVM
+IX. CHRISTIANISSIMVM GALLIARVM REGEM.
+
+LVTETIÆ, APVD IACOBVM DV PVYS. M. D. LXXVIII.
+",scripts/inputs/semantic_review.json#/items/Paris_1578/decisions/restoration_claim
+Paris_1602,1602,Latin,yes,E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA,"Express restoration of corrupted work, no inferred textual procedure.","EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI ELEMENTA, LIBRIS XV. AD GERMANAM GEOMETRIAE INTELLIGENTIAM, E DIVERSIS LAPSIBVS TEMPORIS INIVRIA CONTRACTIS RESTITVTA, ADIMPLETIS PRAETER
+MAIORVM SPEM, QVAE HACTEnus deerant, solidorum regu-larium conferentijs ac inscriptionibus. Accessit decimussextus liber, ac solidorum regularium sibi inuicem inscriptorum collationibus. Nouissimè collati sunt decimusseptimus & decimusoctauus, priori editioni quodammodo polliciti, de componendorum, inscribendo-rum, & conferendorum compositorum solidorum inuentis, ordine & numero absoluti. AVTHORE D. FRANCISCO FLVSSATE CAN-DALLA. AD CAROLVM IX. CHRISTIANISSIMVM GALLIARVM REGEM.
+
+LVTETIAE PARISIORVM, ANNO 1602.
+",scripts/inputs/semantic_review.json#/items/Paris_1602/decisions/restoration_claim
+Paris_1609,1609,French,yes,restitués à leur ancienne breueté,Explicit restoration to ancient brevity.,"LES
+ELEMENS
+DE LA GEOMETRIE
+D’EVCLIDES MEGARIEN.
+Traduits & restitués à leur ancienne breueté, selon
+l’ordre de Theon. Auxquels ont esté adioustez
+les quatorze & quinziesme d’Ipsicles
+Alexandrien.
+Le tout par DOVNOT DE BAR-LE-DVC, Docteur
+ès Droicts, & Professeur en la diuine Mathematique
+aux Academies du Roy.
+
+A PARIS, Chez IACQVES LE ROY, à l’Esperance deuant le College de Cambray. C I D I C C. I X.
+",scripts/inputs/semantic_review.json#/items/Paris_1609/decisions/restoration_claim
+Paris_1610,1610,French,yes,restitués à leur ancienne breueté,Restoration to ancient brevity expressly claimed.,"LES
+ELEMENS
+DE LA GEOMETRIE
+D’EVCLIDES MEGARIEN.
+Traduits & restitués à leur ancienne breueté, selon
+l’ordre de Theon. Ausquels ont esté adioustez
+les quatorze & quinziesme d’Ipsicles
+Alexandrien.
+Le tout par DOVNOT DE BAR-LE-DVC, Docteur
+és Droicts, & Professeur en la diuine Mathematique
+aux Academies du Roy.
+
+A PARIS, Chez IACQVES LE ROY, à l’Esperance deuant le College de Cambray. M DC. X.
+",scripts/inputs/semantic_review.json#/items/Paris_1610/decisions/restoration_claim
+Paris_1613,1613,French,yes,"RESTITVEZ A LEVR
+ancienne breueté",Explicit return to ancient brief form.,"LES
+ELEMENS
+DE LA GEOMETRIE
+D’EVCLIDES MEGARIEN.
+TRADVITS ET RESTITVEZ A LEVR
+ancienne breueté, selon l’ordre de Theon. Ausquels
+ont esté adioustez les quatorze & quinziesme
+d’Ipsicles Alexandrien.
+SECONDE EDITION.
+Reueuë & augmentée par l’Autheur.
+
+A PARIS, Chez IACQVES LE ROY, à l’Esperance, deuant le College de Cambray. M. DC. XIII.
+",scripts/inputs/semantic_review.json#/items/Paris_1613/decisions/restoration_claim
+Paris_1625,1625,"Greek, Latin",yes,Geometricæ quoque Analyseos instaurationem,"Restoration of geometrical analysis expressly advertised; author confirms mathematical-practice restoration qualifies, not only textual integrity.","ΕΥΚΛΕΙΔΟΥ ΔΕΔΟΜΕΝΑ. ΚΑΙ ΜΑΡΙΝΟΥ ΦΙΛΟΣΟΦΟΥ ΕΙΣ ΔΕΔΟΜΕΝΑ ΕΥΚΛΕΙΔΟΥ ΥΠΟΜΝΗΜΑ. EVCLIDIS
+DATA. OPVS AD VETERVM GEOMETRIÆ Autorum Archimedis, Apollonij, Pappi, Eutocij, cæterorúmque non modo lectionem, sed ad Geometricæ quoque Analyseos instaurationem planè necessar-ium, & à multis diu desideratum. CLAVDIVS HARDY SEBAST. FIL. in supremâ Parisiensi Curiâ Aduocatus, è Regis Christianissimi Bibliothecâ Græcè nunc primùm edidit, Latinè vertit, scholijsq; illus-trauit. Adiectus est ex eadem Bibliothecâ MARINI PHILOSOPHI Commentarius Græcè & Latinè, quo Dati natura, Datorúmque Eu-clideorum vtilitates explicantur.
+
+LVTETIÆ  PARISIORVM,  Impensis  MELCHIORIS
+MONDIERE, in insulæ Palatinæ vico Harlæo, ad insigne Viperarum. Anno M D C XXV. Cum Priuilegio Regis Christianissimi.
+",scripts/inputs/semantic_review.json#/items/Paris_1625/decisions/restoration_claim
+Pisa_1658,1658,Latin,yes,RESTITUTUS,Explicit restoration claim with ancient elements.,"EVCLIDES
+RESTITUTUS,
+Sive,
+PRISCA GEOMETRIAE
+ELEMENTA,
+Breuiùs, & faciliùs contexta,
+In quibus praecipuè
+PROPORTIONVM THEORIAE
+nova, firmiorique Methodo promuntur
+A IO: ALPHONSO BORELLIO
+in Messanensi pridem, nunc verò in Pisana
+Academia Matheſeos Professore.
+
+Pisis, ex Officina Francisci Honophi.
+1658.
+Superiorum permissu.
+",scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/restoration_claim
+Rome_1679,1679,Latin,yes,RESTITVTVS,Explicit restoration claim.,"EVCLIDES
+RESTITVTVS
+Denuò limatus,
+Sive
+PRISCAE GEOMETRIAE
+ELEMENTA
+Brevius, & faciliùs contexta.
+In quibus praecipuè
+PROPORTIONVM THEORIAE
+nova firmiorique Methodo
+proponuntur.
+Editio tertia, cui subsequuntur Apollonij Elementa conica, atque Archimedis opera breviori methodo demonstrata.
+A IO. ALPHONSO BORELLIO.
+
+ROMAE,
+Ex Typographia Mascardi, 1679.
+Superiorum permissu.
+",scripts/inputs/semantic_review.json#/items/Rome_1679/decisions/restoration_claim
+Rome_1680,1680,Italian,yes,RESTITVTO,Restoration rhetoric is explicit.,"EVCLIDE
+RESTITVTO
+OVERO
+GLI ANTICHI ELEMENTI GEOMETRICI
+Ristaurati, e facilitati
+DA
+VITALE GIORDANO
+DA BITONTO.
+Lettore delle Matematiche nella Reale Accademia
+stabilita dal RE' CRISTIANISSIMO in Roma.
+LIBRI XV.
+Ne i quali principalmente si dimostra la composizione delle
+proporzioni secondo la definizione datane
+dal suo antico Autore.
+
+IN ROMA, Per Angelo Bernabò.
+M. DC. LXXX.
+Con Licenza de' Superiori.
+",scripts/inputs/semantic_review.json#/items/Rome_1680/decisions/restoration_claim
+Rome_1695,1695,Latin,yes,RESTITUTUS,Explicit restoration with ancient geometry elements.,"EVCLIDES
+RESTITUTUS
+SIVE
+PRISCA GEOMETRIÆ
+ELEMENTA
+
+Breviùs, & faciliùs contexta
+
+In qua præcipuè proportionum
+Theoriæ proponuntur
+
+Addito in hac quarta Impressione
+lib. VIII. Arithmeticorum.
+
+A JO: ALPHONSO BORELLIO
+NEAPOLITANO.
+
+ROMÆ, M DC XCV.
+Typis Dom. Anr. Herculís in viâ Parionis.
+
+SUPERIORUM PERMISSU.
+",scripts/inputs/semantic_review.json#/items/Rome_1695/decisions/restoration_claim
+Venice_1505,1505,Latin,yes,quae deerant,Missing contents restored by Greek reading.,"Euclidis megarensis philosophi platonicj Mathematicarum disciplinarum Ianitoris: Habent in hoc volumine quicumque ad mathematicam substantiam aspirant: elementorum libros. xiij. cum expositione Theonis insignis mathematici. quibus multa quae deerant ex lectione graeca sumpta addita sub nec non plurima subuersa et prepostere: voluta in Campani interpretatione: ordinata digesta et castigata sunt. Quibus etiam nonnulla ab illo venerando. Socratico philosopho mirando iudicio structa habentur adiuncta. Deputatum scilicet Euclidi volumen. xiiij. cum expositione Hypsi. Alex. Itidemque et Phaeno. Specu. et Perspe. cum expositione Theonis. ac mirandus ille liber Datorum cum expositione Pappi Mechanici vna cum Marini dialectici protheoria. Bar. Zamber. Vene. Interprete. Cum grat¯ıa et Priuilegio per decennium.
+",scripts/inputs/semantic_review.json#/items/Venice_1505/decisions/restoration_claim
+Venice_1543,1543,Italian,yes,ALLA INTEGRITA RIDOTTO,Restored integrity expressly claimed.,"EVCLIDE MEGARENSE PHILOSOPHO: SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE: DILIGENTE-MENTE REASSETTATO, ET ALLA INTEGRITA RIDOTTO
+PER IL DEGNO Professore di tal Scientie Nicolo Tartalea, BRISCIANO, Secondo le due Tradottioni: E PER COMMVNE COMMODO & vtilita di latino in volgar tradotto. CON VNA AMPLA ESPOSITIONE DELLO ISTESSO TRADOTTORE DI
+NOVO AGGIONTA. Talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’altra scientia con facilita, sera capace à poterlo intendere.
+",scripts/inputs/semantic_review.json#/items/Venice_1543/decisions/restoration_claim
+Venice_1565,1565,Latin,yes,integrità ridotto,Explicit return to integrity.,"EVCLIDE MEGARENSE PHILOSOPHO, SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE. DILIGENTE-
+MENTE RASSETTATO, ET ALLA integrità ridotto, per il degno professore di tal Scientie Nicolo Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+dello istesso tradottore di nuono aggiunta. TALMENTE CHIARA, CHE OGNI MEDIOCRE ingegno, senza la notitia, ouer suffragio di alcun’altera scientia con facilità serà capace a poterlo intendere.
+
+IN VENETIA, Appresso Curtio Troiano. 1565.
+",scripts/inputs/semantic_review.json#/items/Venice_1565/decisions/restoration_claim
+Venice_1569,1569,Latin,yes,ALLA integrità ridotto,Return to integrity is an advertised restoration claim.,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO, SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, ET ALLA integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano.
+SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPO-
+SITIONE dello istesso tradottore di nuouo aggiunta. TALMENTE CHIARA, CHE OGNO MEDIOCRE ingegno, senza la notitia, ouer suffragio di alcun’ altra scientia con facilità serà capace a poterlo intendere.
+
+IN VENETIA, Appresso Giouanni Bariletto. 1569.
+",scripts/inputs/semantic_review.json#/items/Venice_1569/decisions/restoration_claim
+Venice_1585,1585,Latin,yes,alla integrità ridotto,Restored integrity expressly claimed.,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, & alla integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+DELLO ISTESSO tradottore di nuouo aggionta, talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’altra scientia con facilità serà capace a poterlo intendere. Di nuouo con ogni diligenza ben corretto, e ristampato.
+
+IN VENETIA, Appresso gli Heredi di Troian Nauo, alla libraria dal Lione. M D LXXXV.
+",scripts/inputs/semantic_review.json#/items/Venice_1585/decisions/restoration_claim
+Venice_1586,1586,Latin,yes,integrità ridotto,Explicit return to integrity.,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, & alla integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+DELLO ISTESSO tradottore di nuouo aggionta, talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’ altra scientia con facilità serà capace a poterlo intendere. Di nuouo con ogni diligenza ben corretto, e ristampato.
+
+IN VENETIA, Appresso gli Heredi di Troian Nauo, alla libraria dal Lione. M D LXXXVI.
+",scripts/inputs/semantic_review.json#/items/Venice_1586/decisions/restoration_claim

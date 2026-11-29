@@ -1,0 +1,63 @@
+SEVEN REVIEWED ELEMENTS INDICATORS: COUNTS, TOTALS AND TRENDS
+27 November 2026
+
+Rebuild: python3 research/scripts/build_elements_priority_table.py
+The script uses the previously checked fit() function from
+research/scripts/analyze_editorial_priorities.py. NumPy and SciPy required.
+
+Population: 278 active metadata-defined Elements items, including retained
+reprints and excluding fixed temporary holds. The same 272 title pages have
+an assessment for all seven indicators; six items are unassessed throughout.
+Percentages are yes/(yes+no), excluding uncertain decisions. Overall binary
+denominators are restoration/ease/brevity 272, philological method/commentary
+270, practical application/ancient authority 268. Each cell displays its own
+positive count and binary denominator so differing uncertainty is explicit.
+
+period_table.csv follows the author's supplied period-row orientation. Its
+Total assessed title pages column is 30/60/81/101, with all-period total 272.
+The final all-periods row totals each indicator. Categories overlap; counts
+are never summed across indicators. indicator_table.csv and table.tex offer
+the transposed layout with an all-periods Total column. counts_and_rates.csv
+preserves positive, negative, uncertain, unassessed and full population counts.
+
+Trend tests use actual publication year across 1482–1705, not the four display
+periods as four independent observations. Binary logistic slope per century;
+two-sided Wald tests and confidence intervals use finite-sample-corrected
+cluster sandwich errors by complete recorded adapter-person-ID profile.
+Joint profiles remain joint and unidentified items get singleton clusters.
+Retained reprints remain counted. There are 113–115 profile clusters per fit.
+The fitting method and its limits are unchanged from the prior analysis.
+
+Multiple testing is now explicitly the seven reviewed Elements indicators
+requested in this follow-up. BH-adjusted q-values are calculated across those
+seven tests. The previous broader exploration (both corpora and a historical
+novelty marker) is preserved separately with its original adjustment family;
+its raw p-values and fitted coefficients are not changed. The script asserts
+agreement of all seven raw clustered p-values with the prior fitted models.
+The slightly different q-values do not change the supported directions.
+
+Results at BH q<0.05:
+Brevity increases: raw p=.0126875, q=.0346694, OR/century 2.826,
+cluster 95% CI 1.248–6.397.
+Philological method decreases: raw p=.0148583, q=.0346694, OR .156,
+CI .035–.696.
+Ancient scholarly authority decreases: raw p=.00110915, q=.00776404,
+OR .230, CI .095–.556.
+Restoration q=.242891; clarity/ease q=.177138; commentary/explanation
+q=.141248; practical application q=.362703: no statistically supported
+direction under this analysis. Nonsignificance is not proof of no change.
+
+The results concern overall year trends, not necessarily monotonic increases
+or decreases in every displayed period. No adjustment for language, city or
+format composition and no inference of cause, title-layout prominence, actual
+reader demand or verified textual fidelity. Recorded profiles are a limited
+dependence control, not verified independent textual families. Sparse positive
+categories and the review limitations of the new ancient-authority feature
+remain material. See the parent METHODS_AND_FINDINGS.txt for full context.
+
+Validation: exact table and trend source hashes recorded in provenance.json;
+all-period totals are computed from individual released annotations, not rounded
+period percentages. Existing trend estimates agree to 1e-9. Frozen base-key
+check passes; standalone LaTeX compilation checked with booktabs/graphicx.
+This follow-up changes research outputs only; no release data or classifications
+are changed. It does not silently correct known bibliographic-language issues.

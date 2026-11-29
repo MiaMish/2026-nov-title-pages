@@ -1,0 +1,11 @@
+category_id,category,yes,uncertain,no,assessed,percent
+tp_selection,Selection or extraction,30,1,25,56,53.6
+tp_addition,Additions or supplementation,30,0,26,56,53.6
+tp_translation,Translation,6,2,48,56,10.7
+tp_commentary_explanation,Commentary or explanation,23,2,31,56,41.1
+tp_demonstration,Demonstrations or proofs,18,1,37,56,32.1
+tp_correction,Correction or revision,23,0,33,56,41.1
+tp_brevity,Brevity,8,0,48,56,14.3
+tp_restoration_claim,Restoration,0,0,56,56,0.0
+tp_philological_method,Philological method,3,0,53,56,5.4
+tp_symbolic_method,Symbolic or algebraic method,0,0,56,56,0.0

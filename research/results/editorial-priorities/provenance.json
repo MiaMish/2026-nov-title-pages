@@ -1,0 +1,13 @@
+{
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "6a1ade5b9fcba7c1a562ee9c5b73af529812b715adb5b77b3e8b9847e97854cb",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
+    "research/data/ancient-authority/review.json": "04e44e8491505643059ce7c0515ca08da7be16d04a1a34d5c7992f3b09c9579e"
+  },
+  "unit": "Active item; retained reprints counted separately; fixed holds excluded",
+  "rates": "yes/(yes+no), uncertain/unknown/unassessed excluded and shown separately",
+  "trend": "Exploratory logistic slope per century, two-sided Wald test; sandwich errors clustered by literal complete adapter-person-ID profile (joint profiles kept joint); no-adapter items singleton clusters; finite-cluster correction.",
+  "multiplicity": "BH across the 15 estimable corpus-category trend tests of 16 displayed models; constant outcomes have no test. Historical novelty separately labelled.",
+  "limits": "Not causal; profiles are recorded associations, not verified independent textual families. Sparse restoration/philological positives make inference fragile. No adjustment for print-place/language composition; known language metadata discrepancies remain flagged separately. Presence is not title-page salience or reader demand. Innovation is a historical keyword marker, not a newly reviewed innovation category."
+}

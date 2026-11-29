@@ -1,0 +1,130 @@
+item_id,year,languages,corpus,person,recorded_role,case_type,existing_jesuit_marking,existing_rationale,transcription_path,transcription,positive_contrast_item,positive_contrast_wording,positive_contrast_transcription,external_attribution_reference
+Lausanne_1683,1683,French,Elements,Claude-François Milliet Dechales,adapter,"named adapter, no order specified",no,"Whole author-verified own EiP title text read under approved-2; no qualifying wording. Author confirms this precise EiP wording/omissions: P. alone does not identify Jesuit Society or other order/office. No Jesuit affiliation or institution inherited from other Dechales editions. No proofs, linguistic transfer, additions, correction or symbolic/textual method.",sources/transcriptions/Lausanne_1683.txt,"LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.
+
+A LAUSANNE, Chez DAVID GENTIL. M. DC. LXXXIII.",Amsterdam_1700,de la Compagnie de JESUS,"LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION, Reveuë & corrigée.
+
+A AMSTERDAM. Aux dépens D’ESTIENNE ROGER, Marchand Libraire chez qui l’on trouve toute sorte de Musique. M. DCC.",
+Amsterdam_1662,1662,Dutch,Elements,Christopher Clavius,source_author,"named source author, no order specified",no,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.,sources/transcriptions/Amsterdam_1662.txt,"De 15 Boecken der ELEMENTEN Van Euclidis. Met korte verk-laringen eeniger Propositien. Uyt het Latijn Overgeset, Door FRANS VAN SCHOTEN, in sijn leven Professer Matheseos der Hooge Schoole tot Leyden. En nu vergroot deor J. V. L. met het sesthiende Boeck van Christophoro Clavio, trouwelijck uyt Latijn Vertaelt, ende met een Aenhanghsel der Fondamenten vande Mathematische Namen ende Coracteren verrijckt, in dese Const gebruykelijck tot gerief der Aencomelingen.
+
+t’AMSTERDAM. By Iacob van Leest, op ’t Water in de Blaeuwe Kroon. 1662.",Rome_1574,CLAVIO BAMBERGENSI. SOCI-ETATIS IESV,"[vol. 1]:	EVCLIDIS ELEMENTORVM LIBRI XV. ACCES-
+SIT XVI. DE SOlidorum Regularium comparatione.	OMNES
+PERSPICVIS DEmonstrationibus, accuratisque scholijs illustrati. AVCTORE CHRISTOPHORO CLAVIO BAMBERGENSI. SOCI-ETATIS IESV.
+[vol. 2]: EVCLIDIS POSTERIORES Libri sex a x. ad xv. AC-CESSIT XVI. DE SOlidorum Regularium comparatione. OMNES PERSPICVIS DEmonstrationibus, accuratisque scholijs illustrati. AVCTORE CHRISTOPHORO CLAVIO BAMBERGENSI. SOCI-ETATIS IESV.
+
+[vols 1 & 2] ROMAE, Apud Vincentium Accoltum. 1574.",
+MorisS-10-3,1659,Latin,other mathematical book,Honoré Fabri,adapter,"pseudonymous author, no order specified",no,"Whole identified leaf read under approved-2; no qualifying wording for this category. Sparse geometry title on the sine line and cycloid. Opusculum is a work designation, without an explicit brevity claim; handwritten identification of Fabry is excluded and cannot establish a printed Jesuit credential.",sources/transcriptions/MorisS-10-3.txt,"OPVSCVLVM
+GEOMETRICVM
+DE
+LINEA SINVVM ET CYCLOIDE
+Auctore
+ANTIMO FARBIO
+
+ROMAE,
+Typis HH. Francisci Corbeletti. 1659.
+
+SUPERIORUM PERMISSU.",MorisS-10-1,Societatis Iesu,"TRACTATUS
+PHYSICUS
+DE MOTU LOCALI,
+IN QVO
+Effectus omnes, qui ad Impetum,
+Motum naturalem, violentum, & mixtum pertinent,
+explicantur, & ex principiis Physicis
+demonstrantur.
+
+Auctore Petro Mousnerio Doctore Medico:
+Cuncta excerpta
+Ex praelectionibus R. P. Honorati Fabry,
+Societatis Iesu.
+
+LVGDVNI,
+Apud Ioannem Champion,
+in foro Cambij.
+
+M. DC. XLVI.
+Cum Privilegio Regis & Approbatione Doctorum.",https://entities.oclc.org/worldcat/entity/E39PBJfRCkF68mMvBvWkhyCqQq.html
+MorisS-3-4,1658,Latin,other mathematical book,Jacques de Billy,adapter,"anonymous title leaf, neither name nor order specified",no,Own complete legible printed title leaf inspected; no qualifying claim under this category. Problem resolutions do not separately assert demonstrations; geometric/canonical/algebraic methods are stated but no textual-critical procedure. No named contributor printed.,sources/transcriptions/MorisS-3-4.txt,"TRACTATUS
+DE
+PROPORTIONE
+HARMONICA.
+
+IN QVO PLVRIMA PROBLEMATA,
+hactenus non soluta in serie trium quantitatum
+Harmonice proportionalium resoluuntur tum
+Algebricè, tum Canonicè, tum etiam Geometricè,
+
+ADICITVR APPENDIX,
+In qua resoluuntur Problemata in serie quatuor, quinque,
+sex, imò & quotcunque quantitatum continuè
+harmonice proportionalium.
+
+PARISIIS,
+Apud MICHAELEM SOLY, via Iacobea
+sub Signo Phoenicis.
+
+M. DC. LVIII.",MorisS-3-2,Societatis IESV,"NOVA
+GEOMETRIAE
+CLAVIS
+ALGEBRA.
+CUIUS BENEFICIO APERITVR
+immensus Matheseos thesaurus, & resoluuntur
+plurima problemata hactenus non soluta in
+serie multarum quantitatum continue
+proportionalium.
+
+SIMVLQVE TRADITVR METHODVS
+universalis, qua quilibet Marte proprio invenire
+poterit innumerabilia alia eiusmodi.
+
+Authore P. IACOBO DE BILLY,
+Compendiensi Societatis IESV.
+
+PARISIIS,
+Apud MICHAELEM SOLY, via Iacobea, sub
+signo Phoenicis.
+M. DC. XLIII.
+
+Cum Privilegio & Permissu Superiorum.",https://darwin-online.org.uk/converted/pdf/1839_RoySocLibrary_A3238.pdf
+3WV6N7,1642,French,other mathematical book,Jean Du Breuil,adapter,"anonymous title leaf, neither name nor order specified",no,Whole legible selected title leaf inspected; no qualifying claim under the approved definition.,sources/transcriptions/3WV6N7.txt,"DIVERSES
+METHODES
+VNIVERSELLES,
+ET NOVVELLES, EN TOVT OV
+en partie pour faire des Perspectives.
+AVEC LA LIBERTE' DE METTRE LA
+distance, pour esloignée qu'elle puisse estre, en quel lieu on voudra,
+sur l'horizon du Tableau ou champ de l'ouurage.
+Et mesme sans aucun poinct que celuy de l'œil.
+Le tout auec vne tres-grande iustesse, promptitude & facilité.
+TIREES POVR LA PLVS-PART DV
+CONTENV DV LIVRE
+DE LA PERSPECTIVE
+PRATIQVE.
+Ce qui feruira de plus de response aux deux affiches du Sieur Desargues,
+contre ladite Perspective Pratique.
+
+A PARIS,
+Chez MELCHIOR TAVERNIER, Hydrographe, Graueur & Im-
+primeur du Roy pour les Cartes Geographiques, & autres Tailles-
+douces, en l'Isle du Palais, à la Sphere Royalle.
+ET
+Chez FRANÇOIS L'ANGLOIS, dit CHARTRES, ruë S. Iacques,
+aux Colomnes d'Hercules, proche le Lion d'argent.
+M. DC. XXXXII.
+AVEC PRIVILEGE DV ROY.",3WRC2Y,la Compagnie de IESVS.,"TROISIESME ET DERNIERE PARTIE
+DE LA
+PERSPECTIVE
+PRATIQVE.
+OV SE VOIENT LES BEAVTEZ
+& Raretez de cette Science.
+AVEC LES METHODES POVR LES
+pratiquer sur toutes sortes de plans.
+ET LES EFFETS ADMIRABLES
+DES TROIS RAYONS.
+DROIT, REFLECHY, ET BRISE'.
+PAR VN RELIGIEVX DE
+la Compagnie de IESVS.
+
+A PARIS,
+Chez la vefue de FRANCOIS LANGLOIS, dict CHARTRES,
+ruë S. Iacques, aux Colomnes d'Hercule.
+M. DC. XLIX.
+AVEC PRIVILEGE DV ROY.",https://catalogue.bnf.fr/ark:/12148/cb333528559

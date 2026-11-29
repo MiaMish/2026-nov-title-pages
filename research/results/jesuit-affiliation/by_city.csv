@@ -1,0 +1,240 @@
+scope,dimensions,group,total,yes,no,uncertain,unassessed,assessed,percent,fisher_p,bh_q
+All active,city,Alcala,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Altdorf,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Amsterdam,27,3,24,0,0,27,11.11,1.0,1.0
+All active,city,Amsterdam; Leiden,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Amsterdam; Paris,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Annecy,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Ansbach,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Antwerp,13,5,7,0,1,12,41.67,0.008317277231959772,0.062231056431984726
+All active,city,Arnhem,7,0,7,0,0,7,0.0,1.0,1.0
+All active,city,Augsburg,11,0,11,0,0,11,0.0,0.3789580629960806,0.589335323917448
+All active,city,Bamberg,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Basel,16,0,16,0,0,16,0.0,0.23998883722501227,0.45765883565729015
+All active,city,Bologna,15,5,9,0,1,14,35.71,0.0173298562207337,0.1117109193305757
+All active,city,Bordeaux,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Brescia,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Brussels,4,1,3,0,0,4,25.0,0.39577635367889924,1.0
+All active,city,Brussels; Paris,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Caen,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Cambridge,5,3,2,0,0,5,60.0,0.013368993719178983,1.0
+All active,city,Cologne,13,4,9,0,0,13,30.77,0.05634354055253334,0.224837557062014
+All active,city,Cremona,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Delft,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Dijon,2,2,0,0,0,2,100.0,0.013813155090173517,1.0
+All active,city,Dordrecht,4,0,4,0,0,4,0.0,1.0,1.0
+All active,city,Douai,3,3,0,0,0,3,100.0,0.001599417957809565,1.0
+All active,city,Edinburgh,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Ferrara,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Florence,7,0,7,0,0,7,0.0,1.0,1.0
+All active,city,Franeker,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Frankfurt,12,3,9,0,0,12,25.0,0.15969013494516976,0.3751989573921087
+All active,city,Frankfurt; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Frankfurt; Lübeck,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Freiburg,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Geneva,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Graz,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Haarlem,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Hamburg,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Hamburg; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Hanau,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Heidelberg,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Herborn,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Ingolstadt,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Innsbruck,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Jena,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Kiel; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,La Flèche,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Lausanne,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Le Mans,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Leeuwarden,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Leiden,27,0,27,0,0,27,0.0,0.06250475838185449,0.2317654315220976
+All active,city,Leipzig,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Leipzig; Nuremberg,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Leuven,3,2,1,0,0,3,66.67,0.038240629354901426,1.0
+All active,city,London,59,4,55,0,0,59,6.78,0.2926711243894118,0.5218263877411214
+All active,city,London; Oxford,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Lyon,21,7,14,0,0,21,33.33,0.007373000148006977,0.05720901966694302
+All active,city,Madrid,3,1,2,0,0,3,33.33,0.31449066134870635,1.0
+All active,city,Mainz,2,2,0,0,0,2,100.0,0.013813155090173517,1.0
+All active,city,Messina,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Middelburg,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Milan,6,0,6,0,0,6,0.0,1.0,1.0
+All active,city,Naples,6,0,6,0,0,6,0.0,1.0,1.0
+All active,city,Nuremberg,21,0,20,0,1,20,0.0,0.15390312291895092,0.3751989573921087
+All active,city,Osnabrück,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Oxford,9,1,8,0,0,9,11.11,1.0,1.0
+All active,city,Padua,5,1,4,0,0,5,20.0,0.46751794756926746,1.0
+All active,city,Paris,255,19,230,0,6,249,7.63,0.012040660247274734,0.08137155876787279
+All active,city,Paris; Rouen,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Pesaro,5,0,5,0,0,5,0.0,1.0,1.0
+All active,city,Pisa,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Poitiers,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Pont-à-Mousson,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Ravenna,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Rees,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Reims,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Rome,28,11,17,0,0,28,39.29,0.00013521919436875886,0.0040469173171792825
+All active,city,Rotterdam,6,0,6,0,0,6,0.0,1.0,1.0
+All active,city,Rouen,5,0,5,0,0,5,0.0,1.0,1.0
+All active,city,Salamanca,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Seville,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Siena,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Simmern,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Strasbourg,17,0,17,0,0,17,0.0,0.24535324996428529,0.45765883565729015
+All active,city,The Hague,10,0,9,0,1,9,0.0,0.6089108846296549,1.0
+All active,city,Toul,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Toulouse,2,2,0,0,0,2,100.0,0.013813155090173517,1.0
+All active,city,Tours,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Turin,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Ulm,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Unknown,3,0,2,0,1,2,0.0,1.0,1.0
+All active,city,Uppsala,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Urbino,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Utrecht,2,0,2,0,0,2,0.0,1.0,1.0
+All active,city,Valencia,3,2,1,0,0,3,66.67,0.038240629354901426,1.0
+All active,city,Venice,39,1,37,0,1,38,2.63,0.07388549781177747,0.26018320844296944
+All active,city,Vicenza,1,0,0,0,1,0,,1.0,1.0
+All active,city,Vienna,3,0,3,0,0,3,0.0,1.0,1.0
+All active,city,Vlissingen,1,0,1,0,0,1,0.0,1.0,1.0
+All active,city,Wittenberg,4,0,4,0,0,4,0.0,1.0,1.0
+All active,city,Würzburg,1,1,0,0,0,1,100.0,0.11811023622047244,1.0
+All active,city,Zurich,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Alcala,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Amsterdam,15,3,12,0,0,15,20.0,1.0,1.0
+Elements,city,Amsterdam; Leiden,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Ansbach,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Antwerp,4,4,0,0,0,4,100.0,0.00164651657450316,1.0
+Elements,city,Arnhem,3,0,3,0,0,3,0.0,1.0,1.0
+Elements,city,Augsburg,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Bamberg,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Basel,10,0,10,0,0,10,0.0,0.2229255651518872,0.45765883565729015
+Elements,city,Bologna,6,1,4,0,1,5,20.0,1.0,1.0
+Elements,city,Brussels,3,1,2,0,0,3,33.33,0.5006511829824181,1.0
+Elements,city,Cambridge,4,2,2,0,0,4,50.0,0.18879021175954155,1.0
+Elements,city,Cologne,11,4,7,0,0,11,36.36,0.24534581901389707,0.45765883565729015
+Elements,city,Douai,3,3,0,0,0,3,100.0,0.008356848274365097,1.0
+Elements,city,Ferrara,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Florence,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Frankfurt,4,3,1,0,0,4,75.0,0.028487843373950904,1.0
+Elements,city,Frankfurt; Lübeck,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Geneva,3,0,3,0,0,3,0.0,1.0,1.0
+Elements,city,Graz,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Hamburg,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Hamburg; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Ingolstadt,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Kiel; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Lausanne,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Le Mans,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Leiden,7,0,7,0,0,7,0.0,0.35089727905182355,1.0
+Elements,city,Leipzig,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Leuven,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,London,16,4,12,0,0,16,25.0,0.7491975947657791,0.8994664533147892
+Elements,city,London; Oxford,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Lyon,9,6,3,0,0,9,66.67,0.0030275724577639327,1.0
+Elements,city,Madrid,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Mainz,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Messina,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Milan,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Naples,3,0,3,0,0,3,0.0,1.0,1.0
+Elements,city,Nuremberg,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Osnabrück,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Oxford,4,1,3,0,0,4,25.0,1.0,1.0
+Elements,city,Padua,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+Elements,city,Paris,73,9,62,0,2,71,12.68,0.061164225561947186,0.2295929339835285
+Elements,city,Paris; Rouen,3,0,3,0,0,3,0.0,1.0,1.0
+Elements,city,Pesaro,3,0,3,0,0,3,0.0,1.0,1.0
+Elements,city,Pisa,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Rome,14,6,8,0,0,14,42.86,0.045238076086384194,0.2082939986834613
+Elements,city,Rotterdam,4,0,4,0,0,4,0.0,0.5841853717028312,1.0
+Elements,city,Rouen,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Seville,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Siena,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Strasbourg,13,0,13,0,0,13,0.0,0.07699932660364728,0.26018320844296944
+Elements,city,The Hague,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Unknown,1,0,0,0,1,0,,1.0,1.0
+Elements,city,Uppsala,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Urbino,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Utrecht,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,city,Venice,15,1,13,0,1,14,7.14,0.3133431569414336,0.5563168760951724
+Elements,city,Vicenza,1,0,0,0,1,0,,1.0,1.0
+Elements,city,Vienna,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,city,Wittenberg,4,0,4,0,0,4,0.0,0.5841853717028312,1.0
+Elements,city,Würzburg,1,1,0,0,0,1,100.0,0.20588235294117646,1.0
+other mathematical book,city,Alcala,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Altdorf,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Amsterdam,12,0,12,0,0,12,0.0,1.0,1.0
+other mathematical book,city,Amsterdam; Paris,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Annecy,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Antwerp,9,1,7,0,1,8,12.5,0.43988151814531656,1.0
+other mathematical book,city,Arnhem,4,0,4,0,0,4,0.0,1.0,1.0
+other mathematical book,city,Augsburg,10,0,10,0,0,10,0.0,1.0,1.0
+other mathematical book,city,Basel,6,0,6,0,0,6,0.0,1.0,1.0
+other mathematical book,city,Bologna,9,4,5,0,0,9,44.44,0.0019123356101679013,1.0
+other mathematical book,city,Bordeaux,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Brescia,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Brussels,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Brussels; Paris,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Caen,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Cambridge,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Cologne,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Cremona,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Delft,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Dijon,2,2,0,0,0,2,100.0,0.004682609240015024,1.0
+other mathematical book,city,Dordrecht,4,0,4,0,0,4,0.0,1.0,1.0
+other mathematical book,city,Edinburgh,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Ferrara,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Florence,5,0,5,0,0,5,0.0,1.0,1.0
+other mathematical book,city,Franeker,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Frankfurt,8,0,8,0,0,8,0.0,1.0,1.0
+other mathematical book,city,Frankfurt; Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Freiburg,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Haarlem,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Hanau,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Heidelberg,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Herborn,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Innsbruck,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Jena,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,La Flèche,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Leeuwarden,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Leiden,20,0,20,0,0,20,0.0,0.3849012169495618,0.589335323917448
+other mathematical book,city,Leipzig,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Leipzig; Nuremberg,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Leuven,2,1,1,0,0,2,50.0,0.1340929009640666,1.0
+other mathematical book,city,London,43,0,43,0,0,43,0.0,0.060706276777656026,0.2295929339835285
+other mathematical book,city,Lyon,12,1,11,0,0,12,8.33,0.5823702343872621,0.8079904907558372
+other mathematical book,city,Madrid,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Mainz,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Middelburg,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Milan,4,0,4,0,0,4,0.0,1.0,1.0
+other mathematical book,city,Naples,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Nuremberg,20,0,19,0,1,19,0.0,0.6337645369581922,0.8221279906671286
+other mathematical book,city,Oxford,5,0,5,0,0,5,0.0,1.0,1.0
+other mathematical book,city,Padua,4,0,4,0,0,4,0.0,1.0,1.0
+other mathematical book,city,Paris,182,10,168,0,4,178,5.62,0.46177222854139965,0.6648885352537679
+other mathematical book,city,Pesaro,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Poitiers,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Pont-à-Mousson,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Ravenna,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Rees,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Reims,1,1,0,0,0,1,100.0,0.0693877551020408,1.0
+other mathematical book,city,Rome,14,5,9,0,0,14,35.71,0.00152425442727337,0.02091044839127855
+other mathematical book,city,Rotterdam,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Rouen,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Salamanca,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Siena,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Simmern,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Strasbourg,4,0,4,0,0,4,0.0,1.0,1.0
+other mathematical book,city,The Hague,9,0,8,0,1,8,0.0,1.0,1.0
+other mathematical book,city,Toul,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Toulouse,2,2,0,0,0,2,100.0,0.004682609240015024,1.0
+other mathematical book,city,Tours,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Turin,3,0,3,0,0,3,0.0,1.0,1.0
+other mathematical book,city,Ulm,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Unknown,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,city,Utrecht,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Valencia,3,2,1,0,0,3,66.67,0.013433715032829988,1.0
+other mathematical book,city,Venice,24,0,24,0,0,24,0.0,0.39792229491866987,0.5954622913247238
+other mathematical book,city,Vienna,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Vlissingen,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,city,Zurich,2,0,2,0,0,2,0.0,1.0,1.0

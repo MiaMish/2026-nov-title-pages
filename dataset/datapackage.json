@@ -4131,9 +4131,19 @@
       "hash": "sha256:3c2618c6265ce57b13f92d6fa8659238c3300490cd1b483550d0341ab088a3fb"
     },
     {
+      "path": "scripts/inputs/ancient_authority_review_2026-11-27.json",
+      "bytes": 1201033,
+      "hash": "sha256:04e44e8491505643059ce7c0515ca08da7be16d04a1a34d5c7992f3b09c9579e"
+    },
+    {
+      "path": "scripts/inputs/ancient_authority_scheme_2026-11-27.json",
+      "bytes": 4627,
+      "hash": "sha256:5f7762f55676a646054fdab50b5219a281317371006618824556d1464ae66820"
+    },
+    {
       "path": "scripts/inputs/annotation_provenance_2026-11-23.json",
-      "bytes": 16086,
-      "hash": "sha256:3453bc44cd390982dd5f13892185ab35d0db5f38169d30b21a5bc6487539c03e"
+      "bytes": 17013,
+      "hash": "sha256:5d915913a6cdcea9826e88f218bf241684ea0c8ed84db1be3829a384d09f48ec"
     },
     {
       "path": "scripts/inputs/annotation_task_prompts_2026-11-23.json",
@@ -4925,9 +4935,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Selected extracted textual features, not a reconstructed reading sequence.",
-      "bytes": 3688138,
-      "hash": "sha256:c4be3ab19e6f684082a5306c6e1f1688fe7caaae1299a39f986228c0a3c91d00",
-      "x-row-count": 12675,
+      "bytes": 3724559,
+      "hash": "sha256:b814eaa71c73ee4db8e41ae4f0ac838b5ea8c2c79af705efa3cd2ca667deaa1a",
+      "x-row-count": 12760,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5031,9 +5041,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 12962304,
-      "hash": "sha256:c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
-      "x-row-count": 54530,
+      "bytes": 13394605,
+      "hash": "sha256:6a1ade5b9fcba7c1a562ee9c5b73af529812b715adb5b77b3e8b9847e97854cb",
+      "x-row-count": 55305,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5127,9 +5137,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical lexical-trigger links and direct wording links for source-reviewed tp_ decisions. Methods and category namespaces distinguish computational triggers from semantic readings.",
-      "bytes": 371015,
-      "hash": "sha256:08912459ad4a240b9b13fefa526a1bdf5afb04b00b1d9ad60a3486ca405cc281",
-      "x-row-count": 8065,
+      "bytes": 374925,
+      "hash": "sha256:69c3769b86a6455901c76811e3d23c6d43cfc28ae30b15c6cc0ba6a859604f6b",
+      "x-row-count": 8150,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5190,9 +5200,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.",
-      "bytes": 144976,
-      "hash": "sha256:8674ea6a35888afb362e2e14580dee1fbe12d37da7ee60bcb9574d80c161a980",
-      "x-row-count": 127,
+      "bytes": 147596,
+      "hash": "sha256:d78478fc42a1b4e43348d996b8db6d199bc53ca11e3ecbb641222873099bb0c0",
+      "x-row-count": 128,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [

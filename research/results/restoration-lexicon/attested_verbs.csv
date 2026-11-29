@@ -1,0 +1,12 @@
+wording_language,lemma,item_id,exact_wording,start_offset,end_offset,existing_category,existing_value,evidence_scope
+Latin,restituere,Paris_1566,restituta,161,170,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Latin,restituere,London_1620,restituti,95,104,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Latin,restituere,Pisa_1658,RESTITUTUS,9,19,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+French,restituer,Paris_1609,restitués à leur ancienne breueté,60,93,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+French,restituer,Paris_1613,"RESTITVEZ A LEVR
+ancienne breueté",61,94,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Italian,reassettare,Venice_1543,REASSETTATO,93,104,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Italian,rassettare,Venice_1565,RASSETTATO,94,104,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Italian,ridurre,Venice_1543,ALLA INTEGRITA RIDOTTO,109,131,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Italian,restituire,Rome_1680,RESTITVTO,8,17,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"
+Italian,ristaurare,Rome_1680,Ristaurati,56,66,tp_restoration_claim,yes,"Illustrative attested form, not a newly assigned release category"

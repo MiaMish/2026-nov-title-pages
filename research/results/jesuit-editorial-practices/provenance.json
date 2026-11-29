@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+    "dataset/data/classification_scheme.csv": "8674ea6a35888afb362e2e14580dee1fbe12d37da7ee60bcb9574d80c161a980",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7"
+  },
+  "active_items": 775,
+  "active_elements": 278,
+  "marked": 56,
+  "unmarked": 216,
+  "jesuit_unassessed": 6,
+  "denominator": "yes + no + uncertain; fixed 56 for the requested table",
+  "original_supplied_table_reproduced": true,
+  "release_inputs_unchanged": true
+}

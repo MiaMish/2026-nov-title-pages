@@ -1,0 +1,37 @@
+scope,dimensions,group,total,yes,no,uncertain,unassessed,assessed,percent,fisher_p,bh_q
+All active,language,"Arabic, Latin",1,0,1,0,0,1,0.0,1.0,1.0
+All active,language,Dutch,49,0,49,0,0,49,0.0,0.0024927782564562835,0.02914136031484991
+All active,language,English,55,5,50,0,0,55,9.09,0.6658140428363148,0.850536841306146
+All active,language,French,231,16,211,0,4,227,7.05,0.006954432025834285,0.05497937771367105
+All active,language,"French, Italian",1,0,1,0,0,1,0.0,1.0,1.0
+All active,language,"French, Latin",6,0,6,0,0,6,0.0,1.0,1.0
+All active,language,German,49,0,48,0,1,48,0.0,0.004104076139395471,0.03709225995280474
+All active,language,"German, Latin",2,0,2,0,0,2,0.0,1.0,1.0
+All active,language,Greek,1,0,1,0,0,1,0.0,1.0,1.0
+All active,language,"Greek, Latin",15,0,15,0,0,15,0.0,0.23849381407069256,0.45765883565729015
+All active,language,Italian,59,2,56,0,1,58,3.45,0.034971166713023555,0.17869413235069354
+All active,language,"Italian, Latin",1,0,1,0,0,1,0.0,1.0,1.0
+All active,language,Latin,294,64,223,0,7,287,22.3,8.119920345150459e-12,1.7011233123090212e-09
+All active,language,Spanish,11,3,8,0,0,11,27.27,0.1304631568929535,0.355632824962596
+Elements,language,"Arabic, Latin",1,0,1,0,0,1,0.0,1.0,1.0
+Elements,language,Dutch,18,0,18,0,0,18,0.0,0.02936671331870325,0.15775196000688027
+Elements,language,English,13,5,8,0,0,13,38.46,0.15054702634066958,0.3751989573921087
+Elements,language,French,49,8,40,0,1,48,16.67,0.5574390172245164,0.7785564940569079
+Elements,language,"French, Latin",4,0,4,0,0,4,0.0,0.5841853717028312,1.0
+Elements,language,German,8,0,8,0,0,8,0.0,0.21292060673465807,1.0
+Elements,language,"German, Latin",2,0,2,0,0,2,0.0,1.0,1.0
+Elements,language,Greek,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,language,"Greek, Latin",15,0,15,0,0,15,0.0,0.04637262844953112,0.2111970795690602
+Elements,language,Italian,12,0,11,0,1,11,0.0,0.12759370497044953,0.3540514065074063
+Elements,language,Latin,148,42,102,0,4,144,29.17,0.0002637797803438194,0.006501395762591784
+Elements,language,Spanish,7,1,6,0,0,7,14.29,1.0,1.0
+other mathematical book,language,Dutch,31,0,31,0,0,31,0.0,0.1541719090328131,0.3751989573921087
+other mathematical book,language,English,42,0,42,0,0,42,0.0,0.10209632149762046,0.30091473719595635
+other mathematical book,language,French,182,8,171,0,3,179,4.47,0.13873054721251538,0.37024267058626714
+other mathematical book,language,"French, Italian",1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,language,"French, Latin",2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,language,German,41,0,40,0,1,40,0.0,0.09806415095966942,0.29991882665767505
+other mathematical book,language,Italian,47,2,45,0,0,47,4.26,0.7605763856647328,0.9027804691034648
+other mathematical book,language,"Italian, Latin",1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,language,Latin,146,22,121,0,3,143,15.38,1.3724814227823744e-05,0.0005750697161458148
+other mathematical book,language,Spanish,4,2,2,0,0,4,50.0,0.02569784173425958,1.0

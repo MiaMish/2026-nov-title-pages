@@ -1,0 +1,25 @@
+{
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e",
+    "dataset/data/persons.csv": "0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
+    "dataset/data/title_pages.csv": "4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b",
+    "dataset/sources/transcriptions/Lausanne_1683.txt": "c43d5a394dc0e120eb59e0f902d386c50019bf058f4c33f04f89617dc6a14626",
+    "dataset/sources/transcriptions/Amsterdam_1700.txt": "925de826c8aae44ad14257e9d989a4b8b164ed42eec5e44646230fafb47ac642",
+    "dataset/sources/transcriptions/Amsterdam_1662.txt": "7ba9bf81bc853bffa7dd0a19147f9d007dc0a198b4b64e8a1f75ddd8c0779fd7",
+    "dataset/sources/transcriptions/Rome_1574.txt": "593a0690393f8a9b467961c0cbde0784a3f88be53da4b173da2cd1b29197b493",
+    "dataset/sources/transcriptions/MorisS-10-3.txt": "5bac90d409c2cc139d732b16342ba039a90b1632bf8c0f4c8b01baf7a1445d8a",
+    "dataset/sources/transcriptions/MorisS-10-1.txt": "1f3f92526fa70f338c916f6ccdbda42f334776d9569d3d49aed4b53e221d5cc2",
+    "dataset/sources/transcriptions/MorisS-3-4.txt": "301f6a600c66e146febfd008bc9a7dc9d30bbbbb465e8949bbb586761403d69b",
+    "dataset/sources/transcriptions/MorisS-3-2.txt": "6687420b1633d526175166dc7a87c2da1056d0224c19d50c2a541c0b8cc7ed6f",
+    "dataset/sources/transcriptions/3WV6N7.txt": "e7b55b917111daddf101aea31004ba3dcf054f2e2835755a6b0c1c2772bc3f9c",
+    "dataset/sources/transcriptions/3WRC2Y.txt": "6f597a1ce41c8805c6a0dfa41339a7345bc59aac5239b60e541c076a9168470b"
+  },
+  "scope": "Five illustrative active-corpus cases including Lausanne; not an exhaustive census of Jesuit identities",
+  "new_classifications": false,
+  "new_transcriptions": false,
+  "external_checks": "External catalogue/bibliography checks support selected author attributions; no new witness was imported"
+}

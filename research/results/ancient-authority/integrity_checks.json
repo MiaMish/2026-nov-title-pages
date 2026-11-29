@@ -1,0 +1,9 @@
+{
+  "validated": true,
+  "rejected_corruptions": [
+    "missing active reading",
+    "altered literal evidence offset",
+    "invented image-only coordinates",
+    "missing witness treated as negative"
+  ]
+}

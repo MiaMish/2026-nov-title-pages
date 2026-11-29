@@ -110,3 +110,25 @@ pending author review. Original credential decisions and partial subtypes are
 unchanged. The research builder accepts the additive promotion only by checking
 that removing credential_type_ rows exactly reproduces the original annotation
 file hash; it does not refresh the historical reviewed-input boundary.
+
+Manuscript heatmap (requested 26 November 2026)
+Rebuild: python3 research/scripts/build_credential_heatmap.py
+Outputs: elements_credential_types_by_language.png (600 dpi), matching SVG,
+72-cell source CSV, caption text and provenance JSON in this results directory.
+This figure deliberately uses all assessed Elements pages within each language,
+NOT the credential-positive-only denominator of summary.csv. Row denominators
+sum to 272 assessed of 278 active Elements; six unassessed pages are excluded.
+Each cell is definite type-positive count (percentage of that language's
+assessed pages). Uncertain type assignments remain in denominators and are
+excluded from positive numerators. Types overlap; multilingual combinations
+are separate rows. Counts sum by column to 62, 2, 63, 14, 13 and 5. Row order
+is descending assessed count with alphabetical ties. Shade uses a fixed linear
+0–100% blue scale. No classification, release file or manuscript was changed.
+
+Editable LaTeX version
+The matching elements_credential_types_by_language.tex uses a standard tabular,
+booktabs rules, and literal cellcolor[HTML] fills sampled from the same Blues
+scale. Only booktabs and xcolor with the table option are required; there are no
+custom macros, TikZ diagrams or embedded images. Counts and displayed percentages
+were checked against all 72 source CSV cells. Compiled with pdfLaTeX and visually
+inspected at a standard manuscript text width; no overfull boxes were reported.

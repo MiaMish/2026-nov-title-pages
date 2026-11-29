@@ -1,0 +1,850 @@
+{
+  "4ZSED7": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Psellus"
+    ],
+    "pattern": "PSELLI\\s+Philosophi & Mathemati-\\s*ci clarissimi",
+    "rationale": "Psellus is explicitly presented as an exceptionally distinguished philosopher and mathematician; this goes beyond bare attribution."
+  },
+  "6X6R6Y": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Vitruvius"
+    ],
+    "pattern": "zu rechtem verstandt\\s+der lehr Vitruuij",
+    "rationale": "Instruction is explicitly directed to correct understanding of Vitruvius’s teaching, making that teaching its named scholarly framework."
+  },
+  "Amsterdam_1618": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "(?:höchgelärten|hochgelährten).*?Griechischen Philosophi [uv]nd Mathematici",
+    "rationale": "The title explicitly advertises Euclid’s exceptional learning and fame, not simply his authorship."
+  },
+  "Amsterdam_1634": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "(?:höchgelärten|hochgelährten).*?Griechischen Philosophi [uv]nd Mathematici",
+    "rationale": "The title explicitly advertises Euclid’s exceptional learning and fame, not simply his authorship."
+  },
+  "Amsterdam_1695": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "Begrijpende de Beginselen, op dewelke de gantsche Wiskonst rust, Daarom ook te recht genaamt BEGINSELEN DER WISKONST",
+    "rationale": "The title explicitly justifies the work’s status as the foundation on which all mathematics rests."
+  },
+  "Antwerp_1645": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "ancient geometers (collective)"
+    ],
+    "pattern": "tàm secundùm Antiquos, quàm se-cundùm Recentiores Geometras",
+    "rationale": "The advertised geometrical treatment explicitly follows ancient as well as recent geometers; ancient scholars are a methodological standard."
+  },
+  "Augsburg_1555": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "hochberümbten Mathematici Euclidis Megarensis",
+    "rationale": "Euclid’s great mathematical renown is explicitly advertised."
+  },
+  "Basel_1533": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Proclus"
+    ],
+    "pattern": "ΕΚ ΤΩΝ ΘΕΩΝΟΣ ΣΥΝΟΥΣΙΩΝ\\..*?Πρόκλου βιβ\\. δ΄",
+    "rationale": "The title explicitly presents the Elements through Theon’s exposition and Proclus’s explanatory books."
+  },
+  "Basel_1537": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "Basel_1546": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "Basel_1546b": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "Basel_1558": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "GY5QLD": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "T4DFPF": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "Cum expositione\\s+(?:THEONIS|Theonis).*?(?:duos postremos\\.|duos postremos\\.)",
+    "rationale": "Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works."
+  },
+  "Basel_1546a": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Boethius"
+    ],
+    "pattern": "BOETHI IN OMNIBVS PHILO-\\s*SOPHIAE PARTIBVS INTER LAtinos & Græcos autores principis.*?Aristoteles in præcipuis locis intellegi non potest",
+    "rationale": "Boethius is expressly ranked first among Latin and Greek authorities and presented as indispensable to understanding Aristotle."
+  },
+  "Basel_1550": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS Megarensis, Philosophi & MatheMATICI EXCEL-LENTISSIMI",
+    "rationale": "Euclid is explicitly praised as an exceptionally excellent philosopher and mathematician."
+  },
+  "Basel_1570": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Boethius"
+    ],
+    "pattern": "BOETHI, PHILOSOPHORVM\\s+ET THEOLOGORVM PRINCIPIS",
+    "rationale": "Boethius is explicitly advertised as prince of philosophers and theologians."
+  },
+  "Cologne_1556": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISS\\.",
+    "rationale": "The title expressly advertises Euclid’s mathematical eminence."
+  },
+  "Cologne_1564": {
+    "value": "yes",
+    "subtype": "foundational_lineage",
+    "scholars": [
+      "Pythagoras",
+      "Plato",
+      "Euclid"
+    ],
+    "pattern": "Σχήματα πέντε.*?ἔτευξεν\\.",
+    "rationale": "The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+  },
+  "Paris_1573": {
+    "value": "yes",
+    "subtype": "foundational_lineage",
+    "scholars": [
+      "Pythagoras",
+      "Plato",
+      "Euclid"
+    ],
+    "pattern": "Σχήματα πέντε.*?ἔτευξεν\\.",
+    "rationale": "The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+  },
+  "Paris_1598": {
+    "value": "yes",
+    "subtype": "foundational_lineage",
+    "scholars": [
+      "Pythagoras",
+      "Plato",
+      "Euclid"
+    ],
+    "pattern": "Σχήματα πέντε.*?ἔτευξεν\\.",
+    "rationale": "The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+  },
+  "Cologne_1602": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI",
+    "rationale": "Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim."
+  },
+  "Paris_1566": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI",
+    "rationale": "Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim."
+  },
+  "Paris_1578": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI",
+    "rationale": "Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim."
+  },
+  "Paris_1602": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI",
+    "rationale": "Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim."
+  },
+  "EJGRZN": {
+    "value": "yes",
+    "subtype": "valued_ancient_sources",
+    "scholars": [
+      "Euclid",
+      "Archimedes",
+      "Apollonius",
+      "ancient geometers (collective)"
+    ],
+    "pattern": "ce qu’il faut\\s+sçavoir d’Euclide.*?nouveaux Geometres",
+    "rationale": "Named ancient geometers and the finest inventions of ancient and modern geometers supply the advertised essential knowledge."
+  },
+  "IC4Y79": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Hippocrates",
+      "Paulus",
+      "Galen"
+    ],
+    "pattern": "de urinis ex Hippocrate, ac Paulo agi-\\s*tur, deq; Galeni quæstionibus in Hippocratem",
+    "rationale": "The treatment of urine explicitly derives from Hippocrates and Paulus and incorporates Galen’s questions on Hippocrates; this is declared scholarly dependence."
+  },
+  "London_1570": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "past mathematicians (collective)"
+    ],
+    "pattern": "Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age",
+    "rationale": "The title explicitly commends and offers the scholarly apparatus of the best past as well as contemporary mathematicians."
+  },
+  "London_1680–81": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Pythagoras"
+    ],
+    "pattern": "according to the Old Pythagorean and Copernican Systeme",
+    "rationale": "The astronomical doctrine explicitly adopts the old Pythagorean system alongside Copernicus as a model."
+  },
+  "London_1705": {
+    "value": "yes",
+    "subtype": "attributed_mathematical_maxim",
+    "scholars": [
+      "Hierocles"
+    ],
+    "pattern": "Καθαρευούσης.*?Hierocl\\.",
+    "rationale": "An attributed Hierocles maxim on mathematical truths supplies philosophical warrant for the advertised mathematical subject; it is not a printer’s device or unrelated motto."
+  },
+  "London_1685a": {
+    "value": "yes",
+    "subtype": "advertised_named_portrait",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "the Effigies of EVCLID",
+    "rationale": "The wording explicitly advertises Euclid’s portrait alongside the mathematical treatment, invoking the ancient scholar as a named exemplar. This codes the advertised portrait, without fresh image inspection."
+  },
+  "London_1703": {
+    "value": "yes",
+    "subtype": "advertised_named_portrait",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "the Effigies of EVCLID",
+    "rationale": "The wording explicitly advertises Euclid’s portrait alongside the mathematical treatment, invoking the ancient scholar as a named exemplar. This codes the advertised portrait, without fresh image inspection."
+  },
+  "MorisS-18-1": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Archimedes"
+    ],
+    "pattern": "adiumento\\s+libræ Archimedeæ.*?restaurat atque amplificat",
+    "rationale": "The title explicitly relies on and restores an Archimedean balance as the instrument of mathematical demonstration."
+  },
+  "MorisS-13-5": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "ancient astronomers (collective)"
+    ],
+    "pattern": "Iuxta Hypotheseis\\s+TAM VETERUM, QVAM\\s+COPERNICI, ET TYCHONIS",
+    "rationale": "The astronomical teaching is expressly organised according to the hypotheses of ancient astronomers as well as modern systems."
+  },
+  "Paris_1516": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Hypsicles"
+    ],
+    "pattern": "THEONIS Alexandrini.*?commentariorum libri\\s*II",
+    "rationale": "Theon’s and Hypsicles’s commentaries are expressly integrated into the presented Elements."
+  },
+  "Paris_1609": {
+    "value": "yes",
+    "subtype": "ancient_order_standard",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "selon\\s+l’ordre de Theon",
+    "rationale": "The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance."
+  },
+  "Paris_1610": {
+    "value": "yes",
+    "subtype": "ancient_order_standard",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "selon\\s+l’ordre de Theon",
+    "rationale": "The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance."
+  },
+  "Paris_1613": {
+    "value": "yes",
+    "subtype": "ancient_order_standard",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "selon\\s+l’ordre de Theon",
+    "rationale": "The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance."
+  },
+  "Paris_1624": {
+    "value": "yes",
+    "subtype": "normative_ancient_maxims",
+    "scholars": [
+      "Euclid",
+      "Archimedes",
+      "Proclus",
+      "Aristotle"
+    ],
+    "pattern": "Definitions.*?se\\s+veulent seruir.*?Philosophie",
+    "rationale": "Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+  },
+  "Paris_1626": {
+    "value": "yes",
+    "subtype": "normative_ancient_maxims",
+    "scholars": [
+      "Euclid",
+      "Archimedes",
+      "Proclus",
+      "Aristotle"
+    ],
+    "pattern": "(?:Definitions|Définitions).*?(?:se veulent seruir|se veulent servir).*?Philo-?\\s*sophie",
+    "rationale": "Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+  },
+  "Paris_1652": {
+    "value": "yes",
+    "subtype": "normative_ancient_maxims",
+    "scholars": [
+      "Euclid",
+      "Archimedes",
+      "Proclus",
+      "Aristotle"
+    ],
+    "pattern": "(?:Definitions|Définitions).*?(?:se veulent seruir|se veulent servir).*?Philo-?\\s*sophie",
+    "rationale": "Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+  },
+  "Paris_1625": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Marinus",
+      "Archimedes",
+      "Apollonius",
+      "Pappus",
+      "Eutocius"
+    ],
+    "pattern": "Adiectus est.*?Datorúmque Eu-\\s*clideorum vtilitates explicantur",
+    "rationale": "Marinus’s commentary is expressly offered to explain the Data’s nature and uses; the surrounding title also recommends the work for reading ancient geometers."
+  },
+  "Paris_1685": {
+    "value": "yes",
+    "subtype": "valued_ancient_sources",
+    "scholars": [
+      "Archimedes"
+    ],
+    "pattern": "plus belles [Pp]ropositions d’Archimede",
+    "rationale": "Archimedes’s propositions are explicitly commended as the finest, beyond mere inclusion of a named work."
+  },
+  "bib-110": {
+    "value": "yes",
+    "subtype": "valued_ancient_sources",
+    "scholars": [
+      "Archimedes"
+    ],
+    "pattern": "plus belles Propositions d’Ar-\\s*chimede",
+    "rationale": "Archimedes’s propositions are explicitly commended as the finest, beyond mere inclusion of a named work."
+  },
+  "Pesaro_1572": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "(?:Vnà cum Scholijs antiquis|VNA CVM SCHO-\\s*LIIS ANTIQVIS|CON\\s+GLI SCHOLII ANTICHI|CON GLI SCHOLII ANTICHI)",
+    "rationale": "Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named."
+  },
+  "Pesaro_1619": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "(?:Vnà cum Scholijs antiquis|VNA CVM SCHO-\\s*LIIS ANTIQVIS|CON\\s+GLI SCHOLII ANTICHI|CON GLI SCHOLII ANTICHI)",
+    "rationale": "Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named."
+  },
+  "Pesaro_1619a": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "(?:Vnà cum Scholijs antiquis|VNA CVM SCHO-\\s*LIIS ANTIQVIS|CON\\s+GLI SCHOLII ANTICHI|CON GLI SCHOLII ANTICHI)",
+    "rationale": "Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named."
+  },
+  "Urbino_1575": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "(?:Vnà cum Scholijs antiquis|VNA CVM SCHO-\\s*LIIS ANTIQVIS|CON\\s+GLI SCHOLII ANTICHI|CON GLI SCHOLII ANTICHI)",
+    "rationale": "Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named."
+  },
+  "Rome_1591": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "Scholijs antiquis[:;,].*?illustrata",
+    "rationale": "The advertised work is expressly illustrated by ancient scholia, rather than merely described as translated from Greek."
+  },
+  "Rome_1609": {
+    "value": "yes",
+    "subtype": "ancient_scholarly_apparatus",
+    "scholars": [
+      "ancient scholiasts (unnamed)"
+    ],
+    "pattern": "Scholijs antiquis[:;,].*?illustrata",
+    "rationale": "The advertised work is expressly illustrated by ancient scholia, rather than merely described as translated from Greek."
+  },
+  "Rome_1680": {
+    "value": "yes",
+    "subtype": "ancient_definition_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "secondo la definizione datane\\s+dal suo antico Autore",
+    "rationale": "The theory of proportions is expressly demonstrated according to the ancient author’s definition, making it the stated standard."
+  },
+  "Strasbourg_1538": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "ἐκ τῶν του Θέωνος συνουσιῶν",
+    "rationale": "The presented Elements book is expressly derived from Theon’s exposition."
+  },
+  "Strasbourg_1559": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "ἐκ τῶν του Θέωνος συνουσιῶν",
+    "rationale": "The presented Elements book is expressly derived from Theon’s exposition."
+  },
+  "Strasbourg_1564": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "ex\\s*Theonis [Cc]ommentarijs|ex\\s*Theonis commentarijs",
+    "rationale": "The title explicitly derives the Euclidean material from Theon’s commentaries."
+  },
+  "Strasbourg_1564a": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon"
+    ],
+    "pattern": "ex\\s*Theonis [Cc]ommentarijs|ex\\s*Theonis commentarijs",
+    "rationale": "The title explicitly derives the Euclidean material from Theon’s commentaries."
+  },
+  "UX662Y": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Vitruvius"
+    ],
+    "pattern": "rühmlicher er-\\s*zehlung der Fürnembsten Alten.*?Vitruvij",
+    "rationale": "The title explicitly praises principal ancient and modern authorities and names Vitruvius among them."
+  },
+  "Valencia_1569": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid",
+      "Aristotle"
+    ],
+    "pattern": "Aristoteleam praesertim Dialecticam, ac Philosophiam apprime necessaria, ex Euclide decerpta",
+    "rationale": "The Euclidean selection is expressly recommended as especially necessary for Aristotelian dialectic and philosophy, giving ancient learning a curricular standard-setting role."
+  },
+  "Venice_1505": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Pappus",
+      "Marinus",
+      "Euclid"
+    ],
+    "pattern": "cum expositione Theonis insignis mathematici.*?Marini dialectici protheoria",
+    "rationale": "The title advertises the explanations of distinguished ancient mathematicians and their scholarly apparatus, alongside explicit commendation of Euclid."
+  },
+  "Venice_1510": {
+    "value": "yes",
+    "subtype": "scholarly_reliance",
+    "scholars": [
+      "Theon",
+      "Pappus",
+      "Marinus",
+      "Euclid"
+    ],
+    "pattern": "cum expositione Theonis insignis mathematici.*?Marini dialectici protheoria",
+    "rationale": "The title advertises the explanations of distinguished ancient mathematicians and their scholarly apparatus, alongside explicit commendation of Euclid."
+  },
+  "Venice_1509": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controuersia principis",
+    "rationale": "Euclid is explicitly ranked as the undisputed prince of all mathematicians."
+  },
+  "Venice_1543": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "SOLO INTROD-?\\s*VTTORE DELLE SCIENTIE MATHEMATICE",
+    "rationale": "Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+  },
+  "Venice_1565": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "SOLO INTROD-?\\s*VTTORE DELLE SCIENTIE MATHEMATICE",
+    "rationale": "Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+  },
+  "Venice_1569": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "SOLO INTROD-?\\s*VTTORE DELLE SCIENTIE MATHEMATICE",
+    "rationale": "Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+  },
+  "Venice_1585": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "SOLO INTROD-?\\s*VTTORE DELLE SCIENTIE MATHEMATICE",
+    "rationale": "Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+  },
+  "Venice_1586": {
+    "value": "yes",
+    "subtype": "foundational_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "SOLO INTROD-?\\s*VTTORE DELLE SCIENTIE MATHEMATICE",
+    "rationale": "Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+  },
+  "bib-147": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "piante delle fortezze secondo Euclide;",
+    "rationale": "The construction of fortification plans expressly follows Euclid as its governing standard."
+  },
+  "bib-197": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "ancient astrologers (collective)"
+    ],
+    "pattern": "according to the several ways of the Ancient and Modern\\s+Astrologers",
+    "rationale": "The advertised procedure explicitly follows ancient and modern astrologers’ methods, a declared collective scholarly reliance."
+  },
+  "bib-198": {
+    "value": "yes",
+    "subtype": "attributed_mathematical_maxim",
+    "scholars": [
+      "Boethius"
+    ],
+    "pattern": "Boetius Arith\\. lib\\. 1\\. cap\\. 2\\..*?Exemplar\\.",
+    "rationale": "An attributed, precisely referenced Boethian statement on the numerical constitution of the world explicitly warrants the advertised arithmetic."
+  },
+  "bib-215": {
+    "value": "yes",
+    "subtype": "valued_ancient_sources",
+    "scholars": [
+      "ancient philosophers (collective)"
+    ],
+    "pattern": "extracted out of the Ancient and Modern Philo.{0,3}\\s*sophers, as Secrets and Experiments",
+    "rationale": "The problems are expressly sourced to ancient and modern philosophers and commended as secrets and experiments, rather than listing an ancient book as an accompanying title."
+  },
+  "bib-217": {
+    "value": "yes",
+    "subtype": "foundational_lineage",
+    "scholars": [
+      "Pythagoras"
+    ],
+    "pattern": "G\\. Sonterius.*?Pythagoræ patriam obliuiscente Samon",
+    "rationale": "The printed praise-poem legitimises arithmetic and music through their ancient Greek/Pythagorean lineage, rather than using a merely decorative classical name."
+  },
+  "bib-223": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Pythagoras"
+    ],
+    "pattern": "durch erfundung Pythagore",
+    "rationale": "The construction of musical instruments is explicitly grounded in Pythagoras’s invention."
+  },
+  "bib-276": {
+    "value": "yes",
+    "subtype": "scholarly_praise",
+    "scholars": [
+      "Proclus"
+    ],
+    "pattern": "PROCLI DIADOCHI.*?MATHEMATICI PROBATISSIMI",
+    "rationale": "Proclus is expressly commended as a highly approved mathematician; his commentary is also presented as foundational mathematical instruction."
+  },
+  "bib-33": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "Secondo le vere regole d’Euclide, & de gli altri\\s+più lodati scrittori",
+    "rationale": "Euclid’s rules are explicitly true and normative for the measuring treatment; other writers are commended."
+  },
+  "bib-9": {
+    "value": "yes",
+    "subtype": "demonstrative_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "ex demonstratis EVCLIDIS\\s+elementis corollarius",
+    "rationale": "The practical conclusions expressly derive their demonstrative warrant from Euclid’s proved elements."
+  },
+  "bib-104": {
+    "value": "yes",
+    "subtype": "demonstrative_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "Independenter ab aliis quam prioribus\\s+tribus Libris Euclidis",
+    "rationale": "The solution explicitly restricts its mathematical premises to Euclid’s first three books, making those books the stated proof standard."
+  },
+  "bib-76": {
+    "value": "yes",
+    "subtype": "ancient_method_standard",
+    "scholars": [
+      "Ptolemy"
+    ],
+    "pattern": "ad Magnam Ptolemaei Mathematicam\\s+Constructionem",
+    "rationale": "The course is explicitly directed toward Ptolemy’s Mathematical Construction as its curricular model, alongside criticism of the later Sacrobosco."
+  },
+  "5V691B": {
+    "value": "uncertain",
+    "subtype": "ambiguous_method_recovery",
+    "scholars": [
+      "ancient mathematicians (collective)"
+    ],
+    "pattern": "Logica veterum Mathematicorum\\s+illustratur & demon-\\s*stratur",
+    "rationale": "The logic of ancient mathematicians is explicitly explained and demonstrated, but it is unclear whether this advertises adoption of their authority or primarily a historical object of explanation."
+  },
+  "Basel_1562": {
+    "value": "uncertain",
+    "subtype": "ambiguous_foundational_status",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "der rechte grund, nitt allain der Geometrj.*?Rechenkhunst",
+    "rationale": "The title assigns Euclid’s books a broad foundational role, but the language may describe their subject content rather than separately invoking his authority."
+  },
+  "MIZPJ8": {
+    "value": "uncertain",
+    "subtype": "ambiguous_source_warrant",
+    "scholars": [
+      "Plato",
+      "Euclid"
+    ],
+    "pattern": "Plato inn Timæo.*?Euclides inn sein Elementis\\s+schreibt",
+    "rationale": "Plato and Euclid explicitly supply the ancient account of the regular solids, but historical attribution and an appeal to authority are not clearly distinguished."
+  },
+  "Messina_1558": {
+    "value": "uncertain",
+    "subtype": "ambiguous_collective_praise",
+    "scholars": [
+      "Theodosius",
+      "Menelaus",
+      "Autolycus",
+      "Euclid"
+    ],
+    "pattern": "COMPENDIVM MATHEMATI-CAE mira breuitate ex clarissimis Authoribus",
+    "rationale": "A compendium is sourced to distinguished authors in a mixed ancient/modern collection; the praise cannot securely be allocated to particular ancient contributors."
+  },
+  "Rome_1655": {
+    "value": "uncertain",
+    "subtype": "uncertain_scholar_identification",
+    "scholars": [
+      "Isaac the monk (identity unresolved)"
+    ],
+    "pattern": "ISAACI MONACHI In sex eosdem Libros Scholia",
+    "rationale": "Named scholia are explicit, but the abbreviated Isaac-the-monk attribution is not independently resolved to a securely eligible Byzantine scholar in the retained record."
+  },
+  "bib-171": {
+    "value": "uncertain",
+    "subtype": "ambiguous_curricular_canon",
+    "scholars": [
+      "Boethius",
+      "Ptolemy",
+      "Dioscorides"
+    ],
+    "pattern": "libri rubrica inferius\\s+signati: necessarii sunt.*?dioscorides",
+    "rationale": "Ancient works appear among books called necessary, but the heavily abbreviated mixed curricular list does not securely distinguish a scholarly appeal from required contents."
+  },
+  "bib-239": {
+    "value": "uncertain",
+    "subtype": "corrupted_attribution",
+    "scholars": [
+      "Pythagoras (possible)"
+    ],
+    "pattern": "erfindung Polyhymo\\s*pyae",
+    "rationale": "The corrupted imported wording may refer to Pythagoras’s invention, but the identity cannot be securely read without fresh source work; no transcription repair or inheritance from another edition."
+  },
+  "Paris_1558": {
+    "value": "uncertain",
+    "subtype": "corrupted_lineage_epigram",
+    "scholars": [
+      "Plato",
+      "Pythagoras (partly corrupted)",
+      "Euclid"
+    ],
+    "pattern": "Ἐπιλεγμματα παλαιῶν\\..*?ἔτευξεν\\.",
+    "rationale": "The Greek mathematical lineage epigram is present, but its imported wording is substantially corrupted; retain uncertainty rather than copy another printing’s reading."
+  },
+  "bib-274": {
+    "value": "uncertain",
+    "subtype": "ambiguous_problem_benchmark",
+    "scholars": [
+      "Euclid"
+    ],
+    "pattern": "tum Euclidis, tú Mathematicorum\\s+omnium problemata",
+    "rationale": "Euclid’s problems serve as a benchmark of the instrument’s scope, but it is unclear whether this invokes scholarly authority or merely identifies problems solved."
+  },
+  "6PMNRZ": {
+    "value": "yes",
+    "subtype": "prior_named_visual_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "prior_visual": true,
+    "rationale": "The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection."
+  },
+  "bib-12": {
+    "value": "yes",
+    "subtype": "prior_named_visual_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "prior_visual": true,
+    "rationale": "The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection."
+  },
+  "bib-155": {
+    "value": "yes",
+    "subtype": "prior_named_visual_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "prior_visual": true,
+    "rationale": "The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection."
+  },
+  "bib-275": {
+    "value": "yes",
+    "subtype": "prior_named_visual_warrant",
+    "scholars": [
+      "Euclid"
+    ],
+    "prior_visual": true,
+    "rationale": "The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection."
+  }
+}

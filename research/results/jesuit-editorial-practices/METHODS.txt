@@ -1,0 +1,55 @@
+EDITORIAL PRACTICES ON JESUIT-MARKED ELEMENTS TITLE PAGES
+27 November 2026
+
+Rebuild: python3 research/scripts/build_jesuit_editorial_table.py
+Standard-library Python only. Inputs and SHA-256 hashes: provenance.json.
+
+Population: current release membership in_comparison_1482_1705=yes, restricted
+to bibliographic_category=Elements (278 items). The fixed 30 temporary holds
+are excluded. Retained reprints count separately. Existing own-item decisions
+are used; no new classification, transcription, witness or enrichment.
+
+Selection: tp_jesuit_affiliation=yes gives 56 items; =no gives the 216-item
+comparison group. Six Elements items with no usable title-page review remain
+unassessed and are excluded from both groups. A negative marking is not proof
+of non-Jesuit authorship; a positive is not proof of Jesuit authorship, use or
+audience. Scope includes explicit named source authors and other eligible roles.
+
+The ten categories and their ordering reproduce the author's supplied table.
+Current all-Elements positive/uncertain counts match that table exactly.
+Each marked item has a decision in all ten categories, with no missing values.
+
+Percentages deliberately follow the supplied table: positive / assessed,
+including uncertain decisions in the denominator but not the numerator.
+The requested denominator is 56 for every row; comparison denominator is 216;
+all-assessed Elements denominator is 272. This differs from the release's
+category-specific binary rate convention yes/(yes+no). Uncertain counts are
+shown explicitly. Categories overlap; no columns or percentages should be summed.
+
+Labels are the author's presentation labels. Existing scheme definitions remain
+unchanged. In particular, selection includes limited numbered book coverage;
+brevity alone does not establish selection. Demonstration need not mean a new
+proof, restoration is an advertised claim, and symbolic method is broadly
+defined and does not necessarily imply algebraic proofs.
+
+Outputs:
+table.csv and table.tex: requested subset table; LaTeX requires booktabs.
+comparison.csv: marked vs unmarked and all-assessed Elements reference rates.
+item_inventory.csv: all 278 active Elements, including six unassessed records.
+marked_existing_evidence.csv: all 560 marked-item/category decisions, with
+existing evidence wording, rationale and annotation source reference.
+stratified_comparison.csv: limited composition checks by Latin-only metadata
+vs all other language combinations, and before 1600 / 1600–1649 / 1650–1705.
+Language is bibliographic metadata, not the independently verified language
+of every claim. Stratification is descriptive, not simultaneous adjustment
+for time, geography, adapter, textual family or other features.
+
+No independence-based hypothesis test is used: the corpus is selected, repeated
+edition families remain counted, and categories overlap. Observed differences
+are descriptive associations, not causal effects of Jesuit affiliation.
+
+Validation: script asserts memberships, full category coverage, exact reproduction
+of supplied all-Elements counts and unchanged input hashes. Historical base-key
+check passes. Release-boundary check was run before and after: it continues to
+report existing differences from the historical baseline; no baseline reset or
+release rewrite occurs. These research outputs do not update the manuscript.

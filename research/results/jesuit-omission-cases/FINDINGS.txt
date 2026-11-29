@@ -1,0 +1,50 @@
+EXAMPLES OF JESUIT CONTRIBUTORS WITHOUT EXPLICIT PRINTED AFFILIATION
+
+1. Lausanne 1683, Elements, French, Dechales, principal adapter.
+   Named as PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.
+   No Society of Jesus identification. P. alone does not identify an order.
+   Amsterdam 1700 names the same adapter and adds de la Compagnie de JESUS.
+   This is the reference case supplied by the user.
+
+2. Amsterdam 1662, Elements, Dutch, Clavius, named source author.
+   Printed wording: met het sesthiende Boeck van Christophoro Clavio,
+   trouwelijck uyt Latijn Vertaelt.
+   Clavius is named for the appended sixteenth book, with no Society of Jesus
+   identification. The principal named translator is Frans van Schooten.
+   This is a further Elements example concerning a source author, not a
+   second Lausanne-like named-principal-adapter example. His own Rome 1574
+   title explicitly identifies SOCIETATIS IESV.
+
+3. Rome 1659, other mathematics, Latin, Honoré Fabri.
+   Opusculum geometricum de linea sinuum et cycloide.
+   Printed attribution Auctore ANTIMO FARBIO, a pseudonymous form associated
+   with Fabri. No Jesuit identification. This is pseudonymous presentation,
+   not omission of an order from an otherwise openly printed Fabri name.
+   Lyon 1646 Tractatus physicus de motu locali names Fabri as lecture source
+   and explicitly prints Societatis Iesu. The comparison is a different work.
+
+4. Paris 1658, other mathematics, Latin, Jacques de Billy.
+   Tractatus de proportione harmonica. The selected printed leaf contains
+   neither Billy's name nor Jesuit affiliation. Bibliographic attribution to
+   Billy is retained in the metadata and supported by historical catalogues.
+   His Paris 1643 Nova geometriae clavis algebra prints Authore P. IACOBO DE
+   BILLY, Compendiensi Societatis IESV. Different works; anonymous versus named
+   publication, not a same-work edition change.
+
+5. Paris 1642, other mathematics, French, Jean Du Breuil.
+   Diverses methodes universelles, et nouvelles ... pour faire des Perspectives.
+   No named author or Society of Jesus identification on the selected leaf.
+   BnF attributes the work to Du Breuil. His Perspective pratique, including
+   the Paris 1649 third part in this corpus, advertises an anonymous religious
+   contributor of the Society of Jesus. Absence of the name and absence of
+   the affiliation are different aspects of the presentation.
+
+Lausanne remains the clearest verified current Elements case of a named
+principal adapter with his order unstated. Amsterdam 1662 broadens the
+Elements evidence to a named Jesuit source author. The wider corpus provides
+additional anonymous and pseudonymous cases but they should remain distinct
+from the Lausanne pattern. This is not an exhaustive identity census.
+
+The selected cases support the methodological distinction between Jesuit
+participation and explicit Jesuit marking. No intentional reason for any
+omission is established from the selected title leaves alone.

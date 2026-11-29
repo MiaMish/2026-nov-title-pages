@@ -1,0 +1,279 @@
+item_id,year,city,languages,language_group,jesuit_affiliation,eligible,matched,informative_stratum
+70Q8M8,1495,Paris,Latin,Latin,unassessed,False,False,False
+8DP4C1,1613,Bologna,Italian,Vernacular,unassessed,False,False,False
+Alcala_1637,1637,Alcala,Spanish,Vernacular,no,True,False,False
+Amsterdam_1616,1616,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1618,1618,Amsterdam,German,Vernacular,no,True,False,False
+Amsterdam_1626,1626,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1634,1634,Amsterdam,"German, Latin",Excluded language combination,no,False,False,False
+Amsterdam_1652,1652,Amsterdam,Latin,Latin,no,True,False,False
+Amsterdam_1660,1660,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1662,1662,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1683,1683,Amsterdam,Latin,Latin,yes,True,False,False
+Amsterdam_1695,1695,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1697,1697,Amsterdam,French,Vernacular,no,True,False,False
+Amsterdam_1700,1700,Amsterdam,French,Vernacular,yes,True,False,False
+Amsterdam_1700b,1700,Amsterdam,Dutch,Vernacular,no,True,False,False
+Amsterdam_1701,1701,Amsterdam,Dutch,Vernacular,no,True,True,True
+Amsterdam_1701b,1701,Amsterdam,Latin,Latin,yes,True,True,True
+Amsterdam_1702,1702,Amsterdam,Dutch,Vernacular,no,True,False,False
+Ansbach_1610,1610,Ansbach,"German, Latin",Excluded language combination,no,False,False,False
+Antwerp_1645,1645,Antwerp,Latin,Latin,yes,True,False,False
+Antwerp_1654,1654,Antwerp,Latin,Latin,yes,True,False,False
+Antwerp_1665,1665,Antwerp,Latin,Latin,yes,True,False,False
+Antwerp_1672,1672,Antwerp,Latin,Latin,yes,True,False,False
+Arnhem_1603,1603,Arnhem,Latin,Latin,no,True,False,False
+Arnhem_1605,1605,Arnhem,Latin,Latin,no,True,False,False
+Arnhem_1605a,1605,Arnhem,Latin,Latin,no,True,False,False
+Augsburg_1555,1555,Augsburg,German,Vernacular,no,True,False,False
+Bamberg_1677,1677,Bamberg,Latin,Latin,yes,True,False,False
+Basel_1533,1533,Basel,"Greek, Latin",Excluded language combination,no,False,False,False
+Basel_1537,1537,Basel,Latin,Latin,no,True,False,False
+Basel_1546,1546,Basel,Latin,Latin,no,True,False,False
+Basel_1546a,1546,Basel,Latin,Latin,no,True,False,False
+Basel_1550,1550,Basel,Latin,Latin,no,True,False,False
+Basel_1558,1558,Basel,Latin,Latin,no,True,False,False
+Basel_1562,1562,Basel,German,Vernacular,no,True,False,False
+Basel_1570,1570,Basel,Latin,Latin,no,True,False,False
+Bologna_1629,1629,Bologna,Latin,Latin,yes,True,False,False
+Bologna_1651,1651,Bologna,Italian,Vernacular,no,True,False,False
+Bologna_1651a,1651,Bologna,Italian,Vernacular,no,True,False,False
+Bologna_1684,1684,Bologna,Latin,Latin,no,True,False,False
+Bologna_1686,1686,Bologna,Italian,Vernacular,no,True,False,False
+Brussels_1688,1688,Brussels,Spanish,Vernacular,no,True,False,False
+Brussels_1689,1689,Brussels,Spanish,Vernacular,yes,True,False,False
+Brussels_1701,1701,Brussels,Spanish,Vernacular,no,True,False,False
+Cambridge_1655,1655,Cambridge,Latin,Latin,no,True,False,False
+Cambridge_1657,1657,Cambridge,Latin,Latin,no,True,False,False
+Cambridge_1665,1665,Cambridge,Latin,Latin,yes,True,False,False
+Cambridge_1703,1703,Cambridge,Latin,Latin,yes,True,False,False
+Cologne_1556,1556,Cologne,Latin,Latin,no,True,False,False
+Cologne_1564,1564,Cologne,Latin,Latin,no,True,False,False
+Cologne_1580,1580,Cologne,Latin,Latin,no,True,False,False
+Cologne_1587,1587,Cologne,Latin,Latin,no,True,False,False
+Cologne_1591,1591,Cologne,Latin,Latin,yes,True,False,False
+Cologne_1600,1600,Cologne,Latin,Latin,no,True,False,False
+Cologne_1602,1602,Cologne,Latin,Latin,no,True,False,False
+Cologne_1607,1607,Cologne,Latin,Latin,yes,True,False,False
+Cologne_1607a,1607,Cologne,Latin,Latin,yes,True,False,False
+Cologne_1612,1612,Cologne,Latin,Latin,no,True,False,False
+Cologne_1627,1627,Cologne,Latin,Latin,yes,True,False,False
+Douai_1620,1620,Douai,Latin,Latin,yes,True,False,False
+Douai_1625,1625,Douai,Latin,Latin,yes,True,False,False
+Douai_1633,1633,Douai,Latin,Latin,yes,True,False,False
+Ferrara_1628,1628,Ferrara,Latin,Latin,no,True,False,False
+Florence_1573,1573,Florence,Italian,Vernacular,no,True,False,False
+Florence_1690,1690,Florence,Italian,Vernacular,no,True,False,False
+Frankfurt_1506,1506,Frankfurt,Latin,Latin,no,True,False,False
+Frankfurt_1607,1607,Frankfurt,Latin,Latin,yes,True,False,False
+Frankfurt_1654,1654,Frankfurt,Latin,Latin,yes,True,False,False
+Frankfurt_1674,1674,Frankfurt,Latin,Latin,yes,True,False,False
+GY5QLD,1537,Basel,Latin,Latin,no,True,False,False
+Geneva_1610,1610,Geneva,Latin,Latin,no,True,False,False
+Geneva_1611,1611,Geneva,French,Vernacular,no,True,False,False
+Geneva_1628,1628,Geneva,French,Vernacular,no,True,False,False
+Graz_1636,1636,Graz,Latin,Latin,yes,True,False,False
+Hamburg_1633,1633,Hamburg,Dutch,Vernacular,no,True,False,False
+Hamburg_1638,1638,Hamburg,Dutch,Vernacular,no,True,False,False
+IC4Y79,1501,Venice,Latin,Latin,no,True,False,False
+Ingolstadt_1617,1617,Ingolstadt,Latin,Latin,yes,True,False,False
+JTZKPV,1532,Paris,Latin,Latin,no,True,False,False
+Kiel_Hamburg_and_Leipzig_1697,1697,Hamburg; Leipzig,German,Vernacular,no,True,False,False
+Kiel_and_Leipzig_1699,1699,Kiel; Leipzig,German,Vernacular,no,True,False,False
+Lausanne_1683,1683,Lausanne,French,Vernacular,no,True,False,False
+Le_Mans_1663,1663,Le Mans,French,Vernacular,no,True,False,False
+Leiden_1599,1599,Leiden,Latin,Latin,no,True,False,False
+Leiden_1606,1606,Leiden,Dutch,Vernacular,no,True,False,False
+Leiden_1607,1607,Leiden,Dutch,Vernacular,no,True,False,False
+Leiden_1617,1617,Leiden,Dutch,Vernacular,no,True,False,False
+Leiden_1691,1691,Leiden,Latin,Latin,no,True,False,False
+Leiden_1692,1692,Leiden,Latin,Latin,no,True,False,False
+Leiden_and_Amsterdam_1673,1673,Amsterdam; Leiden,Latin,Latin,no,True,False,False
+Leipzig_1549,1549,Leipzig,Latin,Latin,no,True,False,False
+Leipzig_1577,1577,Leipzig,Latin,Latin,no,True,False,False
+London_1570,1570,London,English,Vernacular,no,True,False,False
+London_1620,1620,London,"Greek, Latin",Excluded language combination,no,False,False,False
+London_1651,1651,London,English,Vernacular,no,True,False,False
+London_1654,1654,London,Latin,Latin,yes,True,False,False
+London_1659,1659,London,Latin,Latin,no,True,False,False
+London_1660,1660,London,English,Vernacular,no,True,False,False
+London_1661,1661,London,English,Vernacular,no,True,False,False
+London_1678,1678,London,Latin,Latin,no,True,False,False
+London_1680–81,1680,London,English,Vernacular,no,True,False,False
+London_1685,1685,London,Latin,Latin,no,True,True,True
+London_1685a,1685,London,English,Vernacular,yes,True,True,True
+London_1686,1686,London,English,Vernacular,no,True,False,False
+London_1687,1687,London,Latin,Latin,no,True,False,False
+London_1696,1696,London,English,Vernacular,yes,True,False,False
+London_1703,1703,London,English,Vernacular,yes,True,False,False
+London_1705,1705,London,English,Vernacular,no,True,False,False
+Lyon_1557,1557,Lyon,Latin,Latin,no,True,False,False
+Lyon_1603,1603,Leiden,Latin,Latin,no,True,False,False
+Lyon_1645,1645,Lyon,French,Vernacular,no,True,False,False
+Lyon_1646,1646,Lyon,French,Vernacular,no,True,False,False
+Lyon_1660,1660,Lyon,Latin,Latin,yes,True,False,False
+Lyon_1669,1669,Lyon,Latin,Latin,yes,True,False,False
+Lyon_1672,1672,Lyon,French,Vernacular,yes,True,False,False
+Lyon_1674,1674,Lyon,Latin,Latin,yes,True,False,False
+Lyon_1675,1675,Lyon,Latin,Latin,yes,True,False,False
+Lyon_1690,1690,Lyon,Latin,Latin,yes,True,False,False
+Lübeck_and_Frankfurt_1699,1699,Frankfurt; Lübeck,German,Vernacular,no,True,False,False
+Madrid_1585,1585,Madrid,Spanish,Vernacular,no,True,False,False
+Madrid_1665,1665,Madrid,Spanish,Vernacular,no,True,False,False
+Mainz_1611_1612,1611,Mainz,Latin,Latin,yes,True,False,False
+Messina_1558,1558,Messina,Latin,Latin,no,True,False,False
+Milan_1671,1671,Milan,Italian,Vernacular,no,True,False,False
+Milan_1702,1702,Milan,Italian,Vernacular,no,True,False,False
+Naples_1679,1679,Naples,Latin,Latin,no,True,False,False
+Naples_1701,1701,Naples,Latin,Latin,no,True,False,False
+Naples_1702,1702,Naples,Latin,Latin,no,True,False,False
+Nuremberg_1625,1625,Nuremberg,German,Vernacular,no,True,False,False
+Osnabrück_1676,1676,Osnabrück,Latin,Latin,no,True,False,False
+Oxford_1685,1685,Oxford,English,Vernacular,yes,True,False,False
+Oxford_1701,1701,Oxford,Latin,Latin,no,True,False,False
+Oxford_1703,1703,Oxford,"Latin, Greek",Excluded language combination,no,False,False,False
+Oxford_1705,1705,Oxford,English,Vernacular,no,True,False,False
+Oxford_London_1700,1700,London; Oxford,English,Vernacular,yes,True,False,False
+Padua_1694,1694,Padua,Latin,Latin,yes,True,False,False
+Paris_1500,1500,Paris,Latin,Latin,no,True,False,False
+Paris_1507,1507,Paris,Latin,Latin,no,True,False,False
+Paris_1511,1511,Paris,Latin,Latin,no,True,False,False
+Paris_1516,1516,Paris,Latin,Latin,no,True,False,False
+Paris_1516a,1516,Paris,Latin,Latin,no,True,False,False
+Paris_1527,1527,Paris,Latin,Latin,no,True,False,False
+Paris_1531,1531,Paris,Latin,Latin,no,True,False,False
+Paris_1536,1536,Paris,"Latin, Greek",Excluded language combination,no,False,False,False
+Paris_1538,1538,Paris,Latin,Latin,no,True,False,False
+Paris_1544,1544,Paris,Latin,Latin,no,True,False,False
+Paris_1545,1545,Paris,Latin,Latin,no,True,False,False
+Paris_1549,1549,Paris,Latin,Latin,no,True,False,False
+Paris_1551,1551,Paris,Latin,Latin,no,True,False,False
+Paris_1551a,1551,Paris,Latin,Latin,no,True,False,False
+Paris_1552,1552,Paris,Latin,Latin,no,True,False,False
+Paris_1557,1557,Paris,Latin,Latin,no,True,False,False
+Paris_1557a,1557,Paris,Latin,Latin,no,True,False,False
+Paris_1557b,1557,Paris,"Greek, Latin",Excluded language combination,no,False,False,False
+Paris_1558,1558,Paris,Latin,Latin,no,True,False,False
+Paris_1558a,1558,Paris,Latin,Latin,no,True,False,False
+Paris_1564,1564,Paris,French,Vernacular,no,True,False,False
+Paris_1565,1565,Paris,French,Vernacular,no,True,False,False
+Paris_1566,1566,Paris,Latin,Latin,no,True,True,False
+Paris_1566a,1566,Paris,French,Vernacular,no,True,True,False
+Paris_1566b,1566,Paris,French,Vernacular,no,True,True,False
+Paris_1573,1573,Paris,Latin,Latin,no,True,False,False
+Paris_1578,1578,Paris,Latin,Latin,no,True,False,False
+Paris_1598,1598,Paris,Latin,Latin,no,True,True,False
+Paris_1598a,1598,Paris,French,Vernacular,no,True,True,False
+Paris_1602,1602,Paris,Latin,Latin,no,True,False,False
+Paris_1604,1604,Paris,Latin,Latin,no,True,False,False
+Paris_1605,1605,Paris,French,Vernacular,no,True,False,False
+Paris_1609,1609,Paris,French,Vernacular,no,True,False,False
+Paris_1610,1610,Paris,French,Vernacular,no,True,False,False
+Paris_1612,1612,Paris,Latin,Latin,no,True,False,False
+Paris_1613,1613,Paris,French,Vernacular,no,True,False,False
+Paris_1615,1615,Paris,French,Vernacular,no,True,False,False
+Paris_1621,1621,Paris,French,Vernacular,no,True,False,False
+Paris_1622,1622,Paris,"French, Latin",Excluded language combination,no,False,False,False
+Paris_1623,1623,Paris,French,Vernacular,no,True,False,False
+Paris_1624,1624,Paris,French,Vernacular,no,True,False,False
+Paris_1625,1625,Paris,"Greek, Latin",Excluded language combination,no,False,False,False
+Paris_1626a,1626,Paris,Latin,Latin,no,True,False,False
+Paris_1629,1629,Paris,French,Vernacular,no,True,False,False
+Paris_1630,1630,Paris,French,Vernacular,no,True,False,False
+Paris_1631,1631,Paris,French,Vernacular,no,True,False,False
+Paris_1632,1632,Paris,French,Vernacular,no,True,False,False
+Paris_1632a,1632,Paris,French,Vernacular,no,True,False,False
+Paris_1634,1634,Paris,"French, Latin",Excluded language combination,no,False,False,False
+Paris_1639,1639,Paris,French,Vernacular,no,True,False,False
+Paris_1640,1640,Paris,French,Vernacular,no,True,False,False
+Paris_1643,1643,Paris,French,Vernacular,yes,True,True,False
+Paris_1643b,1643,Paris,Latin,Latin,yes,True,True,False
+Paris_1644,1644,Paris,French,Vernacular,no,True,True,True
+Paris_1644a,1644,Paris,Latin,Latin,yes,True,True,True
+Paris_1644b,1644,Paris,"French, Latin",Excluded language combination,no,False,False,False
+Paris_1644c,1644,Paris,Latin,Latin,no,True,True,True
+Paris_1652,1652,Paris,French,Vernacular,no,True,False,False
+Paris_1654,1654,Paris,Latin,Latin,yes,True,True,False
+Paris_1654a,1654,Paris,French,Vernacular,yes,True,True,False
+Paris_1667,1667,Paris,French,Vernacular,no,True,False,False
+Paris_1675,1675,Paris,French,Vernacular,no,True,False,False
+Paris_1677a,1677,Paris,French,Vernacular,yes,True,False,False
+Paris_1682,1682,Paris,French,Vernacular,yes,True,False,False
+Paris_1682a,1682,Paris,French,Vernacular,no,True,False,False
+Paris_1683,1683,Paris,French,Vernacular,yes,True,False,False
+Paris_1685,1685,Paris,French,Vernacular,no,True,False,False
+Paris_1690,1690,Paris,French,Vernacular,yes,True,False,False
+Paris_1693,1693,Paris,French,Vernacular,no,True,False,False
+Paris_1697,1697,Paris,"French, Latin",Excluded language combination,no,False,False,False
+Pesaro_1572,1572,Pesaro,Latin,Latin,no,True,False,False
+Pesaro_1619,1619,Pesaro,Latin,Latin,no,True,True,False
+Pesaro_1619a,1619,Pesaro,Italian,Vernacular,no,True,True,False
+Pisa_1658,1658,Pisa,Latin,Latin,no,True,False,False
+Rome_1545,1545,Rome,Greek,Excluded language combination,no,False,False,False
+Rome_1545a,1545,Rome,Latin,Latin,no,True,False,False
+Rome_1574,1574,Rome,Latin,Latin,yes,True,False,False
+Rome_1589,1589,Rome,Latin,Latin,yes,True,False,False
+Rome_1591,1591,Rome,Latin,Latin,no,True,False,False
+Rome_1594,1594,Rome,"Arabic, Latin",Excluded language combination,no,False,False,False
+Rome_1603,1603,Rome,Latin,Latin,yes,True,False,False
+Rome_1609,1609,Rome,Latin,Latin,no,True,False,False
+Rome_1629,1629,Rome,Latin,Latin,yes,True,False,False
+Rome_1655,1655,Rome,Latin,Latin,yes,True,False,False
+Rome_1679,1679,Rome,Latin,Latin,no,True,False,False
+Rome_1680,1680,Rome,Italian,Vernacular,no,True,False,False
+Rome_1695,1695,Rome,Latin,Latin,no,True,False,False
+Rotterdam_1632,1632,Rotterdam,Dutch,Vernacular,no,True,False,False
+Rotterdam_1647,1647,Rotterdam,Dutch,Vernacular,no,True,False,False
+Rotterdam_1661,1661,Rotterdam,Dutch,Vernacular,no,True,False,False
+Rotterdam_1681,1681,Rotterdam,Dutch,Vernacular,no,True,False,False
+Rouen_1649,1649,Rouen,French,Vernacular,no,True,False,False
+Rouen_1676,1676,Rouen,French,Vernacular,no,True,False,False
+Rouen_and_Paris_1677,1677,Paris; Rouen,French,Vernacular,no,True,False,False
+Rouen_and_Paris_1683,1683,Paris; Rouen,French,Vernacular,no,True,False,False
+Rouen_and_Paris_1685,1685,Paris; Rouen,French,Vernacular,no,True,False,False
+Seville_1576,1576,Seville,Spanish,Vernacular,no,True,False,False
+Siena_1691,1691,Siena,Latin,Latin,no,True,False,False
+Strasbourg_1538,1538,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1557,1557,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1559,1559,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1564,1564,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1564a,1564,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1564b,1564,Strasbourg,Latin,Latin,no,True,False,False
+Strasbourg_1566,1566,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1570,1570,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1570a,1570,Strasbourg,"Greek, Latin",Excluded language combination,no,False,False,False
+Strasbourg_1571,1571,Strasbourg,Latin,Latin,no,True,False,False
+Strasbourg_1571a,1571,Strasbourg,Latin,Latin,no,True,False,False
+Strasbourg_1572,1572,Strasbourg,Latin,Latin,no,True,False,False
+Strasbourg_1599,1599,Strasbourg,Latin,Latin,no,True,False,False
+T4DFPF,1558,Basel,Latin,Latin,no,True,False,False
+TTORPR,1528,Vienna,Latin,Latin,no,True,False,False
+The_Hague_1690,1690,The Hague,French,Vernacular,no,True,False,False
+Uppsala_1642,1642,Uppsala,Latin,Latin,no,True,False,False
+Urbino_1575,1575,Urbino,Italian,Vernacular,no,True,False,False
+Utrecht_1647,1647,Utrecht,Dutch,Vernacular,no,True,False,False
+Venice_1482,1482,Venice,Latin,Latin,unassessed,False,False,False
+Venice_1498a,1498,Venice,Latin,Latin,no,True,False,False
+Venice_1505,1505,Venice,Latin,Latin,no,True,False,False
+Venice_1509,1509,Venice,Latin,Latin,no,True,False,False
+Venice_1510,1510,Venice,Latin,Latin,no,True,False,False
+Venice_1543,1543,Venice,Italian,Vernacular,no,True,False,False
+Venice_1565,1565,Venice,Latin,Latin,no,True,False,False
+Venice_1569,1569,Venice,Latin,Latin,no,True,False,False
+Venice_1575,1575,Venice,Latin,Latin,no,True,False,False
+Venice_1585,1585,Venice,Latin,Latin,no,True,False,False
+Venice_1586,1586,Venice,Latin,Latin,no,True,False,False
+Venice_1603,1603,Venice,Latin,Latin,yes,True,False,False
+Venice_1641,1641,Venice,Latin,Latin,no,True,False,False
+Venice_1647,1647,Venice,Latin,Latin,no,True,False,False
+Vicenza_1491,1491,Vicenza,Latin,Latin,unassessed,False,False,False
+Vienna_1694,1694,Vienna,German,Vernacular,no,True,False,False
+WWE4ON,1656,Leuven,Latin,Latin,yes,True,False,False
+Wittenberg_1564,1564,Wittenberg,"Greek, Latin",Excluded language combination,no,False,False,False
+Wittenberg_1609,1609,Wittenberg,Latin,Latin,no,True,False,False
+Wittenberg_1634,1634,Wittenberg,Latin,Latin,no,True,False,False
+Wittenberg_1661,1661,Wittenberg,Latin,Latin,no,True,False,False
+Würzburg_1661,1661,Würzburg,Latin,Latin,yes,True,False,False
+ZNLALU,1560,Paris,French,Vernacular,unassessed,False,False,False
+ZQA6JR,1669,Rome,Latin,Latin,yes,True,False,False
+s.l_1650,1650,,Latin,Latin,unassessed,False,False,False

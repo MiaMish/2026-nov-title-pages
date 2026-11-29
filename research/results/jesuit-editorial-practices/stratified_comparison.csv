@@ -1,0 +1,51 @@
+category_id,category,dimension,stratum,marked_n,marked_yes,marked_uncertain,marked_percent,unmarked_n,unmarked_yes,unmarked_uncertain,unmarked_percent
+tp_selection,Selection or extraction,language_group,Latin only,42,27,1,64.2857,102,31,1,30.3922
+tp_selection,Selection or extraction,language_group,Other language combinations,14,3,0,21.4286,114,63,0,55.2632
+tp_selection,Selection or extraction,period,1600–1649,18,12,1,66.6667,63,34,1,53.9683
+tp_selection,Selection or extraction,period,1650–1705,35,18,0,51.4286,66,30,0,45.4545
+tp_selection,Selection or extraction,period,Before 1600,3,0,0,0.0000,87,30,0,34.4828
+tp_addition,Additions or supplementation,language_group,Latin only,42,28,0,66.6667,102,39,1,38.2353
+tp_addition,Additions or supplementation,language_group,Other language combinations,14,2,0,14.2857,114,49,0,42.9825
+tp_addition,Additions or supplementation,period,1600–1649,18,9,0,50.0000,63,33,0,52.3810
+tp_addition,Additions or supplementation,period,1650–1705,35,18,0,51.4286,66,19,0,28.7879
+tp_addition,Additions or supplementation,period,Before 1600,3,3,0,100.0000,87,36,1,41.3793
+tp_translation,Translation,language_group,Latin only,42,0,2,0.0000,102,29,0,28.4314
+tp_translation,Translation,language_group,Other language combinations,14,6,0,42.8571,114,71,2,62.2807
+tp_translation,Translation,period,1600–1649,18,0,2,0.0000,63,38,0,60.3175
+tp_translation,Translation,period,1650–1705,35,6,0,17.1429,66,21,2,31.8182
+tp_translation,Translation,period,Before 1600,3,0,0,0.0000,87,41,0,47.1264
+tp_commentary_explanation,Commentary or explanation,language_group,Latin only,42,11,2,26.1905,102,30,0,29.4118
+tp_commentary_explanation,Commentary or explanation,language_group,Other language combinations,14,12,0,85.7143,114,44,0,38.5965
+tp_commentary_explanation,Commentary or explanation,period,1600–1649,18,5,2,27.7778,63,21,0,33.3333
+tp_commentary_explanation,Commentary or explanation,period,1650–1705,35,15,0,42.8571,66,12,0,18.1818
+tp_commentary_explanation,Commentary or explanation,period,Before 1600,3,3,0,100.0000,87,41,0,47.1264
+tp_demonstration,Demonstrations or proofs,language_group,Latin only,42,15,1,35.7143,102,33,0,32.3529
+tp_demonstration,Demonstrations or proofs,language_group,Other language combinations,14,3,0,21.4286,114,31,0,27.1930
+tp_demonstration,Demonstrations or proofs,period,1600–1649,18,9,0,50.0000,63,24,0,38.0952
+tp_demonstration,Demonstrations or proofs,period,1650–1705,35,6,1,17.1429,66,29,0,43.9394
+tp_demonstration,Demonstrations or proofs,period,Before 1600,3,3,0,100.0000,87,11,0,12.6437
+tp_correction,Correction or revision,language_group,Latin only,42,16,0,38.0952,102,27,0,26.4706
+tp_correction,Correction or revision,language_group,Other language combinations,14,7,0,50.0000,114,31,1,27.1930
+tp_correction,Correction or revision,period,1600–1649,18,7,0,38.8889,63,24,0,38.0952
+tp_correction,Correction or revision,period,1650–1705,35,15,0,42.8571,66,18,1,27.2727
+tp_correction,Correction or revision,period,Before 1600,3,1,0,33.3333,87,16,0,18.3908
+tp_brevity,Brevity,language_group,Latin only,42,7,0,16.6667,102,22,0,21.5686
+tp_brevity,Brevity,language_group,Other language combinations,14,1,0,7.1429,114,25,0,21.9298
+tp_brevity,Brevity,period,1600–1649,18,5,0,27.7778,63,18,0,28.5714
+tp_brevity,Brevity,period,1650–1705,35,3,0,8.5714,66,24,0,36.3636
+tp_brevity,Brevity,period,Before 1600,3,0,0,0.0000,87,5,0,5.7471
+tp_restoration_claim,Restoration,language_group,Latin only,42,0,0,0.0000,102,15,0,14.7059
+tp_restoration_claim,Restoration,language_group,Other language combinations,14,0,0,0.0000,114,7,0,6.1404
+tp_restoration_claim,Restoration,period,1600–1649,18,0,0,0.0000,63,7,0,11.1111
+tp_restoration_claim,Restoration,period,1650–1705,35,0,0,0.0000,66,5,0,7.5758
+tp_restoration_claim,Restoration,period,Before 1600,3,0,0,0.0000,87,10,0,11.4943
+tp_philological_method,Philological method,language_group,Latin only,42,3,0,7.1429,102,8,1,7.8431
+tp_philological_method,Philological method,language_group,Other language combinations,14,0,0,0.0000,114,1,1,0.8772
+tp_philological_method,Philological method,period,1600–1649,18,2,0,11.1111,63,0,1,0.0000
+tp_philological_method,Philological method,period,1650–1705,35,1,0,2.8571,66,0,0,0.0000
+tp_philological_method,Philological method,period,Before 1600,3,0,0,0.0000,87,9,1,10.3448
+tp_symbolic_method,Symbolic or algebraic method,language_group,Latin only,42,0,0,0.0000,102,0,0,0.0000
+tp_symbolic_method,Symbolic or algebraic method,language_group,Other language combinations,14,0,0,0.0000,114,11,0,9.6491
+tp_symbolic_method,Symbolic or algebraic method,period,1600–1649,18,0,0,0.0000,63,6,0,9.5238
+tp_symbolic_method,Symbolic or algebraic method,period,1650–1705,35,0,0,0.0000,66,5,0,7.5758
+tp_symbolic_method,Symbolic or algebraic method,period,Before 1600,3,0,0,0.0000,87,0,0,0.0000

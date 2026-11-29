@@ -1,0 +1,49 @@
+RESULT: NO STATISTICAL SUPPORT FROM EXACT YEAR-CITY MATCHING
+
+Population: active Elements only, following the preceding conversation.
+Eight exact year-city strata, 18 assessed items, nine per language group.
+Latin is marked in 4/9 (44.4%); vernacular in 3/9 (33.3%).
+
+Exact stratified conditional test, alternative Latin > vernacular:
+one-sided p=7/12=0.5833333.
+Two-sided probability-ordering p=1.0000000.
+Conditional common odds-ratio MLE=1.618034.
+Exact equal-tailed 95% CI=[0.0811082,98.29554].
+Mantel-Haenszel common odds-ratio estimate=1.666667 (different estimator).
+
+Matched tables (marked / total):
+Paris 1566: Latin 0/1, vernacular 0/2.
+Paris 1598: Latin 0/1, vernacular 0/1.
+Pesaro 1619: Latin 0/1, vernacular 0/1.
+Paris 1643: Latin 1/1, vernacular 1/1.
+Paris 1644: Latin 1/2, vernacular 0/1.
+Paris 1654: Latin 1/1, vernacular 1/1.
+London 1685: Latin 0/1, vernacular 1/1.
+Amsterdam 1701: Latin 1/1, vernacular 0/1.
+
+Only Paris 1644, London 1685 and Amsterdam 1701 are informative for the
+conditional association. In the other five strata, every item has the same
+marking outcome, so their conditional Latin-positive count is fixed.
+The three informative groups comprise seven items. There are not 18
+independent matched pairs, nor an informative sample of all 249 eligible
+assessed items. Unequal group sizes remain intact.
+
+The full assessed language-eligible corpus has 42/144 (29.2%) marked Latin
+and 14/105 (13.3%) marked vernacular items; 23 other assessed language
+combinations are outside this dichotomy. That broad descriptive difference
+does not establish that Latin is more likely to display Jesuit marking among
+items from the same city in the same year. The exact matched analysis is much
+too sparse to estimate that contrast precisely. It does not show equivalence,
+nor disprove a Latin association; it fails to provide statistical support.
+
+Suggested wording:
+In an exact year-and-city-matched subset of Elements editions, explicit Jesuit
+affiliation appeared on four of nine Latin title pages and three of nine
+vernacular title pages. An exact stratified conditional test did not support
+a higher rate in Latin (one-sided p=0.583). Only three of eight matched strata
+were informative about the language association, leaving the estimate highly
+imprecise (conditional odds ratio 1.62; exact 95% CI 0.08–98.30).
+
+This is suggested manuscript wording only. No manuscript edit or release
+promotion has been made. See METHODS.txt for the matching rules, statistical
+model and limitations, and matched_strata.csv for item-level traceability.

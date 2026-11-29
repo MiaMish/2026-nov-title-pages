@@ -1,0 +1,24 @@
+{
+  "inputs_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "c4d0f2098e24d91c26cb8140e0c1cd7d5f0ad454d5c2a8183673ef59e49a28d9",
+    "dataset/data/item_places.csv": "4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
+    "dataset/data/places.csv": "b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b",
+    "research/data/adapter-geography/scheme.json": "dc4727973506579ffd31d930d5c9110dbeda8cc6e522afbe3a31a961949c701c",
+    "dataset/data/persons.csv": "0c3d50bdaf94db03c1602377b3f65666a38fb1bc921955b11f28774749ab3777",
+    "dataset/data/item_persons.csv": "15e2172c85f17a9e921082e13a96e69b1436ba6461050bc6d85bbde90934413e"
+  },
+  "active_items": 775,
+  "decisions": {
+    "no": 672,
+    "yes": 90,
+    "unassessed": 13
+  },
+  "exploratory_tests_ge_10": 419,
+  "unmapped_items": [
+    "DA54XK",
+    "bib-155"
+  ]
+}

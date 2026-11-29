@@ -1,0 +1,73 @@
+EDITORIAL PRACTICES ON JESUIT-MARKED ELEMENTS TITLE PAGES
+
+The 56 marked title pages most often advertise selection/extraction and
+additions/supplementation (30 each, 53.6%). Commentary/explanation and
+correction/revision follow (23 each, 41.1%), then demonstrations/proofs
+(18, 32.1%), brevity (8, 14.3%), translation (6, 10.7%), and philological
+method (3, 5.4%). No marked page is positive for restoration or symbolic/
+algebraic method. Uncertainties: selection 1, translation 2, commentary 2,
+demonstration 1; none in the remaining categories. Categories overlap: 15/56
+are positive for both selection and additions.
+
+Against 216 assessed Elements pages without explicit Jesuit marking, the
+largest differences in percentage points are translation -35.6, correction
++14.2, additions +12.8, restoration -10.2 and selection +10.1. Commentary
+is +6.8; brevity -7.5; symbolic/algebraic method -5.1. Demonstrations (+2.5)
+and philological method (+1.2) are close to the unmarked rates. Frequent proof
+advertising is not particularly distinctive to marked pages in these data.
+
+Composition matters. Latin-only items comprise 42/56 (75.0%) of marked pages,
+compared with 102/216 (47.2%) of unmarked pages. Items from 1650–1705 comprise
+35/56 (62.5%) vs 66/216 (30.6%). Differences cannot simply be attributed to
+Jesuit affiliation as an independent explanatory factor.
+
+The selection/addition association reverses across broad language groups:
+Latin-only selection 27/42 (64.3%) marked vs 31/102 (30.4%) unmarked;
+Latin-only additions 28/42 (66.7%) vs 39/102 (38.2%).
+Other language combinations: selection 3/14 (21.4%) vs 63/114 (55.3%);
+additions 2/14 (14.3%) vs 49/114 (43.0%). These small heterogeneous non-Latin
+groups prevent claiming a universal Jesuit-marked style. Limited numbered
+Euclidean book coverage qualifies as selection; selection need not establish
+shortened propositions or pedagogical abridgment.
+
+Translation is lower even within the broad language groups: 0/42 vs 29/102
+among Latin-only items; 6/14 vs 71/114 elsewhere. The six positives are
+Brussels_1689 and five English Dechales-associated items: London_1685a,
+London_1696, London_1703, Oxford_1685, Oxford_London_1700. Thus the positive
+translation cases are themselves highly concentrated in an edition family.
+The two uncertain translations (Bologna_1629 and Ingolstadt_1617) use ambiguous
+interpretatio wording, not an unequivocal language-transfer claim. A no here
+does not mean the book was never translated; it means no explicit qualifying
+translation claim was found on the selected title leaf.
+
+Correction is higher in both broad language strata: Latin 16/42 (38.1%) vs
+27/102 (26.5%); other combinations 7/14 (50.0%) vs 31/114 (27.2%). Its period
+pattern is less uniform: 1600–1649 is almost equal, 7/18 (38.9%) vs 24/63
+(38.1%); the later period is 15/35 (42.9%) vs 18/66 (27.3%).
+
+All 22 restoration positives belong to unmarked pages. This absence is not
+solely an early/late composition effect: in 1650–1705 it remains 0/35 marked
+vs 5/66 unmarked. All 11 symbolic/algebraic positives are also unmarked, but
+these are sparse categories, not proof that marked books lacked textual
+restoration, symbols or algebraic content in their actual contents.
+
+The three marked philological-method cases represent two explicit procedures:
+Cologne_1607 and Cologne_1627 advertise collation against Clavius's and others'
+exemplars; Lyon_1690 advertises enlargement and emendation using the author's
+manuscripts. Those evidence-backed procedures coexist with zero positive
+restoration claims: the categories measure different advertised claims.
+
+Suggested manuscript wording:
+Among the 56 Elements title pages explicitly identifying a Jesuit affiliation,
+selection or extraction and additions or supplementation were the most frequent
+advertised interventions (53.6% each), followed by commentary or explanation
+and correction or revision (41.1% each). Relative to assessed pages without
+Jesuit marking, this group advertised translation much less frequently and
+correction more frequently, while the frequency of advertised demonstrations
+was similar. The higher selection and supplementation rates were concentrated
+in Latin-language items and should not be generalized to every language group.
+These patterns describe title-page presentation, with reprints counted
+separately, rather than establishing distinct Jesuit authorship or teaching use.
+
+The manuscript text above is a research suggestion, not an applied manuscript
+edit or an author-approved interpretation. No release promotion is performed.

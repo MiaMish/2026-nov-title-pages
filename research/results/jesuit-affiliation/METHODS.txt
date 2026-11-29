@@ -1,0 +1,80 @@
+CURRENT JESUIT AFFILIATION: EXPLORATORY ANALYSIS, 26 NOVEMBER 2026
+
+Rebuild: python3 research/scripts/analyze_current_jesuit_affiliation.py
+Dependencies: Python 3, SciPy, Matplotlib.
+
+Population and measure
+775 active items selected by in_comparison_1482_1705=yes: 278 Elements,
+497 other mathematical books. Fixed 30 temporary holds are excluded; retained
+reprints remain separate counted items. No historical representative filtering.
+tp_jesuit_affiliation is an existing title-leaf presence measure for explicit
+Society of Jesus identification, including contributors, source authors and
+interlocutors; it is not Jesuit authorship, institutional use or readership.
+There is no new classification or title reading in this analysis.
+
+56 yes / 216 no / 6 unassessed Elements; 34 yes / 456 no / 7 unassessed other
+mathematics. Percentages use yes/(yes+no): 56/272=20.6%, 34/490=6.9%,
+90/762=11.8% combined. No uncertain decisions. Missing category rows are
+unassessed, not no. Unassessed items remain in total counts.
+
+Inputs and traceability
+Current release CSVs (items, annotations, item_places, places, persons,
+item_persons), existing semantic_review.json, the fixed temporary-hold list,
+and the adapter-geography scheme. Input SHA-256 hashes in provenance.json.
+The item inventory joins existing annotations to current bibliographic metadata;
+it does not substitute live metadata into any frozen historical research matrix.
+Evidence wording and source references are copied from existing review records.
+positive_adapters.csv copies recorded adapter associations; joint credits overlap
+and are not independent authorship counts or new identity disambiguation.
+
+Grouping
+Languages are the metadata languages field, normalized alphabetically into
+exclusive combinations, not the separately established language of each Jesuit
+phrase. Latin means Latin-only; Greek, Latin and French, Latin remain separate.
+Years use year_start; all active item dates have identical year_start/year_end.
+Decades are floor(year/10)*10; the final decade includes only 1700–1705.
+Broad periods are before 1550, 1550–1599, 1600–1649 and 1650–1705.
+
+Printing cities use normalized release place IDs. Multiple printing places are
+kept as exclusive combinations (e.g. London; Oxford), not duplicated into each
+city. City-only Paris therefore excludes Paris coimprints. Region combinations
+are likewise exclusive; multiple cities within one region count once there.
+
+Regions are broad analytical study groups, neither modern countries nor dated
+sovereignties. The existing 56-place Elements map is preserved. This explicitly
+requested research analysis extends those conventions to named other-mathematics
+centres only in its own region_mapping.csv, with source labels. Scotland is
+separate from England. Annecy and Freiburg remain unmapped rather than resolving
+their regional ambiguity here; two other items have no printing place. There are
+two assessed France/Low Countries coimprints, retained as a separate region row.
+These exploratory additional assignments have not been promoted to the release.
+
+Exploration and limits
+all_groups.csv includes singles, meaningful pairs of language/time/place and
+decade-place-language triples for each corpus and both combined. period+decade
+and city+region are omitted as redundant scans. Cells overlap across scans.
+For cells with >=10 assessed items, two-sided Fisher exact tests compare the
+cell with the remainder of its own corpus scope; BH adjustment pools all 419
+eligible cells. Smaller cells retain raw p-values but are not discoveries;
+their bh_q is the non-discovery sentinel 1. exploratory_flags.csv is only a
+screening aid. Sparse cells, dependence among scans and especially repeated
+adapter/edition families prevent interpreting these as independent historical
+trials. The main findings are descriptive corpus counts, not causal language,
+religion, regional or time effects. Temporal comparisons within broad periods
+provide a limited composition check, not a fitted adjustment for all variables.
+This is a selected corpus, not a census of all early modern mathematical print.
+
+Outputs and repository boundary
+CSV tables include all cells and their assessed/unassessed denominators, and the
+complete 775-item inventory enables checking positive and negative patterns.
+The PNG/SVG figure shows descriptive language and decade rates without sampling
+confidence intervals. Spanish and some Elements language/decade groups are small.
+No release, classification, source witness, frozen population or manuscript is
+changed. This analysis is a research result pending author interpretation and
+any explicit future release promotion.
+
+Validation
+The base-key checker verifies retained historical populations. The release
+boundary checker reports existing differences from the 23 November baseline;
+that baseline is not reset or treated as author acknowledgement. Input hashes
+are checked after this work to confirm no release input changed during analysis.

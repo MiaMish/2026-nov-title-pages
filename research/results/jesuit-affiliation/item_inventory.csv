@@ -1,0 +1,781 @@
+item_id,corpus,year,decade,period,language,city,region,value,evidence,source_reference
+0CKY65,other mathematical book,1557,1550s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/0CKY65/decisions/jesuit_affiliation
+0NKS71,other mathematical book,1568,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/0NKS71/decisions/jesuit_affiliation
+10AUQ5,other mathematical book,1509,1500s,Before 1550,"French, Latin",Toul,France,no,,scripts/inputs/semantic_review.json#/items/10AUQ5/decisions/jesuit_affiliation
+136K7I,other mathematical book,1629,1620s,1600–1649,French,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/136K7I/decisions/jesuit_affiliation
+144JC3,other mathematical book,1586,1580s,1550–1599,Italian,Ferrara,Italy,no,,scripts/inputs/semantic_review.json#/items/144JC3/decisions/jesuit_affiliation
+1496,other mathematical book,1496,1490s,Before 1550,Latin,Unknown,Unknown,no,,scripts/inputs/semantic_review.json#/items/1496/decisions/jesuit_affiliation
+22INUJ,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/22INUJ/decisions/jesuit_affiliation
+2BRI1Z,other mathematical book,1598,1590s,1550–1599,English,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/2BRI1Z/decisions/jesuit_affiliation
+2I9HSY,other mathematical book,1560,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/2I9HSY/decisions/jesuit_affiliation
+35H84Y,other mathematical book,1642,1640s,1600–1649,Latin,Bologna,Italy,yes,E SOC. IESV,scripts/inputs/semantic_review.json#/items/35H84Y/decisions/jesuit_affiliation
+3WRC2Y,other mathematical book,1649,1640s,1600–1649,French,Paris,France,yes,la Compagnie de IESVS.,scripts/inputs/semantic_review.json#/items/3WRC2Y/decisions/jesuit_affiliation
+3WV6N7,other mathematical book,1642,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/3WV6N7/decisions/jesuit_affiliation
+4C287U,other mathematical book,1626,1620s,1600–1649,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/4C287U/decisions/jesuit_affiliation
+4ZSED7,other mathematical book,1589,1580s,1550–1599,Latin,Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/4ZSED7/decisions/jesuit_affiliation
+5J1UUA,other mathematical book,1573,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/5J1UUA/decisions/jesuit_affiliation
+5KCP5R,other mathematical book,1553,1550s,1550–1599,Dutch,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/5KCP5R/decisions/jesuit_affiliation
+5V691B,other mathematical book,1583,1580s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/5V691B/decisions/jesuit_affiliation
+5YK5ZF,other mathematical book,1648,1640s,1600–1649,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/5YK5ZF/decisions/jesuit_affiliation
+5ZF83O,other mathematical book,1627,1620s,1600–1649,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/5ZF83O/decisions/jesuit_affiliation
+612FNN,other mathematical book,1583,1580s,1550–1599,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/612FNN/decisions/jesuit_affiliation
+66HH5T,other mathematical book,1640,1640s,1600–1649,French,Paris,France,unassessed,,
+6AMYTJ,other mathematical book,1557,1550s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/6AMYTJ/decisions/jesuit_affiliation
+6MOFBH,other mathematical book,1671,1670s,1650–1705,Latin,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/6MOFBH/decisions/jesuit_affiliation
+6PMNRZ,other mathematical book,1526,1520s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/6PMNRZ/decisions/jesuit_affiliation
+6X6R6Y,other mathematical book,1547,1540s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/6X6R6Y/decisions/jesuit_affiliation
+70Q8M8,Elements,1495,1490s,Before 1550,Latin,Paris,France,unassessed,,
+77RUJE,other mathematical book,1614,1610s,1600–1649,Latin,The Hague,Low Countries,unassessed,,
+8DP4C1,Elements,1613,1610s,1600–1649,Italian,Bologna,Italy,unassessed,,
+93LJS8,other mathematical book,1625,1620s,1600–1649,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/93LJS8/decisions/jesuit_affiliation
+93PZQ5,other mathematical book,1505,1500s,Before 1550,"French, Latin",Toul,France,no,,scripts/inputs/semantic_review.json#/items/93PZQ5/decisions/jesuit_affiliation
+99CARP,other mathematical book,1646,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/99CARP/decisions/jesuit_affiliation
+9D1KT8,other mathematical book,1682,1680s,1650–1705,Italian,Siena,Italy,no,,scripts/inputs/semantic_review.json#/items/9D1KT8/decisions/jesuit_affiliation
+9TXK4F,other mathematical book,1612,1610s,1600–1649,French,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/9TXK4F/decisions/jesuit_affiliation
+AVXGNJ,other mathematical book,1633,1630s,1600–1649,German,Ulm,German lands,no,,scripts/inputs/semantic_review.json#/items/AVXGNJ/decisions/jesuit_affiliation
+AWKSO4,other mathematical book,1642,1640s,1600–1649,French,Paris,France,yes,Religieux de la Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/AWKSO4/decisions/jesuit_affiliation
+Alcala_1637,Elements,1637,1630s,1600–1649,Spanish,Alcala,Iberia,no,,scripts/inputs/semantic_review.json#/items/Alcala_1637/decisions/jesuit_affiliation
+Amsterdam_1616,Elements,1616,1610s,1600–1649,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1616/decisions/jesuit_affiliation
+Amsterdam_1618,Elements,1618,1610s,1600–1649,German,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1618/decisions/jesuit_affiliation
+Amsterdam_1626,Elements,1626,1620s,1600–1649,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1626/decisions/jesuit_affiliation
+Amsterdam_1634,Elements,1634,1630s,1600–1649,"German, Latin",Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1634/decisions/jesuit_affiliation
+Amsterdam_1652,Elements,1652,1650s,1650–1705,Latin,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1652/decisions/jesuit_affiliation
+Amsterdam_1660,Elements,1660,1660s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1660/decisions/jesuit_affiliation
+Amsterdam_1660a,other mathematical book,1660,1660s,1650–1705,Latin,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1660a/decisions/jesuit_affiliation
+Amsterdam_1662,Elements,1662,1660s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1662/decisions/jesuit_affiliation
+Amsterdam_1672,other mathematical book,1672,1670s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1672/decisions/jesuit_affiliation
+Amsterdam_1683,Elements,1683,1680s,1650–1705,Latin,Amsterdam,Low Countries,yes,SOC. JESU,scripts/inputs/semantic_review.json#/items/Amsterdam_1683/decisions/jesuit_affiliation
+Amsterdam_1695,Elements,1695,1690s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1695/decisions/jesuit_affiliation
+Amsterdam_1697,Elements,1697,1690s,1650–1705,French,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1697/decisions/jesuit_affiliation
+Amsterdam_1700,Elements,1700,1700s,1650–1705,French,Amsterdam,Low Countries,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Amsterdam_1700/decisions/jesuit_affiliation
+Amsterdam_1700b,Elements,1700,1700s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1700b/decisions/jesuit_affiliation
+Amsterdam_1701,Elements,1701,1700s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1701/decisions/jesuit_affiliation
+Amsterdam_1701b,Elements,1701,1700s,1650–1705,Latin,Amsterdam,Low Countries,yes,SOC. JESU,scripts/inputs/semantic_review.json#/items/Amsterdam_1701b/decisions/jesuit_affiliation
+Amsterdam_1702,Elements,1702,1700s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Amsterdam_1702/decisions/jesuit_affiliation
+Ansbach_1610,Elements,1610,1610s,1600–1649,"German, Latin",Ansbach,German lands,no,,scripts/inputs/semantic_review.json#/items/Ansbach_1610/decisions/jesuit_affiliation
+Antwerp_1645,Elements,1645,1640s,1600–1649,Latin,Antwerp,Low Countries,yes,E Societate IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1645/decisions/jesuit_affiliation
+Antwerp_1654,Elements,1654,1650s,1650–1705,Latin,Antwerp,Low Countries,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1654/decisions/jesuit_affiliation
+Antwerp_1665,Elements,1665,1660s,1650–1705,Latin,Antwerp,Low Countries,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1665/decisions/jesuit_affiliation
+Antwerp_1672,Elements,1672,1670s,1650–1705,Latin,Antwerp,Low Countries,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Antwerp_1672/decisions/jesuit_affiliation
+Arnhem_1603,Elements,1603,1600s,1600–1649,Latin,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Arnhem_1603/decisions/jesuit_affiliation
+Arnhem_1605,Elements,1605,1600s,1600–1649,Latin,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Arnhem_1605/decisions/jesuit_affiliation
+Arnhem_1605a,Elements,1605,1600s,1600–1649,Latin,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Arnhem_1605a/decisions/jesuit_affiliation
+Arnhem_1620,other mathematical book,1620,1620s,1600–1649,Latin,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Arnhem_1620/decisions/jesuit_affiliation
+Augsburg_1555,Elements,1555,1550s,1550–1599,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/Augsburg_1555/decisions/jesuit_affiliation
+B80KIT,other mathematical book,1653,1650s,1650–1705,Italian,Bologna,Italy,yes,Della Compagnia di Giesù,scripts/inputs/semantic_review.json#/items/B80KIT/decisions/jesuit_affiliation
+B9OW5O,other mathematical book,1583,1580s,1550–1599,German,Vienna,German lands,no,,scripts/inputs/semantic_review.json#/items/B9OW5O/decisions/jesuit_affiliation
+BCYM68,other mathematical book,1638,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/BCYM68/decisions/jesuit_affiliation
+BFI81M,other mathematical book,1629,1620s,1600–1649,Italian,Padua,Italy,no,,scripts/inputs/semantic_review.json#/items/BFI81M/decisions/jesuit_affiliation
+BKH4JK,other mathematical book,1656,1650s,1650–1705,Latin,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/BKH4JK/decisions/jesuit_affiliation
+Bamberg_1677,Elements,1677,1670s,1650–1705,Latin,Bamberg,German lands,yes,E SOCIETATE JESU,scripts/inputs/semantic_review.json#/items/Bamberg_1677/decisions/jesuit_affiliation
+Basel_1533,Elements,1533,1530s,Before 1550,"Greek, Latin",Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1533/decisions/jesuit_affiliation
+Basel_1537,Elements,1537,1530s,Before 1550,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1537/decisions/jesuit_affiliation
+Basel_1546,Elements,1546,1540s,Before 1550,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1546/decisions/jesuit_affiliation
+Basel_1546a,Elements,1546,1540s,Before 1550,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1546a/decisions/jesuit_affiliation
+Basel_1546b,other mathematical book,1546,1540s,Before 1550,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1546b/decisions/jesuit_affiliation
+Basel_1550,Elements,1550,1550s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1550/decisions/jesuit_affiliation
+Basel_1558,Elements,1558,1550s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1558/decisions/jesuit_affiliation
+Basel_1562,Elements,1562,1560s,1550–1599,German,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1562/decisions/jesuit_affiliation
+Basel_1570,Elements,1570,1570s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Basel_1570/decisions/jesuit_affiliation
+Beaulieu-1,other mathematical book,1676,1670s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Beaulieu-1/decisions/jesuit_affiliation
+Bologna_1620,other mathematical book,1620,1620s,1600–1649,Italian,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1620/decisions/jesuit_affiliation
+Bologna_1629,Elements,1629,1620s,1600–1649,Latin,Bologna,Italy,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Bologna_1629/decisions/jesuit_affiliation
+Bologna_1629a,other mathematical book,1629,1620s,1600–1649,Latin,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1629a/decisions/jesuit_affiliation
+Bologna_1651,Elements,1651,1650s,1650–1705,Italian,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1651/decisions/jesuit_affiliation
+Bologna_1651a,Elements,1651,1650s,1650–1705,Italian,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1651a/decisions/jesuit_affiliation
+Bologna_1663,other mathematical book,1663,1660s,1650–1705,Italian,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1663/decisions/jesuit_affiliation
+Bologna_1684,Elements,1684,1680s,1650–1705,Latin,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1684/decisions/jesuit_affiliation
+Bologna_1686,Elements,1686,1680s,1650–1705,Italian,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1686/decisions/jesuit_affiliation
+Bologna_1693,other mathematical book,1693,1690s,1650–1705,Latin,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/Bologna_1693/decisions/jesuit_affiliation
+Brussels_1688,Elements,1688,1680s,1650–1705,Spanish,Brussels,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Brussels_1688/decisions/jesuit_affiliation
+Brussels_1689,Elements,1689,1680s,1650–1705,Spanish,Brussels,Low Countries,yes,COMPAñIA DE JESVS,scripts/inputs/semantic_review.json#/items/Brussels_1689/decisions/jesuit_affiliation
+Brussels_1701,Elements,1701,1700s,1650–1705,Spanish,Brussels,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Brussels_1701/decisions/jesuit_affiliation
+C8SLYQ,other mathematical book,1531,1530s,Before 1550,German,Simmern,German lands,no,,scripts/inputs/semantic_review.json#/items/C8SLYQ/decisions/jesuit_affiliation
+CG8KPH,other mathematical book,1648,1640s,1600–1649,French,La Flèche,France,no,,scripts/inputs/semantic_review.json#/items/CG8KPH/decisions/jesuit_affiliation
+CYFAY3,other mathematical book,1504,1500s,Before 1550,Latin,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/CYFAY3/decisions/jesuit_affiliation
+Cambridge_1655,Elements,1655,1650s,1650–1705,Latin,Cambridge,England,no,,scripts/inputs/semantic_review.json#/items/Cambridge_1655/decisions/jesuit_affiliation
+Cambridge_1657,Elements,1657,1650s,1650–1705,Latin,Cambridge,England,no,,scripts/inputs/semantic_review.json#/items/Cambridge_1657/decisions/jesuit_affiliation
+Cambridge_1665,Elements,1665,1660s,1650–1705,Latin,Cambridge,England,yes,P. GEORG. FOURNIER è societate JESU,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/jesuit_affiliation
+Cambridge_1703,Elements,1703,1700s,1650–1705,Latin,Cambridge,England,yes,SOC. JESU,scripts/inputs/semantic_review.json#/items/Cambridge_1703/decisions/jesuit_affiliation
+Cologne_1556,Elements,1556,1550s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1556/decisions/jesuit_affiliation
+Cologne_1564,Elements,1564,1560s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1564/decisions/jesuit_affiliation
+Cologne_1580,Elements,1580,1580s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1580/decisions/jesuit_affiliation
+Cologne_1587,Elements,1587,1580s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1587/decisions/jesuit_affiliation
+Cologne_1591,Elements,1591,1590s,1550–1599,Latin,Cologne,German lands,yes,è Societate IESV,scripts/inputs/semantic_review.json#/items/Cologne_1591/decisions/jesuit_affiliation
+Cologne_1600,Elements,1600,1600s,1600–1649,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1600/decisions/jesuit_affiliation
+Cologne_1602,Elements,1602,1600s,1600–1649,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1602/decisions/jesuit_affiliation
+Cologne_1607,Elements,1607,1600s,1600–1649,Latin,Cologne,German lands,yes,è Societ. IESV,scripts/inputs/semantic_review.json#/items/Cologne_1607/decisions/jesuit_affiliation
+Cologne_1607a,Elements,1607,1600s,1600–1649,Latin,Cologne,German lands,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Cologne_1607a/decisions/jesuit_affiliation
+Cologne_1612,Elements,1612,1610s,1600–1649,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/Cologne_1612/decisions/jesuit_affiliation
+Cologne_1627,Elements,1627,1620s,1600–1649,Latin,Cologne,German lands,yes,è Societ. IESV,scripts/inputs/semantic_review.json#/items/Cologne_1627/decisions/jesuit_affiliation
+D40ZCO,other mathematical book,1628,1620s,1600–1649,German,Jena,German lands,no,,scripts/inputs/semantic_review.json#/items/D40ZCO/decisions/jesuit_affiliation
+DA54XK,other mathematical book,1644,1640s,1600–1649,French,Annecy,Unmapped,no,,scripts/inputs/semantic_review.json#/items/DA54XK/decisions/jesuit_affiliation
+DDUZGF,other mathematical book,1488,1480s,Before 1550,Latin,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/DDUZGF/decisions/jesuit_affiliation
+DMOHT7,other mathematical book,1647,1640s,1600–1649,French,Paris,France,yes,de la Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/DMOHT7/decisions/jesuit_affiliation
+Douai_1620,Elements,1620,1620s,1600–1649,Latin,Douai,Low Countries,yes,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1620/decisions/jesuit_affiliation
+Douai_1625,Elements,1625,1620s,1600–1649,Latin,Douai,Low Countries,yes,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1625/decisions/jesuit_affiliation
+Douai_1633,Elements,1633,1630s,1600–1649,Latin,Douai,Low Countries,yes,è Societate IESV,scripts/inputs/semantic_review.json#/items/Douai_1633/decisions/jesuit_affiliation
+E4JQEB,other mathematical book,1570,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/E4JQEB/decisions/jesuit_affiliation
+E7J0Y4,other mathematical book,1556,1550s,1550–1599,French,Paris,France,unassessed,,
+E8K2CK,other mathematical book,1659,1650s,1650–1705,Latin,Bologna,Italy,no,,scripts/inputs/semantic_review.json#/items/E8K2CK/decisions/jesuit_affiliation
+EFXRG3,other mathematical book,1631,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/EFXRG3/decisions/jesuit_affiliation
+EJGRZN,other mathematical book,1671,1670s,1650–1705,French,Paris,France,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/EJGRZN/decisions/jesuit_affiliation
+EN496R,other mathematical book,1617,1610s,1600–1649,French,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/EN496R/decisions/jesuit_affiliation
+EW54CX,other mathematical book,1599,1590s,1550–1599,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/EW54CX/decisions/jesuit_affiliation
+Ferrara_1587,other mathematical book,1587,1580s,1550–1599,Italian,Ferrara,Italy,no,,scripts/inputs/semantic_review.json#/items/Ferrara_1587/decisions/jesuit_affiliation
+Ferrara_1628,Elements,1628,1620s,1600–1649,Latin,Ferrara,Italy,no,,scripts/inputs/semantic_review.json#/items/Ferrara_1628/decisions/jesuit_affiliation
+Florence_1573,Elements,1573,1570s,1550–1599,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/Florence_1573/decisions/jesuit_affiliation
+Florence_1674,other mathematical book,1674,1670s,1650–1705,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/Florence_1674/decisions/jesuit_affiliation
+Florence_1690,Elements,1690,1690s,1650–1705,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/Florence_1690/decisions/jesuit_affiliation
+Frankfurt_1506,Elements,1506,1500s,Before 1550,Latin,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/Frankfurt_1506/decisions/jesuit_affiliation
+Frankfurt_1607,Elements,1607,1600s,1600–1649,Latin,Frankfurt,German lands,yes,è Societate IESV,scripts/inputs/semantic_review.json#/items/Frankfurt_1607/decisions/jesuit_affiliation
+Frankfurt_1654,Elements,1654,1650s,1650–1705,Latin,Frankfurt,German lands,yes,è Societate JESU,scripts/inputs/semantic_review.json#/items/Frankfurt_1654/decisions/jesuit_affiliation
+Frankfurt_1674,Elements,1674,1670s,1650–1705,Latin,Frankfurt,German lands,yes,E SOCIET. JESU,scripts/inputs/semantic_review.json#/items/Frankfurt_1674/decisions/jesuit_affiliation
+G2T7OK,other mathematical book,1625,1620s,1600–1649,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/G2T7OK/decisions/jesuit_affiliation
+G5IUDY,other mathematical book,1623,1620s,1600–1649,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/G5IUDY/decisions/jesuit_affiliation
+GD0NV0,other mathematical book,1631,1630s,1600–1649,Latin,Rome,Italy,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/jesuit_affiliation
+GDC2CP,other mathematical book,1615,1610s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/GDC2CP/decisions/jesuit_affiliation
+GDIHEX,other mathematical book,1638,1630s,1600–1649,Italian,Ravenna,Italy,no,,scripts/inputs/semantic_review.json#/items/GDIHEX/decisions/jesuit_affiliation
+GGD02E,other mathematical book,1596,1590s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/GGD02E/decisions/jesuit_affiliation
+GY5QLD,Elements,1537,1530s,Before 1550,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/GY5QLD/decisions/jesuit_affiliation
+Geneva_1610,Elements,1610,1610s,1600–1649,Latin,Geneva,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Geneva_1610/decisions/jesuit_affiliation
+Geneva_1611,Elements,1611,1610s,1600–1649,French,Geneva,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Geneva_1611/decisions/jesuit_affiliation
+Geneva_1628,Elements,1628,1620s,1600–1649,French,Geneva,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Geneva_1628/decisions/jesuit_affiliation
+Graz_1636,Elements,1636,1630s,1600–1649,Latin,Graz,German lands,yes,è SOCIETATE JESU,scripts/inputs/semantic_review.json#/items/Graz_1636/decisions/jesuit_affiliation
+HFRLRC,other mathematical book,1622,1620s,1600–1649,Dutch,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/HFRLRC/decisions/jesuit_affiliation
+Hamburg_1633,Elements,1633,1630s,1600–1649,Dutch,Hamburg,German lands,no,,scripts/inputs/semantic_review.json#/items/Hamburg_1633/decisions/jesuit_affiliation
+Hamburg_1638,Elements,1638,1630s,1600–1649,Dutch,Hamburg,German lands,no,,scripts/inputs/semantic_review.json#/items/Hamburg_1638/decisions/jesuit_affiliation
+Hardy-1,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Hardy-1/decisions/jesuit_affiliation
+Hardy-2,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Hardy-2/decisions/jesuit_affiliation
+I9PE2Y,other mathematical book,1609,1600s,1600–1649,Latin,Heidelberg,German lands,no,,scripts/inputs/semantic_review.json#/items/I9PE2Y/decisions/jesuit_affiliation
+IC4Y79,Elements,1501,1500s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/IC4Y79/decisions/jesuit_affiliation
+Ingolstadt_1617,Elements,1617,1610s,1600–1649,Latin,Ingolstadt,German lands,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/Ingolstadt_1617/decisions/jesuit_affiliation
+Innsbruck_1634,other mathematical book,1634,1630s,1600–1649,Latin,Innsbruck,German lands,yes,ANDREAS ARZET S. I.,scripts/inputs/semantic_review.json#/items/Innsbruck_1634/decisions/jesuit_affiliation
+JT4H92,other mathematical book,1611,1610s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/JT4H92/decisions/jesuit_affiliation
+JTZKPV,Elements,1532,1530s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/JTZKPV/decisions/jesuit_affiliation
+JXC181,other mathematical book,1568,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/JXC181/decisions/jesuit_affiliation
+JZ3MT9,other mathematical book,1593,1590s,1550–1599,Latin,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/JZ3MT9/decisions/jesuit_affiliation
+K7DERJ,other mathematical book,1567,1560s,1550–1599,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/K7DERJ/decisions/jesuit_affiliation
+KLSGAN,other mathematical book,1610,1610s,1600–1649,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/KLSGAN/decisions/jesuit_affiliation
+Kiel_Hamburg_and_Leipzig_1697,Elements,1697,1690s,1650–1705,German,Hamburg; Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/Kiel_Hamburg_and_Leipzig_1697/decisions/jesuit_affiliation
+Kiel_and_Leipzig_1699,Elements,1699,1690s,1650–1705,German,Kiel; Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/Kiel_and_Leipzig_1699/decisions/jesuit_affiliation
+L3XLGB,other mathematical book,1564,1560s,1550–1599,French,Poitiers,France,no,,scripts/inputs/semantic_review.json#/items/L3XLGB/decisions/jesuit_affiliation
+LQNZBJ,other mathematical book,1572,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/LQNZBJ/decisions/jesuit_affiliation
+Lausanne_1683,Elements,1683,1680s,1650–1705,French,Lausanne,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/Lausanne_1683/decisions/jesuit_affiliation
+Le_Mans_1663,Elements,1663,1660s,1650–1705,French,Le Mans,France,no,,scripts/inputs/semantic_review.json#/items/Le_Mans_1663/decisions/jesuit_affiliation
+Leiden_1599,Elements,1599,1590s,1550–1599,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1599/decisions/jesuit_affiliation
+Leiden_1606,Elements,1606,1600s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1606/decisions/jesuit_affiliation
+Leiden_1607,Elements,1607,1600s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1607/decisions/jesuit_affiliation
+Leiden_1615,other mathematical book,1615,1610s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1615/decisions/jesuit_affiliation
+Leiden_1617,Elements,1617,1610s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1617/decisions/jesuit_affiliation
+Leiden_1691,Elements,1691,1690s,1650–1705,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1691/decisions/jesuit_affiliation
+Leiden_1692,Elements,1692,1690s,1650–1705,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_1692/decisions/jesuit_affiliation
+Leiden_and_Amsterdam_1673,Elements,1673,1670s,1650–1705,Latin,Amsterdam; Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Leiden_and_Amsterdam_1673/decisions/jesuit_affiliation
+Leipzig_1549,Elements,1549,1540s,Before 1550,Latin,Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/Leipzig_1549/decisions/jesuit_affiliation
+Leipzig_1577,Elements,1577,1570s,1550–1599,Latin,Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/Leipzig_1577/decisions/jesuit_affiliation
+London_1570,Elements,1570,1570s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1570/decisions/jesuit_affiliation
+London_1620,Elements,1620,1620s,1600–1649,"Greek, Latin",London,England,no,,scripts/inputs/semantic_review.json#/items/London_1620/decisions/jesuit_affiliation
+London_1651,Elements,1651,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1651/decisions/jesuit_affiliation
+London_1654,Elements,1654,1650s,1650–1705,Latin,London,England,yes,è societate JESU,scripts/inputs/semantic_review.json#/items/London_1654/decisions/jesuit_affiliation
+London_1659,Elements,1659,1650s,1650–1705,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1659/decisions/jesuit_affiliation
+London_1660,Elements,1660,1660s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1660/decisions/jesuit_affiliation
+London_1661,Elements,1661,1660s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1661/decisions/jesuit_affiliation
+London_1678,Elements,1678,1670s,1650–1705,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1678/decisions/jesuit_affiliation
+London_1678a,other mathematical book,1678,1670s,1650–1705,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1678a/decisions/jesuit_affiliation
+London_1680–81,Elements,1680,1680s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1680–81/decisions/jesuit_affiliation
+London_1685,Elements,1685,1680s,1650–1705,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1685/decisions/jesuit_affiliation
+London_1685a,Elements,1685,1680s,1650–1705,English,London,England,yes,a Jesuite,scripts/inputs/semantic_review.json#/items/London_1685a/decisions/jesuit_affiliation
+London_1686,Elements,1686,1680s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1686/decisions/jesuit_affiliation
+London_1687,Elements,1687,1680s,1650–1705,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1687/decisions/jesuit_affiliation
+London_1695,other mathematical book,1695,1690s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1695/decisions/jesuit_affiliation
+London_1696,Elements,1696,1690s,1650–1705,English,London,England,yes,Society of JESUS,scripts/inputs/semantic_review.json#/items/London_1696/decisions/jesuit_affiliation
+London_1700,other mathematical book,1700,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1700/decisions/jesuit_affiliation
+London_1703,Elements,1703,1700s,1650–1705,English,London,England,yes,a Jesuite,scripts/inputs/semantic_review.json#/items/London_1703/decisions/jesuit_affiliation
+London_1705,Elements,1705,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/London_1705/decisions/jesuit_affiliation
+Lyon_1557,Elements,1557,1550s,1550–1599,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/Lyon_1557/decisions/jesuit_affiliation
+Lyon_1603,Elements,1603,1600s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Lyon_1603/decisions/jesuit_affiliation
+Lyon_1645,Elements,1645,1640s,1600–1649,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/Lyon_1645/decisions/jesuit_affiliation
+Lyon_1646,Elements,1646,1640s,1600–1649,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/Lyon_1646/decisions/jesuit_affiliation
+Lyon_1660,Elements,1660,1660s,1650–1705,Latin,Lyon,France,yes,Societ. IESV,scripts/inputs/semantic_review.json#/items/Lyon_1660/decisions/jesuit_affiliation
+Lyon_1669,Elements,1669,1660s,1650–1705,Latin,Lyon,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/Lyon_1669/decisions/jesuit_affiliation
+Lyon_1672,Elements,1672,1670s,1650–1705,French,Lyon,France,yes,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/Lyon_1672/decisions/jesuit_affiliation
+Lyon_1674,Elements,1674,1670s,1650–1705,Latin,Lyon,France,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/Lyon_1674/decisions/jesuit_affiliation
+Lyon_1675,Elements,1675,1670s,1650–1705,Latin,Lyon,France,yes,Societ. JESU,scripts/inputs/semantic_review.json#/items/Lyon_1675/decisions/jesuit_affiliation
+Lyon_1690,Elements,1690,1690s,1650–1705,Latin,Lyon,France,yes,E SOCIETATE JESU,scripts/inputs/semantic_review.json#/items/Lyon_1690/decisions/jesuit_affiliation
+Lübeck_and_Frankfurt_1699,Elements,1699,1690s,1650–1705,German,Frankfurt; Lübeck,German lands,no,,scripts/inputs/semantic_review.json#/items/Lübeck_and_Frankfurt_1699/decisions/jesuit_affiliation
+MIZPJ8,other mathematical book,1568,1560s,1550–1599,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/MIZPJ8/decisions/jesuit_affiliation
+MM0YD0,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MM0YD0/decisions/jesuit_affiliation
+MMJVXG,other mathematical book,1625,1620s,1600–1649,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/MMJVXG/decisions/jesuit_affiliation
+MYFHIS,other mathematical book,1584,1580s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/MYFHIS/decisions/jesuit_affiliation
+Madrid_1585,Elements,1585,1580s,1550–1599,Spanish,Madrid,Iberia,no,,scripts/inputs/semantic_review.json#/items/Madrid_1585/decisions/jesuit_affiliation
+Madrid_1665,Elements,1665,1660s,1650–1705,Spanish,Madrid,Iberia,no,,scripts/inputs/semantic_review.json#/items/Madrid_1665/decisions/jesuit_affiliation
+Mainz_1611_1612,Elements,1611,1610s,1600–1649,Latin,Mainz,German lands,yes,E Societate IESV,scripts/inputs/semantic_review.json#/items/Mainz_1611_1612/decisions/jesuit_affiliation
+Messina_1558,Elements,1558,1550s,1550–1599,Latin,Messina,Italy,no,,scripts/inputs/semantic_review.json#/items/Messina_1558/decisions/jesuit_affiliation
+Milan_1671,Elements,1671,1670s,1650–1705,Italian,Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/Milan_1671/decisions/jesuit_affiliation
+Milan_1702,Elements,1702,1700s,1650–1705,Italian,Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/Milan_1702/decisions/jesuit_affiliation
+MorisS-1-1,other mathematical book,1612,1610s,1600–1649,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-1-1/decisions/jesuit_affiliation
+MorisS-10-1,other mathematical book,1646,1640s,1600–1649,Latin,Lyon,France,yes,Societatis Iesu,scripts/inputs/semantic_review.json#/items/MorisS-10-1/decisions/jesuit_affiliation
+MorisS-10-3,other mathematical book,1659,1650s,1650–1705,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/MorisS-10-3/decisions/jesuit_affiliation
+MorisS-12-1,other mathematical book,1657,1650s,1650–1705,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-12-1/decisions/jesuit_affiliation
+MorisS-13-1,other mathematical book,1632,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-13-1/decisions/jesuit_affiliation
+MorisS-13-2,other mathematical book,1642,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-13-2/decisions/jesuit_affiliation
+MorisS-13-3,other mathematical book,1642,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-13-3/decisions/jesuit_affiliation
+MorisS-13-4,other mathematical book,1646,1640s,1600–1649,Latin,Paris,France,yes,"Petri Cazræi
+Societatis IESV",scripts/inputs/semantic_review.json#/items/MorisS-13-4/decisions/jesuit_affiliation
+MorisS-13-5,other mathematical book,1647,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-13-5/decisions/jesuit_affiliation
+MorisS-15-1,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-15-1/decisions/jesuit_affiliation
+MorisS-16-10,other mathematical book,1627,1620s,1600–1649,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-10/decisions/jesuit_affiliation
+MorisS-16-11,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-11/decisions/jesuit_affiliation
+MorisS-16-3,other mathematical book,1618,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-3/decisions/jesuit_affiliation
+MorisS-16-4,other mathematical book,1619,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-4/decisions/jesuit_affiliation
+MorisS-16-5,other mathematical book,1620,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-5/decisions/jesuit_affiliation
+MorisS-16-6,other mathematical book,1620,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-6/decisions/jesuit_affiliation
+MorisS-16-7,other mathematical book,1623,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-16-7/decisions/jesuit_affiliation
+MorisS-17-3,other mathematical book,1642,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-17-3/decisions/jesuit_affiliation
+MorisS-18-1,other mathematical book,1651,1650s,1650–1705,Latin,Toulouse,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-18-1/decisions/jesuit_affiliation
+MorisS-18-4,other mathematical book,1660,1660s,1650–1705,Latin,Toulouse,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-18-4/decisions/jesuit_affiliation
+MorisS-2-1,other mathematical book,1636,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-2-1/decisions/jesuit_affiliation
+MorisS-20-5,other mathematical book,1622,1620s,1600–1649,Latin,Pont-à-Mousson,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-20-5/decisions/jesuit_affiliation
+MorisS-20-6,other mathematical book,1626,1620s,1600–1649,French,Pont-à-Mousson,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-20-6/decisions/jesuit_affiliation
+MorisS-21-1,other mathematical book,1626,1620s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-1/decisions/jesuit_affiliation
+MorisS-21-11,other mathematical book,1644,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-11/decisions/jesuit_affiliation
+MorisS-21-12,other mathematical book,1647,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-12/decisions/jesuit_affiliation
+MorisS-21-13,other mathematical book,1651,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-13/decisions/jesuit_affiliation
+MorisS-21-2,other mathematical book,1627,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-2/decisions/jesuit_affiliation
+MorisS-21-5,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-5/decisions/jesuit_affiliation
+MorisS-21-6,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-6/decisions/jesuit_affiliation
+MorisS-21-7,other mathematical book,1636,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-7/decisions/jesuit_affiliation
+MorisS-21-8,other mathematical book,1636,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-8/decisions/jesuit_affiliation
+MorisS-21-9,other mathematical book,1639,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-21-9/decisions/jesuit_affiliation
+MorisS-22-2,other mathematical book,1631,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-2/decisions/jesuit_affiliation
+MorisS-22-3,other mathematical book,1633,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-3/decisions/jesuit_affiliation
+MorisS-22-4,other mathematical book,1640,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-4/decisions/jesuit_affiliation
+MorisS-22-5,other mathematical book,1647,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-5/decisions/jesuit_affiliation
+MorisS-22-6,other mathematical book,1657,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-6/decisions/jesuit_affiliation
+MorisS-22-7,other mathematical book,1661,1660s,1650–1705,Latin,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/MorisS-22-7/decisions/jesuit_affiliation
+MorisS-23-1,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-23-1/decisions/jesuit_affiliation
+MorisS-23-2,other mathematical book,1631,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-23-2/decisions/jesuit_affiliation
+MorisS-24-2,other mathematical book,1641,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-24-2/decisions/jesuit_affiliation
+MorisS-25-3,other mathematical book,1665,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-25-3/decisions/jesuit_affiliation
+MorisS-25-8,other mathematical book,1659,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-25-8/decisions/jesuit_affiliation
+MorisS-26-1,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-26-1/decisions/jesuit_affiliation
+MorisS-26-2,other mathematical book,1665,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-26-2/decisions/jesuit_affiliation
+MorisS-27-1,other mathematical book,1636,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-27-1/decisions/jesuit_affiliation
+MorisS-27-2,other mathematical book,1644,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-27-2/decisions/jesuit_affiliation
+MorisS-28-1,other mathematical book,1631,1630s,1600–1649,French,Brussels,Low Countries,no,,scripts/inputs/semantic_review.json#/items/MorisS-28-1/decisions/jesuit_affiliation
+MorisS-3-1,other mathematical book,1637,1630s,1600–1649,French,Reims,France,yes,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/MorisS-3-1/decisions/jesuit_affiliation
+MorisS-3-2,other mathematical book,1643,1640s,1600–1649,Latin,Paris,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-2/decisions/jesuit_affiliation
+MorisS-3-3,other mathematical book,1656,1650s,1650–1705,Latin,Dijon,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-3/decisions/jesuit_affiliation
+MorisS-3-4,other mathematical book,1658,1650s,1650–1705,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-3-4/decisions/jesuit_affiliation
+MorisS-3-5,other mathematical book,1660,1660s,1650–1705,Latin,Paris,France,yes,"Societatis
+IESV",scripts/inputs/semantic_review.json#/items/MorisS-3-5/decisions/jesuit_affiliation
+MorisS-3-6,other mathematical book,1661,1660s,1650–1705,Latin,Dijon,France,yes,Societatis IESV,scripts/inputs/semantic_review.json#/items/MorisS-3-6/decisions/jesuit_affiliation
+MorisS-4-1,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-1/decisions/jesuit_affiliation
+MorisS-4-2,other mathematical book,1643,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-2/decisions/jesuit_affiliation
+MorisS-4-3,other mathematical book,1645,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-3/decisions/jesuit_affiliation
+MorisS-4-4,other mathematical book,1648,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-4/decisions/jesuit_affiliation
+MorisS-4-5,other mathematical book,1653,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-5/decisions/jesuit_affiliation
+MorisS-4-6,other mathematical book,1659,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-6/decisions/jesuit_affiliation
+MorisS-4-7,other mathematical book,1664,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-4-7/decisions/jesuit_affiliation
+MorisS-5-1,other mathematical book,1638,1630s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-5-1/decisions/jesuit_affiliation
+MorisS-5-2,other mathematical book,1639,1630s,1600–1649,Latin,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/MorisS-5-2/decisions/jesuit_affiliation
+MorisS-5-3,other mathematical book,1645,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-5-3/decisions/jesuit_affiliation
+MorisS-5-4,other mathematical book,1657,1650s,1650–1705,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/MorisS-5-4/decisions/jesuit_affiliation
+MorisS-9-3,other mathematical book,1637,1630s,1600–1649,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/MorisS-9-3/decisions/jesuit_affiliation
+N1D1J1,other mathematical book,1646,1640s,1600–1649,Latin,Rome,Italy,yes,E SOC. IESV,scripts/inputs/semantic_review.json#/items/N1D1J1/decisions/jesuit_affiliation
+N61RR8,other mathematical book,1605,1600s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/N61RR8/decisions/jesuit_affiliation
+NYJL4C,other mathematical book,1617,1610s,1600–1649,Latin,Edinburgh,Scotland,no,,scripts/inputs/semantic_review.json#/items/NYJL4C/decisions/jesuit_affiliation
+Naples_1679,Elements,1679,1670s,1650–1705,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/Naples_1679/decisions/jesuit_affiliation
+Naples_1701,Elements,1701,1700s,1650–1705,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/Naples_1701/decisions/jesuit_affiliation
+Naples_1702,Elements,1702,1700s,1650–1705,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/Naples_1702/decisions/jesuit_affiliation
+Nuremberg_1539,other mathematical book,1539,1530s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Nuremberg_1539/decisions/jesuit_affiliation
+Nuremberg_1625,Elements,1625,1620s,1600–1649,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Nuremberg_1625/decisions/jesuit_affiliation
+OGXS5A,other mathematical book,1620,1620s,1600–1649,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/OGXS5A/decisions/jesuit_affiliation
+OQBIL8,other mathematical book,1626,1620s,1600–1649,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/OQBIL8/decisions/jesuit_affiliation
+OQE4ZD,other mathematical book,1625,1620s,1600–1649,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/OQE4ZD/decisions/jesuit_affiliation
+OT231L,other mathematical book,1560,1560s,1550–1599,Latin,Antwerp,Low Countries,unassessed,,
+Osnabrück_1676,Elements,1676,1670s,1650–1705,Latin,Osnabrück,German lands,no,,scripts/inputs/semantic_review.json#/items/Osnabrück_1676/decisions/jesuit_affiliation
+Oxford_1685,Elements,1685,1680s,1650–1705,English,Oxford,England,yes,of the So-ciety of JESUS,scripts/inputs/semantic_review.json#/items/Oxford_1685/decisions/jesuit_affiliation
+Oxford_1701,Elements,1701,1700s,1650–1705,Latin,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/Oxford_1701/decisions/jesuit_affiliation
+Oxford_1703,Elements,1703,1700s,1650–1705,"Greek, Latin",Oxford,England,no,,scripts/inputs/semantic_review.json#/items/Oxford_1703/decisions/jesuit_affiliation
+Oxford_1705,Elements,1705,1700s,1650–1705,English,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/Oxford_1705/decisions/jesuit_affiliation
+Oxford_London_1700,Elements,1700,1700s,1650–1705,English,London; Oxford,England,yes,of the Society of JESUS,scripts/inputs/semantic_review.json#/items/Oxford_London_1700/decisions/jesuit_affiliation
+P3JCQH,other mathematical book,1652,1650s,1650–1705,Latin,Leuven,Low Countries,no,,scripts/inputs/semantic_review.json#/items/P3JCQH/decisions/jesuit_affiliation
+Padua_1694,Elements,1694,1690s,1650–1705,Latin,Padua,Italy,yes,SOCIETATIS JESV,scripts/inputs/semantic_review.json#/items/Padua_1694/decisions/jesuit_affiliation
+Paris_1500,Elements,1500,1500s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1500/decisions/jesuit_affiliation
+Paris_1507,Elements,1507,1500s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1507/decisions/jesuit_affiliation
+Paris_1511,Elements,1511,1510s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1511/decisions/jesuit_affiliation
+Paris_1516,Elements,1516,1510s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1516/decisions/jesuit_affiliation
+Paris_1516a,Elements,1516,1510s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1516a/decisions/jesuit_affiliation
+Paris_1527,Elements,1527,1520s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1527/decisions/jesuit_affiliation
+Paris_1531,Elements,1531,1530s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1531/decisions/jesuit_affiliation
+Paris_1532,other mathematical book,1532,1530s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1532/decisions/jesuit_affiliation
+Paris_1536,Elements,1536,1530s,Before 1550,"Greek, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1536/decisions/jesuit_affiliation
+Paris_1538,Elements,1538,1530s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1538/decisions/jesuit_affiliation
+Paris_1544,Elements,1544,1540s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1544/decisions/jesuit_affiliation
+Paris_1545,Elements,1545,1540s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1545/decisions/jesuit_affiliation
+Paris_1549,Elements,1549,1540s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1549/decisions/jesuit_affiliation
+Paris_1551,Elements,1551,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1551/decisions/jesuit_affiliation
+Paris_1551a,Elements,1551,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1551a/decisions/jesuit_affiliation
+Paris_1552,Elements,1552,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1552/decisions/jesuit_affiliation
+Paris_1557,Elements,1557,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1557/decisions/jesuit_affiliation
+Paris_1557a,Elements,1557,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1557a/decisions/jesuit_affiliation
+Paris_1557b,Elements,1557,1550s,1550–1599,"Greek, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1557b/decisions/jesuit_affiliation
+Paris_1558,Elements,1558,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1558/decisions/jesuit_affiliation
+Paris_1558a,Elements,1558,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1558a/decisions/jesuit_affiliation
+Paris_1564,Elements,1564,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1564/decisions/jesuit_affiliation
+Paris_1565,Elements,1565,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1565/decisions/jesuit_affiliation
+Paris_1565a,other mathematical book,1565,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1565a/decisions/jesuit_affiliation
+Paris_1566,Elements,1566,1560s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1566/decisions/jesuit_affiliation
+Paris_1566a,Elements,1566,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1566a/decisions/jesuit_affiliation
+Paris_1566b,Elements,1566,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1566b/decisions/jesuit_affiliation
+Paris_1573,Elements,1573,1570s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1573/decisions/jesuit_affiliation
+Paris_1578,Elements,1578,1570s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1578/decisions/jesuit_affiliation
+Paris_1598,Elements,1598,1590s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1598/decisions/jesuit_affiliation
+Paris_1598a,Elements,1598,1590s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1598a/decisions/jesuit_affiliation
+Paris_1602,Elements,1602,1600s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1602/decisions/jesuit_affiliation
+Paris_1604,Elements,1604,1600s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1604/decisions/jesuit_affiliation
+Paris_1605,Elements,1605,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1605/decisions/jesuit_affiliation
+Paris_1609,Elements,1609,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1609/decisions/jesuit_affiliation
+Paris_1610,Elements,1610,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1610/decisions/jesuit_affiliation
+Paris_1612,Elements,1612,1610s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1612/decisions/jesuit_affiliation
+Paris_1613,Elements,1613,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1613/decisions/jesuit_affiliation
+Paris_1615,Elements,1615,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1615/decisions/jesuit_affiliation
+Paris_1621,Elements,1621,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1621/decisions/jesuit_affiliation
+Paris_1622,Elements,1622,1620s,1600–1649,"French, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1622/decisions/jesuit_affiliation
+Paris_1623,Elements,1623,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1623/decisions/jesuit_affiliation
+Paris_1624,Elements,1624,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1624/decisions/jesuit_affiliation
+Paris_1625,Elements,1625,1620s,1600–1649,"Greek, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1625/decisions/jesuit_affiliation
+Paris_1626,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1626/decisions/jesuit_affiliation
+Paris_1626a,Elements,1626,1620s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1626a/decisions/jesuit_affiliation
+Paris_1629,Elements,1629,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1629/decisions/jesuit_affiliation
+Paris_1630,Elements,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1630/decisions/jesuit_affiliation
+Paris_1631,Elements,1631,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1631/decisions/jesuit_affiliation
+Paris_1632,Elements,1632,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1632/decisions/jesuit_affiliation
+Paris_1632a,Elements,1632,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1632a/decisions/jesuit_affiliation
+Paris_1634,Elements,1634,1630s,1600–1649,"French, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1634/decisions/jesuit_affiliation
+Paris_1639,Elements,1639,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1639/decisions/jesuit_affiliation
+Paris_1640,Elements,1640,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1640/decisions/jesuit_affiliation
+Paris_1643,Elements,1643,1640s,1600–1649,French,Paris,France,yes,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/Paris_1643/decisions/jesuit_affiliation
+Paris_1643b,Elements,1643,1640s,1600–1649,Latin,Paris,France,yes,GEORGIO FOVRNIER è societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/jesuit_affiliation
+Paris_1644,Elements,1644,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1644/decisions/jesuit_affiliation
+Paris_1644a,Elements,1644,1640s,1600–1649,Latin,Paris,France,yes,è societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1644a/decisions/jesuit_affiliation
+Paris_1644b,Elements,1644,1640s,1600–1649,"French, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1644b/decisions/jesuit_affiliation
+Paris_1644c,Elements,1644,1640s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1644c/decisions/jesuit_affiliation
+Paris_1652,Elements,1652,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1652/decisions/jesuit_affiliation
+Paris_1654,Elements,1654,1650s,1650–1705,Latin,Paris,France,yes,GEORGIO FOVRNIER è Societate IESV,scripts/inputs/semantic_review.json#/items/Paris_1654/decisions/jesuit_affiliation
+Paris_1654a,Elements,1654,1650s,1650–1705,French,Paris,France,yes,Compagnie de IESVS.,scripts/inputs/semantic_review.json#/items/Paris_1654a/decisions/jesuit_affiliation
+Paris_1661,other mathematical book,1661,1660s,1650–1705,French,Paris,France,yes,de la Compagnie de Iesvs,scripts/inputs/semantic_review.json#/items/Paris_1661/decisions/jesuit_affiliation
+Paris_1667,Elements,1667,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1667/decisions/jesuit_affiliation
+Paris_1675,Elements,1675,1670s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1675/decisions/jesuit_affiliation
+Paris_1677a,Elements,1677,1670s,1650–1705,French,Paris,France,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1677a/decisions/jesuit_affiliation
+Paris_1682,Elements,1682,1680s,1650–1705,French,Paris,France,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1682/decisions/jesuit_affiliation
+Paris_1682a,Elements,1682,1680s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1682a/decisions/jesuit_affiliation
+Paris_1683,Elements,1683,1680s,1650–1705,French,Paris,France,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1683/decisions/jesuit_affiliation
+Paris_1685,Elements,1685,1680s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1685/decisions/jesuit_affiliation
+Paris_1689,other mathematical book,1689,1680s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1689/decisions/jesuit_affiliation
+Paris_1690,Elements,1690,1690s,1650–1705,French,Paris,France,yes,de la Compagnie de JESUS,scripts/inputs/semantic_review.json#/items/Paris_1690/decisions/jesuit_affiliation
+Paris_1693,Elements,1693,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1693/decisions/jesuit_affiliation
+Paris_1697,Elements,1697,1690s,1650–1705,"French, Latin",Paris,France,no,,scripts/inputs/semantic_review.json#/items/Paris_1697/decisions/jesuit_affiliation
+Pesaro_1572,Elements,1572,1570s,1550–1599,Latin,Pesaro,Italy,no,,scripts/inputs/semantic_review.json#/items/Pesaro_1572/decisions/jesuit_affiliation
+Pesaro_1619,Elements,1619,1610s,1600–1649,Latin,Pesaro,Italy,no,,scripts/inputs/semantic_review.json#/items/Pesaro_1619/decisions/jesuit_affiliation
+Pesaro_1619a,Elements,1619,1610s,1600–1649,Italian,Pesaro,Italy,no,,scripts/inputs/semantic_review.json#/items/Pesaro_1619a/decisions/jesuit_affiliation
+Pisa_1658,Elements,1658,1650s,1650–1705,Latin,Pisa,Italy,no,,scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/jesuit_affiliation
+Q4F538,other mathematical book,1571,1570s,1550–1599,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Q4F538/decisions/jesuit_affiliation
+QR4DDA,other mathematical book,1644,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/QR4DDA/decisions/jesuit_affiliation
+QWCWLH,other mathematical book,1545,1540s,Before 1550,"French, Italian",Paris,France,no,,scripts/inputs/semantic_review.json#/items/QWCWLH/decisions/jesuit_affiliation
+RH6KEE,other mathematical book,1618,1610s,1600–1649,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/RH6KEE/decisions/jesuit_affiliation
+Rome_1545,Elements,1545,1540s,Before 1550,Greek,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1545/decisions/jesuit_affiliation
+Rome_1545a,Elements,1545,1540s,Before 1550,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1545a/decisions/jesuit_affiliation
+Rome_1574,Elements,1574,1570s,1550–1599,Latin,Rome,Italy,yes,CLAVIO BAMBERGENSI. SOCI-ETATIS IESV,scripts/inputs/semantic_review.json#/items/Rome_1574/decisions/jesuit_affiliation
+Rome_1589,Elements,1589,1580s,1550–1599,Latin,Rome,Italy,yes,È SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/Rome_1589/decisions/jesuit_affiliation
+Rome_1591,Elements,1591,1590s,1550–1599,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1591/decisions/jesuit_affiliation
+Rome_1594,Elements,1594,1590s,1550–1599,"Arabic, Latin",Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1594/decisions/jesuit_affiliation
+Rome_1603,Elements,1603,1600s,1600–1649,Latin,Rome,Italy,yes,e Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1603/decisions/jesuit_affiliation
+Rome_1609,Elements,1609,1600s,1600–1649,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1609/decisions/jesuit_affiliation
+Rome_1629,Elements,1629,1620s,1600–1649,Latin,Rome,Italy,yes,CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1629/decisions/jesuit_affiliation
+Rome_1655,Elements,1655,1650s,1650–1705,Latin,Rome,Italy,yes,Grienbergeri Oenohal-lensis è Societate IESV,scripts/inputs/semantic_review.json#/items/Rome_1655/decisions/jesuit_affiliation
+Rome_1679,Elements,1679,1670s,1650–1705,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1679/decisions/jesuit_affiliation
+Rome_1680,Elements,1680,1680s,1650–1705,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1680/decisions/jesuit_affiliation
+Rome_1695,Elements,1695,1690s,1650–1705,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/Rome_1695/decisions/jesuit_affiliation
+Rotterdam_1632,Elements,1632,1630s,1600–1649,Dutch,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Rotterdam_1632/decisions/jesuit_affiliation
+Rotterdam_1647,Elements,1647,1640s,1600–1649,Dutch,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Rotterdam_1647/decisions/jesuit_affiliation
+Rotterdam_1661,Elements,1661,1660s,1650–1705,Dutch,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Rotterdam_1661/decisions/jesuit_affiliation
+Rotterdam_1681,Elements,1681,1680s,1650–1705,Dutch,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Rotterdam_1681/decisions/jesuit_affiliation
+Rouen_1649,Elements,1649,1640s,1600–1649,French,Rouen,France,no,,scripts/inputs/semantic_review.json#/items/Rouen_1649/decisions/jesuit_affiliation
+Rouen_1676,Elements,1676,1670s,1650–1705,French,Rouen,France,no,,scripts/inputs/semantic_review.json#/items/Rouen_1676/decisions/jesuit_affiliation
+Rouen_and_Paris_1677,Elements,1677,1670s,1650–1705,French,Paris; Rouen,France,no,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1677/decisions/jesuit_affiliation
+Rouen_and_Paris_1683,Elements,1683,1680s,1650–1705,French,Paris; Rouen,France,no,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1683/decisions/jesuit_affiliation
+Rouen_and_Paris_1685,Elements,1685,1680s,1650–1705,French,Paris; Rouen,France,no,,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1685/decisions/jesuit_affiliation
+S105XB,other mathematical book,1564,1560s,1550–1599,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/S105XB/decisions/jesuit_affiliation
+Seville_1576,Elements,1576,1570s,1550–1599,Spanish,Seville,Iberia,no,,scripts/inputs/semantic_review.json#/items/Seville_1576/decisions/jesuit_affiliation
+Siena_1691,Elements,1691,1690s,1650–1705,Latin,Siena,Italy,no,,scripts/inputs/semantic_review.json#/items/Siena_1691/decisions/jesuit_affiliation
+Strasbourg_1538,Elements,1538,1530s,Before 1550,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1538/decisions/jesuit_affiliation
+Strasbourg_1557,Elements,1557,1550s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1557/decisions/jesuit_affiliation
+Strasbourg_1559,Elements,1559,1550s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1559/decisions/jesuit_affiliation
+Strasbourg_1564,Elements,1564,1560s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564/decisions/jesuit_affiliation
+Strasbourg_1564a,Elements,1564,1560s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564a/decisions/jesuit_affiliation
+Strasbourg_1564b,Elements,1564,1560s,1550–1599,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1564b/decisions/jesuit_affiliation
+Strasbourg_1566,Elements,1566,1560s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1566/decisions/jesuit_affiliation
+Strasbourg_1570,Elements,1570,1570s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1570/decisions/jesuit_affiliation
+Strasbourg_1570a,Elements,1570,1570s,1550–1599,"Greek, Latin",Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1570a/decisions/jesuit_affiliation
+Strasbourg_1571,Elements,1571,1570s,1550–1599,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1571/decisions/jesuit_affiliation
+Strasbourg_1571a,Elements,1571,1570s,1550–1599,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1571a/decisions/jesuit_affiliation
+Strasbourg_1572,Elements,1572,1570s,1550–1599,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1572/decisions/jesuit_affiliation
+Strasbourg_1599,Elements,1599,1590s,1550–1599,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1599/decisions/jesuit_affiliation
+Strasbourg_1625,other mathematical book,1625,1620s,1600–1649,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/Strasbourg_1625/decisions/jesuit_affiliation
+T4DFPF,Elements,1558,1550s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/T4DFPF/decisions/jesuit_affiliation
+TDJC06,other mathematical book,1612,1610s,1600–1649,Latin,Mainz,German lands,yes,E Societate IESV,scripts/inputs/semantic_review.json#/items/TDJC06/decisions/jesuit_affiliation
+TJONV6,other mathematical book,1585,1580s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/TJONV6/decisions/jesuit_affiliation
+TMVVZN,other mathematical book,1584,1580s,1550–1599,Italian,Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/TMVVZN/decisions/jesuit_affiliation
+TTORPR,Elements,1528,1520s,Before 1550,Latin,Vienna,German lands,no,,scripts/inputs/semantic_review.json#/items/TTORPR/decisions/jesuit_affiliation
+The_Hague_1690,Elements,1690,1690s,1650–1705,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/The_Hague_1690/decisions/jesuit_affiliation
+Tours_1593,other mathematical book,1593,1590s,1550–1599,Latin,Tours,France,no,,scripts/inputs/semantic_review.json#/items/Tours_1593/decisions/jesuit_affiliation
+Turin_1671,other mathematical book,1671,1670s,1650–1705,Latin,Turin,Italy,no,,scripts/inputs/semantic_review.json#/items/Turin_1671/decisions/jesuit_affiliation
+UEIZFO,other mathematical book,1565,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/UEIZFO/decisions/jesuit_affiliation
+UQI2BV,other mathematical book,1620,1620s,1600–1649,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/UQI2BV/decisions/jesuit_affiliation
+UX662Y,other mathematical book,1616,1610s,1600–1649,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/UX662Y/decisions/jesuit_affiliation
+Uppsala_1642,Elements,1642,1640s,1600–1649,Latin,Uppsala,Scandinavia,no,,scripts/inputs/semantic_review.json#/items/Uppsala_1642/decisions/jesuit_affiliation
+Urbino_1575,Elements,1575,1570s,1550–1599,Italian,Urbino,Italy,no,,scripts/inputs/semantic_review.json#/items/Urbino_1575/decisions/jesuit_affiliation
+Utrecht_1647,Elements,1647,1640s,1600–1649,Dutch,Utrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/Utrecht_1647/decisions/jesuit_affiliation
+V3JZK3,other mathematical book,1538,1530s,Before 1550,German,Nuremberg,German lands,unassessed,,
+VQDBOK,other mathematical book,1639,1630s,1600–1649,French,Rouen,France,no,,scripts/inputs/semantic_review.json#/items/VQDBOK/decisions/jesuit_affiliation
+VRHOHN,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/VRHOHN/decisions/jesuit_affiliation
+VT5JVX,other mathematical book,1645,1640s,1600–1649,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/VT5JVX/decisions/jesuit_affiliation
+VWMZ7L,other mathematical book,1557,1550s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/VWMZ7L/decisions/jesuit_affiliation
+Valencia_1569,other mathematical book,1569,1560s,1550–1599,Latin,Valencia,Iberia,no,,scripts/inputs/semantic_review.json#/items/Valencia_1569/decisions/jesuit_affiliation
+Valencia_1673,other mathematical book,1673,1670s,1650–1705,Latin,Valencia,Iberia,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/jesuit_affiliation
+Venice_1482,Elements,1482,1480s,Before 1550,Latin,Venice,Italy,unassessed,,
+Venice_1491,other mathematical book,1491,1490s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1491/decisions/jesuit_affiliation
+Venice_1498a,Elements,1498,1490s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1498a/decisions/jesuit_affiliation
+Venice_1505,Elements,1505,1500s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1505/decisions/jesuit_affiliation
+Venice_1509,Elements,1509,1500s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1509/decisions/jesuit_affiliation
+Venice_1510,Elements,1510,1510s,Before 1550,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1510/decisions/jesuit_affiliation
+Venice_1543,Elements,1543,1540s,Before 1550,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1543/decisions/jesuit_affiliation
+Venice_1565,Elements,1565,1560s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1565/decisions/jesuit_affiliation
+Venice_1569,Elements,1569,1560s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1569/decisions/jesuit_affiliation
+Venice_1575,Elements,1575,1570s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1575/decisions/jesuit_affiliation
+Venice_1585,Elements,1585,1580s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1585/decisions/jesuit_affiliation
+Venice_1586,Elements,1586,1580s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1586/decisions/jesuit_affiliation
+Venice_1603,Elements,1603,1600s,1600–1649,Latin,Venice,Italy,yes,Societatis Iesu,scripts/inputs/semantic_review.json#/items/Venice_1603/decisions/jesuit_affiliation
+Venice_1641,Elements,1641,1640s,1600–1649,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1641/decisions/jesuit_affiliation
+Venice_1647,Elements,1647,1640s,1600–1649,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/Venice_1647/decisions/jesuit_affiliation
+Vicenza_1491,Elements,1491,1490s,Before 1550,Latin,Vicenza,Italy,unassessed,,
+Vienna_1694,Elements,1694,1690s,1650–1705,German,Vienna,German lands,no,,scripts/inputs/semantic_review.json#/items/Vienna_1694/decisions/jesuit_affiliation
+WHEESV,other mathematical book,1600,1600s,1600–1649,Latin,Pesaro,Italy,no,,scripts/inputs/semantic_review.json#/items/WHEESV/decisions/jesuit_affiliation
+WNYVAP,other mathematical book,1629,1620s,1600–1649,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/WNYVAP/decisions/jesuit_affiliation
+WOQG2Q,other mathematical book,1627,1620s,1600–1649,French,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/WOQG2Q/decisions/jesuit_affiliation
+WWE4ON,Elements,1656,1650s,1650–1705,Latin,Leuven,Low Countries,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/WWE4ON/decisions/jesuit_affiliation
+Wittenberg_1564,Elements,1564,1560s,1550–1599,"Greek, Latin",Wittenberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Wittenberg_1564/decisions/jesuit_affiliation
+Wittenberg_1609,Elements,1609,1600s,1600–1649,Latin,Wittenberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Wittenberg_1609/decisions/jesuit_affiliation
+Wittenberg_1634,Elements,1634,1630s,1600–1649,Latin,Wittenberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Wittenberg_1634/decisions/jesuit_affiliation
+Wittenberg_1661,Elements,1661,1660s,1650–1705,Latin,Wittenberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Wittenberg_1661/decisions/jesuit_affiliation
+Würzburg_1661,Elements,1661,1660s,1650–1705,Latin,Würzburg,German lands,yes,"E SOCIETATE
+JESU",scripts/inputs/semantic_review.json#/items/Würzburg_1661/decisions/jesuit_affiliation
+X2T7PY,other mathematical book,1586,1580s,1550–1599,Latin,Rome,Italy,yes,SOCIETATIS IESV,scripts/inputs/semantic_review.json#/items/X2T7PY/decisions/jesuit_affiliation
+X5YBIB,other mathematical book,1586,1580s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/X5YBIB/decisions/jesuit_affiliation
+XAFNOE,other mathematical book,1629,1620s,1600–1649,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/XAFNOE/decisions/jesuit_affiliation
+XCQGKZ,other mathematical book,1620,1620s,1600–1649,Italian,Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/XCQGKZ/decisions/jesuit_affiliation
+XOIASP,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/XOIASP/decisions/jesuit_affiliation
+XP5WU4,other mathematical book,1573,1570s,1550–1599,Latin,Bordeaux,France,no,,scripts/inputs/semantic_review.json#/items/XP5WU4/decisions/jesuit_affiliation
+XXI4KS,other mathematical book,1509,1500s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/XXI4KS/decisions/jesuit_affiliation
+YB32U5,other mathematical book,1604,1600s,1600–1649,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/YB32U5/decisions/jesuit_affiliation
+YBCWZV,other mathematical book,1569,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/YBCWZV/decisions/jesuit_affiliation
+YCXMIJ,other mathematical book,1565,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/YCXMIJ/decisions/jesuit_affiliation
+YPQYIR,other mathematical book,1565,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/YPQYIR/decisions/jesuit_affiliation
+YSF4K5,other mathematical book,1613,1610s,1600–1649,Latin,Antwerp,Low Countries,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/YSF4K5/decisions/jesuit_affiliation
+YUHFFF,other mathematical book,1591,1590s,1550–1599,Latin,Heidelberg,German lands,no,,scripts/inputs/semantic_review.json#/items/YUHFFF/decisions/jesuit_affiliation
+Z0K13S,other mathematical book,1543,1540s,Before 1550,Latin,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Z0K13S/decisions/jesuit_affiliation
+Z26G13,other mathematical book,1615,1610s,1600–1649,German,Leipzig; Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/Z26G13/decisions/jesuit_affiliation
+ZGOHUR,other mathematical book,1581,1580s,1550–1599,Latin,Rome,Italy,yes,Societatis IESU,scripts/inputs/semantic_review.json#/items/ZGOHUR/decisions/jesuit_affiliation
+ZN24V0,other mathematical book,1543,1540s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/ZN24V0/decisions/jesuit_affiliation
+ZNLALU,Elements,1560,1560s,1550–1599,French,Paris,France,unassessed,,
+ZQA6JR,Elements,1669,1660s,1650–1705,Latin,Rome,Italy,yes,SOC. IESV,scripts/inputs/semantic_review.json#/items/ZQA6JR/decisions/jesuit_affiliation
+ZQIHYL,other mathematical book,1531,1530s,Before 1550,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/ZQIHYL/decisions/jesuit_affiliation
+ZYVGSH,other mathematical book,1662,1660s,1650–1705,Latin,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/ZYVGSH/decisions/jesuit_affiliation
+bib-1,other mathematical book,1542,1540s,Before 1550,French,Paris,France,unassessed,,
+bib-10,other mathematical book,1570,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-10/decisions/jesuit_affiliation
+bib-100,other mathematical book,1674,1670s,1650–1705,Italian,Turin,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-100/decisions/jesuit_affiliation
+bib-101,other mathematical book,1650,1650s,1650–1705,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-101/decisions/jesuit_affiliation
+bib-102,other mathematical book,1653,1650s,1650–1705,German,Jena,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-102/decisions/jesuit_affiliation
+bib-103,other mathematical book,1604,1600s,1600–1649,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-103/decisions/jesuit_affiliation
+bib-104,other mathematical book,1681,1680s,1650–1705,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-104/decisions/jesuit_affiliation
+bib-105,other mathematical book,1594,1590s,1550–1599,Latin,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-105/decisions/jesuit_affiliation
+bib-106,other mathematical book,1621,1620s,1600–1649,Latin,Hanau,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-106/decisions/jesuit_affiliation
+bib-107,other mathematical book,1661,1660s,1650–1705,Latin,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/bib-107/decisions/jesuit_affiliation
+bib-108,other mathematical book,1617,1610s,1600–1649,Latin,Hanau,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-108/decisions/jesuit_affiliation
+bib-110,other mathematical book,1692,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-110/decisions/jesuit_affiliation
+bib-111,other mathematical book,1682,1680s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-111/decisions/jesuit_affiliation
+bib-112,other mathematical book,1669,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-112/decisions/jesuit_affiliation
+bib-113,other mathematical book,1690,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-113/decisions/jesuit_affiliation
+bib-114,other mathematical book,1669,1660s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-114/decisions/jesuit_affiliation
+bib-115,other mathematical book,1690,1690s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-115/decisions/jesuit_affiliation
+bib-116,other mathematical book,1630,1630s,1600–1649,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-116/decisions/jesuit_affiliation
+bib-117,other mathematical book,1630,1630s,1600–1649,Latin,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-117/decisions/jesuit_affiliation
+bib-119,other mathematical book,1634,1630s,1600–1649,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-119/decisions/jesuit_affiliation
+bib-12,other mathematical book,1614,1610s,1600–1649,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-12/decisions/jesuit_affiliation
+bib-120,other mathematical book,1648,1640s,1600–1649,Latin,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-120/decisions/jesuit_affiliation
+bib-121,other mathematical book,1652,1650s,1650–1705,Latin,Oxford,England,no,,scripts/inputs/semantic_review.json#/items/bib-121/decisions/jesuit_affiliation
+bib-122,other mathematical book,1689,1680s,1650–1705,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-122/decisions/jesuit_affiliation
+bib-123,other mathematical book,1558,1550s,1550–1599,Italian,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-123/decisions/jesuit_affiliation
+bib-124,other mathematical book,1624,1620s,1600–1649,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-124/decisions/jesuit_affiliation
+bib-125,other mathematical book,1691,1690s,1650–1705,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-125/decisions/jesuit_affiliation
+bib-126,other mathematical book,1667,1660s,1650–1705,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-126/decisions/jesuit_affiliation
+bib-127,other mathematical book,1598,1590s,1550–1599,Latin,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-127/decisions/jesuit_affiliation
+bib-128,other mathematical book,1580,1580s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-128/decisions/jesuit_affiliation
+bib-129,other mathematical book,1569,1560s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-129/decisions/jesuit_affiliation
+bib-13,other mathematical book,1575,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-13/decisions/jesuit_affiliation
+bib-130,other mathematical book,1627,1620s,1600–1649,Latin,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-130/decisions/jesuit_affiliation
+bib-131,other mathematical book,1574,1570s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-131/decisions/jesuit_affiliation
+bib-132,other mathematical book,1647,1640s,1600–1649,Dutch,Leeuwarden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-132/decisions/jesuit_affiliation
+bib-133,other mathematical book,1650,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-133/decisions/jesuit_affiliation
+bib-134,other mathematical book,1641,1640s,1600–1649,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-134/decisions/jesuit_affiliation
+bib-135,other mathematical book,1667,1660s,1650–1705,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-135/decisions/jesuit_affiliation
+bib-136,other mathematical book,1634,1630s,1600–1649,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-136/decisions/jesuit_affiliation
+bib-137,other mathematical book,1693,1690s,1650–1705,Latin,Altdorf,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-137/decisions/jesuit_affiliation
+bib-138,other mathematical book,1641,1640s,1600–1649,Latin,Leuven,Low Countries,yes,CIERMANS SOCtIS IESV,scripts/inputs/semantic_review.json#/items/bib-138/decisions/jesuit_affiliation
+bib-139,other mathematical book,1673,1670s,1650–1705,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-139/decisions/jesuit_affiliation
+bib-140,other mathematical book,1644,1640s,1600–1649,Dutch,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-140/decisions/jesuit_affiliation
+bib-141,other mathematical book,1672,1670s,1650–1705,Dutch,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-141/decisions/jesuit_affiliation
+bib-142,other mathematical book,1663,1660s,1650–1705,Dutch,Arnhem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-142/decisions/jesuit_affiliation
+bib-143,other mathematical book,1690,1690s,1650–1705,Latin,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-143/decisions/jesuit_affiliation
+bib-144,other mathematical book,1668,1660s,1650–1705,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-144/decisions/jesuit_affiliation
+bib-145,other mathematical book,1678,1670s,1650–1705,Spanish,Madrid,Iberia,yes,de la Compañía de Iesvs,scripts/inputs/semantic_review.json#/items/bib-145/decisions/jesuit_affiliation
+bib-146,other mathematical book,1671,1670s,1650–1705,Spanish,Valencia,Iberia,yes,"de la Compañía
+de Iesus",scripts/inputs/semantic_review.json#/items/bib-146/decisions/jesuit_affiliation
+bib-147,other mathematical book,1557,1550s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-147/decisions/jesuit_affiliation
+bib-148,other mathematical book,1598,1590s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-148/decisions/jesuit_affiliation
+bib-149,other mathematical book,1606,1600s,1600–1649,"Italian, Latin",Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-149/decisions/jesuit_affiliation
+bib-15,other mathematical book,1554,1550s,1550–1599,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-15/decisions/jesuit_affiliation
+bib-150,other mathematical book,1598,1590s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-150/decisions/jesuit_affiliation
+bib-151,other mathematical book,1567,1560s,1550–1599,Italian,Brescia,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-151/decisions/jesuit_affiliation
+bib-152,other mathematical book,1583,1580s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-152/decisions/jesuit_affiliation
+bib-153,other mathematical book,1579,1570s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-153/decisions/jesuit_affiliation
+bib-154,other mathematical book,1590,1590s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-154/decisions/jesuit_affiliation
+bib-155,other mathematical book,1503,1500s,Before 1550,Latin,Freiburg,Unmapped,no,,scripts/inputs/semantic_review.json#/items/bib-155/decisions/jesuit_affiliation
+bib-156,other mathematical book,1581,1580s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-156/decisions/jesuit_affiliation
+bib-157,other mathematical book,1649,1640s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-157/decisions/jesuit_affiliation
+bib-158,other mathematical book,1649,1640s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-158/decisions/jesuit_affiliation
+bib-159,other mathematical book,1652,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-159/decisions/jesuit_affiliation
+bib-16,other mathematical book,1572,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-16/decisions/jesuit_affiliation
+bib-160,other mathematical book,1656,1650s,1650–1705,Latin,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-160/decisions/jesuit_affiliation
+bib-161,other mathematical book,1649,1640s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-161/decisions/jesuit_affiliation
+bib-162,other mathematical book,1696,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-162/decisions/jesuit_affiliation
+bib-167,other mathematical book,1511,1510s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-167/decisions/jesuit_affiliation
+bib-169,other mathematical book,1552,1550s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-169/decisions/jesuit_affiliation
+bib-17,other mathematical book,1573,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-17/decisions/jesuit_affiliation
+bib-171,other mathematical book,1515,1510s,Before 1550,Latin,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-171/decisions/jesuit_affiliation
+bib-174,other mathematical book,1503,1500s,Before 1550,Latin,Paris,France,unassessed,,
+bib-176,other mathematical book,1514,1510s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-176/decisions/jesuit_affiliation
+bib-179,other mathematical book,1641,1640s,1600–1649,Dutch,Haarlem,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-179/decisions/jesuit_affiliation
+bib-18,other mathematical book,1568,1560s,1550–1599,Spanish,Salamanca,Iberia,no,,scripts/inputs/semantic_review.json#/items/bib-18/decisions/jesuit_affiliation
+bib-180,other mathematical book,1628,1620s,1600–1649,Dutch,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-180/decisions/jesuit_affiliation
+bib-181,other mathematical book,1584,1580s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-181/decisions/jesuit_affiliation
+bib-182,other mathematical book,1626,1620s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-182/decisions/jesuit_affiliation
+bib-183,other mathematical book,1614,1610s,1600–1649,Dutch,Franeker,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-183/decisions/jesuit_affiliation
+bib-185,other mathematical book,1582,1580s,1550–1599,Dutch,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-185/decisions/jesuit_affiliation
+bib-186,other mathematical book,1585,1580s,1550–1599,French,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-186/decisions/jesuit_affiliation
+bib-187,other mathematical book,1615,1610s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-187/decisions/jesuit_affiliation
+bib-188,other mathematical book,1619,1610s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-188/decisions/jesuit_affiliation
+bib-189,other mathematical book,1615,1610s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-189/decisions/jesuit_affiliation
+bib-19,other mathematical book,1583,1580s,1550–1599,Spanish,Alcala,Iberia,no,,scripts/inputs/semantic_review.json#/items/bib-19/decisions/jesuit_affiliation
+bib-190,other mathematical book,1701,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-190/decisions/jesuit_affiliation
+bib-191,other mathematical book,1649,1640s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-191/decisions/jesuit_affiliation
+bib-193,other mathematical book,1700,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-193/decisions/jesuit_affiliation
+bib-194,other mathematical book,1700,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-194/decisions/jesuit_affiliation
+bib-195,other mathematical book,1700,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-195/decisions/jesuit_affiliation
+bib-197,other mathematical book,1702,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-197/decisions/jesuit_affiliation
+bib-198,other mathematical book,1673,1670s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-198/decisions/jesuit_affiliation
+bib-199,other mathematical book,1672,1670s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-199/decisions/jesuit_affiliation
+bib-2,other mathematical book,1547,1540s,Before 1550,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-2/decisions/jesuit_affiliation
+bib-20,other mathematical book,1599,1590s,1550–1599,Italian,Rome,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-20/decisions/jesuit_affiliation
+bib-202,other mathematical book,1649,1640s,1600–1649,Dutch,Middelburg,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-202/decisions/jesuit_affiliation
+bib-203,other mathematical book,1690,1690s,1650–1705,Dutch,Utrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-203/decisions/jesuit_affiliation
+bib-204,other mathematical book,1658,1650s,1650–1705,Dutch,Middelburg,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-204/decisions/jesuit_affiliation
+bib-205,other mathematical book,1664,1660s,1650–1705,Dutch,Dordrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-205/decisions/jesuit_affiliation
+bib-206,other mathematical book,1677,1670s,1650–1705,German,Frankfurt; Leipzig,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-206/decisions/jesuit_affiliation
+bib-207,other mathematical book,1669,1660s,1650–1705,Dutch,Dordrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-207/decisions/jesuit_affiliation
+bib-208,other mathematical book,1689,1680s,1650–1705,Dutch,Dordrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-208/decisions/jesuit_affiliation
+bib-209,other mathematical book,1600,1600s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-209/decisions/jesuit_affiliation
+bib-210,other mathematical book,1600,1600s,1600–1649,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-210/decisions/jesuit_affiliation
+bib-211,other mathematical book,1547,1540s,Before 1550,Dutch,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-211/decisions/jesuit_affiliation
+bib-212,other mathematical book,1603,1600s,1600–1649,Dutch,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-212/decisions/jesuit_affiliation
+bib-213,other mathematical book,1608,1600s,1600–1649,Dutch,Rees,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-213/decisions/jesuit_affiliation
+bib-214,other mathematical book,1691,1690s,1650–1705,French,Amsterdam; Paris,France; Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-214/decisions/jesuit_affiliation
+bib-215,other mathematical book,1653,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-215/decisions/jesuit_affiliation
+bib-216,other mathematical book,1694,1690s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-216/decisions/jesuit_affiliation
+bib-217,other mathematical book,1496,1490s,Before 1550,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-217/decisions/jesuit_affiliation
+bib-218,other mathematical book,1634,1630s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-218/decisions/jesuit_affiliation
+bib-219,other mathematical book,1647,1640s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-219/decisions/jesuit_affiliation
+bib-22,other mathematical book,1504,1500s,Before 1550,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-22/decisions/jesuit_affiliation
+bib-221,other mathematical book,1634,1630s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-221/decisions/jesuit_affiliation
+bib-222,other mathematical book,1546,1540s,Before 1550,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-222/decisions/jesuit_affiliation
+bib-223,other mathematical book,1572,1570s,1550–1599,German,Frankfurt,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-223/decisions/jesuit_affiliation
+bib-224,other mathematical book,1520,1520s,Before 1550,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-224/decisions/jesuit_affiliation
+bib-225,other mathematical book,1518,1510s,Before 1550,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-225/decisions/jesuit_affiliation
+bib-226,other mathematical book,1657,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-226/decisions/jesuit_affiliation
+bib-227,other mathematical book,1700,1700s,1650–1705,French,Brussels; Paris,France; Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-227/decisions/jesuit_affiliation
+bib-228,other mathematical book,1698,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-228/decisions/jesuit_affiliation
+bib-229,other mathematical book,1694,1690s,1650–1705,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-229/decisions/jesuit_affiliation
+bib-23,other mathematical book,1556,1550s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-23/decisions/jesuit_affiliation
+bib-230,other mathematical book,1694,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-230/decisions/jesuit_affiliation
+bib-231,other mathematical book,1694,1690s,1650–1705,French,The Hague,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-231/decisions/jesuit_affiliation
+bib-234,other mathematical book,1660,1660s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-234/decisions/jesuit_affiliation
+bib-235,other mathematical book,1702,1700s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-235/decisions/jesuit_affiliation
+bib-236,other mathematical book,1654,1650s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-236/decisions/jesuit_affiliation
+bib-237,other mathematical book,1673,1670s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-237/decisions/jesuit_affiliation
+bib-239,other mathematical book,1521,1520s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-239/decisions/jesuit_affiliation
+bib-24,other mathematical book,1575,1570s,1550–1599,Latin,Bordeaux,France,no,,scripts/inputs/semantic_review.json#/items/bib-24/decisions/jesuit_affiliation
+bib-247,other mathematical book,1484,1480s,Before 1550,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-247/decisions/jesuit_affiliation
+bib-248,other mathematical book,1491,1490s,Before 1550,Italian,Florence,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-248/decisions/jesuit_affiliation
+bib-25,other mathematical book,1577,1570s,1550–1599,French,Bordeaux,France,no,,scripts/inputs/semantic_review.json#/items/bib-25/decisions/jesuit_affiliation
+bib-250,other mathematical book,1694,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-250/decisions/jesuit_affiliation
+bib-251,other mathematical book,1560,1560s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-251/decisions/jesuit_affiliation
+bib-252,other mathematical book,1570,1570s,1550–1599,Latin,Unknown,Unknown,no,,scripts/inputs/semantic_review.json#/items/bib-252/decisions/jesuit_affiliation
+bib-253,other mathematical book,1585,1580s,1550–1599,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-253/decisions/jesuit_affiliation
+bib-255,other mathematical book,1574,1570s,1550–1599,Latin,Cologne,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-255/decisions/jesuit_affiliation
+bib-256,other mathematical book,1677,1670s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-256/decisions/jesuit_affiliation
+bib-257,other mathematical book,1694,1690s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-257/decisions/jesuit_affiliation
+bib-258,other mathematical book,1585,1580s,1550–1599,Dutch,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-258/decisions/jesuit_affiliation
+bib-259,other mathematical book,1591,1590s,1550–1599,Latin,Tours,France,no,,scripts/inputs/semantic_review.json#/items/bib-259/decisions/jesuit_affiliation
+bib-260,other mathematical book,1659,1650s,1650–1705,Dutch,Dordrecht,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-260/decisions/jesuit_affiliation
+bib-261,other mathematical book,1683,1680s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-261/decisions/jesuit_affiliation
+bib-262,other mathematical book,1582,1580s,1550–1599,French,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-262/decisions/jesuit_affiliation
+bib-264,other mathematical book,1573,1570s,1550–1599,French,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-264/decisions/jesuit_affiliation
+bib-265,other mathematical book,1609,1600s,1600–1649,French,Rotterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-265/decisions/jesuit_affiliation
+bib-266,other mathematical book,1563,1560s,1550–1599,French,Antwerp,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-266/decisions/jesuit_affiliation
+bib-267,other mathematical book,1651,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-267/decisions/jesuit_affiliation
+bib-27,other mathematical book,1565,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-27/decisions/jesuit_affiliation
+bib-270,other mathematical book,1668,1660s,1650–1705,Dutch,Vlissingen,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-270/decisions/jesuit_affiliation
+bib-271,other mathematical book,1645,1640s,1600–1649,Dutch,Middelburg,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-271/decisions/jesuit_affiliation
+bib-272,other mathematical book,1654,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-272/decisions/jesuit_affiliation
+bib-273,other mathematical book,1685,1680s,1650–1705,French,Amsterdam,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-273/decisions/jesuit_affiliation
+bib-274,other mathematical book,1607,1600s,1600–1649,Latin,Padua,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-274/decisions/jesuit_affiliation
+bib-275,other mathematical book,1623,1620s,1600–1649,Latin,Franeker,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-275/decisions/jesuit_affiliation
+bib-276,other mathematical book,1560,1560s,1550–1599,Latin,Padua,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-276/decisions/jesuit_affiliation
+bib-277,other mathematical book,1514,1510s,Before 1550,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-277/decisions/jesuit_affiliation
+bib-278,other mathematical book,1527,1520s,Before 1550,German,Augsburg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-278/decisions/jesuit_affiliation
+bib-279,other mathematical book,1696,1690s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-279/decisions/jesuit_affiliation
+bib-28,other mathematical book,1576,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-28/decisions/jesuit_affiliation
+bib-280,other mathematical book,1600,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-280/decisions/jesuit_affiliation
+bib-282,other mathematical book,1563,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-282/decisions/jesuit_affiliation
+bib-283,other mathematical book,1603,1600s,1600–1649,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-283/decisions/jesuit_affiliation
+bib-284,other mathematical book,1687,1680s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-284/decisions/jesuit_affiliation
+bib-285,other mathematical book,1564,1560s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-285/decisions/jesuit_affiliation
+bib-29,other mathematical book,1582,1580s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-29/decisions/jesuit_affiliation
+bib-30,other mathematical book,1627,1620s,1600–1649,German,Zurich,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-30/decisions/jesuit_affiliation
+bib-31,other mathematical book,1646,1640s,1600–1649,German,Zurich,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-31/decisions/jesuit_affiliation
+bib-33,other mathematical book,1564,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-33/decisions/jesuit_affiliation
+bib-35,other mathematical book,1585,1580s,1550–1599,Latin,Turin,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-35/decisions/jesuit_affiliation
+bib-38,other mathematical book,1673,1670s,1650–1705,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-38/decisions/jesuit_affiliation
+bib-39,other mathematical book,1564,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-39/decisions/jesuit_affiliation
+bib-40,other mathematical book,1596,1590s,1550–1599,German,Delft,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-40/decisions/jesuit_affiliation
+bib-41,other mathematical book,1558,1550s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-41/decisions/jesuit_affiliation
+bib-42,other mathematical book,1570,1570s,1550–1599,Latin,Pesaro,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-42/decisions/jesuit_affiliation
+bib-44,other mathematical book,1567,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-44/decisions/jesuit_affiliation
+bib-45,other mathematical book,1587,1580s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-45/decisions/jesuit_affiliation
+bib-47,other mathematical book,1561,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-47/decisions/jesuit_affiliation
+bib-48,other mathematical book,1564,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-48/decisions/jesuit_affiliation
+bib-49,other mathematical book,1567,1560s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-49/decisions/jesuit_affiliation
+bib-50,other mathematical book,1577,1570s,1550–1599,Latin,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-50/decisions/jesuit_affiliation
+bib-51,other mathematical book,1643,1640s,1600–1649,French,Paris,France,yes,Compagnie de IESVS,scripts/inputs/semantic_review.json#/items/bib-51/decisions/jesuit_affiliation
+bib-52,other mathematical book,1592,1590s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-52/decisions/jesuit_affiliation
+bib-53,other mathematical book,1684,1680s,1650–1705,German,Basel,Swiss lands,no,,scripts/inputs/semantic_review.json#/items/bib-53/decisions/jesuit_affiliation
+bib-54,other mathematical book,1677,1670s,1650–1705,French,Paris,France,yes,"de la Compagnie
+de Jesus",scripts/inputs/semantic_review.json#/items/bib-54/decisions/jesuit_affiliation
+bib-55,other mathematical book,1652,1650s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-55/decisions/jesuit_affiliation
+bib-57,other mathematical book,1684,1680s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-57/decisions/jesuit_affiliation
+bib-58,other mathematical book,1700,1700s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-58/decisions/jesuit_affiliation
+bib-59,other mathematical book,1594,1590s,1550–1599,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-59/decisions/jesuit_affiliation
+bib-6,other mathematical book,1604,1600s,1600–1649,Latin,Rome,Italy,yes,E SOCIETATE IESV,scripts/inputs/semantic_review.json#/items/bib-6/decisions/jesuit_affiliation
+bib-60,other mathematical book,1615,1610s,1600–1649,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-60/decisions/jesuit_affiliation
+bib-61,other mathematical book,1646,1640s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-61/decisions/jesuit_affiliation
+bib-62,other mathematical book,1618,1610s,1600–1649,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-62/decisions/jesuit_affiliation
+bib-63,other mathematical book,1605,1600s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-63/decisions/jesuit_affiliation
+bib-64,other mathematical book,1579,1570s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-64/decisions/jesuit_affiliation
+bib-66,other mathematical book,1593,1590s,1550–1599,Latin,Tours,France,no,,scripts/inputs/semantic_review.json#/items/bib-66/decisions/jesuit_affiliation
+bib-67,other mathematical book,1595,1590s,1550–1599,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-67/decisions/jesuit_affiliation
+bib-68,other mathematical book,1615,1610s,1600–1649,Latin,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-68/decisions/jesuit_affiliation
+bib-69,other mathematical book,1646,1640s,1600–1649,Latin,Leiden,Low Countries,no,,scripts/inputs/semantic_review.json#/items/bib-69/decisions/jesuit_affiliation
+bib-7,other mathematical book,1571,1570s,1550–1599,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-7/decisions/jesuit_affiliation
+bib-70,other mathematical book,1628,1620s,1600–1649,French,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-70/decisions/jesuit_affiliation
+bib-71,other mathematical book,1567,1560s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-71/decisions/jesuit_affiliation
+bib-72,other mathematical book,1613,1610s,1600–1649,Latin,Herborn,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-72/decisions/jesuit_affiliation
+bib-73,other mathematical book,1623,1620s,1600–1649,Latin,Herborn,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-73/decisions/jesuit_affiliation
+bib-74,other mathematical book,1684,1680s,1650–1705,English,London,England,no,,scripts/inputs/semantic_review.json#/items/bib-74/decisions/jesuit_affiliation
+bib-76,other mathematical book,1598,1590s,1550–1599,Latin,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-76/decisions/jesuit_affiliation
+bib-77,other mathematical book,1595,1590s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-77/decisions/jesuit_affiliation
+bib-78,other mathematical book,1699,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-78/decisions/jesuit_affiliation
+bib-79,other mathematical book,1665,1660s,1650–1705,Italian,Padua,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-79/decisions/jesuit_affiliation
+bib-8,other mathematical book,1525,1520s,Before 1550,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-8/decisions/jesuit_affiliation
+bib-80,other mathematical book,1691,1690s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-80/decisions/jesuit_affiliation
+bib-82,other mathematical book,1554,1550s,1550–1599,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-82/decisions/jesuit_affiliation
+bib-83,other mathematical book,1559,1550s,1550–1599,Latin,Lyon,France,no,,scripts/inputs/semantic_review.json#/items/bib-83/decisions/jesuit_affiliation
+bib-84,other mathematical book,1673,1670s,1650–1705,Italian,Cremona,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-84/decisions/jesuit_affiliation
+bib-85,other mathematical book,1685,1680s,1650–1705,Italian,Bologna,Italy,yes,DELLA COMPAGNIA DI GIESU,scripts/inputs/semantic_review.json#/items/bib-85/decisions/jesuit_affiliation
+bib-86,other mathematical book,1664,1660s,1650–1705,Latin,Bologna,Italy,yes,della Compagnia di GIESU,scripts/inputs/semantic_review.json#/items/bib-86/decisions/jesuit_affiliation
+bib-87,other mathematical book,1584,1580s,1550–1599,Italian,Brescia,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-87/decisions/jesuit_affiliation
+bib-88,other mathematical book,1682,1680s,1650–1705,Italian,Brescia,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-88/decisions/jesuit_affiliation
+bib-89,other mathematical book,1678,1670s,1650–1705,Latin,Milan,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-89/decisions/jesuit_affiliation
+bib-9,other mathematical book,1544,1540s,Before 1550,Latin,Strasbourg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-9/decisions/jesuit_affiliation
+bib-90,other mathematical book,1585,1580s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/bib-90/decisions/jesuit_affiliation
+bib-91,other mathematical book,1563,1560s,1550–1599,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-91/decisions/jesuit_affiliation
+bib-92,other mathematical book,1692,1690s,1650–1705,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-92/decisions/jesuit_affiliation
+bib-93,other mathematical book,1603,1600s,1600–1649,Italian,Venice,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-93/decisions/jesuit_affiliation
+bib-94,other mathematical book,1682,1680s,1650–1705,Italian,Siena,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-94/decisions/jesuit_affiliation
+bib-95,other mathematical book,1668,1660s,1650–1705,Latin,Cambridge,England,yes,SOC. JESU,scripts/inputs/semantic_review.json#/items/bib-95/decisions/jesuit_affiliation
+bib-96,other mathematical book,1675,1670s,1650–1705,Latin,Caen,France,yes,SOCIET. JESU,scripts/inputs/semantic_review.json#/items/bib-96/decisions/jesuit_affiliation
+bib-97,other mathematical book,1627,1620s,1600–1649,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-97/decisions/jesuit_affiliation
+bib-98,other mathematical book,1639,1630s,1600–1649,Latin,Naples,Italy,no,,scripts/inputs/semantic_review.json#/items/bib-98/decisions/jesuit_affiliation
+bib-99,other mathematical book,1697,1690s,1650–1705,German,Nuremberg,German lands,no,,scripts/inputs/semantic_review.json#/items/bib-99/decisions/jesuit_affiliation
+s.l_1650,Elements,1650,1650s,1650–1705,Latin,Unknown,Unknown,unassessed,,
+ustc-10,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-10/decisions/jesuit_affiliation
+ustc-11,other mathematical book,1624,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-11/decisions/jesuit_affiliation
+ustc-12,other mathematical book,1636,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-12/decisions/jesuit_affiliation
+ustc-13,other mathematical book,1639,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-13/decisions/jesuit_affiliation
+ustc-14,other mathematical book,1608,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-14/decisions/jesuit_affiliation
+ustc-15,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-15/decisions/jesuit_affiliation
+ustc-16,other mathematical book,1604,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-16/decisions/jesuit_affiliation
+ustc-17,other mathematical book,1647,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-17/decisions/jesuit_affiliation
+ustc-18,other mathematical book,1613,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-18/decisions/jesuit_affiliation
+ustc-19,other mathematical book,1644,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-19/decisions/jesuit_affiliation
+ustc-2,other mathematical book,1613,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-2/decisions/jesuit_affiliation
+ustc-20,other mathematical book,1641,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-20/decisions/jesuit_affiliation
+ustc-21,other mathematical book,1624,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-21/decisions/jesuit_affiliation
+ustc-23,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-23/decisions/jesuit_affiliation
+ustc-24,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-24/decisions/jesuit_affiliation
+ustc-25,other mathematical book,1635,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-25/decisions/jesuit_affiliation
+ustc-26,other mathematical book,1623,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-26/decisions/jesuit_affiliation
+ustc-27,other mathematical book,1632,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-27/decisions/jesuit_affiliation
+ustc-28,other mathematical book,1631,1630s,1600–1649,French,Rouen,France,no,,scripts/inputs/semantic_review.json#/items/ustc-28/decisions/jesuit_affiliation
+ustc-29,other mathematical book,1602,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-29/decisions/jesuit_affiliation
+ustc-3,other mathematical book,1617,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-3/decisions/jesuit_affiliation
+ustc-32,other mathematical book,1578,1570s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-32/decisions/jesuit_affiliation
+ustc-33,other mathematical book,1618,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-33/decisions/jesuit_affiliation
+ustc-35,other mathematical book,1640,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-35/decisions/jesuit_affiliation
+ustc-36,other mathematical book,1622,1620s,1600–1649,French,Rouen,France,no,,scripts/inputs/semantic_review.json#/items/ustc-36/decisions/jesuit_affiliation
+ustc-38,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-38/decisions/jesuit_affiliation
+ustc-39,other mathematical book,1621,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-39/decisions/jesuit_affiliation
+ustc-4,other mathematical book,1625,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-4/decisions/jesuit_affiliation
+ustc-40,other mathematical book,1627,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-40/decisions/jesuit_affiliation
+ustc-41,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-41/decisions/jesuit_affiliation
+ustc-42,other mathematical book,1660,1660s,1650–1705,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-42/decisions/jesuit_affiliation
+ustc-44,other mathematical book,1555,1550s,1550–1599,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-44/decisions/jesuit_affiliation
+ustc-45,other mathematical book,1634,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-45/decisions/jesuit_affiliation
+ustc-46,other mathematical book,1638,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-46/decisions/jesuit_affiliation
+ustc-47,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-47/decisions/jesuit_affiliation
+ustc-48,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-48/decisions/jesuit_affiliation
+ustc-49,other mathematical book,1630,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-49/decisions/jesuit_affiliation
+ustc-50,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-50/decisions/jesuit_affiliation
+ustc-53,other mathematical book,1646,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-53/decisions/jesuit_affiliation
+ustc-54,other mathematical book,1608,1600s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-54/decisions/jesuit_affiliation
+ustc-55,other mathematical book,1620,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-55/decisions/jesuit_affiliation
+ustc-56,other mathematical book,1618,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-56/decisions/jesuit_affiliation
+ustc-57,other mathematical book,1619,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-57/decisions/jesuit_affiliation
+ustc-58,other mathematical book,1620,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-58/decisions/jesuit_affiliation
+ustc-6,other mathematical book,1629,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-6/decisions/jesuit_affiliation
+ustc-60,other mathematical book,1623,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-60/decisions/jesuit_affiliation
+ustc-63,other mathematical book,1640,1640s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-63/decisions/jesuit_affiliation
+ustc-7,other mathematical book,1639,1630s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-7/decisions/jesuit_affiliation
+ustc-8,other mathematical book,1610,1610s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-8/decisions/jesuit_affiliation
+ustc-9,other mathematical book,1626,1620s,1600–1649,French,Paris,France,no,,scripts/inputs/semantic_review.json#/items/ustc-9/decisions/jesuit_affiliation

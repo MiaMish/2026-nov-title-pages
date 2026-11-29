@@ -1,0 +1,200 @@
+item_id,corpus,year,value,subtype,scholars,assessment_basis,evidence,rationale
+4ZSED7,other mathematical book,1589,yes,scholarly_praise,Psellus,semantic_candidate_reading,"PSELLI
+Philosophi & Mathemati-
+ci clarissimi",Psellus is explicitly presented as an exceptionally distinguished philosopher and mathematician; this goes beyond bare attribution.
+5V691B,other mathematical book,1583,uncertain,ambiguous_method_recovery,ancient mathematicians (collective),semantic_candidate_reading,"Logica veterum Mathematicorum
+illustratur & demon-
+stratur","The logic of ancient mathematicians is explicitly explained and demonstrated, but it is unclear whether this advertises adoption of their authority or primarily a historical object of explanation."
+6PMNRZ,other mathematical book,1526,yes,prior_named_visual_warrant,Euclid,semantic_candidate_reading,EVCLID,The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection.
+6X6R6Y,other mathematical book,1547,yes,scholarly_reliance,Vitruvius,semantic_candidate_reading,"zu rechtem verstandt
+der lehr Vitruuij","Instruction is explicitly directed to correct understanding of Vitruvius’s teaching, making that teaching its named scholarly framework."
+Amsterdam_1618,Elements,1618,yes,scholarly_praise,Euclid,semantic_candidate_reading,"höchgelärten weit-berümbten, Griechischen Philosophi und Mathematici","The title explicitly advertises Euclid’s exceptional learning and fame, not simply his authorship."
+Amsterdam_1634,Elements,1634,yes,scholarly_praise,Euclid,semantic_candidate_reading,"hochgelährten weit-berümbten, Griechischen Philosophi vnd Mathematici","The title explicitly advertises Euclid’s exceptional learning and fame, not simply his authorship."
+Amsterdam_1695,Elements,1695,yes,foundational_standard,Euclid,semantic_candidate_reading,"Begrijpende de Beginselen, op dewelke de gantsche Wiskonst rust, Daarom ook te recht genaamt BEGINSELEN DER WISKONST",The title explicitly justifies the work’s status as the foundation on which all mathematics rests.
+Antwerp_1645,Elements,1645,yes,ancient_method_standard,ancient geometers (collective),semantic_candidate_reading,"tàm secundùm Antiquos, quàm se-cundùm Recentiores Geometras",The advertised geometrical treatment explicitly follows ancient as well as recent geometers; ancient scholars are a methodological standard.
+Augsburg_1555,Elements,1555,yes,scholarly_praise,Euclid,semantic_candidate_reading,hochberümbten Mathematici Euclidis Megarensis,Euclid’s great mathematical renown is explicitly advertised.
+Basel_1533,Elements,1533,yes,scholarly_reliance,Theon; Proclus,semantic_candidate_reading,"ΕΚ ΤΩΝ ΘΕΩΝΟΣ ΣΥΝΟΥΣΙΩΝ. Εἰς του αὐτοῦ τὸ πρῶτον, ἐξηγημάτων Πρόκλου βιβ. δ΄",The title explicitly presents the Elements through Theon’s exposition and Proclus’s explanatory books.
+Basel_1537,Elements,1537,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione THEONIS in priores XIII à Batholomæo Veneto latinitate donata, CAMPANI in omnes, & HYPSICLIS Alexandrini in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+Basel_1546,Elements,1546,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione Theonis in priores XIII à Bartholomæo
+Veneto Latinitate donata, Campani in omnes, &
+Hypsiclis Alexandrini in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+Basel_1546a,Elements,1546,yes,scholarly_praise,Boethius,semantic_candidate_reading,"BOETHI IN OMNIBVS PHILO-
+SOPHIAE PARTIBVS INTER LAtinos & Græcos autores principis OPERA, quæ extant, omnia, non solum liberalium disciplinarum, sed maiorum facultatum studiosis etiam utilissima. sine quibus Aristoteles in præcipuis locis intellegi non potest",Boethius is expressly ranked first among Latin and Greek authorities and presented as indispensable to understanding Aristotle.
+Basel_1546b,other mathematical book,1546,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione Theonis in priores XIII à Bartholomaeo
+Veneto Latinitate donata, Campani in omnes, &
+Hypsiclis Alexandrini in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+Basel_1550,Elements,1550,yes,scholarly_praise,Euclid,semantic_candidate_reading,"EVCLIDIS Megarensis, Philosophi & MatheMATICI EXCEL-LENTISSIMI",Euclid is explicitly praised as an exceptionally excellent philosopher and mathematician.
+Basel_1558,Elements,1558,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione Theonis in priores XIII à Bartholomæo Zamberto Veneto latinitate donata, Campani in omnes, & Hypsiclis Alexandrini in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+Basel_1562,Elements,1562,uncertain,ambiguous_foundational_status,Euclid,semantic_candidate_reading,"der rechte grund, nitt allain der Geometrj (versteh alles kunstlichen, gwisen, vnd vortailigen gebrauchs des Zirckels, Linials oder Richtscheittes vnd andrer werckzeüge, so zü allerlaj abmessen dienstlich) sonder auch der fürnemsten stuck vnd vortail der Rechenkhunst","The title assigns Euclid’s books a broad foundational role, but the language may describe their subject content rather than separately invoking his authority."
+Basel_1570,Elements,1570,yes,scholarly_praise,Boethius,semantic_candidate_reading,"BOETHI, PHILOSOPHORVM
+ET THEOLOGORVM PRINCIPIS",Boethius is explicitly advertised as prince of philosophers and theologians.
+Cologne_1556,Elements,1556,yes,scholarly_praise,Euclid,semantic_candidate_reading,EVCLIDIS MEGARENSIS MATHEMATICI CLARISS.,The title expressly advertises Euclid’s mathematical eminence.
+Cologne_1564,Elements,1564,yes,foundational_lineage,Pythagoras; Plato; Euclid,semantic_candidate_reading,"Σχήματα πέντε Πλάτωνος, ὁ Πυθαγόρας σοφὸς
+εὗρε.
+Πυθαγόρας σοφὸς εὗρε, Πλάτων δ’ ἀρίδηνλ’ ἐδίδαξεν,
+Εὐκλείδης ἑπὶ τοῖσι κλέος σοφιακαλλὲς ἔτευξεν.","The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+Cologne_1602,Elements,1602,yes,scholarly_praise,Euclid,semantic_candidate_reading,EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI,Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim.
+EJGRZN,other mathematical book,1671,yes,valued_ancient_sources,Euclid; Archimedes; Apollonius; ancient geometers (collective),semantic_candidate_reading,"ce qu’il faut
+sçavoir d’Euclide, d’Archimede, d’Ap-
+pollonius, & les plus belles inventions
+des anciens & des nouveaux Geometres",Named ancient geometers and the finest inventions of ancient and modern geometers supply the advertised essential knowledge.
+GY5QLD,Elements,1537,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione Theonis in priores XIII à Bartholomaeo Veneto latinitate donata, Campani in omnes, et Hypsiclis Alexandria in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+IC4Y79,Elements,1501,yes,scholarly_reliance,Hippocrates; Paulus; Galen,semantic_candidate_reading,"de urinis ex Hippocrate, ac Paulo agi-
+tur, deq; Galeni quæstionibus in Hippocratem",The treatment of urine explicitly derives from Hippocrates and Paulus and incorporates Galen’s questions on Hippocrates; this is declared scholarly dependence.
+London_1570,Elements,1570,yes,ancient_scholarly_apparatus,past mathematicians (collective),semantic_candidate_reading,"Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age",The title explicitly commends and offers the scholarly apparatus of the best past as well as contemporary mathematicians.
+London_1680–81,Elements,1680,yes,ancient_method_standard,Pythagoras,semantic_candidate_reading,according to the Old Pythagorean and Copernican Systeme,The astronomical doctrine explicitly adopts the old Pythagorean system alongside Copernicus as a model.
+London_1685a,Elements,1685,yes,advertised_named_portrait,Euclid,semantic_candidate_reading,the Effigies of EVCLID,"The wording explicitly advertises Euclid’s portrait alongside the mathematical treatment, invoking the ancient scholar as a named exemplar. This codes the advertised portrait, without fresh image inspection."
+London_1703,Elements,1703,yes,advertised_named_portrait,Euclid,semantic_candidate_reading,the Effigies of EVCLID,"The wording explicitly advertises Euclid’s portrait alongside the mathematical treatment, invoking the ancient scholar as a named exemplar. This codes the advertised portrait, without fresh image inspection."
+London_1705,Elements,1705,yes,attributed_mathematical_maxim,Hierocles,semantic_candidate_reading,Καθαρευούσης λογικῆς εἰσιν αἱ μαθηματικαὶ ἀλήθειαι. Hierocl.,An attributed Hierocles maxim on mathematical truths supplies philosophical warrant for the advertised mathematical subject; it is not a printer’s device or unrelated motto.
+MIZPJ8,other mathematical book,1568,uncertain,ambiguous_source_warrant,Plato; Euclid,semantic_candidate_reading,"Plato inn Timæo / vnnd Euclides inn sein Elementis
+schreibt","Plato and Euclid explicitly supply the ancient account of the regular solids, but historical attribution and an appeal to authority are not clearly distinguished."
+Messina_1558,Elements,1558,uncertain,ambiguous_collective_praise,Theodosius; Menelaus; Autolycus; Euclid,semantic_candidate_reading,COMPENDIVM MATHEMATI-CAE mira breuitate ex clarissimis Authoribus,A compendium is sourced to distinguished authors in a mixed ancient/modern collection; the praise cannot securely be allocated to particular ancient contributors.
+MorisS-13-5,other mathematical book,1647,yes,ancient_method_standard,ancient astronomers (collective),semantic_candidate_reading,"Iuxta Hypotheseis
+TAM VETERUM, QVAM
+COPERNICI, ET TYCHONIS",The astronomical teaching is expressly organised according to the hypotheses of ancient astronomers as well as modern systems.
+MorisS-18-1,other mathematical book,1651,yes,ancient_method_standard,Archimedes,semantic_candidate_reading,"adiumento
+libræ Archimedeæ & à materia divulsæ, quam
+praesenti Opere restaurat atque amplificat",The title explicitly relies on and restores an Archimedean balance as the instrument of mathematical demonstration.
+Paris_1516,Elements,1516,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"THEONIS Alexandrini Bartholamæo Zamberto Veneto interprete, in tredecim priores, commentariorum libri XIII. HYPSICLIS Alexandrini in duos posteriores, eodem Bartholamæo Zamberto Veneto interprete, commentariorum libri
+II",Theon’s and Hypsicles’s commentaries are expressly integrated into the presented Elements.
+Paris_1558,Elements,1558,uncertain,corrupted_lineage_epigram,Plato; Pythagoras (partly corrupted); Euclid,semantic_candidate_reading,"Ἐπιλεγμματα παλαιῶν.
+
+Σχήματα πέντε Γλάπτων Θ’, ἅ Γυπαγόρας σο-
+φὸς ἔξε.
+Γυπαγόρας σοφὸς ἔξε, Πλατων δ’ ἀριδὴλ’ ἐδί-
+δαξεν,
+Εὐκλείδης ὑπὸ τοῖσὶ κλέος σοφιακαλλὲς ἔτευξεν.","The Greek mathematical lineage epigram is present, but its imported wording is substantially corrupted; retain uncertainty rather than copy another printing’s reading."
+Paris_1566,Elements,1566,yes,scholarly_praise,Euclid,semantic_candidate_reading,EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI,Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim.
+Paris_1573,Elements,1573,yes,foundational_lineage,Pythagoras; Plato; Euclid,semantic_candidate_reading,"Σχήματα πέντε Πλάτωνος, ὁ Πυθαγόρας σοφὸς
+εὗρε.
+Πυθαγόρας σοφὸς εὗρε, Πλάτων δ’ ἀρίδηλ’ ἐδί-
+δαξεν,
+Εὐκλείδης ἐπὶ τοῖσι κλέος σοφιηκαλλὲς ἔτευξεν.","The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+Paris_1578,Elements,1578,yes,scholarly_praise,Euclid,semantic_candidate_reading,EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI,Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim.
+Paris_1598,Elements,1598,yes,foundational_lineage,Pythagoras; Plato; Euclid,semantic_candidate_reading,"Σχήματα πέντε Πλάτωνος, ὁ Πυθαγόρας σοφὸς
+εὗρε.
+Πυθαγόρας σοφὸς εὗρε, Πλάτων δ’ ἀρίδηλ’ ἐδί-
+δαξεν,
+Εὐκλείδης ἐπὶ τοῖσι κλέος σοφιηκαλλὲς ἔτευξεν.","The printed epigram praises the mathematical lineage of Pythagoras, Plato and Euclid, directly legitimising the advertised Euclidean work."
+Paris_1602,Elements,1602,yes,scholarly_praise,Euclid,semantic_candidate_reading,EVCLIDIS MEGARENSIS MATHEMATICI CLARISSIMI,Euclid’s exceptional mathematical distinction is expressly advertised in addition to the restoration claim.
+Paris_1609,Elements,1609,yes,ancient_order_standard,Theon,semantic_candidate_reading,"selon
+l’ordre de Theon",The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance.
+Paris_1610,Elements,1610,yes,ancient_order_standard,Theon,semantic_candidate_reading,"selon
+l’ordre de Theon",The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance.
+Paris_1613,Elements,1613,yes,ancient_order_standard,Theon,semantic_candidate_reading,selon l’ordre de Theon,The restoration and arrangement expressly follow Theon’s order; this is declared scholarly reliance.
+Paris_1624,Elements,1624,yes,normative_ancient_maxims,Euclid; Archimedes; Proclus; Aristotle,semantic_candidate_reading,"Definitions Theoremes &
+Maximes, d’Euclides, d’Archime-
+des, de Proclus, de Sacrobosco, &
+d’Aristote, utiles à ceux qui se
+veulent seruir proprement des Ma-
+thematiques, & de la Philosophie","Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+Paris_1625,Elements,1625,yes,scholarly_reliance,Marinus; Archimedes; Apollonius; Pappus; Eutocius,semantic_candidate_reading,"Adiectus est ex eadem Bibliothecâ MARINI PHILOSOPHI Commentarius Græcè & Latinè, quo Dati natura, Datorúmque Eu-clideorum vtilitates explicantur",Marinus’s commentary is expressly offered to explain the Data’s nature and uses; the surrounding title also recommends the work for reading ancient geometers.
+Paris_1626,other mathematical book,1626,yes,normative_ancient_maxims,Euclid; Archimedes; Proclus; Aristotle,semantic_candidate_reading,"Definitions, Theoremes &
+Maximes, d’Euclides, d’Archimedes,
+de Proclus, de Sacrobosco, & d’Aristote,
+Vtiles à ceux qui se veulent seruir
+proprement des Mathematiques, &
+de la Philosophie","Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+Paris_1652,Elements,1652,yes,normative_ancient_maxims,Euclid; Archimedes; Proclus; Aristotle,semantic_candidate_reading,"Definitions Theoremes
+& Maximes, d’Euclides, d’Ar-
+chimedes, de Proclus, de Sacrobo-
+sco, & d’Aristote, utiles a ceux qui
+se veulent servir proprement des
+Mathematiques, & de la Philo-
+sophie","Ancient definitions, theorems and maxims are commended as useful for proper mathematical and philosophical practice, against misleading mathematicians. The medieval Sacrobosco mention is not itself counted as ancient."
+Paris_1685,Elements,1685,yes,valued_ancient_sources,Archimedes,semantic_candidate_reading,plus belles propositions d’Archimede,"Archimedes’s propositions are explicitly commended as the finest, beyond mere inclusion of a named work."
+Pesaro_1572,Elements,1572,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,Vnà cum Scholijs antiquis,Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named.
+Pesaro_1619,Elements,1619,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,VNA CVM SCHO-LIIS ANTIQVIS,Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named.
+Pesaro_1619a,Elements,1619,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,"CON
+GLI SCHOLII ANTICHI",Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named.
+Rome_1591,Elements,1591,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,Scholijs antiquis: & figuris optimis illustrata,"The advertised work is expressly illustrated by ancient scholia, rather than merely described as translated from Greek."
+Rome_1609,Elements,1609,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,"Scholijs antiquis, & figuris optimis illustrata","The advertised work is expressly illustrated by ancient scholia, rather than merely described as translated from Greek."
+Rome_1655,Elements,1655,uncertain,uncertain_scholar_identification,Isaac the monk (identity unresolved),semantic_candidate_reading,ISAACI MONACHI In sex eosdem Libros Scholia,"Named scholia are explicit, but the abbreviated Isaac-the-monk attribution is not independently resolved to a securely eligible Byzantine scholar in the retained record."
+Rome_1680,Elements,1680,yes,ancient_definition_standard,Euclid,semantic_candidate_reading,"secondo la definizione datane
+dal suo antico Autore","The theory of proportions is expressly demonstrated according to the ancient author’s definition, making it the stated standard."
+Strasbourg_1538,Elements,1538,yes,scholarly_reliance,Theon,semantic_candidate_reading,ἐκ τῶν του Θέωνος συνουσιῶν,The presented Elements book is expressly derived from Theon’s exposition.
+Strasbourg_1559,Elements,1559,yes,scholarly_reliance,Theon,semantic_candidate_reading,ἐκ τῶν του Θέωνος συνουσιῶν,The presented Elements book is expressly derived from Theon’s exposition.
+Strasbourg_1564,Elements,1564,yes,scholarly_reliance,Theon,semantic_candidate_reading,ex Theonis Commentarijs,The title explicitly derives the Euclidean material from Theon’s commentaries.
+Strasbourg_1564a,Elements,1564,yes,scholarly_reliance,Theon,semantic_candidate_reading,"ex
+Theonis commentarijs",The title explicitly derives the Euclidean material from Theon’s commentaries.
+T4DFPF,Elements,1558,yes,scholarly_reliance,Theon; Hypsicles,semantic_candidate_reading,"Cum expositione Theonis in priores XIII à Bartholomaeo Zamberto Veneto latinitate donata, Campani in omnes, & Hypsiclis Alexandrini in duos postremos.",Theon’s and Hypsicles’s expositions are expressly offered as explanatory apparatus for the presented Euclidean books; not a bare list of unrelated works.
+UX662Y,other mathematical book,1616,yes,scholarly_praise,Vitruvius,semantic_candidate_reading,"rühmlicher er-
+zehlung der Fürnembsten Alten / vnd
+vnserer Zeit Authorn, als Vitruvij",The title explicitly praises principal ancient and modern authorities and names Vitruvius among them.
+Urbino_1575,Elements,1575,yes,ancient_scholarly_apparatus,ancient scholiasts (unnamed),semantic_candidate_reading,CON GLI SCHOLII ANTICHI,Ancient scholia are explicitly offered as explanatory apparatus. This follows the author-confirmed inclusion of advertised reliance on ancient commentary; the scholiasts need not be named.
+Valencia_1569,other mathematical book,1569,yes,foundational_standard,Euclid; Aristotle,semantic_candidate_reading,"Aristoteleam praesertim Dialecticam, ac Philosophiam apprime necessaria, ex Euclide decerpta","The Euclidean selection is expressly recommended as especially necessary for Aristotelian dialectic and philosophy, giving ancient learning a curricular standard-setting role."
+Venice_1505,Elements,1505,yes,scholarly_reliance,Theon; Pappus; Marinus; Euclid,semantic_candidate_reading,cum expositione Theonis insignis mathematici. quibus multa quae deerant ex lectione graeca sumpta addita sub nec non plurima subuersa et prepostere: voluta in Campani interpretatione: ordinata digesta et castigata sunt. Quibus etiam nonnulla ab illo venerando. Socratico philosopho mirando iudicio structa habentur adiuncta. Deputatum scilicet Euclidi volumen. xiiij. cum expositione Hypsi. Alex. Itidemque et Phaeno. Specu. et Perspe. cum expositione Theonis. ac mirandus ille liber Datorum cum expositione Pappi Mechanici vna cum Marini dialectici protheoria,"The title advertises the explanations of distinguished ancient mathematicians and their scholarly apparatus, alongside explicit commendation of Euclid."
+Venice_1509,Elements,1509,yes,scholarly_praise,Euclid,semantic_candidate_reading,Euclidis megarensis philosophi acutissimi mathematicorumque omnium sine controuersia principis,Euclid is explicitly ranked as the undisputed prince of all mathematicians.
+Venice_1510,Elements,1510,yes,scholarly_reliance,Theon; Pappus; Marinus; Euclid,semantic_candidate_reading,cum expositione Theonis insignis mathematici. quibus multa quae deerant ex lectione graeca sumpta addita sub nec non plurima subuersa et prepostere: voluta in Campani interpretatione: ordinata digesta et castigata sunt. Quibus etiam nonnulla ab illo venerando. Socratico philosopho mirando iudicio structa habentur adiuncta. Deputatum scilicet Euclidi volumen. xiiij. cum expositione Hypsi. Alex. Itidemque et Phaeno. Specu. et Perspe. cum expositione Theonis. ac mirandus ille liber Datorum cum expositione Pappi Mechanici vna cum Marini dialectici protheoria,"The title advertises the explanations of distinguished ancient mathematicians and their scholarly apparatus, alongside explicit commendation of Euclid."
+Venice_1543,Elements,1543,yes,foundational_standard,Euclid,semantic_candidate_reading,SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE,"Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+Venice_1565,Elements,1565,yes,foundational_standard,Euclid,semantic_candidate_reading,SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE,"Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+Venice_1569,Elements,1569,yes,foundational_standard,Euclid,semantic_candidate_reading,SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE,"Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+Venice_1585,Elements,1585,yes,foundational_standard,Euclid,semantic_candidate_reading,SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE,"Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+Venice_1586,Elements,1586,yes,foundational_standard,Euclid,semantic_candidate_reading,SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE,"Euclid is explicitly advertised as the sole introducer of the mathematical sciences, not merely named as author."
+bib-104,other mathematical book,1681,yes,demonstrative_warrant,Euclid,semantic_candidate_reading,"Independenter ab aliis quam prioribus
+tribus Libris Euclidis","The solution explicitly restricts its mathematical premises to Euclid’s first three books, making those books the stated proof standard."
+bib-110,other mathematical book,1692,yes,valued_ancient_sources,Archimedes,semantic_candidate_reading,"plus belles Propositions d’Ar-
+chimede","Archimedes’s propositions are explicitly commended as the finest, beyond mere inclusion of a named work."
+bib-12,other mathematical book,1614,yes,prior_named_visual_warrant,Euclid,semantic_candidate_reading,EUCLIDES,The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection.
+bib-147,other mathematical book,1557,yes,ancient_method_standard,Euclid,semantic_candidate_reading,piante delle fortezze secondo Euclide;,The construction of fortification plans expressly follows Euclid as its governing standard.
+bib-155,other mathematical book,1503,yes,prior_named_visual_warrant,Euclid,semantic_candidate_reading,EUCLIDES,The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection.
+bib-171,other mathematical book,1515,uncertain,ambiguous_curricular_canon,Boethius; Ptolemy; Dioscorides,semantic_candidate_reading,"libri rubrica inferius
+signati: necessarii sunt.
+
+Grammatica
+Logica
+Rhetorica
+Monastica
+Oeconomic
+Politica
+Alcarithmus subalternus
+Arithmetica
+Geometria
+Perspectiva subalterna
+Musica
+Astronomia
+Geographia
+Physica
+Medicina subalterna
+Metaphysica
+
+don. alex. gua. lasca. Poetc
+nouus
+boetius
+boetius
+petrus iacobi
+boetius ephemerides
+ptolemeus Historiæ
+dioscorides","Ancient works appear among books called necessary, but the heavily abbreviated mixed curricular list does not securely distinguish a scholarly appeal from required contents."
+bib-197,other mathematical book,1702,yes,ancient_method_standard,ancient astrologers (collective),semantic_candidate_reading,"according to the several ways of the Ancient and Modern
+Astrologers","The advertised procedure explicitly follows ancient and modern astrologers’ methods, a declared collective scholarly reliance."
+bib-198,other mathematical book,1673,yes,attributed_mathematical_maxim,Boethius,semantic_candidate_reading,"Boetius Arith. lib. 1. cap. 2.
+Omnia quaecunque a primeva rerum naturâ constrŭcta sunt; Numerorum videntur ratione formata: Hoc enim fuit principale in animo Conditoris Exemplar.","An attributed, precisely referenced Boethian statement on the numerical constitution of the world explicitly warrants the advertised arithmetic."
+bib-215,other mathematical book,1653,yes,valued_ancient_sources,ancient philosophers (collective),semantic_candidate_reading,"extracted out of the Ancient and Modern Philo­-
+sophers, as Secrets and Experiments","The problems are expressly sourced to ancient and modern philosophers and commended as secrets and experiments, rather than listing an ancient book as an accompanying title."
+bib-217,other mathematical book,1496,yes,foundational_lineage,Pythagoras,semantic_candidate_reading,"G. Sonterius Labilonensis in
+laudem Arithmetices & Musices.
+
+Tempore iam multo docte latuere sorores:
+Quas retinet comites flava Minerva suas.
+Hic placet terris post tempora multa reuulsis:
+Grata quoq[ue] ante alias Gallica terra placet.
+His olim celebris fuit omnis Asiatica tellus.
+Pythagoræ patriam obliuiscente Samon","The printed praise-poem legitimises arithmetic and music through their ancient Greek/Pythagorean lineage, rather than using a merely decorative classical name."
+bib-223,other mathematical book,1572,yes,ancient_method_standard,Pythagoras,semantic_candidate_reading,durch erfundung Pythagore,The construction of musical instruments is explicitly grounded in Pythagoras’s invention.
+bib-239,other mathematical book,1521,uncertain,corrupted_attribution,Pythagoras (possible),semantic_candidate_reading,"erfindung Polyhymo
+pyae","The corrupted imported wording may refer to Pythagoras’s invention, but the identity cannot be securely read without fresh source work; no transcription repair or inheritance from another edition."
+bib-274,other mathematical book,1607,uncertain,ambiguous_problem_benchmark,Euclid,semantic_candidate_reading,"tum Euclidis, tú Mathematicorum
+omnium problemata","Euclid’s problems serve as a benchmark of the instrument’s scope, but it is unclear whether this invokes scholarly authority or merely identifies problems solved."
+bib-275,other mathematical book,1623,yes,prior_named_visual_warrant,Euclid,semantic_candidate_reading,Prop. 4. Lib. 6. Eucl.,The retained own-item source reading documents a named Euclid exemplar or proposition citation functioning as mathematical authority. This pass reuses that explicit own-witness evidence without fresh image inspection.
+bib-276,other mathematical book,1560,yes,scholarly_praise,Proclus,semantic_candidate_reading,"PROCLI DIADOCHI
+LYCII
+PHILOSOPHI PLATONICI
+AC
+MATHEMATICI PROBATISSIMI",Proclus is expressly commended as a highly approved mathematician; his commentary is also presented as foundational mathematical instruction.
+bib-33,other mathematical book,1564,yes,ancient_method_standard,Euclid,semantic_candidate_reading,"Secondo le vere regole d’Euclide, & de gli altri
+più lodati scrittori",Euclid’s rules are explicitly true and normative for the measuring treatment; other writers are commended.
+bib-76,other mathematical book,1598,yes,ancient_method_standard,Ptolemy,semantic_candidate_reading,"ad Magnam Ptolemaei Mathematicam
+Constructionem","The course is explicitly directed toward Ptolemy’s Mathematical Construction as its curricular model, alongside criticism of the later Sacrobosco."
+bib-9,other mathematical book,1544,yes,demonstrative_warrant,Euclid,semantic_candidate_reading,"ex demonstratis EVCLIDIS
+elementis corollarius",The practical conclusions expressly derive their demonstrative warrant from Euclid’s proved elements.

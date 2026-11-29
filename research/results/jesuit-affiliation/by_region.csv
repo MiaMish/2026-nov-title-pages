@@ -1,0 +1,33 @@
+scope,dimensions,group,total,yes,no,uncertain,unassessed,assessed,percent,fisher_p,bh_q
+All active,region,England,74,9,65,0,0,74,12.16,0.8512065914341974,0.9718135199207867
+All active,region,France,303,32,265,0,6,297,10.77,0.4927872224637868,0.7023055993616554
+All active,region,France; Low Countries,2,0,2,0,0,2,0.0,1.0,1.0
+All active,region,German lands,112,14,97,0,1,111,12.61,0.75145930222762,0.8996041360953508
+All active,region,Iberia,10,3,7,0,0,10,30.0,0.1034169979861998,0.30091473719595635
+All active,region,Italy,129,18,108,0,3,126,14.29,0.3645456956800194,0.589335323917448
+All active,region,Low Countries,116,14,100,0,2,114,12.28,0.8750577375887427,0.993629246747109
+All active,region,Scandinavia,1,0,1,0,0,1,0.0,1.0,1.0
+All active,region,Scotland,1,0,1,0,0,1,0.0,1.0,1.0
+All active,region,Swiss lands,22,0,22,0,0,22,0.0,0.09613995706855549,0.2985671280438842
+All active,region,Unknown,3,0,2,0,1,2,0.0,1.0,1.0
+All active,region,Unmapped,2,0,2,0,0,2,0.0,1.0,1.0
+Elements,region,England,25,8,17,0,0,25,32.0,0.1904183126094439,0.42500443328287507
+Elements,region,France,88,15,71,0,2,86,17.44,0.4235657611968269,0.6249086406389804
+Elements,region,German lands,50,12,38,0,0,50,24.0,0.5616870751837109,0.7818833372158632
+Elements,region,Iberia,4,0,4,0,0,4,0.0,0.5841853717028312,1.0
+Elements,region,Italy,52,9,40,0,3,49,18.37,0.8454440147284791,0.9678716999214009
+Elements,region,Low Countries,43,12,31,0,0,43,27.91,0.21818435089798305,0.45765883565729015
+Elements,region,Scandinavia,1,0,1,0,0,1,0.0,1.0,1.0
+Elements,region,Swiss lands,14,0,14,0,0,14,0.0,0.081483072491082,0.2709635505854235
+Elements,region,Unknown,1,0,0,0,1,0,,1.0,1.0
+other mathematical book,region,England,49,1,48,0,0,49,2.04,0.23454699536919582,0.45765883565729015
+other mathematical book,region,France,215,17,194,0,4,211,8.06,0.4733822336547273,0.6792710818538724
+other mathematical book,region,France; Low Countries,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,region,German lands,62,2,59,0,1,61,3.28,0.2914887186178347,0.5218263877411214
+other mathematical book,region,Iberia,6,3,3,0,0,6,50.0,0.005304284646958798,1.0
+other mathematical book,region,Italy,77,9,68,0,0,77,11.69,0.08643673133382031,0.2822660371088899
+other mathematical book,region,Low Countries,73,2,69,0,2,71,2.82,0.20427690229728906,0.43893344647468774
+other mathematical book,region,Scotland,1,0,1,0,0,1,0.0,1.0,1.0
+other mathematical book,region,Swiss lands,8,0,8,0,0,8,0.0,1.0,1.0
+other mathematical book,region,Unknown,2,0,2,0,0,2,0.0,1.0,1.0
+other mathematical book,region,Unmapped,2,0,2,0,0,2,0.0,1.0,1.0

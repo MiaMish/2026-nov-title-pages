@@ -1,0 +1,9 @@
+year,city,latin_yes,latin_no,vernacular_yes,vernacular_no,informative,item_ids
+1566,Paris,0,1,0,2,False,Paris_1566; Paris_1566a; Paris_1566b
+1598,Paris,0,1,0,1,False,Paris_1598; Paris_1598a
+1619,Pesaro,0,1,0,1,False,Pesaro_1619; Pesaro_1619a
+1643,Paris,1,0,1,0,False,Paris_1643; Paris_1643b
+1644,Paris,1,1,0,1,True,Paris_1644; Paris_1644a; Paris_1644c
+1654,Paris,1,0,1,0,False,Paris_1654; Paris_1654a
+1685,London,0,1,1,0,True,London_1685; London_1685a
+1701,Amsterdam,1,0,0,1,True,Amsterdam_1701; Amsterdam_1701b

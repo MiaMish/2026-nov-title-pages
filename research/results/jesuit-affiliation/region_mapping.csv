@@ -1,0 +1,95 @@
+place_id,city,region,mapping_source
+place_0197a97f9d431f70,Florence,Italy,existing fixed study map
+place_01dd2b44e1c515a5,Heidelberg,German lands,exploratory research extension
+place_03bfe07684b6406a,Osnabrück,German lands,existing fixed study map
+place_081812eaf9a38dc5,Ansbach,German lands,existing fixed study map
+place_081df5729dc041e1,Douai,Low Countries,existing fixed study map
+place_08b1a3fa0da3197d,Middelburg,Low Countries,exploratory research extension
+place_09309c7f804d4a4d,Lübeck,German lands,existing fixed study map
+place_093aa698b2b2aec9,Altdorf,German lands,exploratory research extension
+place_09e917aff6500fdb,Brescia,Italy,exploratory research extension
+place_0bc21329679fa59d,Urbino,Italy,existing fixed study map
+place_0dc742c8d9c6d24b,Simmern,German lands,exploratory research extension
+place_1012471412233393,Annecy,Unmapped,unmapped; no inference
+place_12c187c05a81fef5,Leeuwarden,Low Countries,exploratory research extension
+place_1418bff78e91d842,Oxford,England,existing fixed study map
+place_161311082323ac87,Padua,Italy,existing fixed study map
+place_17e13490135faa4c,Dijon,France,exploratory research extension
+place_2032f2f8767db8fe,Paris,France,existing fixed study map
+place_21c66f1c684fc2da,Graz,German lands,existing fixed study map
+place_251e36de143906c0,Brussels,Low Countries,existing fixed study map
+place_25eab3ab0a388b8b,Hanau,German lands,exploratory research extension
+place_262c6eb1b95c799e,Ravenna,Italy,exploratory research extension
+place_280264e0b0e25bce,Mainz,German lands,existing fixed study map
+place_29f3c927ed57ab61,Vicenza,Italy,existing fixed study map
+place_2c8d33366efcc63c,Cologne,German lands,existing fixed study map
+place_2fd95429758cb7f6,London,England,existing fixed study map
+place_3205a9fac41f067f,Amsterdam,Low Countries,existing fixed study map
+place_37df49a3fde81854,Ingolstadt,German lands,existing fixed study map
+place_38151f82226a2382,Toul,France,exploratory research extension
+place_3a5487d85516b7c1,Pisa,Italy,existing fixed study map
+place_423445bf4314579d,Toulouse,France,exploratory research extension
+place_453648dfd1a8ce36,Valencia,Iberia,exploratory research extension
+place_4608f473a0459978,Würzburg,German lands,existing fixed study map
+place_4c522215383d5243,Turin,Italy,exploratory research extension
+place_4e671d402bbcff03,Geneva,Swiss lands,existing fixed study map
+place_4fb9b2e1e6a2b7f0,Franeker,Low Countries,exploratory research extension
+place_5616bd51e21a027c,Le Mans,France,existing fixed study map
+place_5832aef5a9f6a6d6,Siena,Italy,existing fixed study map
+place_5ec75af2b4a32ba1,Lausanne,Swiss lands,existing fixed study map
+place_6052001af8b76e36,Freiburg,Unmapped,unmapped; no inference
+place_6d9c870f8007dc33,Haarlem,Low Countries,exploratory research extension
+place_700d623a8572392b,Milan,Italy,existing fixed study map
+place_72db3e3e60ebc7b6,Edinburgh,Scotland,exploratory research extension
+place_76fab3abc2227ee8,Wittenberg,German lands,existing fixed study map
+place_79b341254a4dd285,Uppsala,Scandinavia,existing fixed study map
+place_7a2b92ab2d5cd541,Leipzig,German lands,existing fixed study map
+place_7e7af850ce55340f,Seville,Iberia,existing fixed study map
+place_7ef484480d540b97,Arnhem,Low Countries,existing fixed study map
+place_802325748b558fcd,La Flèche,France,exploratory research extension
+place_81810fa93421a129,Rotterdam,Low Countries,existing fixed study map
+place_821aea3f9607c908,Augsburg,German lands,existing fixed study map
+place_825f96d5ecdb8021,Leiden,Low Countries,existing fixed study map
+place_85ce38bbf244f11c,Alcala,Iberia,existing fixed study map
+place_8624fb305df485c4,Innsbruck,German lands,exploratory research extension
+place_93899e78e8558533,Jena,German lands,exploratory research extension
+place_9670e8ff9f1810da,Delft,Low Countries,exploratory research extension
+place_9cb1cdeb569f2b84,Rees,German lands,exploratory research extension
+place_a155812d6814063c,Madrid,Iberia,existing fixed study map
+place_a93158e39133612a,Leuven,Low Countries,existing fixed study map
+place_aa8412f542c35478,Dordrecht,Low Countries,exploratory research extension
+place_aab97a7d9cca1b95,Herborn,German lands,exploratory research extension
+place_aba4380f0cdf7c6a,Lyon,France,existing fixed study map
+place_acdf3ddcba1b64b2,Nuremberg,German lands,existing fixed study map
+place_af8f55d0d29bee81,Vlissingen,Low Countries,exploratory research extension
+place_afcf30e2bb8ab0e2,Bordeaux,France,exploratory research extension
+place_b1bcf8a7260c0435,Cremona,Italy,exploratory research extension
+place_b66f033c7a4bfb35,Vienna,German lands,existing fixed study map
+place_b9655da6bfa97cd5,Salamanca,Iberia,exploratory research extension
+place_c34fbc0dd3d6a57d,Pesaro,Italy,existing fixed study map
+place_c8b7d7846a861227,Utrecht,Low Countries,existing fixed study map
+place_cb13f74b2b2252d0,Ulm,German lands,exploratory research extension
+place_cb44cf392744d165,Rome,Italy,existing fixed study map
+place_cc96915cf4c386b6,Poitiers,France,exploratory research extension
+place_ccfb0935d5defa3a,Strasbourg,German lands,existing fixed study map
+place_d0732809d104cc18,Bologna,Italy,existing fixed study map
+place_d10b9dea8adea339,Barcelona,Unmapped,unmapped; no inference
+place_d1e06a0a4b13b7e8,Reims,France,exploratory research extension
+place_d5b4a27282994fef,Kiel,German lands,existing fixed study map
+place_d868fedaeb7e1799,Antwerp,Low Countries,existing fixed study map
+place_d87bbba40456f5a5,Bamberg,German lands,existing fixed study map
+place_dfa90adbe7bfdeee,Pont-à-Mousson,France,exploratory research extension
+place_dff939d093a51d77,Frankfurt,German lands,existing fixed study map
+place_e43f23901930a2d2,Ferrara,Italy,existing fixed study map
+place_e7bd6fbd5ec64616,The Hague,Low Countries,existing fixed study map
+place_ecefe9ccdcebc6a0,Messina,Italy,existing fixed study map
+place_eda8d7716e87cc43,Tournon,Unmapped,unmapped; no inference
+place_ee2f876c5a76829d,Zurich,Swiss lands,exploratory research extension
+place_ee8cb716aec4df76,Cambridge,England,existing fixed study map
+place_f10b3b79a3ceae6e,Tours,France,exploratory research extension
+place_f17336c6792f4d6a,Caen,France,exploratory research extension
+place_f4caef00e98759b2,Naples,Italy,existing fixed study map
+place_f7b86edd31804c39,Hamburg,German lands,existing fixed study map
+place_f97bdbdda419ba8d,Venice,Italy,existing fixed study map
+place_faa311f00af54684,Rouen,France,existing fixed study map
+place_fb2cdf9a194b394a,Basel,Swiss lands,existing fixed study map

@@ -1,0 +1,76 @@
+RESTORATION WORDING, CAIANI BIBLIOGRAPHY AND ANCIENT-AUTHORITY SCHEMA
+
+Rebuild: python3 research/scripts/build_restoration_lexicon.py
+Research-only output. No release records or classifications are changed.
+
+Population: 278 active metadata-defined Elements items, retained reprints
+counted separately and fixed temporary holds excluded. All 22 existing
+tp_restoration_claim=yes readings were inspected alongside their current own
+transcriptions. These retained metadata-defined items include non-Elements
+Euclidean works and other historical witnesses. Do not describe every one
+of the 22 claims as restoration of the Elements text itself.
+
+attested_verbs.csv lists illustrative forms with exact current text offsets,
+language of the quoted wording, lemma and existing restoration assignment.
+These lexical descriptions are research observations, not a new schema feature
+or a change to any existing assignment. Multiple forms per page can overlap.
+No new transcriptions or image inspection. Original v/u and spelling retained.
+
+Verified verbal families on actual Elements title leaves:
+Latin restituere: restituta (Candale, Paris 1566), restituti (London 1620),
+restitutus (Borelli, Pisa 1658; RESTITVTVS is the same typographic u/v form).
+French restituer: printed restitués / RESTITVEZ,
+Dounot, Paris 1609, 1610, 1613: return to ancienne breueté.
+Italian reassettare/rassettare: REASSETTATO in Tartaglia, Venice 1543;
+RASSETTATO in 1565/1569/1585/1586. Keep both historical spellings.
+Italian ridurre: ALLA INTEGRITA RIDOTTO, Tartaglia titles.
+Italian restituire and ristaurare: RESTITVTO and Ristaurati, Giordano,
+Rome 1680. Do not silently replace the printed Ristaurati with Restaurati.
+
+Context matters: ridurre alone is not a restoration marker. A return to
+integrity qualifies; numerical reduction of propositions does not. Paris 1640
+has reduit à 62. Propositions but tp_restoration_claim=no. Correction verbs
+such as emendare/castigare and generic enlargement are not automatically
+restoration. The Latin noun instaurationem occurs in Paris 1625's Data title
+and is restoration vocabulary, not an additional attested verb or a claim
+about restoration of the Elements itself. Venice 1505 has a positive existing
+restoration interpretation from missing material supplied from a Greek reading;
+the generic verb addere should not therefore be called intrinsically restorative.
+
+Schema:
+tp_restoration_claim is the current source-reviewed restoration measure.
+other_educational_authorities is a retained, partially covered segmentation
+field, mixing ancient and contemporary scholars; not a reviewed boolean census.
+claim_ancient_authority_restoration is a broad historical computational flag,
+mixing ancient textual authority with restoration and matching generic Euclid
+and Greek wording. It cannot establish deliberate invocation of an ancient
+scholar's authority, nor distinguish Byzantine/Roman/Greek groups.
+euclid_use_authority is a separate reviewed-in-scope extension only for the
+52 other-mathematical items explicitly naming Euclid, not Elements and not
+ancient scholars generally. philological_restoration is unpopulated. There
+is no reviewed Elements category matching the user's proposed authority claim.
+
+Bibliography:
+The Italian 1545 Rome edition is identified by the University of Pisa SBN
+catalogue as Euclides, I Quindici libri degli elementi di Euclide, di greco
+tradotti in lingua thoscana, Antonio Blado Asolano, 1545, 107,[5] pages,
+octavo. Translator Angelo Caiani appears at A2r. EDIT16 CNCE 18355;
+SBN RMSE006284. Caiani/Cajani is the supported name; Caggiano was not verified.
+The supplied classic-BibTeX entry records the translator in note because
+standard BibTeX styles need not render a translator field.
+Catalogue source retrieved through web search:
+https://opac.bibliotecauniversitaria.pi.it/opacpisa/opaclib?db=solr_pisa&do_cmd=search_show_cmd&fname=none&from=2&nentries=1&refine=8003%21%3A%21piazzini%2C%2Bgiuseppe%21%3A%21piazzini%2C%2Bgiuseppe%21%3A%21Autore%4055%21%3A%21it%21%3A%21italia%21%3A%21Paese%408003%21%3A%21blado%2C+antonio%21%3A%21blado%2C+antonio%21%3A%21Autore&resultForward=opac%2Fpisa%2Ffull.jsp&rpnlabel=+Nomi+%3D++Euclides+&rpnquery=%40attrset+bib-1++%40attr+1%3D1003+%40attr+4%3D1+%22+Euclides%22&saveparams=false&searchForm=opac%2Fpisa%2Ferror.jsp&totalResult=null
+
+Metadata discrepancy: Rome_1545a currently has Latin in its release languages
+field, despite the catalogue's Italian identification and its Italian selected
+title text. Its short_title also repeats the companion Greek title. These
+issues are recorded for bounded correction/manuscript follow-up in release-
+control/CHANGES.md; no release rebuild or correction is performed as a side
+effect of this research extraction. The Italian wording of the Tartaglia
+title leaves likewise should not be confused with their retained bibliographic
+language labels; independently verifying full-book language is separate work.
+
+Validation: exact illustrative forms are found in each item's existing text;
+all selected pages are active, outside holds and positive for restoration.
+The historical base-key checker passes. Input hashes preserved and before/
+after release-boundary checks show identical pre-existing baseline drift.

@@ -1,0 +1,11 @@
+category_id,category,marked_yes,marked_uncertain,marked_n,marked_percent,unmarked_yes,unmarked_uncertain,unmarked_n,unmarked_percent,difference_pp,all_yes,all_uncertain,all_assessed,all_percent
+tp_selection,Selection or extraction,30,1,56,53.5714,94,1,216,43.5185,10.0529,124,2,272,45.5882
+tp_addition,Additions or supplementation,30,0,56,53.5714,88,1,216,40.7407,12.8307,118,1,272,43.3824
+tp_translation,Translation,6,2,56,10.7143,100,2,216,46.2963,-35.5820,106,4,272,38.9706
+tp_commentary_explanation,Commentary or explanation,23,2,56,41.0714,74,0,216,34.2593,6.8122,97,2,272,35.6618
+tp_demonstration,Demonstrations or proofs,18,1,56,32.1429,64,0,216,29.6296,2.5132,82,1,272,30.1471
+tp_correction,Correction or revision,23,0,56,41.0714,58,1,216,26.8519,14.2196,81,1,272,29.7794
+tp_brevity,Brevity,8,0,56,14.2857,47,0,216,21.7593,-7.4735,55,0,272,20.2206
+tp_restoration_claim,Restoration,0,0,56,0.0000,22,0,216,10.1852,-10.1852,22,0,272,8.0882
+tp_philological_method,Philological method,3,0,56,5.3571,9,2,216,4.1667,1.1905,12,2,272,4.4118
+tp_symbolic_method,Symbolic or algebraic method,0,0,56,0.0000,11,0,216,5.0926,-5.0926,11,0,272,4.0441
