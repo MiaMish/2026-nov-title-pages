@@ -1,0 +1,50 @@
+{
+  "category_id": "tp_adapter_explanatory_role",
+  "active_elements_items": 278,
+  "assessed_transcriptions": 272,
+  "counts": {
+    "yes": 78,
+    "no": 184,
+    "uncertain": 10,
+    "unassessed": 6
+  },
+  "binary_denominator": 262,
+  "positive_percent_binary": 29.77,
+  "positive_percent_all_assessed": 28.68,
+  "positive_percent_all_active": 28.06,
+  "positive_expression_types": {
+    "commentary_or_notes": 33,
+    "explanation_wording": 35,
+    "explanatory_examples": 1,
+    "explanatory_aid": 3,
+    "exposition_noun": 5,
+    "dialogic_exposition": 1
+  },
+  "positive_explanation_targets": {
+    "Elements": 69,
+    "other_selected_material": 3,
+    "other_Euclidean_work": 4,
+    "accompanying_mathematical_material": 2
+  },
+  "uncertain_item_ids": [
+    "Bologna_1629",
+    "Ingolstadt_1617",
+    "Paris_1500",
+    "Paris_1507",
+    "Paris_1511",
+    "Paris_1516a",
+    "Paris_1527",
+    "Paris_1531",
+    "Paris_1538",
+    "Venice_1498a"
+  ],
+  "unassessed_item_ids": [
+    "70Q8M8",
+    "8DP4C1",
+    "Venice_1482",
+    "Vicenza_1491",
+    "ZNLALU",
+    "s.l_1650"
+  ],
+  "limits": "Item rates, not verb/token counts or unique adapter counts. Broader than explicit explain verbs. Fixed metadata scope; targets expose other works. Source-adapter credit is not attribution to a later translator. Language tables use retained bibliographic metadata, including separately documented discrepancies. Agent interpretations await author review."
+}

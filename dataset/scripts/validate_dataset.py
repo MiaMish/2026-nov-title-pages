@@ -24,6 +24,7 @@ from adapter_person_geography import CID as ADAPTER_PERSON_CID, validate as vali
 from credential_types import validate as validate_credential_types, PREFIX as CREDENTIAL_TYPES_PREFIX
 from credential_tables import validate as validate_credential_tables
 from ancient_authority import CID as ANCIENT_AUTHORITY_CID, validate as validate_ancient_authority
+from adapter_explanatory_role import CID as EXPLANATORY_ROLE_CID, validate as validate_explanatory_role
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -211,6 +212,11 @@ def main():
         annotation = annotations[row["annotation_id"]]
         key, cid = annotation["item_id"], annotation["category_id"]
         require(segment["item_id"] == key, "Evidence crosses items")
+        if cid == EXPLANATORY_ROLE_CID:
+            require(annotation["value"] in {"yes", "uncertain"}, "Invalid explanatory-role evidence value")
+            require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Explanatory-role evidence reference differs")
+            require(annotation["review_status"] == segment["review_status"] == "reviewed", "Explanatory-role evidence lacks agent review status")
+            continue
         if cid == ANCIENT_AUTHORITY_CID:
             require(annotation["value"] in {"yes", "uncertain"}, "Invalid ancient-authority evidence value")
             require(segment["category_id"] == "reviewed_wording" and segment["source_reference"] == annotation["source_reference"], "Ancient-authority evidence reference differs")
@@ -293,7 +299,7 @@ def main():
         require(not title_pages[row["key"]]["image_path"], "Uncleared ProQuest image added to release media")
     semantic = json.loads((ROOT / "scripts/inputs/semantic_review.json").read_text())
     approved_categories = {c["category_id"]: c for c in json.loads((ROOT / "scripts/inputs/approved_classification_scheme.json").read_text())["categories"]}
-    reviewed_annotations = [a for a in data["annotations"] if a["category_id"].startswith("tp_") and a["category_id"] not in {BOOK_COVERAGE_CID, CLAVIUS_CID, ANCIENT_AUTHORITY_CID}]
+    reviewed_annotations = [a for a in data["annotations"] if a["category_id"].startswith("tp_") and a["category_id"] not in {BOOK_COVERAGE_CID, CLAVIUS_CID, ANCIENT_AUTHORITY_CID, EXPLANATORY_ROLE_CID}]
     reviewed_by_item_category = {(a['item_id'],a['category_id']):a for a in reviewed_annotations}
     require(len(reviewed_by_item_category)==len(reviewed_annotations), 'Duplicate reviewed item/category assignment')
     require(len(reviewed_annotations) == sum(len(item["decisions"]) for item in semantic["items"].values()), "Unexpected source-reviewed assignments outside recorded reviews")
@@ -351,7 +357,7 @@ def main():
             require(local_path(row["transcription_path"]).read_text() == review["transcription"] + "\n", "Source-based transcription correction not applied")
         if row["title_page_status"] == "absent" or not row["transcription_path"]:
             require(not any(r["item_id"] == row["item_id"] for r in data["segments"]), "Segments exported without title-page text")
-            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] not in {"elements_inclusion_basis", ADAPTER_GEOGRAPHY_CID, ADAPTER_PERSON_CID} and not (r["category_id"] in {BOOK_COVERAGE_CID, CLAVIUS_CID, ANCIENT_AUTHORITY_CID, "has_clavius_reference", "has_commandino_reference"} and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
+            require(not any(r["item_id"] == row["item_id"] and not r["category_id"].startswith("in_") and r["category_id"] not in {"elements_inclusion_basis", ADAPTER_GEOGRAPHY_CID, ADAPTER_PERSON_CID} and not (r["category_id"] in {BOOK_COVERAGE_CID, CLAVIUS_CID, ANCIENT_AUTHORITY_CID, EXPLANATORY_ROLE_CID, "has_clavius_reference", "has_commandino_reference"} and r["value"] == "unassessed") for r in data["annotations"]), "Title-page classification exported for unassessed item")
         for field in ["image_path", "transcription_path"]:
             if row[field]:
                 require(local_path(row[field]).is_file(), "Missing media file: " + row[field])
@@ -421,6 +427,7 @@ def main():
     validate_credential_types(ROOT, data)
     validate_credential_tables(ROOT, data)
     validate_ancient_authority(ROOT, data)
+    validate_explanatory_role(ROOT, data)
     validate_book_coverage(ROOT, data)
     validate_clavius_following(ROOT, data)
     validate_clavius_reference(ROOT, data)

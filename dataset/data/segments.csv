@@ -10,6 +10,11 @@ segment_00137b86136530ae,bib-30,,reviewed_wording,zu nutz vnd wolgefallen,275,29
 segment_001507efbf0a64cf,bib-106,,adapter_description,"SS. THEOLOGIÆ LI-
 centiato, & Philosophiæ
 Professore",216,268,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-106,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_001ae437ddc0dbf1,Rome_1629,,reviewed_wording,"EVCLIDIS Sex primi ELEMENTORVM GEOMETRICORVM
+Libri cum parte Vndecimi Ex maioribus CLAVII Commentariis in commodiorem formam contracti. RERVMQ. MATHEMATI-CARVM CHRISTOPHORI GRIENBERGERI OENOHALLENSIS è Societate IESV OPUSCVLVM PRIMVM.
+
+ROMAE, Apud Hæredem Bartholomæi Zannetti. 1629.
+Superiorum permissu.",0,304,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1629,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_002013f127e856d9,MorisS-4-4,,date_in_imprint,M. DC. XLVIII,367,380,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-4-4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_00349d56d433384c,London_1696,,publisher_in_imprint,W. Freeman,455,465,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1696,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0037eff39c4832cd,ustc-42,,verbs,augmenté,239,247,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-42,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -91,6 +96,9 @@ segment_01ab7ae7b0899757,Paris_1693,,verbs,contient,228,236,retained_unverified,
 segment_01b239af4ce73a5d,Oxford_1685,,adapter_attribution,F. CLAUD. FRANCIS MILLIET de CHALES,203,238,retained_unverified,scripts/inputs/research_inputs.json#/features/Oxford_1685,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_01b6c3e965f72d55,MorisS-27-2,,place_in_imprint,PARISIIS,189,197,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-27-2,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_01bd3a3fe2a92af7,bib-76,,reviewed_wording,aucta,887,892,reviewed,scripts/inputs/semantic_review.json#/items/bib-76/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_01c5d785b0036b60,Rotterdam_1681,,reviewed_wording,"Over-geset, verklaert, ende uyt-geleydt tot vorderinge ende oeffeninge van alle leer-gierige Liefhebbers der selver vrye Konste. DOOR JAN PIETERSZ DOU, Landt-meter ende Wijn-roeyer der Stadt LEYDEN. Desen laetsten druck, van nieuws oversien ende verbetert: Mitsgaders de by-gevoegde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+TOT ROTTERDAM. By Abraham van Waesberge, Boeck-verkooper op ’t Steyger in de gekroonde Leeuw. 1681.",292,788,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rotterdam_1681,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_01c9496ede11ed22,BCYM68,,reviewed_wording,de l’Ordre des Minimes,835,857,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/BCYM68/decisions/religious_ecclesiastical,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_01d4b6f7472acc2b,bib-186,,enriched_with,l’Explication du Dixiesme Livre d’Euclide,481,522,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-186,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_01d4d653dffbe503,Paris_1623,,adapter_description,Mathematicien,289,302,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1623,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -109,6 +117,9 @@ segment_01fb6dffb35f3969,9D1KT8,,contributor_role_wording,del rev. P. Lorenzo Fo
 segment_01fd83ab6c7e59c2,bib-80,,reviewed_wording,Lecteur ordinaire du Roy,37,61,reviewed,scripts/inputs/semantic_review.json#/items/bib-80/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_01ffc996a5cffb2e,bib-30,,reviewed_wording,Fundament Euclidis,79,97,reviewed,scripts/inputs/semantic_review.json#/items/bib-30/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_020097fd19fa691d,WOQG2Q,,adapter_attribution,ALBERT GIRARD,148,161,retained_unverified,scripts/inputs/research_inputs.json#/features/WOQG2Q,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_02012ffcfdcc3e19,Amsterdam_1700b,,reviewed_wording,"Over-geset, verklaert, ende uyt-geleyt tot vorderinge ende oeffeninge van alle leer-gierige Liefhebbers der selver vrye Konste. DOOR JAN PIETERSZ. DOU, Lant-meter ende Wijn-roeyer der Stadt LEYDEN. Desen laetsten Druk, van nieuws oversien en verbetert: Mitsgaders de by-gevoegde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+t’AMSTERDAM Gedruckt, By HENDRIK BOTERENB-ROOT, Boek-verkooper op ’t Water, recht over de Nieuwe Brugh, in de Delfsche Bybel. 1700.",289,813,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1700b,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_02016a95050362ea,Paris_1639,,reviewed_wording,Demonstrez par Notes,48,68,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1639/decisions/symbolic_method,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_0201d0b08aaddda2,6MOFBH,,verbs,inventa,75,82,retained_unverified,scripts/inputs/research_inputs.json#/features/6MOFBH,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0202969c7a00d5c4,London_1661,,elements_designation,EUCLID’S ELEMENTS OF Geometry. In XV. Books,0,43,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -278,6 +289,10 @@ segment_0497acbb7221a0b9,Paris_1677a,,reviewed_wording,de la Compagnie de JESUS,
 segment_049d747f519e825a,MorisS-10-1,,verbs,excerpta,223,231,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-10-1,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_049eca7beceddcd1,bib-161,,reviewed_wording,Cum Notis,66,75,reviewed,scripts/inputs/semantic_review.json#/items/bib-161/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_04a2e11777fe8fa5,bib-85,,publisher_in_imprint,Per Gioseffo Longhi,685,704,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-85,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_04a40c9c61174223,Frankfurt_1607,,reviewed_wording,"EVCLIDIS ELEMENTORVM LIBRI XV. Accessit liber
+XVI. De Solidorum Regularium cuiuslibet intra quodlibet compara-tione. OMNES PERSPICVIS DEMONSTRAtionibus, accuratísque scholiis illustrati: nunc quartò editi, ac multarum rerum accessione post primam editionem locupletati. Auctore CHRISTOPHORO CLAVIO Bambergensi è Societate IESV.
+
+FRANCOFVRTI, Ex Officina Typographica Nicolai Hoffmanni, Sumptibus Jonæ Rhodii. M. DC. VII.",0,420,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Frankfurt_1607,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_04aaa0711fde6e53,Paris_1689,,verbs,MIEUX DIGEREE,154,167,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1689,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_04ac59608f681c50,Madrid_1585,,patronage_dedication,don Phelippe nuestro Señor,113,139,retained_unverified,scripts/inputs/research_inputs.json#/features/Madrid_1585,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_04ad1ecfcbd55bb5,ustc-54,,reviewed_wording,Elemens d’Euclide,438,455,reviewed,scripts/inputs/semantic_review.json#/items/ustc-54/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -683,6 +698,9 @@ segment_0b3e5f6fb7c73fee,Cologne_1627,,elements_designation,EVCLIDIS ELEMENTORVM
 segment_0b420720ce388292,bib-282,,verbs,Reueu,199,204,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-282,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0b43035f64b174e7,bib-31,,date_in_imprint,1646,408,412,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-31,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0b45b4cc490ef737,XAFNOE,,verbs,erkläret,325,333,retained_unverified,scripts/inputs/research_inputs.json#/features/XAFNOE,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_0b4acc97df36d127,London_1685a,,reviewed_wording,"THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most easie Method. With the USES of each PROPOSI-TION In all the Parts of the MATHEMATICKS. By Claude Francois Milliet D’Chales. a Jesuite. Done out of FRENCH, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of EVCLID, By Reeve Williams, Philomath.
+
+LONDON: Printed for Philip Lea, Globemaker, at the Atlas and Hercules in the Poultrey, near Cheapside, 1685.",0,457,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/London_1685a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_0b4b20423e30bb3d,bib-124,,enriched_with,"In cinquanta Tavole, scolpite in Rame",153,190,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-124,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0b4dc7160e336c14,99CARP,,reviewed_wording,demonstrationes,364,379,reviewed,scripts/inputs/semantic_review.json#/items/99CARP/decisions/demonstration,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_0b5123cc61f26f7d,Venice_1586,,verbs,corretto,484,492,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1586,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -954,6 +972,7 @@ persona",175,216,retained_unverified,scripts/inputs/research_inputs.json#/featur
 segment_0fc4a916a84ca350,VT5JVX,,reviewed_wording,AL SER.MO FERDINANDO,46,66,reviewed,scripts/inputs/semantic_review.json#/items/VT5JVX/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_0fc8ee435641783d,bib-262,,adapter_attribution,"Pierre Forcadel de  
 Beziers",63,91,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-262,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_0fc9bac8a2893473,Ingolstadt_1617,,reviewed_wording,Noua interpretatione in vsum studiosæ iuuentutis in lucem dati. A IOANNE LANZ SOCIETATIS IESV.,54,148,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Ingolstadt_1617,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_0fcd98d880c7937d,Paris_1697,,item_statement,NOUVELLE EDITION REVEUE ET CORRIGE'E,321,357,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1697,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_0fd0479258e1e705,MorisS-5-4,,base_content,"DE
 LINEIS SPIRALIBVS",19,39,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-5-4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -1371,6 +1390,7 @@ segment_169af911fb1f275e,Strasbourg_1599,,euclid_references,EVCLIDIS,28,36,retai
 segment_169dde7a79db730e,Paris_1538,,bound_with_minimal,Annuli astronomici Boneti Latensis,201,235,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1538,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_16a23e5f3ead7c83,Wittenberg_1609,,reviewed_wording,Mathematum Professore extraordinario in Academia Leucorea,123,180,reviewed,scripts/inputs/semantic_review.json#/items/Wittenberg_1609/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_16a55636b03a46c9,bib-184,,place_in_imprint,Franeker,40,48,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-184,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_16a5d59e4ca321ba,Amsterdam_1662,,reviewed_wording,"De 15 Boecken der ELEMENTEN Van Euclidis. Met korte verk-laringen eeniger Propositien. Uyt het Latijn Overgeset, Door FRANS VAN SCHOTEN, in sijn leven Professer Matheseos der Hooge Schoole tot Leyden.",0,200,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1662,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_16a5f3da953d77de,ustc-8,,reviewed_wording,"PLUS
 L'Art de mesurer toutes superficies Rectilignes tiré des
 Elemens d'Euclide.",377,457,reviewed,scripts/inputs/euclid_use_review_2026-11-23.json#/items/ustc-8/decisions/euclid_use_accompanying_work,Agent semantic reading from verified transcription; no new image inspection. Scope and prior witness in the extension input.
@@ -1561,6 +1581,8 @@ segment_19b31548e82fb9d8,MorisS-18-1,,other_educational_authorities,Archimedeæ,
 segment_19bd6ea7d011f8f3,Augsburg_1555,,base_content,"Das sibend, acht und neünt büch, des hochberümbten Mathematici Euclidis Megarensis",0,82,retained_unverified,scripts/inputs/research_inputs.json#/features/Augsburg_1555,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_19c4ae3c23308d8a,Leiden_1606,,reviewed_wording,"verclaert, ende uytgheleyt",346,372,reviewed,scripts/inputs/semantic_review.json#/items/Leiden_1606/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_19c57ac00efef0b5,Venice_1575,,item_statement,Nunc primùm in lucem ædita,67,93,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1575,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_19cb2a616732f571,Amsterdam_1652,,reviewed_wording,"MARCVS MEIBOMIVS
+Restituit ac Notis explicavit.",49,96,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1652,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_19cccfae092844cb,London_1703,,place_in_imprint,"the Atlas and Hercules in Cheap-side, near Friday-street",391,447,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1703,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_19d1e33e5dbdaab6,Pesaro_1572,,base_content,EVCLIDIS ELEMENTORVM LIBRI XV,0,29,retained_unverified,scripts/inputs/research_inputs.json#/features/Pesaro_1572,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_19db8c0c7af33a2e,bib-53,,reviewed_wording,Compendium,0,10,reviewed,scripts/inputs/semantic_review.json#/items/bib-53/decisions/brevity,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -1612,6 +1634,7 @@ segment_1a8899f212281c0d,ustc-15,,publisher_in_imprint,chez PHILIBERT CHARPENTIE
 segment_1a8e76340af5e706,MorisS-22-4,,patronage_dedication,"CARDINALEM RICHELIEVM;
 DVCEM ET FRANCIAE PAREM",417,463,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-22-4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1a977340b67c6a0a,Amsterdam_1702,,euclid_references,EUCLIDIS,36,44,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1702,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_1a97ece76dd7173a,Strasbourg_1564,,reviewed_wording,"Cui accesserunt Scholia, in quibus quæ ad percipi-enda Geometriæ Elementa spectant, breuiter & dilucidè explicantur, authore Cunrado Dasypodio, Scholæ Argentinensis professore.",170,346,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Strasbourg_1564,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_1a983ba19c764425,GD0NV0,,reviewed_wording,ARS DELINEANDI,73,87,reviewed,scripts/inputs/semantic_review.json#/items/GD0NV0/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_1a98e3618750b343,bib-156,,intended_audience,Architetti,355,365,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-156,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1aa3dee5fbd1f918,MorisS-12-1,,enriched_with,"Sex aliae solutiones prioris Problematis terminis Analyticis ab eodem
@@ -1757,6 +1780,10 @@ segment_1ceca9ac09e814ae,Bologna_1651a,,reviewed_wording,ALL’ILLVSTRISS. SENAT
 segment_1cedf929d5d933c5,Strasbourg_1570a,,base_content,ΕΥΚΛΕΙΔΟΥ ΠΡΟΤΑΣΕΙΣ Στοιχείων,0,29,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1570a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1cf9e6f443161c47,bib-284,,reviewed_wording,Newly Corrected,299,314,reviewed,scripts/inputs/semantic_review.json#/items/bib-284/decisions/correction,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_1d04044591526dc6,Basel_1537,,reviewed_wording,Cum expositione THEONIS,81,104,reviewed,scripts/inputs/semantic_review.json#/items/Basel_1537/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_1d0563b5f982b99e,Oxford_1685,,reviewed_wording,"THE ELEMENTS OF EUCLID Explain’d, in a new, but most easie method, Together with The Use of every Proposition through all parts of the Mathematicks. Written in French, by that Exccellent Math-ematician, F. CLAUD. FRANCIS MILLIET de CHALES, of the So-ciety of JESUS. And now carefully done into English, and purg’d from a multitude of Errors, which had escap’d in the Original.
+
+OXFORD, Printed by L. Lichfield, Printer to the University,
+for Anthony Stephens, Bookseller near the Theater in Oxford. 1685.",0,504,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Oxford_1685,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_1d060b42c6ac9c20,Bologna_1693,,place_in_imprint,"Bononiæ, apud Longum",280,300,retained_unverified,scripts/inputs/research_inputs.json#/features/Bologna_1693,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1d0ff744176e37d1,Amsterdam_1618,,other_educational_authorities,H. Ioann Petersz Dou,395,415,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1618,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1d1120c4abdd9cd4,DA54XK,,intended_audience,"aux Curieux de
@@ -1836,6 +1863,22 @@ segment_1e7edde42e18451e,DMOHT7,,adapter_description,de la Compagnie de IESVS,30
 segment_1e7fe160e10ff455,Leiden_1607,,publisher_in_imprint,"Voor Ian Iansz. Orlers, Boeckvercooper",507,545,retained_unverified,scripts/inputs/research_inputs.json#/features/Leiden_1607,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1e80e13ea62c3a22,Padua_1694,,date_in_imprint,M. DC. XCIV,269,280,retained_unverified,scripts/inputs/research_inputs.json#/features/Padua_1694,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1e816bddeb8127ae,Paris_1598,,publisher_in_imprint,Apud Viduam Guilielmi CAVELLAT,353,383,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1598,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_1e840a6633da176f,Frankfurt_1654,,reviewed_wording,"EUCLIDIS
+POSTERIORES
+LIBRI IX.
+Accessit liber XVI. De Solidorum Regulari-
+um cujuslibet intra quodlibet comparatione.
+OMNES PERSPICUIS DEMONSTRA-
+tionibus, accuratisq[ue] scholiis illustrati: nunc quarto
+editi, ac multarum rerum accessione post primam
+editionem locupletati.
+Auctore
+CHRISTOPHORO CLAVIO
+Bambergensi è Societate JESU.
+
+FRANCOFURTI,
+Sumtibus hæredum IONÆ ROSÆ,
+Anno M. DC. LIV.",0,391,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Frankfurt_1654,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_1e85deba0056cf94,Ansbach_1610,,verbs,übergesetzet,222,234,retained_unverified,scripts/inputs/research_inputs.json#/features/Ansbach_1610,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1e8954b542cd59be,Cologne_1602,,bound_with,decimusoctauus,409,423,retained_unverified,scripts/inputs/research_inputs.json#/features/Cologne_1602,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1e8a862fa5a59a79,DA54XK,,reviewed_wording,Soulagement tres-grand,71,93,reviewed,scripts/inputs/semantic_review.json#/items/DA54XK/decisions/ease,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -1843,6 +1886,15 @@ segment_1e8af6f2be178c35,Amsterdam_1660,,elements_designation,"EUKLIDES
 SES EERSTE
 BOEKKEN",0,27,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1660,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1e8e0cfd640e255f,Paris_1631,,adapter_description,Mathematicien,88,101,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1631,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_1ea55c81203a89c1,Uppsala_1642,,reviewed_wording,"MARTINI E. GESTRINII
+IN
+GEOMETRIAM
+EUCLIDIS
+Demonstrationum
+LIBRI SEX.
+
+In quibus GEOMETRIA planorum traditur,
+& brevibus NOTIS perspicuè explicatur.",0,149,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Uppsala_1642,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_1ea8731c61095cb2,bib-117,,bound_with_minimal,Architecture,90,102,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-117,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1eaa5b859224908a,bib-124,,euclid_references,Euclide,75,82,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-124,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_1ec0222eae25870b,Basel_1558,,bound_with_minimal,Optica,270,276,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1558,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -2117,6 +2169,18 @@ segment_21ff875787696805,ustc-47,,other_educational_authorities,FRANÇOIS VIETE,
 segment_220f01adbbe7b3d5,ustc-56,,reviewed_wording,"L'ART D'ARPAN.
 ter & mesurer",40,68,reviewed,scripts/inputs/semantic_review.json#/items/ustc-56/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_220f4971ca1abd64,Paris_1511,,reviewed_wording,studentium Philosophice Parisiensis. Academie,135,180,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1511/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_22135f9b32c5d4b3,Paris_1605,,reviewed_wording,"LES NEVF
+PREMIERS
+LIVRES DES ELEMENS
+D’EVCLIDE: TRADVITS
+& commentez
+PAR
+I. ERRARD de Bar-le-duc, Ingenieur du Tres-
+chrestien ROY de France & de Nauarre.
+Dediez à sa MAIESTÉ.
+Reueus & corrigez par l’Autheur.
+
+A PARIS, Chez GVILLAVME AVVRAY, au haut de la ruë sainct Iean de Beauuais, au Bellerophon couronné. M. DCV. Auec Priuilege du Roy.",0,340,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1605,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_221ac6516914e091,bib-137,,verbs,comprehenſa,350,361,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-137,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_221c791d983778f4,Pisa_1658,,reviewed_wording,faciliùs,66,74,reviewed,scripts/inputs/semantic_review.json#/items/Pisa_1658/decisions/ease,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2225202aef6563c2,Rome_1589,,reviewed_wording,È SOCIETATE IESV,292,308,reviewed,scripts/inputs/semantic_review.json#/items/Rome_1589/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -2387,6 +2451,22 @@ INSTITV TIONS
 DE LA VRAYE ET
 PARFAICTE ARITHMETIQVE",0,62,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-28,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_26915ee021e4885f,bib-171,,bound_with,Rhetorica,269,278,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-171,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_2698450246f58f82,Rouen_1676,,reviewed_wording,"[Vol. 1]:
+LES QUINZE LIVRES
+DES ELEMENTS
+D’EUCLIDE.
+Traduits en François par D. HENRION
+Professeur és Mathematiques, reveus & corrigez:
+avec des Commentaires beaucoup plus amples
+& faciles, & des figures en plus grand
+nombre que dans toutes les impressions
+precedentes.
+Plus, le Livre des DONNEZ du même Euclide,
+aussi traduit en François par ledit Henrion.
+TOME I.
+[Vol. 2]: LES QUINZE LIVRES DES ELEMENTS D’EUCLIDE. Traduits en François par D. HENRION. TOME II.
+
+[Both volumes] A ROVEN, Chez JEAN LUCAS, ruë aux Juifs, à côté de la petite porte de l’Hôtel de Ville. M. DC. LXXVI.",0,581,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rouen_1676,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_26b3cca0770d458d,Cologne_1602,,reviewed_wording,RESTITUTA,151,160,reviewed,scripts/inputs/semantic_review.json#/items/Cologne_1602/decisions/restoration_claim,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_26ba5d0ace746a3a,Venice_1510,,enriched_with,addita,279,285,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1510,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_26bb0b9a35665e4f,bib-88,,date_in_imprint,M. DC. LXXXII,413,426,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-88,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -2417,6 +2497,10 @@ segment_271d22932a355947,bib-267,,enriched_with,"diverses, nouvelles & tres-faci
 methodes",558,603,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-267,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_271e570f1d9c74cb,K7DERJ,,reviewed_wording,dienstlich,124,134,reviewed,scripts/inputs/semantic_review.json#/items/K7DERJ/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_271f60790609d5a6,Douai_1633,,item_statement,Editio altera emendatior,189,213,retained_unverified,scripts/inputs/research_inputs.json#/features/Douai_1633,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_27211d8d33cc7791,Paris_1531,,reviewed_wording,"TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:
+INTRODVCTORIA ADDITIONE (quantum necessarium est) commentarióque, ad vtilitatem studentium Philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis.
+
+PARISIIS Vænit apud Simonem Colinæum. 1531",0,313,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1531,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2725a5c01f896b8c,EJGRZN,,publisher_in_imprint,"Chez SEBASTIEN MARBRE-CRAMOISY,
 Imprimeur du Roy",276,324,retained_unverified,scripts/inputs/research_inputs.json#/features/EJGRZN,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_272c88b7b8fb8f90,bib-7,,adapter_description,"his
@@ -2549,6 +2633,10 @@ segment_29125d42cc02a9d5,Lyon_1674,,bound_with,Artem tignariam,318,333,retained_
 segment_291fd69c74e458b9,Paris_1661,,patronage_dedication,LA NOBLESSE,525,536,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2921e997ec2da8ca,Wittenberg_1564,,bound_with,"Aliâs in ordine reliquorum
 SEPTIMVS",38,73,retained_unverified,scripts/inputs/research_inputs.json#/features/Wittenberg_1564,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_292bd144b3ae2d78,Rouen_and_Paris_1685,,reviewed_wording,"LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE, Et son Livre des DONNEZ, Avec des Commentaires beaucoup plus amples & beaucoup plus faciles que dans les editions precedentes; Et un Traité sommaire de l’Algebre. Par le Sieur HENRION. TOME I.
+
+Imprimez à Roüen, & se vendent A PARIS, Chez
+J. JOMBERT, prês des Augustins, à l’Image Notre Dame. M. DC. LXXXV.",0,361,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rouen_and_Paris_1685,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_29331415d048ca71,Milan_1671,,place_in_imprint,MILANO,240,246,retained_unverified,scripts/inputs/research_inputs.json#/features/Milan_1671,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_293365438ec01f9c,Basel_1537,,bound_with_minimal,Phænomena,238,247,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1537,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2934284864d62c3f,Rouen_and_Paris_1677,,publisher_in_imprint,Jean d’Houry,239,251,retained_unverified,scripts/inputs/research_inputs.json#/features/Rouen_and_Paris_1677,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -2631,6 +2719,11 @@ segment_2a5fb36c68ff813a,bib-27,,verbs,TRADOTTA,40,48,retained_unverified,script
 segment_2a5ff049195680e7,MorisS-22-7,,intended_audience,Studiosis,133,142,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-22-7,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2a6159d80f158bb1,Leiden_1606,,enriched_with,de specien in Geometrische figueren,211,246,retained_unverified,scripts/inputs/research_inputs.json#/features/Leiden_1606,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2a72ba753eac63fe,Rouen_and_Paris_1685,,reviewed_wording,LES QUINZE LIVRES DES ELEMENTS GEOMETRIQUES D’EUCLIDE,0,53,reviewed,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1685/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_2a774d30140fb185,Venice_1586,,reviewed_wording,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, & alla integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+DELLO ISTESSO tradottore di nuouo aggionta, talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’ altra scientia con facilità serà capace a poterlo intendere. Di nuouo con ogni diligenza ben corretto, e ristampato.
+
+IN VENETIA, Appresso gli Heredi di Troian Nauo, alla libraria dal Lione. M D LXXXVI.",0,593,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1586,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2a8238d211b599e5,Cologne_1607,,reviewed_wording,EVCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Cologne_1607/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2a837dd77e8c2c2b,MIZPJ8,,reviewed_wording,zu Ehrn,543,550,reviewed,scripts/inputs/semantic_review.json#/items/MIZPJ8/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2a8a7cc2934a6bfd,Paris_1578,,reviewed_wording,LIBRIS XV.,53,63,reviewed,scripts/inputs/book_coverage_review_2026-11-24.json#/items/Paris_1578,"Agent reading of existing own-item title transcription; book-coverage scope, prior witness and rationale in the extension input. No new image inspection."
@@ -2684,6 +2777,12 @@ PRATTICA",3,21,reviewed,scripts/inputs/semantic_review.json#/items/bib-125/decis
 segment_2b71e9db4c8591b2,bib-171,,bound_with,Logica,262,268,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-171,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2b732334d78ca5fb,S105XB,,intended_audience,Malern,272,278,retained_unverified,scripts/inputs/research_inputs.json#/features/S105XB,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2b7bcdc91b3361d1,Rotterdam_1632,,verbs,vermeerdert,638,649,retained_unverified,scripts/inputs/research_inputs.json#/features/Rotterdam_1632,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_2b7c37d2d2707230,Venice_1569,,reviewed_wording,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO, SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, ET ALLA integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano.
+SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPO-
+SITIONE dello istesso tradottore di nuouo aggiunta. TALMENTE CHIARA, CHE OGNO MEDIOCRE ingegno, senza la notitia, ouer suffragio di alcun’ altra scientia con facilità serà capace a poterlo intendere.
+
+IN VENETIA, Appresso Giouanni Bariletto. 1569.",0,503,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1569,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2b7d90b60288cbbb,Oxford_1703,,reviewed_wording,"Astronomiae Professoris Saviliani, & R. S. S.",93,138,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Oxford_1703/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_2b8090e8a76623e5,Paris_1630,,explicit_source_language,Latin,107,112,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1630,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2b83bcb3378a1ab0,Venice_1505,,reviewed_wording,quae deerant,237,249,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1505/decisions/restoration_claim,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -2815,6 +2914,30 @@ segment_2d6a0f94b2e2b6d4,bib-266,,place_in_imprint,ANVERS,208,214,retained_unver
 segment_2d6b6cdc559eb21e,bib-15,,reviewed_wording,augmentee par l’Autheur,83,106,reviewed,scripts/inputs/semantic_review.json#/items/bib-15/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2d6ded28c978a95f,Beaulieu-1,,reviewed_wording,"ceux qui
 n’ont connoissance des Mathematiques",201,246,reviewed,scripts/inputs/semantic_review.json#/items/Beaulieu-1/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_2d73b84054a8d8b6,Venice_1498a,,reviewed_wording,"Hypothesis interpretatio eiusdem libri Euclidis
+Nicephorus de astrolabio
+Proclus de astrolabio
+Aristarchi Sami de magnitudinibus
+et distantijs solis et lune
+Timeus de mundo
+Cleonidis musica
+Eusebii Pamphili de quibusdam
+theologicis ambiguitatibus
+Cleomedes de mundo
+Athenagorae philosophi de resurrectione
+Aristotelis de celo
+Aristotelis magna ethica
+Aristotelis ars poetica
+Rhazes de pestilentia
+Galenus de inaequali intemperantia
+Galenus de bono corporis habitu
+Galenus de confirmatione corporis humani
+Galenus de pestigura
+Galenus de pestagio
+Zalchi introductiorium
+Galenus de succidanéis
+Alexander Aphrodiseus de causis ebriorum
+Platus de victu humano.",161,817,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1498a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2d7559b1a516a657,bib-102,,reviewed_wording,"PRO-
 FESSORIS MATHEMA-",18,40,reviewed,scripts/inputs/semantic_review.json#/items/bib-102/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2d76f46008e8d9f1,bib-236,,enriched_with,"WITH
@@ -2851,6 +2974,11 @@ segment_2ddec9db9af37a4d,Paris_1644a,,adapter_description,è societate IESV,123,
 segment_2ddf3adfdb1c6e6c,bib-190,,reviewed_wording,plainly Declared,455,471,reviewed,scripts/inputs/semantic_review.json#/items/bib-190/decisions/ease,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2de142bb82d63cb5,Messina_1558,,reviewed_wording,"EV-
 CLIDIS PHAENOMENA",254,275,reviewed,scripts/inputs/semantic_review.json#/items/Messina_1558/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_2deb9e6519927628,Graz_1636,,reviewed_wording,"EVCLIDIS SEX PRIMI ELEMENTORUM GEOMETRICO-
+RUM LIBRI CUM PARTE UNDECIMI Ex majoribus Clavij com-mentarijs in commodiorem formam contracti Per P. CHRISTOPHO-RUM GRIENBERGERUM è SOCIETATE JESU Accessit, item
+ferme ex Clavio BREVIS TRIGNONOMEtria planorum, cum Tabulis Sinuum, Tangentium, & Secantium, ad partes Radij 100000 per sex prima scrupula graduum Per P. JACOBVM HONORATVM DVRANDVM EIVSDEM SOCIETATIS.
+
+GRÆCII, Apud Hæredes ERNESTI WIDMANSTADII. ANNO M. DC. XXXVI.",0,469,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Graz_1636,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2df06e19217a2b69,MorisS-13-3,,date_in_imprint,M. DC. XLII,222,233,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-13-3,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2df6c6f27fd8d8b3,Venice_1641,,reviewed_wording,EVCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1641/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2dfd792879d34e3f,WWE4ON,,base_content,"ARITHMETICÆ
@@ -2950,6 +3078,10 @@ segment_2f1ec7879de8ee82,MorisS-21-12,,other_educational_authorities,ARISTARCHVS
 segment_2f1f3f1cd2fb31e8,MorisS-26-2,,reviewed_wording,Intendant des Fortifications,145,173,reviewed,scripts/inputs/semantic_review.json#/items/MorisS-26-2/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2f2370e5bbeb8c70,Messina_1558,,bound_with,MAVROLYCI SPHAERICORVM LIB. II,150,180,retained_unverified,scripts/inputs/research_inputs.json#/features/Messina_1558,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2f23eaf67926b998,EFXRG3,,reviewed_wording,vtile & necessaire,743,761,reviewed,scripts/inputs/semantic_review.json#/items/EFXRG3/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_2f257ba96cd93d7f,Pesaro_1619a,,reviewed_wording,"DE GLI ELEMENTI D’EVCLIDE LIBRI QVINDICI. CON
+GLI SCHOLII ANTICHI. Volgarizzati già d’ordine del famosissimo Matematico FEDERIGO COMMANDINO DA VRBINO; e con Commentarij illustrati. Et hora con diligenza reuisti, e ristampati. DEDICATI AL SERENISSIMO DON FEDERIGO FELTRIO DELLA ROVERE PRENCIPE D’VRBINO.
+
+IN PESARO, Appresso Flaminio Concordia, MDCXIX. CON LICENZA DE’ SVPERIORI. Ad instanza di Gio. Antonio Ingegnieri da Fossombrone.",0,433,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Pesaro_1619a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_2f25d2f5b6873d34,Ferrara_1587,,reviewed_wording,Al Serenissimo Carlo Emanuele,261,290,reviewed,scripts/inputs/semantic_review.json#/items/Ferrara_1587/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2f29530cfdb3ebc5,Paris_1552,,reviewed_wording,LIBER DECIMVS,21,34,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1552/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2f31a81563f4d3b2,Antwerp_1645,,enriched_with,nouis vbique ferè demonstrationibus,297,332,retained_unverified,scripts/inputs/research_inputs.json#/features/Antwerp_1645,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -2990,6 +3122,17 @@ segment_2fe42c0acd6f1e57,bib-266,,explicit_source_language,hault Alleman,154,167
 segment_2fe8e37967f5b55d,Paris_1683,,reviewed_wording,de la Compagnie de JESUS,193,217,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1683/decisions/jesuit_affiliation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_2ff152e28b4bfff6,bib-150,,verbs,Discoursed,46,56,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-150,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_2ff7d87b384b3120,bib-31,,verbs,begriffen,236,245,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-31,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_3000a5c14ad8d810,Paris_1615,,reviewed_wording,"LES
+QVINZE LIVRES
+DES ELEMENTS
+D’EVCLIDE.
+Traduicts de Latin en François:
+Auec vn Sommaire & Abbregé de l’Algebre, qui
+sert à faciliter l’intelligence du dixiesme Liure.
+Par
+D. HENRION Mathemat.
+
+A PARIS, Chez Iean Anthoine Ioallin, ruë S. Iean de Latran, deuant la bonne Foy. M. DC. XV. Auec Priuilege du Roy.",0,310,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1615,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_3008230f12274d73,bib-104,,reviewed_wording,"AD
 ILLVSTRISS. ET EXCELLENTISS.",340,371,reviewed,scripts/inputs/semantic_review.json#/items/bib-104/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_300d5ba257f018e7,Amsterdam_1616,,place_in_imprint,AMSTERDAM,678,687,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1616,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -3050,6 +3193,11 @@ segment_30e63caaf8e716c2,VRHOHN,,enriched_with,"AVEC VNE BELLE INVENTION POUR BI
 bastir, & à petits frais",251,310,retained_unverified,scripts/inputs/research_inputs.json#/features/VRHOHN,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_30ebbc3240ea7909,Leiden_1599,,publisher_in_imprint,Ex Typographeio Christophori Gujotij,162,198,retained_unverified,scripts/inputs/research_inputs.json#/features/Leiden_1599,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_30f26125fb7af33b,Venice_1585,,reviewed_wording,SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE,40,84,reviewed,scripts/inputs/ancient_authority_review_2026-11-27.json#/items/Venice_1585,"Ancient/Byzantine scholarly-authority interpretation of retained own-item text. Scope, subtype, scholars, witness and rationale in extension input; no fresh image inspection."
+segment_30f6c8131c8ca4e3,Venice_1565,,reviewed_wording,"EVCLIDE MEGARENSE PHILOSOPHO, SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE. DILIGENTE-
+MENTE RASSETTATO, ET ALLA integrità ridotto, per il degno professore di tal Scientie Nicolo Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+dello istesso tradottore di nuono aggiunta. TALMENTE CHIARA, CHE OGNI MEDIOCRE ingegno, senza la notitia, ouer suffragio di alcun’altera scientia con facilità serà capace a poterlo intendere.
+
+IN VENETIA, Appresso Curtio Troiano. 1565.",0,489,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1565,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_30f6e6a33054e11f,MorisS-12-1,,enriched_with,"Solutio alterius Problematis ab eodem Cl. viro D. Fermat circa numeros
 unitate à quadrato deficientes proposita, cum ipsius solutionis constructione",670,818,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-12-1,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_30f82ce0f34feaa5,Strasbourg_1570a,,adapter_attribution,Cunradum Dasypodium,186,205,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1570a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -3068,6 +3216,7 @@ segment_312686c18222d42b,Amsterdam_1700b,,enriched_with,"Mitsgaders de Specien i
 segment_3127ff2869ea9235,Lyon_1660,,reviewed_wording,Societ. IESV,126,138,reviewed,scripts/inputs/semantic_review.json#/items/Lyon_1660/decisions/jesuit_affiliation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_312a10cb01b8cc8f,bib-38,,bound_with_minimal,Aqua ductoria,384,397,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-38,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_312b89ee8cf91b09,GY5QLD,,bound_with_minimal,Protheoria Marini,279,296,retained_unverified,scripts/inputs/research_inputs.json#/features/GY5QLD,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_312c90f4a5363d71,Cambridge_1703,,reviewed_wording,"Quibus in hac nova Editione accedunt COROLLARIA non pauca illustrandis Elementis accommodata, & varios propositionum pluri-marum USUS continentia. Summa cura emendata, & XL Schematibus novis æri incisis illustrata. A GVLIELMO WHISTON, A. M. Math-eseωs Professore LUCASIANO apud CANTABRIGIENSES.",139,433,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Cambridge_1703,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_31301763870ca489,bib-273,,reviewed_wording,Maistre de Mathématiques des Pages de la petite Ecurie de Sa Majesté,675,743,reviewed,scripts/inputs/semantic_review.json#/items/bib-273/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_31333bf3a82d5bf8,London_1661,,publisher_in_imprint,RICHARD TOMLINS,637,652,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_313429d17cb6c1d2,Paris_1644c,,reviewed_wording,REFRACTIONVM DEMONSTRATARVM,59,86,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1644c/decisions/demonstration,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -3365,6 +3514,19 @@ segment_359d9bbfd3a6706a,Arnhem_1603,,euclid_references,EVCLIDIS,26,34,retained_
 segment_35a8eac64091a627,Osnabrück_1676,,reviewed_wording,COLL. TRIN. SOC.,113,129,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Osnabrück_1676/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_35c2a6b81edfea85,ustc-39,,verbs,beaucoup augmentée,129,147,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-39,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_35c4910f763058ac,Strasbourg_1557,,adapter_attribution,Conradum Dasypodium,202,221,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1557,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_35c7f2104b823f47,Paris_1644,,reviewed_wording,"LES SIX PREMIERS LIVRES
+DES ELEMENTS
+D’EVCLIDE,
+Demonstrez par Notes, d’vne Methode
+tres-brieve & intelligible.
+Auec les principalles parties des Mathematiques, ex-
+pliquées succinctement sans Notes.
+Et de plus, vn petit Dictionnaire, contenant les ety-
+mologies & significations des noms & termes
+plus obscures des Mathematiques.
+Par PIERRE HERIGONE, Professeur és Mathematiques.
+
+A PARIS, Chez SIMEON PIGET, ruë S. Iacques, à l’enseigne de la Fontaine. M. DC. XLIV. Auec Priuilege du Roy.",0,490,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1644,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_35cbc46e88106c80,MorisS-3-1,,place_in_imprint,REIMS,88,93,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-3-1,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_35cf465ad9fb93ee,bib-89,,patronage_dedication,"FERDINANDVM
 CAROLVM
@@ -3495,6 +3657,9 @@ segment_3781e3bc068c3c93,bib-71,,base_content_description,"MVLTIS AEDIFICIORVM, 
 ET MACHINARVM DESCRIPTIONIBVS",121,185,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-71,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_378437b81110a528,Lyon_1690,,bound_with_minimal,Theodosii sphærica,211,229,retained_unverified,scripts/inputs/research_inputs.json#/features/Lyon_1690,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_378903cf320ed1b6,bib-167,,bound_with,De Geometricis Supplementis,310,337,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-167,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_37890e48580da9f5,Rotterdam_1661,,reviewed_wording,"Over-geset, verklaert, ende uyt-geleydt tot vorderinge ende oeffeninge van alle leer-gierige Liefhebbers der selver vrye Konste. DOOR JAN PIETERSZ DOU, Landt-meter ende Wijn-roeyer der Stadt LEYDEN. Van nieuws oversien ende verbetert: Mitsgaders de by-gevoeghde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+TOT ROTTERDAM, By Abraham van Waesberge, Boeck-verkooper op ’t Steyger in de gekroonde Leeuw. 1661.",291,766,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rotterdam_1661,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_378ae624030a5099,ustc-27,,reviewed_wording,à toutes sortes de personnes,330,358,reviewed,scripts/inputs/semantic_review.json#/items/ustc-27/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_378cc13cf0c37684,ustc-48,,date_in_imprint,1630,218,222,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-48,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_378d63fb06c25ca3,bib-180,,adapter_description,"School-houdende  
@@ -4124,6 +4289,7 @@ Ex praelectionibus",216,250,reviewed,scripts/inputs/semantic_review.json#/items/
 segment_420b8e65811f10a1,Valencia_1673,,reviewed_wording,"EVCLIDES
 NOVO-ANTIQUVS",0,22,reviewed,scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_420c205593a0489a,Venice_1509,,reviewed_wording,emen-dauit,387,397,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1509/decisions/correction,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_4219e89e33e48380,Florence_1573,,reviewed_wording,Tradotta dal R. P. M. Egnatio Danti Cosmografo del Seren. Gran Duca di Toscana. Con alcune sue An-notationi de’luoghi piu importanti.,163,296,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Florence_1573,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_421bfc09cf783108,AWKSO4,,place_in_imprint,"en la
 ruë S. Iaques aux Colomnes d'Hercules proche le Lion d'Argent",464,531,retained_unverified,scripts/inputs/research_inputs.json#/features/AWKSO4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_421c62f0ea25bc81,bib-86,,intended_audience,Sergenti di Battaglia,511,532,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-86,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4257,6 +4423,8 @@ segment_4450f8e5e427e9ab,bib-152,,reviewed_wording,"FORTIFICATIONE
 DELLE CITTA",6,32,reviewed,scripts/inputs/semantic_review.json#/items/bib-152/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4462f5b0cfce2c0b,Paris_1629,,reviewed_wording,"Ingenieur du Tres-
 Chrestien Roy de France & de Nauarre",98,153,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Paris_1629/decisions/court_household,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
+segment_446ba1f77a99a2e5,Antwerp_1645,,reviewed_wording,"nouis vbique ferè demonstrationibus illustrauit, & multis definitionibus, axiomatibus, propositionibus,
+corollariis, & animaduersionibus, ad Geometriam rectè intelligen-dam necessariis, locupletauit CLAVDIVS RICHARDVS E Societate IESV Sacerdos, patria Ornacensis in libero Comitatu Burgundiæ, & Regius Mathematicarum Professor:",297,624,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Antwerp_1645,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_446d988daf8726c1,bib-186,,bound_with,un liure particulier de la Practique d’Arithmetique,315,366,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-186,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_446e5b49ec8b7090,bib-39,,bound_with_minimal,Discorso del Capitan Francesco Montemellino sopra la fortificatione del Borgo di Roma,484,569,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-39,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4470be21490b7923,Paris_1566,,verbs,accessit,284,292,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1566,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4298,6 +4466,8 @@ segment_45116064418f2be9,Ferrara_1628,,reviewed_wording,EVCLIDIS,0,8,reviewed,sc
 segment_45140937fc6453f0,Venice_1510,,verbs,castigata,385,394,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1510,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4514613e259b5aee,Turin_1671,,reviewed_wording,novis propositionibus aucti sunt,413,445,reviewed,scripts/inputs/semantic_review.json#/items/Turin_1671/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_451a548cd76f541f,London_1680–81,,reviewed_wording,"NAVIGATION, or SAILING",371,393,reviewed,scripts/inputs/semantic_review.json#/items/London_1680–81/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_451efe773748f06e,Paris_1511,,reviewed_wording,"TEXtus De Sphera Johannis de Sacrobosco Cum additione (quan-
+tum necessarium est) adiecta: Nouo commentario nuper edito Ad vtil-itatem studentium Philosophice Parisiensis. Academie illustratus cum Compositione Anuli Astronomici Boni Latensis. Et Geometria Euclidis Megarensis.",0,276,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1511,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_45275315060a6052,Wittenberg_1609,,euclid_references,EVCLIDIS,0,8,retained_unverified,scripts/inputs/research_inputs.json#/features/Wittenberg_1609,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_452c2781450d65bf,Paris_1683,,date_in_imprint,M. DC. LXXXIII,340,354,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1683,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_452c53160e062601,Paris_1604,,explicit_source_language,GRÆCO,32,37,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1604,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4327,6 +4497,7 @@ segment_459d47fe58fac341,ustc-8,,adapter_description,NOBLE PHILOSOPHE,33,49,reta
 segment_45aa329e0ee3d69b,Venice_1641,,euclid_references,EVCLIDIS,0,8,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1641,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_45ab6c20ec58c35a,bib-231,,verbs,Tirée,79,84,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-231,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_45aec3f7b8f1e2e3,ustc-56,,publisher_in_imprint,NICOLAS ROVSSET,236,251,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-56,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_45b0a33969c226ef,Alcala_1637,,reviewed_wording,Traducido el texto y comentado por LVIS CARDVCHI Mathematico de su Magestad,199,274,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Alcala_1637,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_45b402142d6a8b05,bib-259,,intended_audience,"In usum studiosæ Iuventutis Academiæ  
 Turonensis Societ. Iesv",246,308,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-259,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_45b91367f8d39254,London_1685,,reviewed_wording,mendis typographicis nunc demum purgati,118,157,reviewed,scripts/inputs/semantic_review.json#/items/London_1685/decisions/correction,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -4387,6 +4558,19 @@ THEOREMATA",59,82,reviewed,scripts/inputs/semantic_review.json#/items/Antwerp_16
 segment_46b162f9c3885b22,Paris_1516,,reviewed_wording,"THEONIS Alexandrini Bartholamæo Zamberto Veneto interprete, in tredecim priores, commentariorum libri XIII. HYPSICLIS Alexandrini in duos posteriores, eodem Bartholamæo Zamberto Veneto interprete, commentariorum libri
 II",128,348,reviewed,scripts/inputs/ancient_authority_review_2026-11-27.json#/items/Paris_1516,"Ancient/Byzantine scholarly-authority interpretation of retained own-item text. Scope, subtype, scholars, witness and rationale in extension input; no fresh image inspection."
 segment_46ba4c16f5ad9b1a,Brussels_1689,,reviewed_wording,DE EVCLIDES,22,33,reviewed,scripts/inputs/semantic_review.json#/items/Brussels_1689/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_46d364857e2edfd8,Paris_1639,,reviewed_wording,"LES SIX PREMIERS LIVRES
+DES ELEMENTS
+D’EVCLIDE,
+Demonstrez par Notes, d’vne methode
+tres-brieve & intelligible.
+Auec les principales parties des Mathematiques ex-
+pliquées succinctement sans Notes.
+Et de plus, vn petit Dictionnaire, contenant les ety-
+mologies & significations des noms & termes
+plus obscurs des Mathematiques.
+Par PIERRE HERIGONE, Professeur és Mathematiques.
+
+A PARIS. M. DC. XXXIX. Chez l’Autheur, en l’Isle du Palais, à l’enseigne de l’Anguille, & Chez HENRY LE GRAS, au troisiesme pilier de la grande Sale du Palais.",0,538,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1639,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_46d558e30d286663,Paris_1531,,reviewed_wording,INTRODVCTORIA,46,59,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1531/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_46dd66b1e2e14571,ustc-19,,explicit_target_language,"en Fran-
 çois",118,131,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-19,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4456,6 +4640,11 @@ segment_47ad9850ce9e6c5b,bib-142,,reviewed_wording,Druck-fauten verbeteret,691,7
 segment_47af51ece2fba5a5,bib-101,,publisher_in_imprint,THOMÆ MATTHIÆ GÖTZII,188,208,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-101,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_47b122ff05332be1,bib-120,,reviewed_wording,Declaratio tum decimi elementi Euclidis,149,188,reviewed,scripts/inputs/euclid_use_review_2026-11-23.json#/items/bib-120/decisions/euclid_use_interpretation,Agent semantic reading from verified transcription; no new image inspection. Scope and prior witness in the extension input.
 segment_47b21b9fdbb8ad87,Geneva_1610,,reviewed_wording,Demonstrationum Libri sex,56,81,reviewed,scripts/inputs/semantic_review.json#/items/Geneva_1610/decisions/demonstration,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_47b47971b0793866,Paris_1527,,reviewed_wording,"TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:
+INTRODVCTORIA ADDITIONE (quantum necessarium est) commentarióque, ad vtilitatem studentium philosophiæ Parisiensis
+Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis.
+
+PARISIIS Vænit apud Simonem Colinæum. 1527",0,313,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1527,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_47b669fbab5d46fe,bib-161,,verbs,edita,48,53,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-161,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_47b88395545cf2d9,Paris_1598a,,enriched_with,commentez,59,68,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1598a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_47beb6eb1ff3ee12,Paris_1654a,,enriched_with,EXPLIQVEZ,24,33,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1654a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4531,6 +4720,21 @@ segment_48f7abf759209bc2,bib-82,,bound_with_minimal,De fluviaticis Insulis,420,4
 segment_48faa93a7e417772,bib-147,,adapter_attribution,Girolamo Catanio,80,96,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-147,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_48ffe2e4546e621e,Rotterdam_1681,,adapter_description,Landt-meter ende Wijn-roeyer der Stadt LEYDEN,444,489,retained_unverified,scripts/inputs/research_inputs.json#/features/Rotterdam_1681,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_49004639f3037e94,bib-280,,verbs,REDVICTE,17,25,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-280,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_4902ba6b1211e00f,Paris_1565,,reviewed_wording,"LES
+SEPTIEME, HVICTIEME
+ET NEVFIEME, LIVRES
+DES ELEMENS D’EVCLIDE,
+COMPRENANS TOVTE LA SCIEN-
+ce des nombres,
+traduits & com-
+mentez par Pierre Forcadel de
+Beziés, lecteur ordinaire
+du Roy és Mathema-
+tiques, en l’vni-
+uersité de
+Paris.
+
+A PARIS. Chez Charles Perier, demourant en la rue S. Iean de Beauuais, au Bellerophon. 1565. AVEC PRIVILEGE DV ROY.",0,353,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1565,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_490d47aea86eb0db,Venice_1585,,patronage_dedication,Nicolò Tartalea Brisciano,179,204,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1585,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4910db6c063fdf88,Basel_1570,,reviewed_wording,demonstrationibus,776,793,reviewed,scripts/inputs/semantic_review.json#/items/Basel_1570/decisions/demonstration,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4914d77e4b95f7ef,Paris_1624,,reviewed_wording,"Definitions Theoremes &
@@ -4583,6 +4787,9 @@ segment_499ddfa7f6ad4638,Paris_1639,,reviewed_wording,SIX PREMIERS LIVRES,4,23,r
 segment_49a578333720a034,Madrid_1665,,verbs,COMPVESTO,472,481,retained_unverified,scripts/inputs/research_inputs.json#/features/Madrid_1665,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_49aef32516c6ee58,Venice_1510,,base_content,elementorum libros. xiij,155,179,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1510,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_49b20e8a9aba31b8,Paris_1521,,base_content,Geometria Euclidis Megarensis,238,267,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1521,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_49b357aeea6785f5,Paris_1623,,reviewed_wording,"Les Qvinze livres des elements d’Evclide. Traduicts de Latin en François. Auec un Sommaire de l’Algebre, qui sert à faciliter l’intelligence du dixiesme Liure. Reueu & augmenté en ceste seconde edition. Ensemble la response Apologetique, pour les Traducteurs dudit Euclide. Par D. Henrion Mathematicien.
+
+À Paris, chez I. Ant. Ioallin. M.DC.XXIII",0,346,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1623,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_49b4086207acc51e,London_1696,,reviewed_wording,The Use of every Proposition,81,109,reviewed,scripts/inputs/semantic_review.json#/items/London_1696/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_49b4f66e013c5e5f,Amsterdam_1662,,reviewed_wording,der Aencomelingen,446,463,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1662/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_49b6ccfe38c24174,Venice_1498a,,bound_with,"Eusebii Pamphili de quibusdam
@@ -4759,6 +4966,21 @@ segment_4be4d17f73caeea6,bib-78,,adapter_attribution,MONSIEUR BLONDEL,159,175,re
 segment_4bebdcd211dba8b2,bib-52,,institutions,"Almo
 Bononiensi Gymnasio",46,70,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-52,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4bf3b65e5abbbded,ustc-4,,verbs,corrigé,181,188,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_4c00d321c79ab4cf,Paris_1690,,reviewed_wording,"LES
+ELEMENS
+D’EUCLIDE,
+EXPLIQUEZ D’UNE MANIERE
+nouvelle & tres-facile.
+AVEC L’USAGE DE CHAQUE
+Proposition pour toutes les parties
+des Mathematiques.
+Par le P. CLAUDE FRANÇOIS
+MILLIET DECHALLES,
+de la Compagnie de JESUS.
+NOUVELLE EDITION,
+Reveuë & corrigée.
+
+A PARIS, Chez ESTIENNE MICHALLET, premier Imprimeur du Roy, ruë S. Jacques, à l’Image S. Paul. M. DC. XC. AVEC PRIVILEGE DU ROY.",0,386,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1690,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_4c06806d315a7348,Rouen_and_Paris_1685,,reviewed_wording,Traité sommaire de l’Algebre,188,216,reviewed,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1685/decisions/algebraic_content,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4c0795b0dab99bd8,Ingolstadt_1617,,patronage_dedication,IOANNE LANZ,120,131,retained_unverified,scripts/inputs/research_inputs.json#/features/Ingolstadt_1617,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4c0bad67093a16e4,MorisS-13-2,,publisher_in_imprint,Ludovicum de Heuqueville,202,226,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-13-2,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -4948,6 +5170,17 @@ segment_4f2827e6e602347c,Venice_1641,,elements_designation,EVCLIDIS ELEMENTORVM 
 segment_4f28b8c3e881bdea,MorisS-10-1,,reviewed_wording,explicantur,122,133,reviewed,scripts/inputs/semantic_review.json#/items/MorisS-10-1/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4f2b1b5015c18c5c,Ferrara_1628,,reviewed_wording,Libri VI,21,29,reviewed,scripts/inputs/semantic_review.json#/items/Ferrara_1628/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4f2e5252bf4a74ac,Pesaro_1619a,,reviewed_wording,DE GLI ELEMENTI D’EVCLIDE,0,25,reviewed,scripts/inputs/semantic_review.json#/items/Pesaro_1619a/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_4f337a75cd9a3479,Paris_1564,,reviewed_wording,"LES SIX
+PREMIERS LIVRES
+DES ELEMENTS D’EV-
+CLIDE, TRADVICTS ET
+COMMENTEZ PAR PIERRE
+Forcadel de Bezies, Lecteur ordi-
+naire du Roy és Mathema-
+tiques en l’vniuersité
+de Paris.
+
+A PARIS, Chez Hierosme de Marnef, & Guillaume Cauellat, au mont S. Hilaire, à l’enseigne du Pelican. 156[4].",0,285,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1564,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_4f35be042da89523,Lyon_1674,,reviewed_wording,E SOCIETATE IESV,54,70,reviewed,scripts/inputs/semantic_review.json#/items/Lyon_1674/decisions/jesuit_affiliation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_4f38474bffe61500,bib-204,,verbs,gezuijvert,134,144,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-204,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_4f3982800d2ab032,Urbino_1575,,base_content_description,CON GLI SCHOLII ANTICHI,42,65,retained_unverified,scripts/inputs/research_inputs.json#/features/Urbino_1575,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -5706,8 +5939,15 @@ segment_5b2f292a0fd82a1f,Cologne_1580,,date_in_imprint,M. D. LXXX,183,193,retain
 segment_5b39c2e4316a0840,bib-66,,place_in_imprint,Tvronis,101,108,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-66,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_5b406a2d0c7d916d,bib-44,,publisher_in_imprint,"Chez Frederic Morel, rue
 S. Iean de Beauuais",146,190,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-44,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_5b4773e66d56f689,London_1696,,reviewed_wording,"THE ELEMENTS OF EUCLID Explain’d, in a New, but most Easie method: Together with The Use of every Proposition through all parts of the Mathematicks. Written in French, by that Excellent Mathematician, F. CLAUD. FRANCIS MILLIET de CHALES, of the Society of JESUS. Now made English, and a multitude of Errors Cor-rected, which had escap’d in the Original. The Second Edition.
+
+LONDON, Printed for M. Gillyflower at the Spread Eagle in Westminster-Hall, and W. Freeman at the Bible over against the Mid-dle Temple Gate, in Fleet-street. 1696.",0,539,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/London_1696,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_5b52101f2e4cd928,Amsterdam_1626,,reviewed_wording,der stadt Leyden Landtmeter ende Wijnroeyer,455,498,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1626/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_5b55878c1447c15c,bib-274,,reviewed_wording,explicata,202,211,reviewed,scripts/inputs/semantic_review.json#/items/bib-274/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_5b57d0a85ff9ec4b,Cologne_1591,,reviewed_wording,"EVCLIDIS ELEMENTORVM LIBRI XV. Accessit XVI.
+de SOLIDORVM REGVLARIVM cuiuslibet intra quodlibet compa-ratione. Omnes perspicuis DEMONSTRATIONIBVS, accuratisque SCHOLIIS illustrati, ac multarum rerum accessione locupletati: Nunc tertiò editi, summaque diligentia recogniti, atque emendati. Auctore CHRISTOPHORO CLAVIO BAMBERGENSI, è Societate IESV.
+
+COLONIAE, Expensis IOH. BAPTISTAE CIOTTI M D XCI.",0,398,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Cologne_1591,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_5b63305b9c3c91f2,0CKY65,,place_in_imprint,A PARIS,325,332,retained_unverified,scripts/inputs/research_inputs.json#/features/0CKY65,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_5b6d960325ff99f2,Paris_1534,,publisher_in_imprint,Simonem Colinæum,291,307,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1534,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_5b739b3fd262e2b8,Leiden_1607,,reviewed_wording,Overgheset,292,302,reviewed,scripts/inputs/semantic_review.json#/items/Leiden_1607/decisions/translation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -6254,6 +6494,7 @@ segment_6398266ef8a4c870,Strasbourg_1557,,verbs,noua translatione,180,197,retain
 segment_63ab283e5efb08af,bib-278,,place_in_imprint,AUGSPURG,153,161,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-278,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_63ac1a75b0795bbf,Valencia_1673,,reviewed_wording,In Suprema Hispaniarum Inquisitione propositionum Fidei censore,105,168,reviewed,scripts/inputs/semantic_review.json#/items/Valencia_1673/decisions/other_religious_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_63b327f41620c318,Oxford_1685,,verbs,Explain’d,23,32,retained_unverified,scripts/inputs/research_inputs.json#/features/Oxford_1685,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_63b77e3fdf1da042,Paris_1516a,,reviewed_wording,Textus De Sphera Joannis de Sacrobosco. Cum additione (quan-tum necessarium est) adjecta: Nouo commentario nuper edito. Ad vtil-itatem studentium Philosophice Parisiensis. Academie illustratus cum Compositione Anuli Astronomici Boneti Latensis. Et Geometria Eu-clidis Megarensis.,0,279,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1516a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_63bc6744275f1612,Strasbourg_1529,,publisher_in_imprint,"Christianum
 Egenolphum",361,383,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1529,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_63c8aad10001a8a7,Paris_1643b,,reviewed_wording,è societate IESV,123,139,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1643b/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -6296,6 +6537,10 @@ segment_64846552fe2f61fd,MorisS-5-4,,adapter_attribution,ISMAELIS BVLLIALDI,0,18
 segment_64848574dd06fac6,bib-256,,publisher_in_imprint,F. Nurbeck,364,374,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-256,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_64899f51bab7a4a2,bib-108,,bound_with,GEOMETRIÆ,54,63,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-108,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_648aefe8219ba517,6X6R6Y,,enriched_with,Mit sonderlicher abtheilung,1304,1331,retained_unverified,scripts/inputs/research_inputs.json#/features/6X6R6Y,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_6492f92f40e8b689,Rome_1655,,reviewed_wording,"EVCLIDIS SEX PRIMI ELEMENTORVM GEOMETRI-
+CORVM Libri cum parte Vndecimi Ex maioribus CLAVII Com-mentarijs in commodiorem formam contracti. RERVMQVE MATHEMATICARVM CHRISTOPHORI Grienbergeri Oenohal-lensis è Societate IESV OPVSCVLVM PRIMVM. Accessere ISAACI MONACHI In sex eosdem Libros Scholia.
+
+ROMAE, Typis Nicolai Angeli Tinassij. 1655. Superiorum permissu. Sumptibus Dominici Grialdi.",0,387,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1655,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_6494fbe9de1b8825,bib-170,,publisher_in_imprint,Nicolas Savetier,140,156,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-170,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_6495ef4f9cb7ef5e,Basel_1546a,,reviewed_wording,demonstrationibus & figuris auctiorem,695,732,reviewed,scripts/inputs/semantic_review.json#/items/Basel_1546a/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_649729df229a11f7,bib-203,,reviewed_wording,noodige,131,138,reviewed,scripts/inputs/semantic_review.json#/items/bib-203/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -6374,6 +6619,19 @@ segment_65a4defec7d9fb9a,Oxford_1685,,item_statement,"purg’d from a multitude 
 segment_65a84c4b741617be,bib-140,,place_in_imprint,ARNHEM,694,700,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-140,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_65a8f23d30b8449c,ustc-53,,reviewed_wording,Regles necessaires,44,62,reviewed,scripts/inputs/semantic_review.json#/items/ustc-53/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_65a9cedc29e63817,Amsterdam_1634,,base_content_description,Von den Anfängen vnd fundamenten der Geometriæ,110,156,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1634,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_65b6bf99dac811dd,Paris_1677a,,reviewed_wording,"LES
+ELEMENS
+D’EVCLIDE
+EXPLIQUEZ D’UNE MANIERE
+nouvelle & tres-facile.
+AVEC L’VSAGE DE CHAQVE
+Proposition pour toutes les parties
+des Mathematiques.
+PAR LE P. CLAUDE FRANÇOIS
+MILLIET DECHALES,
+de la Compagnie de JESUS.
+
+A PARIS, Chez ESTIENNE MICHALLET, ruë Saint Jacques, à l’Image S. Paul, proche la Fontaine Saint Severin. M. DC. LXXVII AVEC PRIVILEGE DV ROY.",0,361,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1677a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_65b9f8f2073ed15c,ustc-57,,patronage_dedication,"I. ERRARD de Bar-le-Duc , Ingenieur
 ordinaire de sa Majesté",49,108,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-57,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_65ba5c82d4ad8522,Hardy-6,,base_content_description,Où il est demonstré que le quarré des huict ne,209,255,retained_unverified,scripts/inputs/research_inputs.json#/features/Hardy-6,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -6510,6 +6768,20 @@ segment_674f8caa83f8dce0,bib-99,,bound_with_minimal,ARCHITECTURÆ CIVILIS,198,21
 segment_675290cbfd294855,EW54CX,,reviewed_wording,Extract,309,316,reviewed,scripts/inputs/semantic_review.json#/items/EW54CX/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_6759b52f6790e4b9,Paris_1632a,,reviewed_wording,D’EVCLIDE,55,64,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1632a/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_676559ef234140f8,Florence_1690,,patronage_dedication,ILLVSTRISSIMI SIG. DELL’ACCADEMIA DE’ NOBILI,40,84,retained_unverified,scripts/inputs/research_inputs.json#/features/Florence_1690,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_6767b5e42ddf40de,Paris_1683,,reviewed_wording,"LES
+ELEMENS
+D’EUCLIDE,
+EXPLIQUEZ D’UNE MANIERE
+nouvelle & tres-facile.
+AVEC L’USAGE DE CHAQUE
+Proposition pour toutes les parties
+des Mathematiques.
+Par le P. CLAUDE FRANÇOIS
+MILLET DECHALLES,
+de la Compagnie de JESUS.
+NOUVELLE EDITION.
+
+A PARIS, Chez ESTIENNE MICHALLET, ruë S. Jacques à l’Image S. Paul, proche la Fontaine Saint Severin. M. DC. LXXXIII. AUEC PRIVILEGE DU ROY.",0,378,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1683,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_67692af3222e4e12,bib-198,,adapter_attribution,JOHN KERSEY,400,411,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-198,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_6771130e4edacdf8,Cologne_1602,,bound_with,decimusseptimus,391,406,retained_unverified,scripts/inputs/research_inputs.json#/features/Cologne_1602,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_677282e787f8d46f,Leiden_1599,,date_in_imprint,M. D. IC,200,208,retained_unverified,scripts/inputs/research_inputs.json#/features/Leiden_1599,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -6965,6 +7237,9 @@ segment_6ebb6fe7720e43b7,bib-276,,reviewed_wording,"IN
 PRIMUM EUCLIDIS
 Elementorum librum",72,109,reviewed,scripts/inputs/semantic_review.json#/items/bib-276/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_6ebd8fef28f2aa5b,Venice_1575,,reviewed_wording,ABBATIS MESSANENSIS,24,43,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1575/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_6ec30c31be3c13e8,Amsterdam_1700,,reviewed_wording,"LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION, Reveuë & corrigée.
+
+A AMSTERDAM. Aux dépens D’ESTIENNE ROGER, Marchand Libraire chez qui l’on trouve toute sorte de Musique. M. DCC.",0,369,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1700,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_6ecdd0f52ba32b11,MorisS-16-6,,reviewed_wording,"Ingenieur ordinaire
 de sa Majesté",75,108,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/MorisS-16-6/decisions/court_household,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_6ed793401b2f051d,MorisS-4-4,,adapter_description,Graueur en Taille Douce,205,228,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-4-4,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -7030,6 +7305,10 @@ segment_6ff15f67faf3f2a4,Basel_1550,,verbs,præmissæ,415,423,retained_unverifie
 segment_6ff6b184bbb8b430,ustc-10,,reviewed_wording,Ingenieur du feu Serenissime Archiduc Albert,160,204,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/ustc-10/decisions/court_household,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_6ffdf83c578683ff,ustc-56,,adapter_attribution,"LACAS
 RIE",182,191,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-56,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_700801beff0e40c5,Oxford_1705,,reviewed_wording,"Translated out of the GREEK,
+WITH
+Annotations and useful Supplements.
+By EDMUND SCARBURGH M. A.",63,158,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Oxford_1705,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_70161975edbf152e,bib-140,,verbs,vermeerdert,389,400,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-140,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7016ee7cef4dafa0,Rotterdam_1632,,reviewed_wording,De ses eerste Boecken EVCLIDIS,0,30,reviewed,scripts/inputs/semantic_review.json#/items/Rotterdam_1632/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_70228ce2fbf046e3,Le_Mans_1663,,reviewed_wording,TRADVITE EN FRANÇOIS SVR LE TEXTE GREC,26,64,reviewed,scripts/inputs/semantic_review.json#/items/Le_Mans_1663/decisions/translation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -7213,6 +7492,19 @@ SOCIET. JESU
 INSTITUTIO
 MATHEMATICÆ",21,71,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-96,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7340a882add4d10c,Cologne_1602,,reviewed_wording,AD CAROLVM IX,614,627,reviewed,scripts/inputs/semantic_review.json#/items/Cologne_1602/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_7340c44e4f98f146,Paris_1500,,reviewed_wording,"TEX
+tus De Sphe
+ra Johannis de Sa-
+cro bosco Cum additione
+(quantum necessarium est) ad-
+iecta: Nouo commentario nuper
+edito Ad vtilitatem studiosæ Philo[sophiæ]
+Parisiē[si] Academie illustratus
+Cū Co[m]positione Anuli Astro-
+nomici Boni Latensis.
+Et Geometria Eu-
+clidis Mega-
+rensis.",0,285,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1500,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_73433577b233a85b,bib-228,,reviewed_wording,Augmentée d’une seconde Partie,99,129,reviewed,scripts/inputs/semantic_review.json#/items/bib-228/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_734830b17db41ab4,bib-92,,publisher_in_imprint,Gio: Giacomo Hertz,905,923,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-92,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_734c2c97df71f725,Paris_1534a,,publisher_in_imprint,Christianum Wechelum,158,178,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1534a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -7427,6 +7719,15 @@ segment_767ae9c51d92383d,MorisS-18-1,,reviewed_wording,Societatis IESV,402,417,r
 segment_767b9f80c4b6f3a9,Rotterdam_1661,,reviewed_wording,alle leer-gierige Liefhebbers,366,395,reviewed,scripts/inputs/semantic_review.json#/items/Rotterdam_1661/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_768758f3796d8a34,Basel_1558,,enriched_with,Data,306,310,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1558,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_769da375b49c196e,Paris_1500,,enriched_with,Cum additione,45,58,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1500,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_76a0ffc2a1dbfea0,Paris_1654a,,reviewed_wording,"LES
+ELEMENTS
+D’EVCLIDE,
+EXPLIQVEZ
+Par le R. P. G. FOVRNIER, de la
+Compagnie de IESVS.
+Dediés
+A MONSIEVR LE CHEVALIER
+DE MESMES.",0,127,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1654a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_76a1cf6767de9cc4,London_1678a,,base_content,"EUCLIDIS
 ELEMENTA GEOMETRICA",0,28,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1678a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_76a5082f15126578,Bologna_1629a,,verbs,enodans,242,249,retained_unverified,scripts/inputs/research_inputs.json#/features/Bologna_1629a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -7509,6 +7810,7 @@ segment_77f4c652d2682538,Paris_1558a,,base_content,EVCLIDIS elementorum libri QV
 segment_77f961c102b806d3,bib-285,,verbs,corrected,440,449,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-285,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_77fcd417387be82f,Paris_1531,,place_in_imprint,PARISIIS,271,279,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1531,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_780252a73cc42fa1,Amsterdam_1616,,verbs,ghevoecht,90,99,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1616,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_7802e05ae47a5fc9,Venice_1509,,reviewed_wording,Lucas paciolus theologus insignis: altissima Mathematicarum disciplinarum scientia rarissimus iudicio castigatissimo detersit: emen-dauit. Figuras centum et vndetriginta que in alijs codicibus inuerse et deformate erant: ad rectam symmetriam concinnauit: et multas necessarias addidit. Eundem quoque plurimis locis intellectu diicilem commentariolis sane luculentis et eruditiss. aperuit: enarrauit: illustrauit,260,671,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1509,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_7805209c478498d1,Padua_1694,,other_educational_authorities,ARCHIMEDE,63,72,retained_unverified,scripts/inputs/research_inputs.json#/features/Padua_1694,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7806feb538752f2c,bib-104,,reviewed_wording,"prioribus
 tribus Libris Euclidis",69,101,reviewed,scripts/inputs/semantic_review.json#/items/bib-104/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -7922,8 +8224,15 @@ segment_7db2a5cd44080e6c,Strasbourg_1557,,explicit_source_language,Græce,134,13
 segment_7db3947136982ba0,Paris_1634,,publisher_in_imprint,HENRY LE GRAS,460,473,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1634,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7db45ed5ba499379,Cambridge_1665,,reviewed_wording,P. GEORG. FOURNIER è societate JESU,80,115,reviewed,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/jesuit_affiliation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_7db58d9eed3a4191,Paris_1566a,,verbs,traduictz,50,59,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1566a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_7db98d1e2d5833ef,Paris_1507,,reviewed_wording,TEXtus De Sphera Iohannis de Sacrobosco Cum additione (quan-tum necessarium est) adiecta: Nouo commentario nuper edito Ad vtil-itatem studentium Philosophice Parisiensis. Academie illustratus Cum Compositione Anuli Astronomici Boni Latensis. Et Geometria Euclidis Megarensis.,0,275,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1507,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_7dbb8ee1528e5dff,bib-23,,place_in_imprint,Vinegia,328,335,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-23,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7dbd0715906a0a0d,Cambridge_1665,,reviewed_wording,EUCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Cambridge_1665/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_7dbe6910b3cd581b,Rome_1574,,reviewed_wording,"[vol. 1]:	EVCLIDIS ELEMENTORVM LIBRI XV. ACCES-
+SIT XVI. DE SOlidorum Regularium comparatione.	OMNES
+PERSPICVIS DEmonstrationibus, accuratisque scholijs illustrati. AVCTORE CHRISTOPHORO CLAVIO BAMBERGENSI. SOCI-ETATIS IESV.
+[vol. 2]: EVCLIDIS POSTERIORES Libri sex a x. ad xv. AC-CESSIT XVI. DE SOlidorum Regularium comparatione. OMNES PERSPICVIS DEmonstrationibus, accuratisque scholijs illustrati. AVCTORE CHRISTOPHORO CLAVIO BAMBERGENSI. SOCI-ETATIS IESV.
+
+[vols 1 & 2] ROMAE, Apud Vincentium Accoltum. 1574.",0,511,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1574,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_7dcc2939d80c9d04,bib-151,,publisher_in_imprint,Appresso Thomaso Bozola,447,470,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-151,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7dcc6108c8496cfd,Paris_1566,,place_in_imprint,PARISIIS,547,555,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1566,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7dd24371b73ec82d,bib-267,,enriched_with,Solutions par Arith. Algebre & Analyze,502,540,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-267,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -7980,6 +8289,9 @@ corollariis, & animaduersionibus",348,433,retained_unverified,scripts/inputs/res
 segment_7f0341c3f3d2104a,Wittenberg_1634,,reviewed_wording,EVCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Wittenberg_1634/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_7f0b0ffd4e80e6de,bib-204,,explicit_source_language,Fransche,202,210,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-204,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7f0b67a4fbabd7e3,Oxford_1703,,elements_designation,EUCLIDIS,24,32,retained_unverified,scripts/inputs/research_inputs.json#/features/Oxford_1703,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_7f0b6b403a1d3034,Rouen_and_Paris_1677,,reviewed_wording,"Les quinze livres des elemens geometriques d’Euclide. Traduits et commentez par D. Henrion Mathematicien. Derniere edition. Reveuë et augmentée de plusieurs figures, et du Livre des Donnez du même Auteur.
+
+A Rouen, & se vend à Paris, chez Jean d’Houry, au bout du Pont-Neuf, sur le quay des Augustins, à l’image de S. Jean. M. DC. LXXVII",0,337,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rouen_and_Paris_1677,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_7f0f46ac60b531fe,Paris_1557,,reviewed_wording,EVCLIDIS ELEMENTORVM,0,20,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1557/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_7f182489dc6e99d1,Frankfurt_1607,,date_in_imprint,M. DC. VII,409,419,retained_unverified,scripts/inputs/research_inputs.json#/features/Frankfurt_1607,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7f1a7a0f529eb557,MorisS-21-1,,date_in_imprint,M. DC. XXVI,132,143,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-21-1,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -7991,6 +8303,7 @@ segment_7f4e456eceadb6ec,Paris_1629,,verbs,commentez,59,68,retained_unverified,s
 segment_7f4e60a6d8366277,G5IUDY,,bound_with,"Das andere
 Von dem darzu gehörigen
 Schatten",101,144,retained_unverified,scripts/inputs/research_inputs.json#/features/G5IUDY,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_7f4f90cab236f4ad,Rome_1591,,reviewed_wording,His ad-ditæ sunt Maurolyci breues aliquot annotationes.,225,280,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1591,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_7f51033c22d52281,Paris_1573,,place_in_imprint,PARISIIS,343,351,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1573,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7f52d37437ee6702,London_1705,,date_in_imprint,1705,390,394,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1705,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_7f55b87a235daaf9,MorisS-16-6,,date_in_imprint,M. DC. XX,181,190,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-16-6,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -8411,6 +8724,18 @@ ferè Mathesim quomodocumque spectantium,
 Collectio, & explicatio",48,161,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-144,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8686d3732f0f30e3,D40ZCO,,date_in_imprint,1628,221,225,retained_unverified,scripts/inputs/research_inputs.json#/features/D40ZCO,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_869298a360016170,Venice_1505,,bound_with,vna cum Marini dialectici protheoria,702,738,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1505,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_869337878a9b02d3,Paris_1629,,reviewed_wording,"LES NEVF
+PREMIERS
+LIVRES DES ELEMENS
+D’EVCLIDE: TRADVITS
+& commentez
+PAR
+I. ERRARD de Bar-le-duc, Ingenieur du Tres-
+Chrestien Roy de France & de Nauarre.
+Dediez à sa MAIESTE'.
+Reueuz & corrigez par l’Autheur.
+
+A PARIS, Chez CARDIN BESONGNE, au second pillier de la grande Salle du Palais. M. DC. XXIX.",0,302,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1629,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_86982060820884ca,Pesaro_1619,,reviewed_wording,CAROLO MEDICEO,207,221,reviewed,scripts/inputs/semantic_review.json#/items/Pesaro_1619/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_86a7226a7931ca89,bib-257,,reviewed_wording,"applied to Numerical 
 Questions and Geometry",585,629,reviewed,scripts/inputs/semantic_review.json#/items/bib-257/decisions/symbolic_method,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -8624,6 +8949,9 @@ segment_89813814ff9bcccd,0CKY65,,reviewed_wording,facilement paruenir,232,251,re
 segment_8981a70f23952100,bib-70,,enriched_with,"en cinquante-cinq Planches, avec leurs Plantes, Profils, Estimations, & Paisages",1336,1416,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-70,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_898b76b22759bfdf,Strasbourg_1599,,date_in_imprint,1599,147,151,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1599,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8999abd6c0a6a683,Basel_1546b,,reviewed_wording,Euclidis,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Basel_1546b/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_899ae83e7c7c2cc4,Leiden_1606,,reviewed_wording,"Over-gheset, verclaert, ende uytgheleyt DOOR IAN PIETERSZOON DOV, der stadt Leyden Lantmeter ende Wijn-roeyer.
+
+TOT LEYDEN, By Ian Bouvvensz. vvoonende opte Hooghelantsche Kerckgracht. Anno 1606.",333,528,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Leiden_1606,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_89a3c46f2bb12d69,Paris_1609,,reviewed_wording,Traduits,49,57,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1609/decisions/translation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_89a907e1b91a7601,ustc-58,,elements_designation,QVATRE LIVRES,0,13,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-58,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_89aac80bdee3421e,Paris_1632,,reviewed_wording,figures en plus grand nombre,233,261,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1632/decisions/addition,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -8863,6 +9191,15 @@ segment_8d3cadd7eeb83c5d,bib-218,,bound_with_minimal,The doctrine of FRACTIONS,4
 segment_8d459c50dfc1a08c,bib-40,,enriched_with,veel constighe Exempelen,853,877,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-40,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8d4c196d89b541bf,Ansbach_1610,,base_content,Die Ersten Sechs Bücher Elementorum EVCLIDIS,0,44,retained_unverified,scripts/inputs/research_inputs.json#/features/Ansbach_1610,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8d531ebd8b73d95f,Paris_1516,,elements_designation,EVCLIDIS Megarensis Geometricorum el-ementorum libri XV,10,65,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1516,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_8d5b3c19da331e89,IC4Y79,,reviewed_wording,"GEORGII VALLAE PLACENTINI VIRI CLA-
+RISS.DE EXPETENDIS, ET FVGIENDIS
+REBVS OPVS, IN QVO HAEC
+CONTINENTVR.
+De Arithmetica libri.iiii.ubi quædam a Boetio prætermissa tractantur.
+De Musica libri.v.sed primo de inuentione, & commoditate eius.
+De Geometria libri.vi.in quibus elementorum Euclidis difficultates omnes fere
+exponuntur, ubi etiam de Mechanicis spiritalibus, Catoptricis, ac Opticis, deq;
+quadrato circuli habetur tractatus.",0,432,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/IC4Y79,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_8d61c3c870f4497e,bib-92,,date_in_imprint,MDCXCII,888,895,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-92,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8d6797848885233b,bib-273,,reviewed_wording,explique leurs Constructions,182,210,reviewed,scripts/inputs/semantic_review.json#/items/bib-273/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_8d7ddfbbb15265ce,35H84Y,,elements_designation,EVCLIDES APPLICATVS,707,726,retained_unverified,scripts/inputs/research_inputs.json#/features/35H84Y,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -8885,6 +9222,11 @@ segment_8da40608d37c79f3,bib-273,,reviewed_wording,cy-devant Ingenieur & Sergent
 segment_8da4f659fad405a5,Leiden_1617,,publisher_in_imprint,GOVERT BASSON,199,212,retained_unverified,scripts/inputs/research_inputs.json#/features/Leiden_1617,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8da92b1e99191465,Pesaro_1619,,verbs,conuersi,100,108,retained_unverified,scripts/inputs/research_inputs.json#/features/Pesaro_1619,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8da979fe42ca4b5b,Bamberg_1677,,verbs,Additis,563,570,retained_unverified,scripts/inputs/research_inputs.json#/features/Bamberg_1677,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_8db051982db515c3,Venice_1585,,reviewed_wording,"EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO SOLO INTRODVTTORE DELLE SCIENTIE MATHEMATICE.
+DILIGENTEMENTE RASSETTATO, & alla integrità ridotto, per il degno professore di tal Scientie Nicolò Tartalea Brisciano. SECONDO LE DVE TRADOTTIONI. CON VNA AMPLA ESPOSITIONE
+DELLO ISTESSO tradottore di nuouo aggionta, talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’altra scientia con facilità serà capace a poterlo intendere. Di nuouo con ogni diligenza ben corretto, e ristampato.
+
+IN VENETIA, Appresso gli Heredi di Troian Nauo, alla libraria dal Lione. M D LXXXV.",0,591,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1585,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_8db5b2f3beb2c6e8,Ansbach_1610,,reviewed_wording,EVCLIDIS,36,44,reviewed,scripts/inputs/semantic_review.json#/items/Ansbach_1610/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_8db77a27372e2c40,Strasbourg_1599,,reviewed_wording,"EVCLIDIS ELE-
 MENTVM primum",28,55,reviewed,scripts/inputs/book_coverage_review_2026-11-24.json#/items/Strasbourg_1599,"Agent reading of existing own-item title transcription; book-coverage scope, prior witness and rationale in the extension input. No new image inspection."
@@ -8936,6 +9278,9 @@ Daulphiné",328,346,retained_unverified,scripts/inputs/research_inputs.json#/fea
 segment_8e812ba4a2df196d,bib-57,,adapter_attribution,M. Ozanam,262,271,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-57,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8e821cc0b75d63df,London_1703,,base_content_description,Explained and Demonstrated in a New and most Easy Method,24,80,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1703,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8e8670fb74e8d3c7,Venice_1641,,patronage_dedication,D. Ioannem Libiolam,56,75,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1641,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_8e87fa8c6c1a2003,Amsterdam_1626,,reviewed_wording,"Overgheset, verclaert, ende uytgheleyt, tot vorderinghe, ende oeffeninghe, van alle leergierighe liefhebbers der selver vryer Conste. Door IAN PIETERSZOON DOV, der stadt Leyden Landtmeter ende Wijnroeyer. Van nieus over-sien, ende verbetert: Mitsgaders de byghevoechde nutticheden, mette specien in Geometrische figueren breeder verclaert ende vermeerdert deur den selven Autheur.
+
+TOT AMSTERDAM By Willem Iansz. Blaeuw op’t Water, in de vergulde Sonnewijser. Anno 1626.",295,765,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1626,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_8e8b3687af3c882e,Basel_1546b,,item_statement,"Cum expositione Theonis in priores XIII à Bartholomaeo
 Veneto",79,140,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1546b,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_8e8e20c4de15643d,bib-123,,reviewed_wording,gentiluomini come artegiani,142,169,reviewed,scripts/inputs/semantic_review.json#/items/bib-123/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -9085,6 +9430,7 @@ segment_90a2f145a70f387b,QWCWLH,,reviewed_wording,"mis en langue
 Françoyse",138,161,reviewed,scripts/inputs/semantic_review.json#/items/QWCWLH/decisions/translation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_90a33a53e5a2e5c7,bib-62,,reviewed_wording,"auf dem Papeir
 und Tände",112,136,reviewed,scripts/inputs/semantic_review.json#/items/bib-62/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_90b263f2e0dc67ca,Augsburg_1555,,reviewed_wording,"durch Mag-istrum Johann Scheybl, der löblichen vniuersitet zü Tübingen des Eu-clidis vnd Arithmetic Ordinarien, auß dem latein ins teütsch gebracht, vnnd mit gemainen exemplen also illustrirt vnnd an tag geben, das sy ein yeder gemainer Rechner leichtlich verstehn, vnnd jme nutz machen kan.",253,544,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Augsburg_1555,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_90bbb9bf4fbc9007,Utrecht_1647,,intended_audience,alle leergierige liefhebbers der selver vrye Konste,358,409,retained_unverified,scripts/inputs/research_inputs.json#/features/Utrecht_1647,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_90c25d186d48d788,Paris_1625,,euclid_references,EVCLIDIS,75,83,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1625,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_90c6297314ac677f,Rome_1589,,base_content,EVCLIDIS POSTERIORES LIB. IX,319,347,retained_unverified,scripts/inputs/research_inputs.json#/features/Rome_1589,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -9829,6 +10175,8 @@ mit der Meßruthe und etlichen Stäben, das Land zu
 messen",261,380,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-135,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_9d10df562ffc5d01,Paris_1536,,reviewed_wording,REGII Mathematicarum professoris,27,59,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1536/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_9d151236c6e00652,bib-29,,reviewed_wording,"pour Seigneurs, Gentilshommes",135,164,reviewed,scripts/inputs/semantic_review.json#/items/bib-29/decisions/audience,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_9d203e4a9822e54d,Leiden_1617,,reviewed_wording,"DE PROPOSITIEN vande xv. Boucken der Elementen Euclidis, Overgeset en tsamenghestelt, met corte verclaringen sommiger propositien, DOOR F.V. SCHOOTEN, Professor Matheseos tot
+Leyden.",0,182,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Leiden_1617,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_9d24da3f8d9a1347,Paris_1626,,reviewed_wording,d’Euclides,120,130,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1626/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_9d2b8ff5abdd7530,bib-257,,reviewed_wording,"induce 
 them to make farther scrutiny",273,310,reviewed,scripts/inputs/semantic_review.json#/items/bib-257/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -9940,6 +10288,12 @@ segment_9ec73434d6b85aca,Paris_1566b,,reviewed_wording,lecteur du Roy,59,73,revi
 segment_9ec8540a2b690ce6,OQBIL8,,reviewed_wording,zu gefallen vnd nutzen,794,816,reviewed,scripts/inputs/semantic_review.json#/items/OQBIL8/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_9ecc7bfa83c3931f,bib-154,,reviewed_wording,Æquations Algebraicall,160,182,reviewed,scripts/inputs/semantic_review.json#/items/bib-154/decisions/algebraic_content,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_9ed46ba65cc6345e,MorisS-3-5,,verbs,ADIECTVS EST,197,209,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-3-5,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_9edd10452d1691c8,Rome_1589,,reviewed_wording,"[vol. 1]: EVCLIDIS ELEMENTORVM LIB. XV ACCESSIT XVI.
+DE SOLIDORVM. Regularium cuiuslibet intra quodlibet compa-ratione. OMNES PERSPICVIS DEMONstrationibus, accuratisque scholijs illustrati: nunc iterum editi, ac multarum rerum accessione locupletati: AVCTORE CHRISTOPHORO CLAVIO BAMBER-GENSI È SOCIETATE IESV
+[vol. 2]: EVCLIDIS POSTERIORES LIB. IX ACCESSIT XVI. DE
+SOLIDORVM. Regularium cuiuslibet intra quodlibet comparatione. OMNES PERSPICVIS DEMONstrationibus, accuratisque scholijs illustrati: nunc iterum editi, ac multarum rerum accessione locupletati: AVCTORE CHRISTOPHORO CLAVIO BAMBERGENSI È SO-CIETATE IESV
+
+[Vol. 1 & 2] ROMÆ APVD BARTHOLOMAEVM Grassium; M D L XXXIX. PERMISSV SVPERIORVM.",0,698,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1589,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_9ee1f8622625cdd4,bib-156,,intended_audience,Artefice,376,384,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-156,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_9ee30929f20e01bb,Venice_1569,,euclid_description,MEGARENSE ACVTISSIMO PHILOSOPHO,8,39,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1569,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_9eefb7a18bd5f90e,UX662Y,,reviewed_wording,"Allen Bawmeistern / Malern / Bildhaw-
@@ -10107,6 +10461,8 @@ segment_a1d327a592c9d925,Amsterdam_1634,,euclid_references,EVCLIDIS,24,32,retain
 segment_a1d7afabd7f62e30,bib-126,,adapter_description,Matematico,141,151,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-126,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_a1d98155367a17eb,Basel_1546,,euclid_references,Euclidis Megarensis,0,19,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1546,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_a1dc5e45ed6b0424,bib-82,,bound_with_minimal,Ad legem Iuliani,633,649,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-82,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_a1e8a3e69b52a832,Pesaro_1572,,reviewed_wording,"EVCLIDIS ELEMENTORVM LIBRI XV. Vnà cum Scholijs antiquis. À FEDERICO COMMANDINO VRBINATE NVPER IN
+LATINVM conuersi, commentarijsque quibusdam illustrati.",0,153,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Pesaro_1572,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_a1ec96b27b59ef35,Valencia_1673,,institutions,Barcinonensi,199,211,retained_unverified,scripts/inputs/research_inputs.json#/features/Valencia_1673,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_a2021f34382aed82,bib-209,,publisher_in_imprint,Ian Bouwmeester,553,568,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-209,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_a2033f0ad10f6251,London_1687,,reviewed_wording,EUCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/London_1687/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -10784,6 +11140,11 @@ segment_ac871e362f9e7128,X2T7PY,,reviewed_wording,"AD HOROLOGIORUM
 DESCRIPTIONEM",28,57,reviewed,scripts/inputs/semantic_review.json#/items/X2T7PY/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_ac8b223fd55a584c,Cambridge_1655,,reviewed_wording,EUCLIDIS,0,8,reviewed,scripts/inputs/semantic_review.json#/items/Cambridge_1655/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_ac8ba7020e6e3ec0,bib-280,,reviewed_wording,Ingenieur du Treschrestien Roy,76,106,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/bib-280/decisions/court_household,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
+segment_ac8be34f064fab39,Urbino_1575,,reviewed_wording,"DE GLI ELEMENTI D’EVCLIDE LIBRI QVINDICI. CON GLI SCHOLII ANTICHI. TRADOTTI PRIMA IN LINGVA LATINA DA M. FEDERICO COMMANDINO DA VRBINO, &
+con Commentarij illustrati, ET HORA D’ORDINE DELL’ISTESSO TRASPORTATI NELLA NOSTRA VVLGAre, & da lui riueduti.
+
+CON PRIVILEGIO. JN VRBINO, APPRESSO DOMENICO FRISOLINO. M. D. LXXV. Con licentia de’ Su-
+periori.",0,347,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Urbino_1575,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_ac95818bcd26e445,NYJL4C,,date_in_imprint,1617,274,278,retained_unverified,scripts/inputs/research_inputs.json#/features/NYJL4C,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ac95c2258221c874,Basel_1558,,publisher_in_imprint,"IOANNEM
 HERuagium",435,452,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1558,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -10834,6 +11195,7 @@ segment_ad1d5611587e804e,Leiden_1607,,reviewed_wording,"verclaert, ende uytghele
 segment_ad1e2f4d222abd71,Lyon_1690,,reviewed_wording,Algebram,280,288,reviewed,scripts/inputs/semantic_review.json#/items/Lyon_1690/decisions/algebraic_content,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_ad28c7dae2b558a1,bib-105,,reviewed_wording,ALTITVDINVM ET LATITVDINVM,89,115,reviewed,scripts/inputs/semantic_review.json#/items/bib-105/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_ad2a7997f3a62422,bib-45,,bound_with,Et gli Specchi,175,189,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-45,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_ad2b4fbbbf50e341,Basel_1546a,,reviewed_wording,"Et MARTIANVS ROTA opus de tota differendi ratione, hoc est, organum, Dialecticæ & Rhetoricæ studiosis necessarium, illustrauit.",848,975,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Basel_1546a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_ad2ff3785a83147e,Strasbourg_1571a,,elements_designation,EVCLIDIS OMNES OMNIVM LIBRORVM PROPOSITIOnes,0,44,retained_unverified,scripts/inputs/research_inputs.json#/features/Strasbourg_1571a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ad3499d80870fda7,bib-55,,bound_with,L’OPTIQVE,88,97,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-55,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ad36faf89f54c424,Amsterdam_1652,,reviewed_wording,Notis explicavit,79,95,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1652/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -10991,6 +11353,7 @@ segment_b01ccadc87beaaff,Venice_1603,,adapter_attribution,ANTONII POSSEVINI,0,17
 segment_b01da52c8915d361,Amsterdam_1634,,reviewed_wording,Inspectorn vnd Visitatorn der Teuschen Schuln in Nürnberg,519,576,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1634/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_b0219b4663efb853,bib-48,,patronage_dedication,"Abel Fullone Valletto di Camera
 del Re di Francia",183,232,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-48,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_b034e10894be792b,Ansbach_1610,,reviewed_wording,"Mit sonderm Fleiss vnd Mühe auss Griechischer in vnsere Hohe deutsche Sprach übergesetzet, vnd mit verständtlichen Exempeln in Linien vnd gemeinen Rational Zahlen, Auch mit Newen Figuren, auff das leichtest vnd aigentlichest erkläret: Alles zu sondern Nutzden jenigen, so sich der Geometria, im Rechnen, Kriegsswesen, Feldtmässen, Bauen, vnd andern Künsten vnnd Handtwerckern zugebrauchen haben: Auss Befehl Dess Edlen vnd Gestrengen Herrn, Hanss Philip Fuchss von Bimbach, zu Möhrn, Alten Rechenberg vnd Schwaningen, Obristen: Durch SIMONEM MARIUM Guntzenhu-sanum Franc. Fürstlichen Brandenb: bestalten Mathematicum, vnd Medicinæ Utriusq; Studiosum.",145,795,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Ansbach_1610,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_b03d9323c9786add,bib-27,,adapter_description,"Gentilhuomo, & Academico
 Fiorentino",89,124,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-27,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b03f6731bea20a29,MorisS-4-5,,place_in_imprint,PARIS,200,205,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-4-5,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -11515,6 +11878,17 @@ segment_b8b626eada961c0e,ustc-16,,patronage_dedication,"Monseigneur le Reuerendi
 Primat des Gaules, & de Germanie, grand Aumosnier
 de France, & Confeiller du Roy en ses
 Confeils d'Estat & Priué, &c",239,406,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-16,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_b8b6c88f410ec34f,Paris_1598a,,reviewed_wording,"LES SIX
+PREMIERS
+LIVRES DES ELEMENS
+D’EVCLIDE: TRADVICTS
+& commentez
+PAR
+I. ERRARD de Bar-le-duc, Ingenieur du Tres
+-chrestien ROY de France & de Nauarre.
+Dediez à sa MAIESTÉ.
+
+A PARIS, Chez GVILLAVME AVVRAY, au haut de la ruë sainct Iean de Beauuais au Bellerophon couronné M.D.XCVIII. Auec Priuilege du Roy.",0,309,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1598a,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_b8b6e4eb25704389,Venice_1647,,reviewed_wording,ELEMENTORVM,9,20,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1647/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_b8b8af17d3db71ac,Cologne_1591,,date_in_imprint,M D XCI,390,397,retained_unverified,scripts/inputs/research_inputs.json#/features/Cologne_1591,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b8be2ee8d3d07be8,ustc-18,,adapter_description,Mathematicien,97,110,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-18,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -11536,6 +11910,7 @@ LIBRIS SELEGIT",119,176,reviewed,scripts/inputs/euclid_use_review_2026-11-23.jso
 segment_b90a50624cb08b62,Hardy-6,,verbs,imprimé,187,194,retained_unverified,scripts/inputs/research_inputs.json#/features/Hardy-6,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b90b5d9a11732868,bib-58,,publisher_in_imprint,Chez Jean Jombert,231,248,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-58,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b9110efa62dce5af,YUHFFF,,place_in_imprint,HEIDELBERGÆ,95,106,retained_unverified,scripts/inputs/research_inputs.json#/features/YUHFFF,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_b91562eb28848089,Basel_1570,,reviewed_wording,"Et MAR-TIANVS ROTA, opus de tota differendi ratione, hoc est, organum, Dialecticæ & Rhetoricæ studiosis necessarium, illustrauit.",930,1059,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Basel_1570,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_b91f7360db3da61a,Kiel_Hamburg_and_Leipzig_1697,,enriched_with,Mit Algebraischen Zeichen,180,205,retained_unverified,scripts/inputs/research_inputs.json#/features/Kiel_Hamburg_and_Leipzig_1697,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b92b8ee856796b65,MorisS-22-6,,date_in_imprint,M. DC. LVII,832,843,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-22-6,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_b92c10d035e5ef29,BFI81M,,reviewed_wording,Con le Annotationi,565,583,reviewed,scripts/inputs/semantic_review.json#/items/BFI81M/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -11773,6 +12148,9 @@ segment_bd38540a0aad60c0,bib-110,,reviewed_wording,"les
 plus belles Propositions d’Ar-
 chimede",109,151,reviewed,scripts/inputs/semantic_review.json#/items/bib-110/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_bd3dc091c58a6183,35H84Y,,euclid_references,Euclideorum,828,839,retained_unverified,scripts/inputs/research_inputs.json#/features/35H84Y,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_bd422cf63cd40a60,Venice_1543,,reviewed_wording,"EVCLIDE MEGARENSE PHILOSOPHO: SOLO INTROD-VTTORE DELLE SCIENTIE MATHEMATICE: DILIGENTE-MENTE REASSETTATO, ET ALLA INTEGRITA RIDOTTO
+PER IL DEGNO Professore di tal Scientie Nicolo Tartalea, BRISCIANO, Secondo le due Tradottioni: E PER COMMVNE COMMODO & vtilita di latino in volgar tradotto. CON VNA AMPLA ESPOSITIONE DELLO ISTESSO TRADOTTORE DI
+NOVO AGGIONTA. Talmente chiara, che ogni mediocre ingegno, senza la notitia, ouer suffragio di alcun’altra scientia con facilita, sera capace à poterlo intendere.",0,506,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Venice_1543,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_bd4422fe39c61680,Paris_1609,,other_educational_authorities,Theon,112,117,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1609,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_bd468ce2e4170d81,ustc-55,,reviewed_wording,EXPLICATION,8,19,reviewed,scripts/inputs/semantic_review.json#/items/ustc-55/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_bd4c124035883fe9,MorisS-16-4,,base_content_description,"TOVCHANTES,
@@ -12051,6 +12429,13 @@ segment_c177878d16136c34,ustc-47,,reviewed_wording,commenté & illustré d'exe
 segment_c177de33bea58681,Douai_1625,,reviewed_wording,è Societate IESV,171,187,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Douai_1625/decisions/religious_ecclesiastical,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_c1794da7997ea42c,Basel_1546,,bound_with_minimal,Phænomena,241,250,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1546,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c18494b100775c6a,bib-225,,base_content,Rechenbüchlein,17,31,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-225,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_c18ff98b597445b7,Rotterdam_1647,,reviewed_wording,"Overgeset, verklaert, ende uytgeleyt, tot vorderinge ende oeffeninge van alle leergierige liefhebbers der selver vrye Konste. DOOR JAN PIETERSE DOU: der stadt Leyden Lant-meter ende Wijnroyer. Van nieus oversien ende verbetert: Mitsgaders
+de bygevoegde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+TOT ROTTERDAM, By Pieter van Waesberghe Boeck-verkooper op’t Steygher inde swarte Klock, Anno 1647,",285,751,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rotterdam_1647,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
+segment_c191721d5e3a8af3,Leiden_1607,,reviewed_wording,"Overgheset, verclaert, ende uytgheleyt, tot vorderinge, ende oeffeninge, van alle leergierige, liefhebbers der selver vryer Conste, DOOR IAN PIETERSZOON DOV, der stadt Leyden Lantmeter ende Wijnroeyer.
+
+TOT LEYDEN, Voor Ian Iansz. Orlers, Boeckvercooper in den Duytschen Bybel, 1607.",292,575,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Leiden_1607,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_c192ad74ff4f5a21,Cologne_1591,,reviewed_wording,perspicuis,117,127,reviewed,scripts/inputs/semantic_review.json#/items/Cologne_1591/decisions/ease,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_c19ba10b7de23a36,Paris_1598a,,reviewed_wording,TRADVICTS,47,56,reviewed,scripts/inputs/semantic_review.json#/items/Paris_1598a/decisions/translation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_c1a8e2978974d119,bib-145,,reviewed_wording,NVEVO-ANTIGVO,9,22,reviewed,scripts/inputs/semantic_review.json#/items/bib-145/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -12418,6 +12803,9 @@ segment_c7160175396763b2,Strasbourg_1571,,euclid_references,EVCLIDIS,0,8,retaine
 segment_c718826fe52ff6c9,VRHOHN,,institutions,sainct Serge,90,102,retained_unverified,scripts/inputs/research_inputs.json#/features/VRHOHN,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c71c286b0500e27b,Antwerp_1672,,elements_designation,ELEMENTA GEOMETRIÆ PLANÆ AC SOLIDÆ,0,34,retained_unverified,scripts/inputs/research_inputs.json#/features/Antwerp_1672,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c721dc3d99cf07f7,bib-212,,reviewed_wording,tot profyte,149,160,reviewed,scripts/inputs/semantic_review.json#/items/bib-212/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_c72922bbcf92289e,Paris_1682,,reviewed_wording,"LES ELEMENS D’EUCLIDE, EXPLIQUEZ D’UNE MANIERE nouvelle & tres-facile. AVEC L’USAGE DE CHAQUE Proposition pour toutes les parties des Mathematiques. Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS. NOUVELLE EDITION.
+
+A PARIS, Chez ESTIENNE MICHALLET, ruë S. Jacques, à l’Image S. Paul, proche la Fontaine Saint Severin. M. DC. LXXXII. AVEC PRIVILEGE DV ROY.",0,378,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1682,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_c732fe969bd90a56,CG8KPH,,reviewed_wording,"comme edifices,
 meubles",119,142,reviewed,scripts/inputs/semantic_review.json#/items/CG8KPH/decisions/practical_application,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_c735a33be4eae151,Paris_1612,,adapter_attribution,FLORIMONDO PVTEANO,203,221,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1612,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -12448,6 +12836,7 @@ segment_c781d1c5e5b0504c,bib-40,,adapter_attribution,Ludolph van Ceulen,953,971,
 segment_c78618508a31104d,Würzburg_1661,,verbs,digesta,270,277,retained_unverified,scripts/inputs/research_inputs.json#/features/Würzburg_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c788ddaa84bb33e3,London_1685a,,elements_designation,THE ELEMENTS OF EUCLID,0,22,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1685a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c7902f23042b9592,Amsterdam_1683,,reviewed_wording,Sacerdote,119,128,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1683/decisions/other_religious_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_c7965fe6c1c23377,London_1570,,reviewed_wording,"Whereunto are annexed certaine Scholies, Annotations, and Inuentions, of the best Mathematicians, both of time past, and in this our age.",175,312,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/London_1570,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_c796ff2470454a95,Amsterdam_1634,,reviewed_wording,Die sechs ersten Bücher EVCLIDIS,0,32,reviewed,scripts/inputs/book_coverage_review_2026-11-24.json#/items/Amsterdam_1634,"Agent reading of existing own-item title transcription; book-coverage scope, prior witness and rationale in the extension input. No new image inspection."
 segment_c79afa4c1f2ebb00,Amsterdam_1683,,date_in_imprint,M DC LXXXIII,206,218,retained_unverified,scripts/inputs/research_inputs.json#/features/Amsterdam_1683,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c79b1d6484fc5ed7,bib-113,,base_content,"TRAITÉ
@@ -12517,6 +12906,18 @@ segment_c88a836b2bc2d973,bib-72,,adapter_attribution,"JOHANNIS-HERICI
 ALSTEDI",244,267,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-72,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c88c2a8b5dbe8a91,S105XB,,intended_audience,Steinmetzen,295,306,retained_unverified,scripts/inputs/research_inputs.json#/features/S105XB,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c89f3a697f2a1c5c,Hamburg_1638,,verbs,vertaald,77,85,retained_unverified,scripts/inputs/research_inputs.json#/features/Hamburg_1638,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_c8ab32619e532c6b,Rouen_and_Paris_1683,,reviewed_wording,"LES QUINZE LIVRES
+DES ELEMENS GEOMETRIQUES
+D’EUCLIDE.
+Traduits & commentez par D. HENRION
+Mathematicien.
+DERNIERE EDITION.
+Reveuë & augmentée de plusieurs figures,
+& du Livre des DONNEZ
+du même Auteur.
+TOME PREMIER. [Vol. 2 has TOME SECOND.]
+
+[Both volumes] A Roüen, & se vend, A PARIS, Chez LAURENT D’HOURY, ruë saint Jacques, prés les Mathurins, au saint Esprit. M. DC. LXXXIII. Avec Privilege.",0,396,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rouen_and_Paris_1683,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_c8b0fe4dea8e443d,bib-272,,adapter_attribution,COMTE DE PAGAN,45,59,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-272,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c8b1bf5d59fea8bd,YPQYIR,,base_content_description,du leger & du pesant,267,287,retained_unverified,scripts/inputs/research_inputs.json#/features/YPQYIR,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c8b58de7d53890b5,GGD02E,,date_in_imprint,MDXCVI,170,176,retained_unverified,scripts/inputs/research_inputs.json#/features/GGD02E,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -12569,6 +12970,7 @@ segment_c97529f01c871c89,Graz_1636,,reviewed_wording,Ex majoribus Clavij com-men
 segment_c97aad12ecda906f,Amsterdam_1672,,reviewed_wording,de ses eerste Boecken Euclidis,116,146,reviewed,scripts/inputs/semantic_review.json#/items/Amsterdam_1672/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_c97d26f3e570fd03,bib-197,,place_in_imprint,Piazza’s of the Royal Exchange,1109,1139,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-197,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c97dcba45b8e0a3f,Bologna_1651,,date_in_imprint,1651,149,153,retained_unverified,scripts/inputs/research_inputs.json#/features/Bologna_1651,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_c9900465c0eab882,Rome_1609,,reviewed_wording,His addita sunt Maurolyci breues aliquot annotationes.,222,276,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1609,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_c9992a93ccd0ed63,Paris_1511,,verbs,nuper edito,108,119,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1511,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c99938978c1fed2e,MorisS-5-3,,place_in_imprint,PARISIIS,657,665,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-5-3,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_c9996086443b1c36,Seville_1576,,reviewed_wording,Cathedratico de Cosmographia por su Magestad en la casa de la Contratacion de Seuilla,131,216,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Seville_1576/decisions/civic_public_administration,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
@@ -12921,6 +13323,8 @@ segment_cee5fa653798a81a,London_1696,,place_in_imprint,"the Bible over against t
 segment_cee866d13b540d8d,Rome_1679,,publisher_in_imprint,Ex Typographia Mascardi,323,346,retained_unverified,scripts/inputs/research_inputs.json#/features/Rome_1679,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_cef445fd5311d1ad,bib-10,,reviewed_wording,cteur du Roy és Mathematiques,356,385,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/bib-10/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_cefb2dbc53836510,Kiel_and_Leipzig_1699,,enriched_with,"auch des II. Buchs Vorträge nebst der gemeinen, auff Algebraische Ahrt beweisen",357,436,retained_unverified,scripts/inputs/research_inputs.json#/features/Kiel_and_Leipzig_1699,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_cefbe1f24c076691,Brussels_1689,,reviewed_wording,"TRADVCIDOS, Y EXPLICA-DOS POR EL P. JACOBO KRESA DE LA COMPAñIA DE JESVS,
+Cathedratico de Mathematicas en los Estudios Reales del Colegio Imperial de Madrid; y en interin en la Armada Real en Cadiz.",160,358,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Brussels_1689,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_cf006a093bfbb834,bib-271,,place_in_imprint,Zeelandt,440,448,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-271,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_cf086fe3c32be114,Venice_1586,,elements_designation,EVCLIDE MEGARENSE ACVTISSIMO PHILOSOPHO,0,39,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1586,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_cf0e335d9382c3b6,Basel_1550,,bound_with_minimal,ALGEBRAE PORRO REGVLAE,321,343,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1550,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -12995,6 +13399,9 @@ segment_d010b978ad8e64f1,bib-190,,reviewed_wording,very Useful,967,978,reviewed,
 segment_d01329a636959c95,Venice_1505,,bound_with_minimal,Hypsi,562,567,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1505,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d0144dec51053412,ustc-38,,enriched_with,ce que nous auons adiouſté,491,517,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-38,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d01942d3f9e1fe7a,MIZPJ8,,reviewed_wording,ein schöne Anleytung,347,367,reviewed,scripts/inputs/semantic_review.json#/items/MIZPJ8/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_d01d8ad647fdc757,Rotterdam_1632,,reviewed_wording,"Overgheset, verk-laert, ende uytgheleyt, tot vorderinghe, ende oeffeninghe, van alle leergierighe lief hebbers der selver vryer Konste. Door IAN PIETERSZ: DOU, der stadt Leyden Lant-meter ende Wijnroeyer. Van nieus oversien ende verbetert: Mitsgaders de byghevoeghde nut-tigheden, met de specien in Geometrische figueren breeder verklaert ende vermeerdert, door den selven Autheur
+
+TOT ROTTERDAM, By de Weduwe van Matthijs Basti-aensz, Boeck-verkooper, Op’t Steygher, In Iosephus. Anno 1632.",294,785,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rotterdam_1632,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d0207487227a6a16,Paris_1644c,,publisher_in_imprint,Apud ANTONIVM BERTIER,142,163,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1644c,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d021fd709b04de4e,London_1661,,verbs,With a supplement of,45,65,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d0220cd7ddc6cd2d,Mainz_1611_1612,,reviewed_wording,E Societate IESV,33,49,reviewed,scripts/inputs/semantic_review.json#/items/Mainz_1611_1612/decisions/institutional_credential,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
@@ -13023,6 +13430,26 @@ segment_d089a051986b3751,35H84Y,,euclid_references,EVCLIDES,707,715,retained_unv
 segment_d09511850cb37da9,UQI2BV,,adapter_description,Philo-Geometram,112,127,retained_unverified,scripts/inputs/research_inputs.json#/features/UQI2BV,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d09ff4fd8b68c2cc,bib-187,,verbs,by-voeghselen,1121,1134,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-187,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d0b7ebf660e74a6e,bib-79,,reviewed_wording,Lettore di Filosofia nello Studio di PADOVA,231,274,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/bib-79/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
+segment_d0ca12dc6a387db3,Oxford_London_1700,,reviewed_wording,"THE
+ELEMENTS
+OF
+EUCLID
+Explain’d,
+In a New, but most Easie Method:
+Together with The Use of every Proposition through
+all parts of the Mathematicks.
+Written in French, by that Excellent
+Mathematician,
+F. CLAUD. FRANCIS MILLIET de CHALES,
+of the Society of JESUS.
+Now made English, and a multitude of Errors Corrected, which
+had escap’d in the Original.
+The Third Edition.
+
+OXFORD,
+Printed by L.L. for M. Gillyflower at the Spread-Eagle in West-
+minster-Hall, and W. Freeman at the Bible over-against the
+Middle-Temple-Gate, in Fleet-street, 1700.",0,546,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Oxford_London_1700,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d0ca44547b2ca6fb,bib-113,,place_in_imprint,"PARIS,
 Chez JEAN JOMBERT, prés des Augustins,
 à l’Image Nôstre-Dame",44,111,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-113,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -13285,6 +13712,22 @@ segment_d550b7fb9dd9b000,Frankfurt_1607,,reviewed_wording,EVCLIDIS,0,8,reviewed,
 segment_d5524e59bcd00f35,bib-146,,adapter_description,"Cathe-
 dratico de Theologia Escolástica en los Co-
 legios de Mallorca, Barcelona, y Valencia",151,243,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-146,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_d55384eb6bec104a,Paris_1632,,reviewed_wording,"LES QVINZE LIVRES
+DES ELEMENTS
+GEOMETRIQVES
+D’EVCLIDE.
+Traduicts en François par D. HENRION Professeur
+és Mathematiques, imprimez, reueus & corrigez du
+viuant de l’Autheur: auec des Commentaires
+beaucoup plus amples & faciles, & des
+figures en plus grand nombre qu’en
+toutes les impreßions
+precedentes.
+Plus le Liure des DONNEZ du mesme Euclide aussi
+traduict en François par ledit Henrion, &
+imprimé de son viuant.
+
+A PARIS, De l’Imprimerie d’Isaac Dedin. Et se vendent en l’Isle du Palais, à l’Image S. Michel, par la veufue dudit Henrion. M. DC. XXXII. AVEC PRIVILEGE DV ROY.",0,578,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1632,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d5560bad2dd90c51,bib-47,,publisher_in_imprint,Pierre Beguin,444,457,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-47,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d55d8762d62bb79a,London_1661,,verbs,annexed,235,242,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1661,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d55e431eed15599e,T4DFPF,,date_in_imprint,MDLVIII,484,491,retained_unverified,scripts/inputs/research_inputs.json#/features/T4DFPF,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -13358,6 +13801,7 @@ segment_d6306e3ef4824a82,Paris_1598,,euclid_description,Εὐκλείδης ἐ�
 segment_d650451520a5796e,Paris_1521,,adapter_attribution,IOANNIS  DE  SACROBOSCO,20,43,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1521,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d651eaa6aa458013,bib-257,,adapter_attribution,WILLIAM LEYBOURN,463,479,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-257,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d65b6eb01635891f,I9PE2Y,,reviewed_wording,tradita commentariis,53,73,reviewed,scripts/inputs/semantic_review.json#/items/I9PE2Y/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_d65d9e775ff2e080,Basel_1562,,reviewed_wording,"Auß Griechischer sprach in die Teütsch gebracht, aigenttlich erklärt, Auch mit verstentlichen Exempeln, gründlichen Figurn, vnd allerlaj den nutz füraugen stellenden Anhängen geziert, Dermassen vormals in Teütscher sprach nie gesehen worden. Alles zü lieb vnd gebrauch den Kunstliebenden Teütschen, so sych der Geometrj vnd Rechenkunst anmassen, mit vilfältiger mühe vnd arbait zum trewlichsten erarnet, vnd in Truckh gegeben, Durch Wilhelm Holtzman, genant Xylander, von Augspurg.",382,863,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Basel_1562,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d66600bcbd5984dd,Rouen_and_Paris_1683,,reviewed_wording,commentez,65,74,reviewed,scripts/inputs/semantic_review.json#/items/Rouen_and_Paris_1683/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_d66f4c524f0f8d3e,Oxford_1703,,adapter_description,R. S. S,130,137,retained_unverified,scripts/inputs/research_inputs.json#/features/Oxford_1703,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d67218ad1f1be38e,bib-115,,adapter_attribution,WILLIAM LEYBOURN,857,873,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-115,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -13383,6 +13827,9 @@ segment_d6a97d11be09aadd,ustc-15,,reviewed_wording,"Architectes, Ingenieurs, Ma�
 segment_d6b684a96478cb7a,Milan_1702,,reviewed_wording,PRIMI SEI LIBRI,2,17,reviewed,scripts/inputs/semantic_review.json#/items/Milan_1702/decisions/selection,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_d6b766ce50e96b8e,Paris_1682,,reviewed_wording,"Par le P. CLAUDE FRANÇOIS MILLET DECHALLES, de la Compagnie de JESUS",149,217,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Paris_1682/decisions/religious_ecclesiastical,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_d6b7db280b362449,bib-167,,bound_with_minimal,Liber de nichilo,70,86,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-167,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_d6c61600ec8830a5,London_1703,,reviewed_wording,"THE ELEMENTS OF EUCLID, Explained and Demonstrated in a New and most Easy Method. With the Uses of each PROPOSI-TION In all the Parts of the MATHEMATICKS. By Claude Francois Milliet D’Chales, a Jesuite. Done out of FRENCH, Corrected and Augmented, and Illustrated with Nine Copper Plates, and the Effigies of EVCLID, By Reeve Williams, Philomath.
+
+LONDON; Printed for A. Lea, Globemaker, at the Atlas and Hercules in Cheap-side, near Friday-street, 1703.",0,454,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/London_1703,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d6c9cbec42f8bb9b,London_1685a,,verbs,Illustrated,253,264,retained_unverified,scripts/inputs/research_inputs.json#/features/London_1685a,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d6d7dfe6a45916e9,Rotterdam_1647,,elements_designation,De ses eerste Boecken EUCLIDIS,0,30,retained_unverified,scripts/inputs/research_inputs.json#/features/Rotterdam_1647,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d6dcc129d1019dfa,bib-98,,date_in_imprint,MDCXXXIX,242,250,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-98,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -13460,6 +13907,9 @@ segment_d7fa2f9af0a27e8c,MorisS-13-5,,publisher_in_imprint,Apud Ludovicum de Heu
 segment_d7fae567d4fd08b2,IC4Y79,,reviewed_wording,utilissima,640,650,reviewed,scripts/inputs/semantic_review.json#/items/IC4Y79/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_d7ffffe518d8738b,Cambridge_1655,,base_content,EUCLIDIS ELEMENTORUM Libri xv,0,29,retained_unverified,scripts/inputs/research_inputs.json#/features/Cambridge_1655,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d8012f5a296a25e9,T4DFPF,,other_educational_authorities,Campani,169,176,retained_unverified,scripts/inputs/research_inputs.json#/features/T4DFPF,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_d803aaf3a9d87d76,Amsterdam_1701,,reviewed_wording,"Over-geset, verklaert, ende uyt-geleyt tot vorderinge ende oeffeninge van alle leer-gierige Liefhebbers der selver vrye Konste. DOOR JAN PIETERSZ. DOU, Lant-meter ende Wijn-roeyer der Stadt LEYDEN. Desen laetsten Druk, van nieuws oversien en verbetert: Mitsgaders de by-gevoegde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+t’AMSTERDAM Gedruckt, By HENDRIK BOTERENB-ROOT, Boek-verkooper op ’t Water, recht over de Nieuwe Brugh, in de Delfsche Bybel. 1701.",289,813,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1701,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d8094d1f972d00b2,ustc-28,,reviewed_wording,en l’V niuerßité de Paris,356,381,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/ustc-28/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_d80c92b976348616,Basel_1558,,explicit_source_language,latinitate,149,159,retained_unverified,scripts/inputs/research_inputs.json#/features/Basel_1558,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d80d0f0759e57238,E8K2CK,,base_content,"GEOMETRIAE SPECIOSAE
@@ -13592,6 +14042,13 @@ segment_d9ee10d599d12c9f,Lyon_1690,,reviewed_wording,aucta,371,376,reviewed,scri
 segment_d9f1b22bd3cdc5be,bib-235,,bound_with_minimal,Problems in Astronomy,223,244,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-235,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d9f41d2a9a75e4fa,bib-38,,bound_with_minimal,Geographica,362,373,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-38,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_d9f4803052924d79,bib-149,,date_in_imprint,1606,875,879,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-149,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_d9f7ad2900c91a03,Wittenberg_1564,,reviewed_wording,"Per
+Ioan. Sthen. Luneb.
+
+IN SCHOLARVM VSVM καθὰ τὸ δόv,
+tractatus ἐστὶ ἱματισμῶς, disputatione nimi-
+rum Dialectica quae Dialogorum
+est propria.",284,428,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Wittenberg_1564,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_d9ff9b058f5526d9,bib-9,,reviewed_wording,"ex demonstratis EVCLIDIS
 elementis corollarius.",245,292,reviewed,scripts/inputs/euclid_use_review_2026-11-23.json#/items/bib-9/decisions/euclid_use_methodological_model,Agent semantic reading from verified transcription; no new image inspection. Scope and prior witness in the extension input.
 segment_da0d7107e2d1e12d,Rome_1589,,publisher_in_imprint,APVD BARTHOLOMAEVM Grassium,636,663,retained_unverified,scripts/inputs/research_inputs.json#/features/Rome_1589,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -14261,6 +14718,15 @@ qui contient",46,90,retained_unverified,scripts/inputs/research_inputs.json#/fea
 segment_e5031a553e76ce81,MorisS-10-3,,publisher_in_imprint,Typis HH. Francisci Corbeletti,80,110,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-10-3,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e50af0cef400841a,ustc-20,,enriched_with,clairement expliqué,63,82,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-20,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e50baca03d19955d,Paris_1527,,base_content,Geometria Euclidis Megarensis,239,268,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1527,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_e50c09b80b5f4565,Rome_1603,,reviewed_wording,"[Vol. 1]: EVCLIDIS ELEMENTORVM LIBRI XV. Accessit
+LIBER XVI. De Solidorum Regularium cuiuslibet intra quodlibet comparatione. OMNES PERSPICVIS DEMONSTRATIONIBVS,
+accuratisque scholijs illustrati: nunc quarto editi, ac multarum rerum accessione post primam editionem locupletati. Auctore CHRISTO-PHORO CLAVIO BAMBERGENSI e Societate IESV.
+[Vol. 2]: EVCLIDIS POSTERIORES LIBRI IX. Accessit LIBER
+XVI. De Solidorum Regularium cuiuslibet intra quodlibet compara-tione. OMNES PERSPICVIS DEMONSTRATIONIBVS, accuratis-
+que scholijs illustrati: nunc quarto editi, ac multarum rerum accessione
+post primam editionem locupletati. Auctore CHRISTOPHORO CLAVIO BAMBERGENSI e Societate IESV.
+
+[Both volumes] ROMAE, Apud Aloysium Zannettum. MDCIII. PERMISSV SVPERIORVM.",0,754,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Rome_1603,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_e5198cb8eb1306dd,L3XLGB,,date_in_imprint,M. D. LXIIII,113,125,retained_unverified,scripts/inputs/research_inputs.json#/features/L3XLGB,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e52f4752bcc466f3,bib-146,,reviewed_wording,"de la Compañía
 de Iesus, Calificador del Santo Oficio,",96,150,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/bib-146/decisions/religious_ecclesiastical,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
@@ -14391,6 +14857,7 @@ segment_e6f1461f4160ff8a,bib-127,,date_in_imprint,M. D. XCVIII,215,227,retained_
 segment_e6f973a7b9cfbed3,bib-141,,bound_with,Catoptrica,237,247,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-141,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e6fc092ac11b597b,MorisS-25-3,,place_in_imprint,A PARIS,114,121,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-25-3,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e6fd97b48e7493db,Rome_1609,,reviewed_wording,breues aliquot annotationes,248,275,reviewed,scripts/inputs/semantic_review.json#/items/Rome_1609/decisions/brevity,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_e7043172649ce5dc,Paris_1625,,reviewed_wording,"CLAVDIVS HARDY SEBAST. FIL. in supremâ Parisiensi Curiâ Aduocatus, è Regis Christianissimi Bibliothecâ Græcè nunc primùm edidit, Latinè vertit, scholijsq; illus-trauit.",294,462,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1625,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_e70ea260b700c5ff,ustc-60,,date_in_imprint,M. DC. XXIII,366,378,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-60,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e70fc95769e859a8,S105XB,,intended_audience,andern liebhabern dieser Kunst,220,250,retained_unverified,scripts/inputs/research_inputs.json#/features/S105XB,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e71118337c413a7d,bib-9,,reviewed_wording,"ex demonstratis EVCLIDIS
@@ -14507,6 +14974,8 @@ segment_e87113fcee28f202,bib-285,,adapter_attribution,Humfrey Baker,466,479,reta
 segment_e872093db2d576e8,MorisS-21-7,,institutions,ORDINIS MINIM,19,32,retained_unverified,scripts/inputs/research_inputs.json#/features/MorisS-21-7,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e8741bc8af28bc76,Leipzig_1549,,base_content,EVCLIDIS ELEMENTORVM GEOMETRICORVM LIBRI SEX,31,75,retained_unverified,scripts/inputs/research_inputs.json#/features/Leipzig_1549,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e8772e91977c6601,XAFNOE,,reviewed_wording,zum besten,174,184,reviewed,scripts/inputs/semantic_review.json#/items/XAFNOE/decisions/general_benefit,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_e878542e595a6f26,Strasbourg_1566,,reviewed_wording,"RELIQUAE VNÀ
+CVM COMmentariis, & Scholiis perbreuibus in eosdem sex libros Geometricos: à Cunrado Dasypodio.",89,197,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Strasbourg_1566,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_e881927592939809,Venice_1509,,verbs,concinnauit,502,513,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1509,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e891cd29f9b3a6cc,Brussels_1701,,reviewed_wording,Dirije Al Exmo. Señor Marques de BEDMAR,287,326,reviewed,scripts/inputs/semantic_review.json#/items/Brussels_1701/decisions/dedication,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_e8997cb0e1bca35b,ustc-26,,adapter_description,Mathematicien,98,111,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-26,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -14521,6 +14990,9 @@ segment_e8a1f1a2473a543c,Paris_1558,,place_in_imprint,in pingui Gallina,384,401,
 segment_e8a4c0e52a12cf09,Wittenberg_1634,,euclid_references,EVCLIDIS,0,8,retained_unverified,scripts/inputs/research_inputs.json#/features/Wittenberg_1634,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e8ac7c1f8406bf36,GY5QLD,,place_in_imprint,Basilae apud Iohannem Hervagium,392,423,retained_unverified,scripts/inputs/research_inputs.json#/features/GY5QLD,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e8b4879f34be9e89,YBCWZV,,publisher_in_imprint,"Hierosme de Marnef, & Guillaume Cauellar",179,219,retained_unverified,scripts/inputs/research_inputs.json#/features/YBCWZV,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_e8b6a9170d280a8d,Utrecht_1647,,reviewed_wording,"Overgeset, verklaert, ende uytgeleyt, tot vorderinge ende oeffeninge van alle leergierige liefhebbers der selver vrye Konste. DOOR JAN PIETERSE DOU, der stadt Leyden Lant-meter ende Wijnroyer. Van nieus oversien ende verbetert: Mitsgaders de bygevoegde nuttigheden, met de specien in Geometrische figuren breeder verklaert ende vermeerdert, door den selven Autheur.
+
+TOT UTRECHT; By Jan van Waesberge, Boekverkooper over het Stadthuys, Anno 1647.",285,731,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Utrecht_1647,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_e8c538582133999d,Rome_1655,,reviewed_wording,contracti,128,137,reviewed,scripts/inputs/semantic_review.json#/items/Rome_1655/decisions/brevity,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_e8c886f690cce4ac,Kiel_and_Leipzig_1699,,euclid_references,EUCLIDES,125,133,retained_unverified,scripts/inputs/research_inputs.json#/features/Kiel_and_Leipzig_1699,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_e8caf20bd86ff8f8,Paris_1693,,intended_audience,"à un homme de Guerre, & à tous ceux qui se veulent perfectionner dans les Mathematiques",121,208,retained_unverified,scripts/inputs/research_inputs.json#/features/Paris_1693,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -14621,6 +15093,10 @@ segment_ea13c2e1ff9fe925,Rome_1603,,adapter_attribution,CHRISTO-PHORO CLAVIO BAM
 segment_ea1982f035c4bf5c,ustc-13,,verbs,reftablies,142,152,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-13,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ea262a229fc9c1cb,Valencia_1673,,reviewed_wording,E SOCIETATE IESV.,87,104,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Valencia_1673/decisions/religious_ecclesiastical,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
 segment_ea2f3c8d4f15945c,bib-143,,reviewed_wording,"COLLECTIO, ET EXPLICATIO",123,147,reviewed,scripts/inputs/semantic_review.json#/items/bib-143/decisions/commentary_explanation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_ea300a041ac1e6fc,Amsterdam_1616,,reviewed_wording,"Overgeset, verclaert, ende uytgeleyt, tot vorderinghe, ende oeffeninghe, van alle leergierighe, lief
+hebbers der selver vryer Conste. Door IAN PIETERSZOON DOV, der stadt Leyden Landtmeter ende Wijnroeyer. Van nieus oversien, ende verbetert: Mitsgaders de bygevouchde nutticheden mette spetien in Geometrische figueren breeder verclaert ende vermeerdert deur den selven Autheur.
+
+TOT AMSTERDAM, By Willem Iansz. op’t Water, in de vergulde Sonnewijser. Anno 1616.",295,756,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Amsterdam_1616,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_ea37dc94371be056,ustc-18,,place_in_imprint,"En l'Iile du Palais, à l'Image S. Michel",568,608,retained_unverified,scripts/inputs/research_inputs.json#/features/ustc-18,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ea38b19f306392bc,bib-120,,verbs,intexitur,364,373,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-120,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_ea3b73bfe3d44f98,Rome_1594,,verbs,تحرير,5,10,retained_unverified,scripts/inputs/research_inputs.json#/features/Rome_1594,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
@@ -14714,6 +15190,9 @@ segment_eb9bfd0b2a10f5b8,Venice_1510,,verbs,prepostere,318,328,retained_unverifi
 segment_eb9edb48a55107b2,bib-57,,publisher_in_imprint,"ESTIENNE MICHALLET, ruë
 S. Jacques, à l’Image S. Paul",353,406,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-57,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_eba8edd124a52fd6,Venice_1585,,reviewed_wording,con facilità,405,417,reviewed,scripts/inputs/semantic_review.json#/items/Venice_1585/decisions/ease,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
+segment_ebafc001040147aa,Lausanne_1683,,reviewed_wording,"LES ELEMENS D’EUCLIDE EXPLIQVEZ D’UNE MANIERE nouvelle & tres facile. AVEC L’VSAGE DE CHAQVE Proposition pour toutes les parties des Mathematiques. PAR LE P. CLAVDE FRANÇOIS MILLIET DECHALES.
+
+A LAUSANNE, Chez DAVID GENTIL. M. DC. LXXXIII.",0,239,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Lausanne_1683,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_ebb85292b20ccad3,Paris_1605,,base_content,"LES NEVF
 PREMIERS
 LIVRES DES ELEMENS
@@ -15091,6 +15570,10 @@ segment_f143bcb30c0939c0,Seville_1576,,reviewed_wording,"GEOMETRIA DE
 EVCLIDES",30,51,reviewed,scripts/inputs/semantic_review.json#/items/Seville_1576/decisions/euclid_relation,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_f151d7b52e15037e,bib-149,,institutions,"Real’ Essercito
 di S. Maestà Cattolica",723,761,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-149,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_f15415769c157770,Paris_1538,,reviewed_wording,"TEXTVS  DE  SPHAERA  IOANNIS  DE  SACROBOSCO:
+INTRODVCTORIA ADditione (quantum necessarium est) commen-tarióque, ad vtilitatem studentium Philosophiæ Parisiensis Academiæ illustratus. Cum compositione Annuli astronomici Boneti Latensis: Et Geometria Euclidis Megarensis.
+
+PARISIIS Vænit apud Simonem Colinæum. 1538",0,314,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Paris_1538,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_f15c880fc63e0f2b,Rotterdam_1681,,base_content,De ses eerste Boecken EUCLIDIS,0,30,retained_unverified,scripts/inputs/research_inputs.json#/features/Rotterdam_1681,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_f1693e642dc781f1,Strasbourg_1557,,reviewed_wording,EVCLIDIS,22,30,reviewed,scripts/inputs/semantic_review.json#/items/Strasbourg_1557/decisions/euclid_named,Source-backed interpretation under the author-approved scheme; see witness and rationale in the review input.
 segment_f16a298303e24336,Frankfurt_1674,,reviewed_wording,in Herbipolitano Franconiæ,82,108,reviewed,scripts/inputs/credential_types_review_2026-11-26.json#/items/Frankfurt_1674/decisions/academic_educational,Credential-type interpretation of retained own-item wording. Original evidence basis and prior witness preserved in review input; no new image inspection. Unaligned prior image-only wording remains in that input without fabricated offsets.
@@ -15654,6 +16137,7 @@ segment_fa64434475922f2e,bib-45,,reviewed_wording,Academico Fiorentino,152,172,r
 segment_fa6ac4269d70e446,bib-124,,verbs,Cauata da,50,59,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-124,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_fa787a582b6df646,Venice_1647,,place_in_imprint,"Venetijs
 Apud Turinum",31,52,retained_unverified,scripts/inputs/research_inputs.json#/features/Venice_1647,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
+segment_fa7965836c052dea,Bologna_1629,,reviewed_wording,Noua interpretatione in vsum studiosæ iuuentutis in lucem dati A IOANNE LANZ SOCIETATIS IESV.,55,148,reviewed,scripts/inputs/adapter_explanatory_role_review_2026-11-29.json#/items/Bologna_1629,"Full-transcription agent interpretation of the adapter’s advertised explanatory role; contributor, target, expression, rationale and prior witness in the extension input. No new image inspection."
 segment_fa7d36021343b268,bib-135,,other_educational_authorities,M. Johannis Pratorii,450,470,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-135,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.
 segment_fa87bff0d82e422e,bib-183,,enriched_with,"Mitsgaders een korte ende klare onderrechtinghe van de  
 noodighe konst der Zeevaert",340,424,retained_unverified,scripts/inputs/research_inputs.json#/features/bib-183,Literal span aligned to the distributed transcription; category assignment remains an unverified retained interpretation.

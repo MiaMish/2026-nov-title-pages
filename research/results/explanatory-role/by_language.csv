@@ -1,0 +1,14 @@
+languages,total,yes,no,uncertain,unassessed,binary_denominator,positive_percent_binary
+"Arabic, Latin",1,0,1,0,0,1,0.0
+Dutch,18,13,5,0,0,18,72.22
+English,13,7,6,0,0,13,53.85
+French,49,21,27,0,1,48,43.75
+"French, Latin",4,0,4,0,0,4,0.0
+German,8,2,6,0,0,8,25.0
+"German, Latin",2,1,1,0,0,2,50.0
+Greek,1,0,1,0,0,1,0.0
+"Greek, Latin",13,4,9,0,0,13,30.77
+Italian,12,4,7,0,1,11,36.36
+Latin,148,24,110,10,4,134,17.91
+"Latin, Greek",2,0,2,0,0,2,0.0
+Spanish,7,2,5,0,0,7,28.57

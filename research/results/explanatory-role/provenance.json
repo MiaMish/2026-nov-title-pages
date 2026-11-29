@@ -1,0 +1,15 @@
+{
+  "input_sha256": {
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/title_pages.csv": "4989f8d3968cd5a773bcd108ec6bb7e1d9d1e13f863cfaabb6bf08dc9cfad9fb",
+    "dataset/scripts/inputs/semantic_review.json": "24570f4a824a053e715331ac8b74a7ce3452d2a7ba8d312bbf60e953c9b69df7",
+    "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b"
+  },
+  "authored_sha256": {
+    "research/data/explanatory-role/scheme.json": "7a208f2f6b6390a3077f94f2fbf3d17f747ab515d7fbb300f515ee99bc0f92f3",
+    "research/data/explanatory-role/review.json": "4025c04de622498ce2c427d7b65b81ebd42edb9a5400c3855305d40fd8b7293c",
+    "research/data/explanatory-role/release_module.py": "55204df64df935d9af2001a068a9e18b90ec9d36f4c1e6a5359f733628267a9a",
+    "research/scripts/build_adapter_explanatory_role.py": "1f21d20b348eddbb7d1ce30ea7bb694f83d3a5963d62e2509094031a5e1eafc0"
+  },
+  "scope": "278 active Elements, retained reprints counted separately, holds excluded; 272 accepted full transcriptions read; no images or extracted-verbs restriction."
+}

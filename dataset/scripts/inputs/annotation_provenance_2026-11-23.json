@@ -228,6 +228,19 @@
         "scripts/inputs/ancient_authority_review_2026-11-27.json"
       ],
       "notes": "Full available-text screen with semantic candidate decisions; prior own-item visual warrants expressly referenced, no fresh inspection. Original 23-category readings preserved. Not independent human double coding."
+    },
+    "adapter_explanatory_role": {
+      "annotated_by": "Codex agent; author requested category, full-transcription assessment and schema inclusion; item-level author review pending",
+      "annotation_when": "2026-11-29",
+      "annotation_model": "not recorded in accessible execution metadata",
+      "annotation_reasoning_effort": "not recorded in accessible execution metadata",
+      "annotation_prompt_status": "recovered_task_request",
+      "annotation_prompt_reference": "scripts/inputs/adapter_explanatory_role_scheme_2026-11-29.json#/author_request",
+      "sources": [
+        "scripts/inputs/adapter_explanatory_role_scheme_2026-11-29.json",
+        "scripts/inputs/adapter_explanatory_role_review_2026-11-29.json"
+      ],
+      "notes": "All 272 accepted own-item full transcriptions read, not just verbs; 278 active Elements scope. Agent semantic interpretations, not independent human double coding. No image inspection or prior-decision inheritance."
     }
   }
 }

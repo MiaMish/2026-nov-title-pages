@@ -32,7 +32,7 @@ def describe(root, tables):
             scope_label = '312 active credential-positive items only (137 Elements / 175 other mathematics); retained reprints counted separately; outside-scope absence is not negative'
         elif cid.startswith('euclid_use_'):
             scope, scope_label = extension, '52 active other-mathematical items explicitly naming Euclid; fixed extension scope'
-        elif cid in {'tp_book_coverage_explicit', 'tp_clavius_source_following', 'has_clavius_reference', 'has_commandino_reference', 'adapter_profile_print_extent', 'adapter_person_print_extents'}:
+        elif cid in {'tp_adapter_explanatory_role', 'tp_book_coverage_explicit', 'tp_clavius_source_following', 'has_clavius_reference', 'has_commandino_reference', 'adapter_profile_print_extent', 'adapter_person_print_extents'}:
             scope, scope_label = elements, '278 active Elements items only; retained reprints counted separately; temporary holds excluded'
         elif cid == 'elements_inclusion_basis':
             scope, scope_label = elements, 'Active Elements items'
@@ -54,6 +54,8 @@ def describe(root, tables):
             group = 'book_coverage'
         elif cid == 'tp_ancient_scholar_authority':
             group = 'ancient_authority'
+        elif cid == 'tp_adapter_explanatory_role':
+            group = 'adapter_explanatory_role'
         elif cid.startswith('tp_'):
             group = 'core'
         elif cid.startswith('euclid_use_'):
