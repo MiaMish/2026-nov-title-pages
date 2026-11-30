@@ -1,5 +1,14 @@
 # Changelog
 
+## 30 November 2026 — standalone article-analysis preparation
+
+- Added the author-approved publication analysis layer: current corpus statistics/chart, all five manuscript tables, Euclid-use functions, editorial and intellectual priorities, joint-profile geography, broad Clavius/Commandino references, credential/Jesuit summaries, the frozen Greek-source target inventory and ancient-authority/explanatory-role summaries.
+- Reused the existing logistic estimator and exported coefficients, sample/cluster counts, intervals, odds ratios, p-values and q-values. Seven reviewed Elements tests retain their separate BH family; historical keyword novelty retains the original wider 15-estimable-test family and qualifications. Frozen numerical references and the 53-entry checklist support independent result checks.
+- Preserved all 805 stored records, the 762 active membership (272/490), all classifications, transcriptions, source assets, historical inputs, corrections and both optional recovered JSON files. No new semantic coding or bibliographic correction was performed.
+- Added concise public documentation, a historical-reference index, six extracted methodological question/final-author-record crosswalks, and item/source rights inventories. Unknown imported-text/catalogue rights remain author-review questions; no permission is invented. CC BY/MIT and third-party exceptions remain distinct.
+- Replaced the prepared metadata's historical publication date with no date; added matching `.zenodo.json` for future release preparation. No DOI, repository or published release was created.
+- One source-number discrepancy remains explicit: manuscript Pacioli 139 figures versus retained wording for 129. Manuscript wording about novelty, contributor/target scope, denominators, review attribution and statistical families remains for author review; no manuscript edits were made.
+
 ## 30 November 2026 — active corpus requires full title-page transcription
 
 Excluded the exact six Elements and seven other-mathematics items authorised by the author; all records and source provenance are preserved. Active corpus: 775 → 762 (Elements 278 → 272; other mathematics 497 → 490); Elements geography 278 → 272. The separate fixed 30-item temporary hold is unchanged. Accepted core readings remain 762 and all active items now have complete core coverage. Dated extension inputs are preserved; unassessed placeholders for excluded items are omitted from active semantic exports and metadata adapter extents are recalculated with the same rules. See scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json. Earlier entries below retain their original populations.

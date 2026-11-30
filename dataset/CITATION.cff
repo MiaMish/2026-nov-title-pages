@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the published Zenodo record when its DOI is available."
+message: "Please cite this dataset; add the assigned Zenodo DOI when published. Code is MIT; third-party source rights remain separate."
 type: dataset
 title: "Title-page data for Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education"
 authors:
@@ -13,3 +13,4 @@ keywords:
   - early modern mathematics
   - mathematical education
   - book history
+abstract: "Companion dataset and standalone article analyses: 805 stored records, 762 active items (272 Elements and 490 other mathematics), frozen annotations and evidence. Original research contributions are CC BY 4.0; code is MIT; third-party rights and original LLM execution limits are documented separately."

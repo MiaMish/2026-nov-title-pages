@@ -1,0 +1,701 @@
+file,json_pointer,value,interpretation
+scripts/inputs/annotation_task_prompts_2026-11-23.json,/prompts/core_completion/text,"Work in /Users/mia/dev/personal/euclid-title-pages-research.\
+\
+My goal is to finish a usable first Zenodo release as soon as possible, then reconcile the numbers in main.tex against that dataset. Later corrections and new Zenodo versions are acceptable. Prioritize getting a defensible, reproducible version finished over exhaustive enrichment.\
+\
+I am here and want to participate. Actively ask me questions when my answer could resolve a problem. Do not quietly defer an issue, mark it unknown, or document a limitation when a quick question to me might settle it. I may know the answer, supply evidence, authorize an audit, or tell you to leave it for a later version.\
+\
+Read AGENTS.md, DATASET_WORKING_NOTES.md and the relevant project documentation. Follow existing author decisions and the approved classification scheme, with the narrower release scope below.\
+\
+Start by briefly stating the remaining route to release and asking me the first concrete questions that would unblock it. Then begin the work.\
+\
+1\. Complete the classification pass\
+\
+Finish the remaining eligible own-leaf reviews under the approved 23-category scheme. Inspect the identified witness and preserve supporting evidence. Do not inherit classifications from related items or treat historical lexical assignments as verified semantic readings.\
+\
+For routine cases, proceed independently. When an interpretation, reading, identity or category boundary is ambiguous, show me:\
+\- the item and relevant image or wording;\
+\- the specific problem;\
+\- your proposed answer and reason;\
+\- the question you need me to answer.\
+\
+Ask while the case is fresh. Group closely related questions where useful, but do not accumulate a large unresolved queue before involving me. Continue independent work while waiting for answers.\
+\
+If I cannot resolve something, recommend a bounded next step or an explicit uncertain value and let me decide whether further investigation is worthwhile. Do not invent certainty.\
+\
+2\. Audit only what helps us finish\
+\
+Do not automatically undertake the entire deferred metadata/inclusion audit.\
+\
+Check concrete issues affecting source identity, duplicates, corpus scope, memberships, or fields used in release statistics. Bring the already flagged inclusion cases to me early, with evidence, your recommendation and the effect on counts.\
+\
+If you discover a pattern that might justify a broader audit, explain what you found, propose the smallest useful audit and ask me whether to do it. Do not silently expand the project.\
+\
+Do not fill every missing short title, format or book-coverage field, or create individual inclusion rationales for hundreds of records merely to complete the checklist. Ask me about gaps when they matter to this release.\
+\
+Do not reopen completed source investigations without a concrete reason. Previously established unavailable facsimiles do not require another search automatically.\
+\
+3\. Keep optional work optional\
+\
+Do not undertake exhaustive person disambiguation, authority enrichment, regional classifications, reprint genealogy, relationship reconstruction or further image recovery unless needed for a retained analysis or requested by me.\
+\
+When such work becomes relevant, tell me what it would enable and ask whether I want it included now.\
+\
+Do not send external messages or catalogue notifications.\
+\
+4\. Prepare the manuscript-number reconciliation\
+\
+Read writing/README.md and identify the active main.tex. Leave manuscript files unchanged.\
+\
+Prepare a claim-by-claim reconciliation table for its numerical statements, tables and comparisons, recording:\
+\- manuscript location and existing claim;\
+\- counting unit and population;\
+\- supported final numerator, denominator and result;\
+\- reproducible calculation and category definition;\
+\- proposed revision where needed.\
+\
+Keep historical lexical measures distinct from newly reviewed classifications. Do not silently substitute one for the other. Use category-specific assessed denominators and distinguish uncertainty from missing coverage.\
+\
+If a manuscript claim cannot currently be supported, bring it to me with options: investigate, narrow it, make it qualitative, or remove it. Let us resolve the choice together rather than simply listing it as unreproducible.\
+\
+5\. Finish the release\
+\
+After the substantive work and our scope decisions:\
+\- freeze this version’s memberships and counting rules;\
+\- align documentation, schemas, provenance and counts with the final data;\
+\- ask me for missing contributor, citation or version details;\
+\- preserve historical inputs and necessary correction provenance;\
+\- exclude development review material and working notes from the deposit unless explicitly promoted;\
+\- include third-party media only where matching-copy redistribution permission is recorded;\
+\- run the required checks, analyses and final isolated standalone rebuild;\
+\- assemble and inspect the actual upload-ready package;\
+\- provide its paths, Zenodo metadata and paper-number reconciliation.\
+\
+Prepare everything for my final review. Do not publish to Zenodo without my explicit instruction.\
+\
+6\. Collaboration and documentation\
+\
+Use this chat as an active working conversation. Ask me substantive questions throughout; do not wait until the end to reveal decisions I could have helped resolve.\
+\
+Do not ask permission for routine work, repeat settled questions, or ask me to approve every batch. Use your judgment and give recommendations.\
+\
+Keep necessary evidence, provenance and a concise record of decisions we actually make. Avoid long reports or elaborate documentation of temporary problems that we can resolve together. Once resolved, apply the answer consistently.\
+\
+Keep progress durable across sessions and give brief updates on coverage and what remains.\
+\
+The target is a concrete, validated first-release package and reproducible paper-facing numbers. Continue toward that target, involving me whenever my input can help us reach it faster.
+",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Rouen_1649/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Rouen_and_Paris_1677/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Strasbourg_1599/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Venice_1641/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/clavius_following_review_2026-11-25.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Rouen_1649/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Rouen_and_Paris_1677/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Strasbourg_1599/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Venice_1641/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/commandino_reference_review_2026-11-25.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Rouen_1649/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Rouen_and_Paris_1677/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Strasbourg_1599/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Venice_1641/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/adapter_explanatory_role_review_2026-11-29.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Rouen_1649/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Rouen_and_Paris_1677/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Strasbourg_1599/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Venice_1641/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/book_coverage_review_2026-11-24.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/upstream_assistant_commit_675d6cd.json,/item_outcomes/136K7I/image/review_path,review/upstream_assistant_675d6cd/images/136k7i_tp_n64j9d.jpg,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/upstream_assistant_commit_675d6cd.json,/item_outcomes/5ZF83O/image/review_path,review/upstream_assistant_675d6cd/images/5zf83o_tp_msb2yg.jpg,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/release_decisions_2026-11-22.json,/Cambridge_1703/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/DDUZGF/development_image,review/research_assistant_2026-11-22/images/DDUZGF.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/HFRLRC/development_image,review/research_assistant_2026-11-22/images/HFRLRC.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/VQDBOK/development_image,review/research_assistant_2026-11-22/images/VQDBOK.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/Frankfurt_1506/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/ustc-23/development_image,review/research_assistant_2026-11-22/images/ustc-23.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_completion_2026-11-22.json,/items/ustc-8/catalogue_notification/draft_path,review/research_assistant_2026-11-22/ustc-6014616-notification.txt,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/144JC3/supplied_image/review_path,review/research_assistant_2026-11-21/images/144JC3.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/Amsterdam_1652/supplied_image/review_path,review/research_assistant_2026-11-21/images/Amsterdam_1652.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/Bamberg_1677/supplied_image/review_path,review/research_assistant_2026-11-21/images/Bamberg_1677.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/GDC2CP/supplied_image/review_path,review/research_assistant_2026-11-21/images/GDC2CP.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/GDIHEX/supplied_image/review_path,review/research_assistant_2026-11-21/images/GDIHEX.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/Lyon_1674/supplied_image/review_path,review/research_assistant_2026-11-21/images/Lyon_1674.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/Lyon_1690/supplied_image/review_path,review/research_assistant_2026-11-21/images/Lyon_1690.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/MorisS-21-6/supplied_image/review_path,review/research_assistant_2026-11-21/images/MorisS-21-6.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/MorisS-4-2/supplied_image/review_path,review/research_assistant_2026-11-21/images/MorisS-4-2.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/ZQIHYL/supplied_image/review_path,review/research_assistant_2026-11-21/images/ZQIHYL.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/bib-247/supplied_image/review_path,review/research_assistant_2026-11-21/images/bib-247.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/research_assistant_findings.json,/items/Venice_1491/supplied_image/review_path,review/research_assistant_2026-11-21/images/Venice_1491.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/DDUZGF/prior_witness/development_image,review/research_assistant_2026-11-22/images/DDUZGF.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/HFRLRC/prior_witness/development_image,review/research_assistant_2026-11-22/images/HFRLRC.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Rouen_1649/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Rouen_and_Paris_1677/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Strasbourg_1599/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/VQDBOK/prior_witness/development_image,review/research_assistant_2026-11-22/images/VQDBOK.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Venice_1641/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/ancient_authority_review_2026-11-27.json,/items/ustc-23/prior_witness/development_image,review/research_assistant_2026-11-22/images/ustc-23.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Barcelona_1698/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Beijing_1607/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Beijing_1611/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Beijing_1629/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Brussels_1701/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/FA6MQ0/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Florence_1690/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Hardy-4/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Hardy-5/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Hardy-6/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Kiel_Hamburg_and_Leipzig_1697/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Lausanne_1683/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Leiden_1607/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Leipzig_1607/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/London_1703/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Lyon_1646/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Lyon_1660/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-15-2/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-18-3/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-21-4/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-25-4/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-3-1/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-7-1/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-8-2/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/MorisS-8-3/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/N000JX/attempts/3/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Naples_1702/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Oxford_1705/attempts/3/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1521/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1534/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1534a/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1545/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1552/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1602/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1626a/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1626b/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1630/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1682/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Paris_1695/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Rome_1629/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Rouen_1649/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Rouen_and_Paris_1677/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Rouen_and_Paris_1685/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Strasbourg_1529/attempts/3/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Strasbourg_1599/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Valencia_1673/attempts/3/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Venice_1498/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Venice_1641/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/Wittenberg_1661/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/XHZ2XV/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-14/attempts/3/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-170/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-184/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-220/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-232/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-263/attempts/2/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-268/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-3/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-30/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/items/bib-37/attempts/1/result,"See review/web_search_leads.json; returned URLs are discovery leads only, some concern other items in the batch.",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_search.json,/web_leads_reference,review/web_search_leads.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/credential_types_review_2026-11-26.json,/items/Cambridge_1703/prior_witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/credential_types_review_2026-11-26.json,/items/Frankfurt_1506/prior_witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/credential_types_review_2026-11-26.json,/items/Rome_1629/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/credential_types_review_2026-11-26.json,/items/VQDBOK/prior_witness/development_image,review/research_assistant_2026-11-22/images/VQDBOK.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/credential_types_review_2026-11-26.json,/items/Wittenberg_1661/prior_witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/DDUZGF/witness/development_image,review/research_assistant_2026-11-22/images/DDUZGF.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Frankfurt_1506/witness/development_image,review/research_assistant_2026-11-22/images/Frankfurt_1506.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/HFRLRC/witness/development_image,review/research_assistant_2026-11-22/images/HFRLRC.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Cambridge_1703/witness/development_image,review/author_evidence_2026-11-22/Cambridge_1703.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/VQDBOK/witness/development_image,review/research_assistant_2026-11-22/images/VQDBOK.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/ustc-23/witness/development_image,review/research_assistant_2026-11-22/images/ustc-23.png,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Venice_1509/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/Venice_1509,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/bib-12/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/bib-12,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/bib-137/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/bib-137,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/bib-162/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/bib-162,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/bib-276/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/bib-276,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/bib-68/resolved_question_reference,review/parallel_2026-11-22/questions_c.json#/items/bib-68,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Rome_1629/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Rouen_1649/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Rouen_and_Paris_1677/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Strasbourg_1599/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Venice_1641/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/semantic_review.json,/items/Wittenberg_1661/witness/review_reference,review/parallel_2026-11-22/eip_batch_c.json,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_queue_followup.json,/items/EW54CX/development_image,review/source_queue_2026-11-21/images/pfinzing-b.jpg,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_queue_followup.json,/items/Leiden_1615/development_image,review/source_queue_2026-11-21/images/leiden-4.jp2,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_queue_followup.json,/items/London_1661/development_image,review/source_queue_2026-11-21/images/london-tomlins-0.jp2,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/source_queue_followup.json,/items/bib-247/development_image,review/source_queue_2026-11-21/images/bib247-FL8024737.jpg,Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/recovered/rules.json,/commands/coarse_social/source_excerpt,"python3 - <<'PY'
+from pathlib import Path
+import pandas as pd, re, unicodedata
+root=Path('/Users/mia/dev/personal/elements-dh')
+comp=root/'tps_title_page_extraction_review/analysis_companion'
+der=comp/'derived_data'
+rep=pd.read_csv(der/'representative_analysis_matrix_with_values.csv', keep_default_na=False)
+
+def norm(s):
+    s=str(s)
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()
+    return re.sub(r'[^a-z0-9]+',' ',s)
+for c in ['audience','institutions','editor_description','dedicatee_name','content_description','edition_details','action_verbs','enriched_with','educational_authorities_references','elements_designation','references_to_euclid','origin_language','destination_language']:
+    if c not in rep: rep[c]=''
+rep['social_text_raw']=rep[['audience','institutions','editor_description','dedicatee_name']].apply(lambda r:' | '.join(str(x) for x in r if str(x).strip()), axis=1)
+rep['social_text']=rep['social_text_raw'].apply(norm)
+# Patterns purposely broad; this is a navigation layer, not final classification.
+social_patterns={
+ 'students_schools': r'\b(student|studios|iuvent|jeunesse|school|schul|scol|apprent|apprentis|leer|leergier|discip|pupil|lectorem|lector|reader|lecteur)\b',
+ 'universities_academies': r'\b(academ|universit|vniuersit|gymnas|college|collegio|studio|archigymnas|hooge schoole|professor|lectore|praelect|aula|real aula)\b',
+ 'jesuit_religious': r'\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|ord|minim|predicator|francis|recollet|religieux|monaster|collegio de santo antao)\b',
+ 'royal_court_patronage': r'\b(roy|rey|king|queen|regi|regis|royal|majest|maiest|prince|principe|duc|duca|duke|cardinal|mazarin|comte|conde|eminentiss|sereniss|court|catholico|hispaniarum)\b',
+ 'civic_state': r'\b(senat|senatus|civic|burger|city|ville|contratacion|republic|staat|magistr|patribus|bononiae)\b',
+ 'artisans_visual_trades': r'\b(pictor|paint|peint|maler|sculpt|scult|architect|architet|graveur|engraver|orfevre|goldschmid|tapissier|brodeur|dessin|disegno|bildhawer|tischler|schreiner|steinmetz|bawmeister|maistre painctre)\b',
+ 'military': r'\b(militar|soldier|souldier|guerre|krieg|fortif|ingenieur|engineer|captain|capitaine|capitani|bombard|sergent|zeug|buxen|buxenmeister|oberst|obrist)\b',
+ 'surveying_engineering': r'\b(survey|landmeter|land meters|land meten|agrimensor|geometri|engineer|ingenieur|arpent|field|feldtmass|hydrometr|measuring|mensuration)\b',
+ 'merchants_commercial': r'\b(merchant|mercant|mercatur|mercanti|marchand|marchandis|commerce|commercial|finances|interest|leases|annuities|weights|accompts)\b',
+ 'general_lovers_readers': r'\b(lectorem|reader|leser|liefhebber|liebhaber|curieux|tous ceux|allen|quilibet|quicumque|all men|mediocri|ingenio)\b',
+}
+for name,pat in social_patterns.items():
+    rep[name]=rep['social_text'].str.contains(pat, regex=True, na=False)
+# Values already computed; if absent, ensure bool
+value_cols=['clarity_ease','utility_use','correction_revision','novelty_invention','translation_language','demonstration_method','enrichment_addition','restoration_ancient_authority','community_professional']
+for v in value_cols:
+    rep[v]=rep[v].astype(bool)
+# Cross social x values
+rows=[]
+for soc,pat in social_patterns.items():
+    mask=rep[soc]
+    for val in value_cols:
+        rows.append({'social_group':soc,'n':int(mask.sum()),'value':val,'count':int(rep.loc[mask,val].sum()),'pct':round(100*rep.loc[mask,val].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[val].mean(),1),'delta':round(100*(rep.loc[mask,val].mean()-rep[val].mean()),1) if mask.sum() else 0})
+sxv=pd.DataFrame(rows).sort_values(['social_group','delta'], ascending=[True,False])
+sxv.to_csv(der/'social_group_intellectual_value_crosswalk.csv', index=False)
+# Social group by subject family prevalence
+fam_cols=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']
+rows=[]
+for soc in social_patterns:
+    mask=rep[soc]
+    for fam in fam_cols:
+        rows.append({'social_group':soc,'n':int(mask.sum()),'subject_family':fam,'primary_count':int(rep.loc[mask,fam].eq('primary').sum()),'primary_pct':round(100*rep.loc[mask,fam].eq('primary').mean(),1) if mask.sum() else 0,'overall_primary_pct':round(100*rep[fam].eq('primary').mean(),1),'delta':round(100*(rep.loc[mask,fam].eq('primary').mean()-rep[fam].eq('primary').mean()),1) if mask.sum() else 0})
+sxf=pd.DataFrame(rows).sort_values(['social_group','delta'], ascending=[True,False])
+sxf.to_csv(der/'social_group_subject_family_crosswalk.csv', index=False)
+# examples per social group, prioritizing many values
+rep['value_count']=rep[value_cols].sum(axis=1)
+ex=[]
+for soc in social_patterns:
+    sub=rep[rep[soc]].copy().sort_values(['value_count','year'], ascending=[False,True]).head(10)
+    for _,r in sub.iterrows():
+        snippets=[]
+        for f in ['audience','institutions','editor_description','dedicatee_name','content_description','edition_details','action_verbs','enriched_with','educational_authorities_references','elements_designation','references_to_euclid']:
+            vv=str(r.get(f,'')).replace('\n',' ').strip()
+            if vv: snippets.append(f'{f}: {vv[:160]}')
+        ex.append({'social_group':soc,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'primary_classes':r.primary_classes,'values':' | '.join([v for v in value_cols if r[v]]),'evidence':' ; '.join(snippets)})
+exdf=pd.DataFrame(ex)
+exdf.to_csv(der/'social_group_examples.csv', index=False)
+# Markdown memo
+def md_df(df, max_rows=30):
+    if len(df)==0: return '(none)'
+    df=df.head(max_rows)
+    cols=list(df.columns)
+    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']
+    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\n',' ') for c in cols)+' |')
+    return '\n'.join(lines)
+out=[]
+out.append('# Phase 3B Social-Intellectual Crosswalk')
+out.append('')
+out.append('Purpose: keep the analysis 50/50 social and intellectual by asking which communities are associated with which ideals of mathematical knowledge.')
+out.append('')
+out.append('## Social Groups Detected')
+out.append('')
+sg_counts=pd.Series({s:int(rep[s].sum()) for s in social_patterns}).sort_values(ascending=False).reset_index()
+sg_counts.columns=['social_group','representatives']
+out.append(md_df(sg_counts, 20))
+out.append('')
+out.append('## Social Groups And Intellectual Values')
+out.append('')
+for soc in social_patterns:
+    top=sxv[sxv.social_group.eq(soc)].sort_values('delta', ascending=False).head(6)
+    out.append(f'### {soc}')
+    out.append('')
+    out.append(md_df(top[['value','n','pct','overall_pct','delta']], 6))
+    out.append('')
+out.append('## Social Groups And Subject Families')
+out.append('')
+for soc in social_patterns:
+    top=sxf[sxf.social_group.eq(soc)].sort_values('delta', ascending=False).head(5)
+    out.append(f'### {soc}')
+    out.append('')
+    out.append(md_df(top[['subject_family','n','primary_pct','overall_primary_pct','delta']], 5))
+    out.append('')
+out.append('## Reading So Far')
+out.append('')
+out.append('1. Professional and practical publics are not just social labels; they are associated with promoted values such as utility, method/demonstration, correction, and enrichment.')
+out.append('2. Institutional and religious settings often connect authority and pedagogy: colleges, academies, Jesuit identities, named ancient or educational authorities, and curated additions.')
+out.append('3. Royal/court and dedicatee-heavy title pages may be a separate political-patronage layer; we should distinguish patronage from audience.')
+out.append('4. The social groups can help explain why specific intellectual ideals are foregrounded: mathematical knowledge is framed differently for students, artisans, soldiers, engineers, merchants, academies, and learned readers.')
+out.append('5. Absences matter: some Euclidean/title-identity pages have little social address, suggesting a different mode of authority centered on text, antiquity, or canonical identity.')
+(comp/'phase3b_social_intellectual_crosswalk.md').write_text('\n'.join(out)+'\n')
+rep.to_csv(der/'representative_analysis_matrix_social_values.csv', index=False)
+print('\n'.join(out[:120]))
+PY",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/recovered/rules.json,/commands/social/source_excerpt,"python3 - <<'PY'
+from pathlib import Path
+import pandas as pd, re, unicodedata
+root=Path('/Users/mia/dev/personal/elements-dh')
+comp=root/'tps_title_page_extraction_review/analysis_companion'
+der=comp/'derived_data'
+rep=pd.read_csv(der/'representative_analysis_matrix_social_values.csv', keep_default_na=False)
+subjects_families=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']
+
+def norm(s):
+    s=str(s)
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()
+    return re.sub(r'[^a-z0-9]+',' ',s)
+# Evidence-specific fields
+rep['audience_text']=rep['audience'].apply(norm)
+rep['institution_text']=rep['institutions'].apply(norm)
+rep['editor_role_text']=rep['editor_description'].apply(norm)
+rep['patronage_text']=rep['dedicatee_name'].apply(norm)
+rep['all_social_text']=(rep['audience']+' | '+rep['institutions']+' | '+rep['editor_description']+' | '+rep['dedicatee_name']).apply(norm)
+# More granular social taxonomy. field limits avoid counting, e.g., a dedicatee as an audience unless intended.
+audience_patterns={
+ 'students_learners': r'\b(student|studios|iuvent|jeunesse|school|schul|scol|apprent|apprentis|leer|leergier|discip|pupil|beginners|entrance|mediocri|ingenio)\b',
+ 'general_readers_lovers': r'\b(lectorem|reader|leser|liefhebber|liebhaber|curieux|curiosi|tous ceux|allen|quilibet|quicumque|all men|any average|amateurs|diletta|dilettanti)\b',
+ 'mathematicians_scholars': r'\b(mathematic|mathematicis|philosoph|doctes|scholars|savants|geometri\b|geometers)\b',
+ 'artisans_visual_trades': r'\b(pictor|paint|peint|maler|sculpt|scult|graveur|engraver|orfevre|goldschmid|tapissier|brodeur|dessin|disegno|bildhawer|tischler|schreiner|artisan|artefice)\b',
+ 'architects_builders': r'\b(architect|architet|bawmeister|baumeister|builders|building|construction|steinmetz|mason|masons|werckmeister)\b',
+ 'surveyors_geometers_engineers': r'\b(survey|landmeter|land meters|land meten|agrimensor|arpent|field|feldtmass|hydrometr|mensuration|engineer|ingenieur|ingenieurs)\b',
+ 'military_users': r'\b(militar|soldier|souldier|guerre|krieg|fortif|captain|capitaine|capitani|bombard|sergent|zeug|buxen|oberst|obrist|artillery)\b',
+ 'merchants_commercial_users': r'\b(merchant|mercant|mercatur|mercanti|marchand|marchandis|commerce|commercial|finances|interest|leases|annuities|weights|accompts)\b',
+ 'navigators_pilots': r'\b(pilot|pilote|pilotes|marine|mer|sea|navigation|navigateurs|captaines de mer)\b',
+ 'nobility_court_as_audience': r'\b(noblesse|gentiluomini|gentlemen|cavaliers|courtier|courtiers)\b',
+}
+institution_patterns={
+ 'universities_academies_colleges': r'\b(academ|universit|vniuersit|gymnas|college|collegio|studio|archigymnas|hooge schoole|aula|school|schul|ecole)\b',
+ 'jesuit': r'\b(iesu|jesu|jesus|societ|compagnie de ies|compagnia di giesu|santo antao)\b',
+ 'other_religious_orders': r'\b(ord|minim|predicator|francis|recollet|monaster|religieux|coenobio)\b',
+ 'royal_court_institution': r'\b(royal academy|royal|regio|regia|king|roy|rey|majest|prince|court|catholico)\b',
+ 'civic_state_institution': r'\b(senat|senatus|burger|contratacion|republic|staat|magistr|bononiae|city|ville)\b',
+ 'libraries_collections': r'\b(bibliotheca|bibliotheque|library|libreria)\b',
+ 'engineering_military_schools': r'\b(ingenieurs schul|ingenieur|military academy|artillery|fortification)\b',
+}
+editor_patterns={
+ 'mathematics_professor_lecturer': r'\b(professeur|professor|lecteur|lectore|praelect|mathematic|math)\b',
+ 'royal_official': r'\b(roy|rey|king|majest|regi|royal|mathematico de su magestad|lecteur du roy)\b',
+ 'religious_identity': r'\b(iesu|jesu|jesus|societ|compagnie|ord|minim|predicator|religieux|francis)\b',
+ 'engineer_practitioner': r'\b(ingenieur|engineer|hydrometr|military|architect|paintre|painter|maistre painctre|medic|physician)\b',
+}
+patron_patterns={
+ 'royal_princely_patron': r'\b(roy|rey|king|queen|prince|principe|duc|duca|duke|majest|maiest|sereniss|philippo|christianvm|walliae)\b',
+ 'noble_patron': r'\b(comte|conde|earle|count|noble|signor|sig |illvstr|illustr|generosum|magnificum|marquis|marchese|obrist)\b',
+ 'ecclesiastical_patron': r'\b(cardinal|episcop|bishop|abbot|s r e|papa|pope|catholico)\b',
+ 'civic_collective_patron': r'\b(senatus|senat|patribus|city|ville|magistr|bononiae)\b',
+ 'named_private_patron': r'.+',
+}
+# Apply patterns to fields.
+for name,pat in audience_patterns.items(): rep['aud_'+name]=rep['audience_text'].str.contains(pat, regex=True, na=False)
+for name,pat in institution_patterns.items(): rep['inst_'+name]=rep['institution_text'].str.contains(pat, regex=True, na=False)
+for name,pat in editor_patterns.items(): rep['role_'+name]=rep['editor_role_text'].str.contains(pat, regex=True, na=False)
+for name,pat in patron_patterns.items():
+    if name=='named_private_patron': rep['pat_'+name]=rep['patronage_text'].str.strip().ne('')
+    else: rep['pat_'+name]=rep['patronage_text'].str.contains(pat, regex=True, na=False)
+# Basic evidence feature counts.
+evidence_cols={'explicit_audience':'audience','institution':'institutions','editor_credential':'editor_description','dedication_patronage':'dedicatee_name'}
+evidence_counts=[]
+for label,col in evidence_cols.items():
+    evidence_counts.append({'social_evidence_type':label,'representatives':int(rep[col].astype(str).str.strip().ne('').sum()),'pct':round(100*rep[col].astype(str).str.strip().ne('').mean(),1)})
+evidence_counts=pd.DataFrame(evidence_counts)
+evidence_counts.to_csv(der/'social_evidence_type_counts.csv', index=False)
+# Category counts
+cat_rows=[]
+for prefix, patterns in [('aud',audience_patterns),('inst',institution_patterns),('role',editor_patterns),('pat',patron_patterns)]:
+    for name in patterns:
+        col=prefix+'_'+name
+        cat_rows.append({'dimension':prefix,'category':name,'representatives':int(rep[col].sum()),'pct':round(100*rep[col].mean(),1)})
+cat=pd.DataFrame(cat_rows).sort_values(['dimension','representatives'], ascending=[True,False])
+cat.to_csv(der/'social_taxonomy_counts.csv', index=False)
+# Cross by subject family
+rows=[]
+social_cols=[c for c in rep.columns if c.startswith(('aud_','inst_','role_','pat_'))]
+for soc in social_cols:
+    mask=rep[soc].astype(bool)
+    for fam in subjects_families:
+        rows.append({'social_category':soc,'n':int(mask.sum()),'subject_family':fam,'primary_count':int(rep.loc[mask,fam].eq('primary').sum()),'primary_pct':round(100*rep.loc[mask,fam].eq('primary').mean(),1) if mask.sum() else 0,'overall_primary_pct':round(100*rep[fam].eq('primary').mean(),1),'delta':round(100*(rep.loc[mask,fam].eq('primary').mean()-rep[fam].eq('primary').mean()),1) if mask.sum() else 0})
+subj_cross=pd.DataFrame(rows).sort_values(['social_category','delta'], ascending=[True,False])
+subj_cross.to_csv(der/'social_taxonomy_subject_family_crosswalk.csv', index=False)
+# Cross by intellectual value
+value_cols=['clarity_ease','utility_use','correction_revision','novelty_invention','translation_language','demonstration_method','enrichment_addition','restoration_ancient_authority']
+rows=[]
+for soc in social_cols:
+    mask=rep[soc].astype(bool)
+    for val in value_cols:
+        rows.append({'social_category':soc,'n':int(mask.sum()),'value':val,'count':int(rep.loc[mask,val].sum()),'pct':round(100*rep.loc[mask,val].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[val].mean(),1),'delta':round(100*(rep.loc[mask,val].mean()-rep[val].mean()),1) if mask.sum() else 0})
+val_cross=pd.DataFrame(rows).sort_values(['social_category','delta'], ascending=[True,False])
+val_cross.to_csv(der/'social_taxonomy_intellectual_value_crosswalk.csv', index=False)
+# Examples per category, up to 8
+ex=[]
+for soc in social_cols:
+    sub=rep[rep[soc].astype(bool)].copy()
+    if sub.empty: continue
+    sub['evidence_len']=(sub['audience']+' '+sub['institutions']+' '+sub['editor_description']+' '+sub['dedicatee_name']).str.len()
+    for _,r in sub.sort_values(['evidence_len','year'], ascending=[False,True]).head(8).iterrows():
+        ev=[]
+        for f in ['audience','institutions','editor_description','dedicatee_name','primary_classes']:
+            v=str(r.get(f,'')).replace('\n',' ').strip()
+            if v: ev.append(f'{f}: {v[:220]}')
+        ex.append({'social_category':soc,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'evidence':' ; '.join(ev)})
+examples=pd.DataFrame(ex)
+examples.to_csv(der/'social_taxonomy_examples.csv', index=False)
+# Write memo.
+def md_df(df, max_rows=30):
+    if len(df)==0: return '(none)'
+    df=df.head(max_rows)
+    cols=list(df.columns)
+    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']
+    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\n',' ') for c in cols)+' |')
+    return '\n'.join(lines)
+out=[]
+out.append('# Phase 4A Deep Social Topology')
+out.append('')
+out.append('This pass treats social evidence as its own object of analysis, separate from intellectual values. The categories are heuristic and meant to guide close reading.')
+out.append('')
+out.append('## Social Evidence Types')
+out.append('')
+out.append(md_df(evidence_counts, 10))
+out.append('')
+out.append('## Audience Categories')
+out.append('')
+out.append(md_df(cat[cat.dimension.eq('aud')][['category','representatives','pct']], 20))
+out.append('')
+out.append('## Institution Categories')
+out.append('')
+out.append(md_df(cat[cat.dimension.eq('inst')][['category','representatives','pct']], 20))
+out.append('')
+out.append('## Editor Credential Categories')
+out.append('')
+out.append(md_df(cat[cat.dimension.eq('role')][['category','representatives','pct']], 20))
+out.append('')
+out.append('## Patronage/Dedication Categories')
+out.append('')
+out.append(md_df(cat[cat.dimension.eq('pat')][['category','representatives','pct']], 20))
+out.append('')
+out.append('## Strong Subject-Family Associations')
+out.append('')
+for soc in social_cols:
+    n=int(rep[soc].sum())
+    if n < 5: continue
+    top=subj_cross[subj_cross.social_category.eq(soc)].sort_values('delta', ascending=False).head(4)
+    out.append(f'### {soc} (n={n})')
+    out.append('')
+    out.append(md_df(top[['subject_family','primary_pct','overall_primary_pct','delta']], 4))
+    out.append('')
+out.append('## Preliminary Social Reading')
+out.append('')
+out.append('1. The social layer is not one thing: audience, institution, editor credential, and dedication/patronage point to different relationships.')
+out.append('2. Patronage is common and politically important, but it should not be confused with intended audience.')
+out.append('3. Explicit audiences often name practical publics: students, general readers/lovers, military users, surveyors/engineers, artisans, architects/builders, merchants, and navigators.')
+out.append('4. Institutional markers are dominated by universities/academies/colleges and religious/Jesuit contexts, which likely matter for pedagogy and authority.')
+out.append('5. Editor credentials matter socially: title pages make expertise legible through professor/lecturer, royal official, religious identity, and practitioner roles.')
+out.append('6. Next, the intellectual analysis should be deepened separately, then we can return to crossings with more confidence.')
+(comp/'phase4a_deep_social_topology.md').write_text('\n'.join(out)+'\n')
+rep.to_csv(der/'representative_analysis_matrix_deep_social.csv', index=False)
+print('\n'.join(out[:120]))
+PY",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.
+scripts/inputs/recovered/rules.json,/commands/intellectual/source_excerpt,"python3 - <<'PY'
+from pathlib import Path
+import pandas as pd, re, unicodedata
+from collections import Counter
+root=Path('/Users/mia/dev/personal/elements-dh')
+comp=root/'tps_title_page_extraction_review/analysis_companion'
+der=comp/'derived_data'
+rep=pd.read_csv(der/'representative_analysis_matrix_deep_social.csv', keep_default_na=False)
+subjects_families=['Arithmetic/Commerce','Geometry/Theory','Visual/Spatial Arts','Instruments/Measurement','Cosmos/Earth','Applied Mechanics/Military','Music']
+
+def norm_ascii(s):
+    s=str(s)
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()
+    return re.sub(r'[^a-z0-9]+',' ',s).strip()
+# raw intellectual evidence fields
+intellectual_fields={
+ 'identity_naming':['base_content','elements_designation'],
+ 'content_definition':['content_description'],
+ 'edition_transformation':['action_verbs','edition_details'],
+ 'addition_composition':['enriched_with','bound_with','bound_with_minimal'],
+ 'language_transfer':['origin_language','destination_language'],
+ 'authority_reference':['references_to_euclid','description_of_euclid','educational_authorities_references'],
+ 'pedagogical_social_bridge':['audience','institutions'],
+}
+# Evidence type counts, distinct fields and broader families.
+evidence=[]
+for fam, fields in intellectual_fields.items():
+    has=rep[fields].apply(lambda col: col.astype(str).str.strip().ne('')).any(axis=1)
+    evidence.append({'intellectual_evidence_family':fam,'representatives':int(has.sum()),'pct':round(100*has.mean(),1)})
+    rep['has_int_'+fam]=has
+for f in ['base_content','elements_designation','content_description','action_verbs','edition_details','enriched_with','bound_with','bound_with_minimal','origin_language','destination_language','references_to_euclid','description_of_euclid','educational_authorities_references']:
+    has=rep[f].astype(str).str.strip().ne('')
+    evidence.append({'intellectual_evidence_family':'FIELD:'+f,'representatives':int(has.sum()),'pct':round(100*has.mean(),1)})
+evidence_df=pd.DataFrame(evidence)
+evidence_df.to_csv(der/'intellectual_evidence_type_counts.csv', index=False)
+# Split action verbs and count raw + normalized.
+def split_vals(x):
+    return [v.strip() for v in str(x).split('|') if v.strip()]
+verb_rows=[]
+for _,r in rep.iterrows():
+    for v in split_vals(r.get('action_verbs','')):
+        verb_rows.append({'classification_key':r.classification_key,'raw_verb':v,'norm_verb':norm_ascii(v)})
+verbs=pd.DataFrame(verb_rows)
+verbs.to_csv(der/'action_verbs_split_long.csv', index=False)
+verb_counts=verbs['norm_verb'].value_counts().reset_index()
+verb_counts.columns=['norm_verb','count']
+verb_counts.to_csv(der/'action_verb_counts.csv', index=False)
+# Intellectual value patterns improved and separated from social.
+rep['int_text_raw']=rep[['action_verbs','edition_details','content_description','enriched_with','bound_with','bound_with_minimal','origin_language','destination_language','educational_authorities_references','elements_designation','references_to_euclid','description_of_euclid']].apply(lambda r:' | '.join(str(x) for x in r if str(x).strip()), axis=1)
+rep['int_text']=rep['int_text_raw'].apply(norm_ascii)
+value_patterns={
+ 'ease_clarity_accessibility': r'\b(easy|easie|facile|faciles|facili|facilior|facilem|facilement|leicht|leichte|plain|plaine|piana|breve|brief|briefue|abreg|abrege|compend|commodior|expedit|duydelijck|duidelijck|claire|claro|klar|familiar|pleasant|easier|facilite)\b',
+ 'utility_application_practice': r'\b(use|uses|usage|vsage|usus|uso|util|utile|utilitate|utilitatem|nutz|nutzbar|oeffening|vordering|pratique|practique|practice|practical|pratica|exercice|application|applicat|mensuration|measuring|misura|werk|werck|profession|necessary|necessaire|hoogh noodigh|benefit|profit)\b',
+ 'correction_revision_accuracy': r'\b(correct|corrected|corrig|ricorretta|reueue|revue|reviewed|oversien|over sien|verbeter|emend|castigat|diligent|collatio|fault|fauten|error|errors|revised|amended)\b',
+ 'augmentation_enrichment_completeness': r'\b(augment|augmented|augmente|addition|additions|addita|added|accessit|accefferunt|accesserunt|adiect|adjec|ghevoecht|gevoegh|angefug|bygevo|waer by|mitsgaders|enrich|verrijckt|vermeerder|complete|complet|plurimis|tables|register|notes|notis|commentar|schol|appendix|aenhanghsel)\b',
+ 'novelty_invention_modernity': r'\b(new|nouveau|nouvelle|noua|nova|nieuw|neue|nueva|invention|inventa|invent|jamais|never|antehac|nouiter|novis|modern|moderne|curiosissimis|notable)\b',
+ 'translation_vernacularization': r'\b(translat|translated|tradu|traduit|traduct|overgheset|overgeset|verteutscht|teutsch|deutsche|nederlandts|neerduyts|volgare|vulgar|french|francoise|latine|latinum|latinitate|graece|greek|griech|hispanice|italiaen|language|langues|sermonem)\b',
+ 'demonstration_method_order': r'\b(demonstr|method|methode|ordine|order|ratio|regle|reigle|rules|proposition|theorem|problem|geometric|geometrica|lineales|algebra|figuren|figures|schemat|doctrine|construction|reduction)\b',
+ 'ancient_restoration_humanist': r'\b(ancient|antiq|antichi|veter|prisca|restitut|restaur|greek|graece|griech|theon|hypsicles|proclus|ptolemy|apollonius|hero|theodos|archimede|archimedes|euclid|evclid|megarensis|clavij|clavio)\b',
+ 'visual_materiality_diagrams': r'\b(figure|figures|figuren|schemat|diagram|plates|copper|kupffer|aereis|effigies|illustrated|illustratur|ornatum|disegno|dessein)\b',
+ 'abridgment_contraction_selection': r'\b(abridg|abrege|abreg|contract|contracti|reduced|reduction|select|selectae|selectos|compend|brevis|brief|cortelick|kurz|epitome)\b',
+}
+for name,pat in value_patterns.items():
+    rep['ival_'+name]=rep['int_text'].str.contains(pat, regex=True, na=False)
+value_cols=['ival_'+k for k in value_patterns]
+# Value counts and cross by subject family.
+val_counts=[]
+for col in value_cols:
+    val_counts.append({'intellectual_value':col.replace('ival_',''),'representatives':int(rep[col].sum()),'pct':round(100*rep[col].mean(),1)})
+val_counts=pd.DataFrame(val_counts).sort_values('representatives', ascending=False)
+val_counts.to_csv(der/'intellectual_value_counts_deep.csv', index=False)
+rows=[]
+for fam in subjects_families:
+    mask=rep[fam].eq('primary')
+    for col in value_cols:
+        rows.append({'subject_family':fam,'n_primary_family':int(mask.sum()),'intellectual_value':col.replace('ival_',''),'count':int(rep.loc[mask,col].sum()),'pct':round(100*rep.loc[mask,col].mean(),1) if mask.sum() else 0,'overall_pct':round(100*rep[col].mean(),1),'delta':round(100*(rep.loc[mask,col].mean()-rep[col].mean()),1) if mask.sum() else 0})
+val_by_subj=pd.DataFrame(rows).sort_values(['subject_family','delta'], ascending=[True,False])
+val_by_subj.to_csv(der/'intellectual_value_subject_family_crosswalk_deep.csv', index=False)
+# Value cooccurrences.
+co=[]
+for _,r in rep.iterrows():
+    vals=[c.replace('ival_','') for c in value_cols if r[c]]
+    for i,a in enumerate(vals):
+        for b in vals[i+1:]:
+            co.append((a,b,r.classification_key))
+co_df=pd.DataFrame(co, columns=['value_a','value_b','classification_key']) if co else pd.DataFrame(columns=['value_a','value_b','classification_key'])
+co_counts=co_df.groupby(['value_a','value_b']).size().reset_index(name='count').sort_values('count', ascending=False)
+co_counts.to_csv(der/'intellectual_value_pair_counts.csv', index=False)
+# Absence / minimality: little intellectual claim beyond identity/imprint.
+rep['intellectual_value_count']=rep[value_cols].sum(axis=1)
+rep['intellectual_evidence_family_count']=rep[[c for c in rep.columns if c.startswith('has_int_')]].sum(axis=1)
+minimal=rep[(rep['intellectual_value_count'].eq(0)) & (rep['has_int_identity_naming'])]
+minimal[['classification_key','year','city','language','primary_classes','base_content','elements_designation','references_to_euclid']].to_csv(der/'minimal_identity_low_value_cases.csv', index=False)
+# Examples per value.
+ex=[]
+for col in value_cols:
+    val=col.replace('ival_','')
+    sub=rep[rep[col]].copy()
+    sub['evidence_len']=sub['int_text_raw'].str.len()
+    for _,r in sub.sort_values(['evidence_len','year'], ascending=[False,True]).head(10).iterrows():
+        snips=[]
+        for f in ['content_description','edition_details','action_verbs','enriched_with','bound_with_minimal','educational_authorities_references','origin_language','destination_language','elements_designation','references_to_euclid']:
+            v=str(r.get(f,'')).replace('\n',' ').strip()
+            if v: snips.append(f'{f}: {v[:220]}')
+        ex.append({'intellectual_value':val,'classification_key':r.classification_key,'year':r.year,'city':r.city,'language':r.language,'primary_classes':r.primary_classes,'evidence':' ; '.join(snips)})
+examples=pd.DataFrame(ex)
+examples.to_csv(der/'intellectual_value_examples_deep.csv', index=False)
+# Action verb category counts.
+verb_cat_patterns={
+ 'translation_transfer': r'\b(translat|traduc|traduit|traduct|overgheset|overgeset|verteutscht|conuersi|done out)\b',
+ 'correction_revision': r'\b(correct|corrig|reueu|revue|oversien|verbeter|emend|castig|review|ristamp|editio|edition)\b',
+ 'augmentation_addition': r'\b(augment|add|adiect|access|ghevoeg|gevoegd|angefug|vermeerder|verrijckt|enrich)\b',
+ 'demonstration_explanation': r'\b(demonstr|explain|explique|verklaer|verklaart|illustrat|confirm|docet|teaching)\b',
+ 'publication_printing': r'\b(print|printed|published|edit|edito|gedruck|ghedruct|imprim)\b',
+ 'invention_novelty': r'\b(invent|inventa|nouveau|new|nieuw|neue)\b',
+ 'abridgment_contraction': r'\b(contract|abrege|abridg|reduced|compend)\b',
+ 'application_use': r'\b(applicat|use|usus|pratique|practice)\b',
+}
+vc=[]
+if not verbs.empty:
+    for catn,pat in verb_cat_patterns.items():
+        count=int(verbs['norm_verb'].str.contains(pat, regex=True, na=False).sum())
+        keys=int(verbs.loc[verbs['norm_verb'].str.contains(pat, regex=True, na=False),'classification_key'].nunique())
+        vc.append({'verb_category':catn,'verb_rows':count,'representatives':keys})
+verb_cat=pd.DataFrame(vc).sort_values('representatives', ascending=False)
+verb_cat.to_csv(der/'action_verb_category_counts.csv', index=False)
+# Markdown memo.
+def md_df(df, max_rows=30):
+    if len(df)==0: return '(none)'
+    df=df.head(max_rows)
+    cols=list(df.columns)
+    lines=['| '+' | '.join(cols)+' |','| '+' | '.join(['---']*len(cols))+' |']
+    for _,r in df.iterrows(): lines.append('| '+' | '.join(str(r[c]).replace('\n',' ') for c in cols)+' |')
+    return '\n'.join(lines)
+out=[]
+out.append('# Phase 4B Deep Intellectual And Pedagogical Topology')
+out.append('')
+out.append('This pass treats intellectual and pedagogical claims as their own layer before crossing them again with social categories. It remains heuristic, but it is more granular than the earlier value pass.')
+out.append('')
+out.append('## Intellectual Evidence Families')
+out.append('')
+out.append(md_df(evidence_df[~evidence_df.intellectual_evidence_family.str.startswith('FIELD:')], 20))
+out.append('')
+out.append('## Individual Feature Coverage')
+out.append('')
+out.append(md_df(evidence_df[evidence_df.intellectual_evidence_family.str.startswith('FIELD:')], 30))
+out.append('')
+out.append('## Intellectual/Pedagogical Value Counts')
+out.append('')
+out.append(md_df(val_counts, 20))
+out.append('')
+out.append('## Action Verb Categories')
+out.append('')
+out.append(md_df(verb_cat, 20))
+out.append('')
+out.append('## Most Frequent Normalized Action Verbs')
+out.append('')
+out.append(md_df(verb_counts.head(25), 25))
+out.append('')
+out.append('## Value Pairings')
+out.append('')
+out.append(md_df(co_counts.head(25), 25))
+out.append('')
+out.append('## Subject Family Contrasts')
+out.append('')
+for fam in subjects_families:
+    top=val_by_subj[val_by_subj.subject_family.eq(fam)].sort_values('delta', ascending=False).head(6)
+    out.append(f'### {fam}')
+    out.append('')
+    out.append(md_df(top[['intellectual_value','n_primary_family','pct','overall_pct','delta']], 6))
+    out.append('')
+out.append('## Absence / Suppression')
+out.append('')
+out.append(f'- Representatives with identity naming but no detected intellectual value category: {len(minimal)}')
+out.append('- These are saved in `minimal_identity_low_value_cases.csv`. They may represent sparse/canonical title pages where authority is carried by title identity rather than explicit claims of use, method, correction, or enrichment.')
+out.append('')
+out.append('## Preliminary Intellectual Reading')
+out.append('')
+out.append('1. Intellectual claims are often procedural: title pages advertise what has been done to the book or what the book enables readers to do.')
+out.append('2. The most important value families to inspect closely are utility/application, demonstration/method, correction/revision, augmentation/enrichment, translation/vernacularization, and ancient/restorative authority.')
+out.append('3. Composite books are intellectually important, not just bibliographic clutter: additions, bound-with works, tables, notes, comments, and demonstrations define what mathematical knowledge is made of.')
+out.append('4. Absence is meaningful: some title pages lean on canonical identity with few explicit pedagogical promises.')
+out.append('5. Next step: integrate the deep social topology and deep intellectual topology into a more robust argument map.')
+(comp/'phase4b_deep_intellectual_topology.md').write_text('\n'.join(out)+'\n')
+rep.to_csv(der/'representative_analysis_matrix_deep_intellectual.csv', index=False)
+print('\n'.join(out[:150]))
+PY",Historical external evidence/context reference; not proven runtime dependency. Rights and essential evidentiary sufficiency require review.

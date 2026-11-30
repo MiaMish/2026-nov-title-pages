@@ -1,0 +1,55 @@
+{
+  "python": "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3",
+  "version": "Python 3.12.6",
+  "checks": [
+    {
+      "script": "build_dataset.py",
+      "exit_code": 0,
+      "stdout": "{\"annotation_evidence\": 8238, \"annotations\": 55528, \"classification_scheme\": 129, \"images\": 25, \"item_persons\": 902, \"item_places\": 812, \"items\": 805, \"persons\": 372, \"places\": 94, \"segments\": 12848, \"title_page_sources\": 1238, \"title_pages\": 805, \"transcriptions\": 792}\n",
+      "stderr": ""
+    },
+    {
+      "script": "validate_dataset.py",
+      "exit_code": 0,
+      "stdout": "Validated 11 CSV schemas, keys, aliases, category values, offsets, media rights, checksums, curated populations, 30,856 historical predicates, 78 recovered types and all lexical evidence links.\n",
+      "stderr": ""
+    },
+    {
+      "script": "audit_semantic_coverage.py",
+      "exit_code": 0,
+      "stdout": "{\"all_active_categories_reviewed_items\": 762, \"author_verified_text_items\": 22, \"image_inspected_matching_leaf_items\": 740, \"matching_leaf_items\": 762, \"partially_reviewed_items\": 0, \"pending_active_category_review_items\": 0, \"pending_matching_leaf_items\": 0, \"retained_items\": 805, \"reviewed_items\": 762, \"status\": \"eligible_scope_reviewed\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "audit_metadata.py",
+      "exit_code": 0,
+      "stdout": "{\"missing_counts\": {\"short_title\": 333, \"year_start\": 0, \"languages\": 0, \"format\": 360}, \"candidate_groups\": 37, \"title_and_transcription_missing\": 2, \"direction_flags\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "script": "credential_tables.py",
+      "exit_code": 0,
+      "stdout": "Wrote both tables to results/credentials/\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_standalone.py (isolated copy)",
+      "exit_code": 0,
+      "stdout": "{\n  \"standalone_byte_identical\": true,\n  \"compared_files\": 942,\n  \"validation\": \"validation/standalone_rebuild.json\",\n  \"manifest_files\": 946\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "check_standalone.py (fresh unrebuilt release copy)",
+      "exit_code": 0,
+      "stdout": "{\n  \"standalone_byte_identical\": true,\n  \"compared_files\": 942,\n  \"validation\": \"validation/standalone_rebuild.json\",\n  \"manifest_files\": 946\n}\n",
+      "stderr": ""
+    }
+  ],
+  "release_unchanged": true,
+  "temporal_diagnostic_environment": {
+    "python": "3.9.18",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4"
+  }
+}

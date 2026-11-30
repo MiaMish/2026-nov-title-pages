@@ -1,0 +1,942 @@
+{
+  "stored": 805,
+  "active": 762,
+  "elements": 272,
+  "other": 490,
+  "inactive_ids": [
+    "66HH5T",
+    "70Q8M8",
+    "77RUJE",
+    "8DP4C1",
+    "Barcelona_1698",
+    "E7J0Y4",
+    "FA6MQ0",
+    "Hardy-4",
+    "Hardy-5",
+    "Hardy-6",
+    "Leipzig_1607",
+    "MorisS-15-2",
+    "MorisS-18-3",
+    "MorisS-21-4",
+    "MorisS-25-4",
+    "MorisS-7-1",
+    "MorisS-8-2",
+    "MorisS-8-3",
+    "N000JX",
+    "OT231L",
+    "Paris_1521",
+    "Paris_1534",
+    "Paris_1534a",
+    "Paris_1626b",
+    "Paris_1695",
+    "Strasbourg_1529",
+    "V3JZK3",
+    "Venice_1482",
+    "Vicenza_1491",
+    "XHZ2XV",
+    "ZNLALU",
+    "bib-1",
+    "bib-14",
+    "bib-170",
+    "bib-174",
+    "bib-184",
+    "bib-220",
+    "bib-232",
+    "bib-263",
+    "bib-268",
+    "bib-3",
+    "bib-37",
+    "s.l_1650"
+  ],
+  "counts": {
+    "Elements": {
+      "tp_euclid_named": {
+        "yes": 241,
+        "no": 31
+      },
+      "tp_book_coverage_explicit": {
+        "yes": 181,
+        "no": 91
+      },
+      "tp_addition": {
+        "yes": 118,
+        "no": 153,
+        "uncertain": 1
+      },
+      "tp_translation": {
+        "yes": 106,
+        "no": 162,
+        "uncertain": 4
+      },
+      "tp_commentary_explanation": {
+        "no": 173,
+        "yes": 97,
+        "uncertain": 2
+      },
+      "tp_demonstration": {
+        "no": 189,
+        "yes": 82,
+        "uncertain": 1
+      },
+      "tp_brevity": {
+        "yes": 55,
+        "no": 217
+      },
+      "tp_restoration_claim": {
+        "yes": 22,
+        "no": 250
+      },
+      "tp_philological_method": {
+        "no": 258,
+        "yes": 12,
+        "uncertain": 2
+      },
+      "tp_ease": {
+        "no": 190,
+        "yes": 82
+      },
+      "tp_general_benefit": {
+        "no": 197,
+        "yes": 75
+      },
+      "tp_practical_application": {
+        "no": 234,
+        "yes": 34,
+        "uncertain": 4
+      },
+      "tp_institutional_credential": {
+        "no": 135,
+        "yes": 137
+      },
+      "tp_jesuit_affiliation": {
+        "no": 216,
+        "yes": 56
+      },
+      "tp_ancient_scholar_authority": {
+        "yes": 55,
+        "no": 213,
+        "uncertain": 4
+      },
+      "tp_adapter_explanatory_role": {
+        "no": 184,
+        "yes": 78,
+        "uncertain": 10
+      },
+      "has_clavius_reference": {
+        "no": 259,
+        "yes": 13
+      },
+      "has_commandino_reference": {
+        "no": 263,
+        "yes": 9
+      },
+      "credential_type_academic_educational": {
+        "unassessed": 135,
+        "no": 74,
+        "yes": 62,
+        "uncertain": 1
+      },
+      "credential_type_civic_public_administration": {
+        "unassessed": 135,
+        "no": 123,
+        "yes": 13,
+        "uncertain": 1
+      },
+      "credential_type_court_household": {
+        "unassessed": 135,
+        "no": 123,
+        "yes": 14
+      },
+      "credential_type_learned_society_academy": {
+        "unassessed": 135,
+        "no": 133,
+        "yes": 2,
+        "uncertain": 2
+      },
+      "credential_type_military_naval": {
+        "unassessed": 135,
+        "no": 132,
+        "yes": 5
+      },
+      "credential_type_religious_ecclesiastical": {
+        "unassessed": 135,
+        "yes": 63,
+        "no": 74
+      },
+      "euclid_use_accompanying_work": {
+        "unassessed": 272
+      },
+      "euclid_use_authority": {
+        "unassessed": 272
+      },
+      "euclid_use_correction_contestation": {
+        "unassessed": 272
+      },
+      "euclid_use_extraction_incorporation": {
+        "unassessed": 272
+      },
+      "euclid_use_foundation": {
+        "unassessed": 272
+      },
+      "euclid_use_interpretation": {
+        "unassessed": 272
+      },
+      "euclid_use_methodological_model": {
+        "unassessed": 272
+      },
+      "euclid_use_practical_foundation": {
+        "unassessed": 272
+      },
+      "euclid_use_reorganization": {
+        "unassessed": 272
+      },
+      "tp_selection": {
+        "no": 146,
+        "yes": 124,
+        "uncertain": 2
+      },
+      "tp_correction": {
+        "yes": 81,
+        "no": 190,
+        "uncertain": 1
+      },
+      "tp_symbolic_method": {
+        "no": 261,
+        "yes": 11
+      }
+    },
+    "Other": {
+      "tp_euclid_named": {
+        "no": 438,
+        "yes": 52
+      },
+      "tp_book_coverage_explicit": {
+        "unassessed": 490
+      },
+      "tp_addition": {
+        "yes": 162,
+        "no": 326,
+        "uncertain": 2
+      },
+      "tp_translation": {
+        "no": 445,
+        "yes": 45
+      },
+      "tp_commentary_explanation": {
+        "no": 379,
+        "yes": 111
+      },
+      "tp_demonstration": {
+        "no": 421,
+        "yes": 65,
+        "uncertain": 4
+      },
+      "tp_brevity": {
+        "no": 410,
+        "yes": 80
+      },
+      "tp_restoration_claim": {
+        "no": 486,
+        "uncertain": 1,
+        "yes": 3
+      },
+      "tp_philological_method": {
+        "no": 489,
+        "uncertain": 1
+      },
+      "tp_ease": {
+        "no": 371,
+        "yes": 117,
+        "uncertain": 2
+      },
+      "tp_general_benefit": {
+        "no": 344,
+        "yes": 146
+      },
+      "tp_practical_application": {
+        "yes": 275,
+        "no": 203,
+        "uncertain": 12
+      },
+      "tp_institutional_credential": {
+        "yes": 175,
+        "no": 315
+      },
+      "tp_jesuit_affiliation": {
+        "no": 456,
+        "yes": 34
+      },
+      "tp_ancient_scholar_authority": {
+        "no": 460,
+        "yes": 25,
+        "uncertain": 5
+      },
+      "tp_adapter_explanatory_role": {
+        "unassessed": 490
+      },
+      "has_clavius_reference": {
+        "unassessed": 490
+      },
+      "has_commandino_reference": {
+        "unassessed": 490
+      },
+      "credential_type_academic_educational": {
+        "no": 98,
+        "unassessed": 315,
+        "yes": 77
+      },
+      "credential_type_civic_public_administration": {
+        "no": 149,
+        "unassessed": 315,
+        "yes": 25,
+        "uncertain": 1
+      },
+      "credential_type_court_household": {
+        "yes": 42,
+        "unassessed": 315,
+        "no": 132,
+        "uncertain": 1
+      },
+      "credential_type_learned_society_academy": {
+        "no": 169,
+        "unassessed": 315,
+        "yes": 6
+      },
+      "credential_type_military_naval": {
+        "no": 165,
+        "unassessed": 315,
+        "yes": 8,
+        "uncertain": 2
+      },
+      "credential_type_religious_ecclesiastical": {
+        "no": 114,
+        "unassessed": 315,
+        "yes": 61
+      },
+      "euclid_use_accompanying_work": {
+        "unassessed": 438,
+        "yes": 7,
+        "no": 45
+      },
+      "euclid_use_authority": {
+        "unassessed": 438,
+        "no": 45,
+        "yes": 7
+      },
+      "euclid_use_correction_contestation": {
+        "unassessed": 438,
+        "no": 48,
+        "yes": 3,
+        "uncertain": 1
+      },
+      "euclid_use_extraction_incorporation": {
+        "unassessed": 438,
+        "no": 33,
+        "yes": 19
+      },
+      "euclid_use_foundation": {
+        "unassessed": 438,
+        "no": 27,
+        "yes": 25
+      },
+      "euclid_use_interpretation": {
+        "unassessed": 438,
+        "yes": 15,
+        "no": 36,
+        "uncertain": 1
+      },
+      "euclid_use_methodological_model": {
+        "unassessed": 438,
+        "no": 49,
+        "yes": 3
+      },
+      "euclid_use_practical_foundation": {
+        "unassessed": 438,
+        "no": 31,
+        "yes": 21
+      },
+      "euclid_use_reorganization": {
+        "unassessed": 438,
+        "no": 46,
+        "yes": 6
+      },
+      "tp_selection": {
+        "no": 440,
+        "yes": 48,
+        "uncertain": 2
+      },
+      "tp_correction": {
+        "no": 420,
+        "yes": 68,
+        "uncertain": 2
+      },
+      "tp_symbolic_method": {
+        "no": 469,
+        "yes": 18,
+        "uncertain": 3
+      }
+    }
+  },
+  "actual_tp_categories": [
+    "tp_adapter_explanatory_role",
+    "tp_addition",
+    "tp_algebraic_content",
+    "tp_ancient_scholar_authority",
+    "tp_audience",
+    "tp_bilingual_presentation",
+    "tp_book_coverage_explicit",
+    "tp_brevity",
+    "tp_clavius_source_following",
+    "tp_commentary_explanation",
+    "tp_correction",
+    "tp_dedication",
+    "tp_demonstration",
+    "tp_ease",
+    "tp_euclid_named",
+    "tp_euclid_relation",
+    "tp_general_benefit",
+    "tp_institutional_audience",
+    "tp_institutional_credential",
+    "tp_jesuit_affiliation",
+    "tp_other_religious_credential",
+    "tp_philological_method",
+    "tp_practical_application",
+    "tp_restoration_claim",
+    "tp_selection",
+    "tp_symbolic_method",
+    "tp_translation"
+  ],
+  "illustration": {
+    "no": 214,
+    "yes": 30,
+    "image unavailable": 28
+  },
+  "language": {
+    "French": 48,
+    "Latin": 144,
+    "English": 13,
+    "Dutch": 18,
+    "Latin, Greek": 2,
+    "German": 8,
+    "French, Latin": 4,
+    "Italian": 11,
+    "Greek, Latin": 13,
+    "Spanish": 7,
+    "German, Latin": 2,
+    "Arabic, Latin": 1,
+    "Greek": 1
+  },
+  "references": {
+    "has_clavius_reference": [
+      {
+        "item_id": "Amsterdam_1662",
+        "year": "1662",
+        "cities": [
+          "Amsterdam"
+        ]
+      },
+      {
+        "item_id": "Cologne_1591",
+        "year": "1591",
+        "cities": [
+          "Cologne"
+        ]
+      },
+      {
+        "item_id": "Cologne_1607",
+        "year": "1607",
+        "cities": [
+          "Cologne"
+        ]
+      },
+      {
+        "item_id": "Cologne_1627",
+        "year": "1627",
+        "cities": [
+          "Cologne"
+        ]
+      },
+      {
+        "item_id": "Frankfurt_1607",
+        "year": "1607",
+        "cities": [
+          "Frankfurt"
+        ]
+      },
+      {
+        "item_id": "Frankfurt_1654",
+        "year": "1654",
+        "cities": [
+          "Frankfurt"
+        ]
+      },
+      {
+        "item_id": "Graz_1636",
+        "year": "1636",
+        "cities": [
+          "Graz"
+        ]
+      },
+      {
+        "item_id": "Mainz_1611_1612",
+        "year": "1611",
+        "cities": [
+          "Mainz"
+        ]
+      },
+      {
+        "item_id": "Rome_1574",
+        "year": "1574",
+        "cities": [
+          "Rome"
+        ]
+      },
+      {
+        "item_id": "Rome_1589",
+        "year": "1589",
+        "cities": [
+          "Rome"
+        ]
+      },
+      {
+        "item_id": "Rome_1603",
+        "year": "1603",
+        "cities": [
+          "Rome"
+        ]
+      },
+      {
+        "item_id": "Rome_1629",
+        "year": "1629",
+        "cities": [
+          "Rome"
+        ]
+      },
+      {
+        "item_id": "Rome_1655",
+        "year": "1655",
+        "cities": [
+          "Rome"
+        ]
+      }
+    ],
+    "has_commandino_reference": [
+      {
+        "item_id": "London_1620",
+        "year": "1620",
+        "cities": [
+          "London"
+        ]
+      },
+      {
+        "item_id": "London_1661",
+        "year": "1661",
+        "cities": [
+          "London"
+        ]
+      },
+      {
+        "item_id": "Naples_1679",
+        "year": "1679",
+        "cities": [
+          "Naples"
+        ]
+      },
+      {
+        "item_id": "Naples_1702",
+        "year": "1702",
+        "cities": [
+          "Naples"
+        ]
+      },
+      {
+        "item_id": "Oxford_1701",
+        "year": "1701",
+        "cities": [
+          "Oxford"
+        ]
+      },
+      {
+        "item_id": "Pesaro_1572",
+        "year": "1572",
+        "cities": [
+          "Pesaro"
+        ]
+      },
+      {
+        "item_id": "Pesaro_1619",
+        "year": "1619",
+        "cities": [
+          "Pesaro"
+        ]
+      },
+      {
+        "item_id": "Pesaro_1619a",
+        "year": "1619",
+        "cities": [
+          "Pesaro"
+        ]
+      },
+      {
+        "item_id": "Urbino_1575",
+        "year": "1575",
+        "cities": [
+          "Urbino"
+        ]
+      }
+    ]
+  },
+  "french_inclusive": {
+    "n": 52,
+    "items": [
+      {
+        "item_id": "Amsterdam_1697",
+        "places": [
+          "Amsterdam"
+        ]
+      },
+      {
+        "item_id": "Amsterdam_1700",
+        "places": [
+          "Amsterdam"
+        ]
+      },
+      {
+        "item_id": "Geneva_1611",
+        "places": [
+          "Geneva"
+        ]
+      },
+      {
+        "item_id": "Geneva_1628",
+        "places": [
+          "Geneva"
+        ]
+      },
+      {
+        "item_id": "Lausanne_1683",
+        "places": [
+          "Lausanne"
+        ]
+      },
+      {
+        "item_id": "Le_Mans_1663",
+        "places": [
+          "Le Mans"
+        ]
+      },
+      {
+        "item_id": "Lyon_1645",
+        "places": [
+          "Lyon"
+        ]
+      },
+      {
+        "item_id": "Lyon_1646",
+        "places": [
+          "Lyon"
+        ]
+      },
+      {
+        "item_id": "Lyon_1672",
+        "places": [
+          "Lyon"
+        ]
+      },
+      {
+        "item_id": "Paris_1564",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1565",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1566a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1566b",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1598a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1605",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1609",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1610",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1613",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1615",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1621",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1622",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1623",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1624",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1629",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1630",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1631",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1632",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1632a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1634",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1639",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1640",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1643",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1644",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1644b",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1652",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1654a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1667",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1675",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1677a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1682",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1682a",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1683",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1685",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1690",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1693",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Paris_1697",
+        "places": [
+          "Paris"
+        ]
+      },
+      {
+        "item_id": "Rouen_1649",
+        "places": [
+          "Rouen"
+        ]
+      },
+      {
+        "item_id": "Rouen_1676",
+        "places": [
+          "Rouen"
+        ]
+      },
+      {
+        "item_id": "Rouen_and_Paris_1677",
+        "places": [
+          "Paris",
+          "Rouen"
+        ]
+      },
+      {
+        "item_id": "Rouen_and_Paris_1683",
+        "places": [
+          "Paris",
+          "Rouen"
+        ]
+      },
+      {
+        "item_id": "Rouen_and_Paris_1685",
+        "places": [
+          "Paris",
+          "Rouen"
+        ]
+      },
+      {
+        "item_id": "The_Hague_1690",
+        "places": [
+          "The Hague"
+        ]
+      }
+    ]
+  },
+  "jesuit_periods": {
+    "1482-1549": {
+      "no": 30
+    },
+    "1550-1599": {
+      "no": 57,
+      "yes": 3
+    },
+    "1600-1649": {
+      "no": 63,
+      "yes": 18
+    },
+    "1650-1705": {
+      "yes": 35,
+      "no": 66
+    }
+  },
+  "adapter_profiles": {
+    "n": 115,
+    "profiles": {
+      "single_city": 85,
+      "two_regions": 14,
+      "single_region": 15,
+      "three_plus_regions": 1
+    },
+    "items": {
+      "single_city": 138,
+      "single_region": 56,
+      "two_regions": 65,
+      "three_plus_regions": 13
+    }
+  },
+  "scope_note": "Missing scoped extension rows are outside scope, not assessed negatives or unassessed readings; counts labelled unassessed in broad cross-scope summaries mean no row unless an explicit value exists."
+}

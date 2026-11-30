@@ -70,6 +70,12 @@ The author-requested credential_type_ extension adds six overlapping institution
 
 ## Tables and columns
 
+## Article analysis and provenance boundary
+
+The active corpus is 762 items (272 Elements / 490 other mathematics), within 805 stored records. Frozen classifications, transcriptions, records and dated reviews remain unchanged by publication analysis. `python3 analysis/reproduce.py` separately reproduces and checks article tables, counts and models from the released data. See analysis/README.md and analysis/METHODS.md for dependencies, category mappings, filters, denominators, complete adapter-ID-profile clustering and the separate seven-test and historical 15-test correction families.
+
+Dataset reconstruction and validation are standard-library-only; article analysis requires NumPy, SciPy and Matplotlib. Neither regenerates the original LLM-assisted semantic annotation process. Agent review, author oversight and individually author-verified text/decisions are distinct; complete original execution context is not preserved. Historical keyword novelty is not a source-reviewed innovation census. See provenance/METHODS.md for extracted author resolutions and historical-only attachment references, and provenance/RIGHTS_REVIEW.md for existing unknown third-party text/catalogue rights. Original research contributions are CC BY 4.0; code is MIT; third-party imports are not relicensed.
+
 ### items.csv
 
 Included bibliographic items; item is a neutral research unit.

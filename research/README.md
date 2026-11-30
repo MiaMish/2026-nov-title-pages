@@ -2,6 +2,8 @@
 
 Current active release membership (30 November 2026): **762 items, 272 Elements / 490 other mathematics**. The fixed 30 temporary holds plus 13 separately authorised exclusions remain stored outside active membership. Earlier 278/775-item analysis summaries below describe their dated original populations; use the revised membership for new statistics. Manuscript statistics are being updated separately.
 
+The author-approved standalone article workflow is now in [`../dataset/analysis/`](../dataset/analysis/README.md), with checked current outputs in [`../dataset/results/article/`](../dataset/results/article/). Use `python3 dataset/analysis/reproduce.py` for current publication analyses. The dated research wrappers/results below remain historical; their old population assertions are not the current publication entry point. Publication preparation and remaining manuscript/rights questions are recorded in [`release-control/publication-boundary-audit-2026-11-30/`](release-control/publication-boundary-audit-2026-11-30/IMPLEMENTATION.md).
+
 Research workspace for the Zenodo dataset, extracted from `elements-dh` on 14 November 2026 and separated into this tree on 23 November 2026. Paths in this README and the research guides are relative to `research/`.
 
 ## Layout and release boundary

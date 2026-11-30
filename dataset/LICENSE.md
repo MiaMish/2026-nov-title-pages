@@ -1,6 +1,6 @@
 # Rights and licensing
 
-Unless otherwise stated, the research team's datasets, documentation and research classifications are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This includes data snapshots in `scripts/inputs/`, despite their location beneath the scripts directory.
+Unless otherwise stated, the research team's original datasets, documentation and research classifications are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This includes original research contributions within snapshots in `scripts/inputs/`, despite their location beneath the scripts directory. Third-party imported text, catalogue material and facsimiles within those snapshots are not relicensed by that statement; unknown rights remain unknown. See `provenance/RIGHTS_REVIEW.md` and the item/source inventories for the remaining author review.
 
 Source code and scripts are licensed under the MIT License. The full texts are in [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) and [LICENSES/MIT.txt](LICENSES/MIT.txt). This is the same licensing split as the author's dotted-lines dataset.
 
