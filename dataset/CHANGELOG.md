@@ -1,5 +1,10 @@
 # Changelog
 
+## 30 November 2026 — author confirms Pacioli figure count
+
+- Author confirms 129 rather than 139 figures for Venice_1509; the separate manuscript is corrected accordingly. The source-review decision, analysis checklist/checker and current documentation/results now record the issue as resolved.
+- Existing transcription, all classifications, bibliographical records and 762-item membership are unchanged. Numerical models and table counts are unaffected. The previous discrepancy remains recorded in historical audit/change evidence.
+
 ## 30 November 2026 — standalone article-analysis preparation
 
 - Added the author-approved publication analysis layer: current corpus statistics/chart, all five manuscript tables, Euclid-use functions, editorial and intellectual priorities, joint-profile geography, broad Clavius/Commandino references, credential/Jesuit summaries, the frozen Greek-source target inventory and ancient-authority/explanatory-role summaries.

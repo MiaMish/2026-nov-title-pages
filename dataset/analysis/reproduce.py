@@ -38,7 +38,7 @@ def main():
     if hashes != {p.relative_to(ROOT).as_posix(): digest(p) for p in paths}:
         raise ValueError('Reproduction modified an input')
     print('Reproduced 50 quantitative inventory entries; all 53 entries accounted for: ' + str(out))
-    print('Author review remains: Pacioli manuscript 139 figures versus retained wording for 129. See claim_coverage.csv.')
+    print('Pacioli figure count is author-confirmed as 129; the source-number correction is resolved.')
 
 
 if __name__ == '__main__': main()

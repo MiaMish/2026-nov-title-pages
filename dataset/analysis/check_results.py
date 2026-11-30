@@ -133,13 +133,14 @@ def check(out):
     notes=json.loads((ROOT/'analysis/inputs/source_review_notes.json').read_text())['M30']
     text=next(r['transcription'] for r in table('close_reading_sources.csv') if r['item_id']=='Venice_1509')
     require(notes['retained_wording'] in text, 'Pacioli source-review locator')
-    checks['M30']=dict(claim_id='M30',status='source_discrepancy_author_review',artifacts='close_reading_sources.csv; analysis/inputs/source_review_notes.json',
-        note='Manuscript 139 figures differs from retained centum et vndetriginta (129). Author review required; no text or data changed. Other advertised numbers are source statements, not independently verified full-book totals.')
+    require(notes['status']=='author_confirmed' and notes['manuscript_number']==notes['reading_number']==129, 'Author-confirmed Pacioli count')
+    checks['M30']=dict(claim_id='M30',status='source_indexed_author_confirmed',artifacts='close_reading_sources.csv; analysis/inputs/source_review_notes.json',
+        note='Author confirmed 129 figures; corrected manuscript agrees with retained centum et vndetriginta. Transcription and classifications unchanged. Other advertised numbers remain source statements, not independently verified full-book totals.')
     checklist=read(ROOT/'analysis/inputs/manuscript_claims.csv')
     require(len(checklist)==53 and {r['claim_id'] for r in checklist}==set(checks),'Incomplete 53-entry coverage')
     write(out,'claim_coverage.csv',[dict(**checks[r['claim_id']], manuscript_lines=r['manuscript_lines']) for r in checklist])
     json_write(out,'claim_check.json',dict(inventory_entries=53,numerical_entries_verified=50,
-        source_indexed_entries=1,source_discrepancies_for_author=1,external_scholarly_entries=1,credential_count_cells=80,
+        source_indexed_entries=2,source_discrepancies_for_author=0,resolved_source_corrections=1,external_scholarly_entries=1,credential_count_cells=80,
         seven_models_matched=7,supplementary_models_matched=16,rtol=1e-7,atol=1e-9,
         note='Source-indexed entries are not represented as statistically reproduced findings. No manuscript edit or rights clearance implied.'))
     return checks
@@ -148,4 +149,4 @@ def check(out):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,default=ROOT/'results/article')
     args=p.parse_args();check(args.output)
-    print('Article numerical reference checks passed; Pacioli source-number discrepancy remains for author review.')
+    print('Article numerical reference checks passed; the author-confirmed Pacioli correction to 129 is resolved.')

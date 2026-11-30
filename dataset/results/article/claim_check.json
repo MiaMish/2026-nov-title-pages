@@ -1,8 +1,9 @@
 {
   "inventory_entries": 53,
   "numerical_entries_verified": 50,
-  "source_indexed_entries": 1,
-  "source_discrepancies_for_author": 1,
+  "source_indexed_entries": 2,
+  "source_discrepancies_for_author": 0,
+  "resolved_source_corrections": 1,
   "external_scholarly_entries": 1,
   "credential_count_cells": 80,
   "seven_models_matched": 7,

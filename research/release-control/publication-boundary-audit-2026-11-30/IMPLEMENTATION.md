@@ -1,5 +1,7 @@
 # Publication preparation — implementation report
 
+Update, 30 November 2026: the author confirmed Pacioli’s **129** figures; the separate manuscript and current package notes/checks are corrected, and that issue is resolved. The original implementation and verification history below is retained; see `pacioli-129-verification.json` for the follow-up checks.
+
 Implemented under the author's explicit approval of the 30 November audit. No repository or release was created; no manuscript edits were made.
 
 ## Completed package
@@ -37,7 +39,7 @@ The historical 23 November baseline remains unchanged. Before/after drift report
 
 ## Findings and author decisions still open
 
-1. **Pacioli source number:** the manuscript's 139 figures does not reproduce from retained “centum et vndetriginta” (129). Earlier preserved question wording also says 129. No image was newly inspected and no text changed. Review the proposed 139 → 129 correction.
+1. **Pacioli source number — resolved:** the author confirmed 129; the manuscript's former 139 is corrected. Retained transcription, classifications and corpus membership are unchanged.
 2. **Manuscript qualifications:** novelty presentation remains the author's decision. Contributor/target scope, descriptive versus binary denominators, annotation-review attribution, ancient-authority wording and the precise seven-test family are listed with current wording and minimal proposals in `MANUSCRIPT_REVIEW.md`. No unrelated stylistic revisions are proposed.
 3. **Rights disposition:** seven study-created transcriptions are explicitly documented. The remaining selected-page rights are unknown for 798 stored records, including 755 active items. The bounded checklist separates 22 author-verified EiP texts, 196 other EiP-associated imports (193 active) and 580 other imports/undocumented origins (540 active), plus catalogue metadata/snapshots and facsimiles. EiP association is not proof of exact text origin, and verification is not redistribution permission. No blanket clearance or permission is invented. Exact IDs/groups are in `dataset/provenance/TRANSCRIPTION_RIGHTS.csv` and `RIGHTS_REVIEW.md`.
 
@@ -47,4 +49,4 @@ Externally cited “dozens of translations,” “more than two hundred editions
 
 The package is technically ready for preparation/export into the independent publication repository: 805 stored records, 762 active items, eleven linked data tables, 792 retained texts, 25 permitted images, frozen input/provenance, reconstruction software and the standalone article-analysis layer. Keep bytecode, OS metadata, virtual environments and temporary verification controllers out of the export.
 
-**It is not yet cleared for public publication:** the author must dispose of the identified imported-text/catalogue rights questions and review the specific manuscript/source-number issues. This work does not create or publish that repository or release. The original historical baseline is preserved for the established acknowledgement process.
+**It is not yet cleared for public publication:** the author must dispose of the identified imported-text/catalogue rights questions and review the remaining manuscript qualifications. This work does not create or publish that repository or release. The original historical baseline is preserved for the established acknowledgement process.

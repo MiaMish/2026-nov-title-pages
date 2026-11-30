@@ -4542,18 +4542,18 @@
     },
     {
       "path": "analysis/METHODS.md",
-      "bytes": 10332,
-      "hash": "sha256:873869d7725c9b5b895fa56f01e4f9379248747fe21464b7b1d715495c729db4"
+      "bytes": 10377,
+      "hash": "sha256:3821b0d9e1fc3d37181e14528fb43c4c09827c66735c6b4e3f1344ae9e1c8d45"
     },
     {
       "path": "analysis/README.md",
-      "bytes": 2732,
-      "hash": "sha256:b221fa7e2dcf76f99a76bf41d42bb31aa2269964b35f5c7a76eeeda5eda512f6"
+      "bytes": 2718,
+      "hash": "sha256:1834b2f3c85437403d8137cb3ecdca96ad946c48cb6264617441baa57e5916fa"
     },
     {
       "path": "analysis/check_results.py",
-      "bytes": 13188,
-      "hash": "sha256:0f915452579c5693274993abffb1c49093714d06d543f90a787d888f554c1b1d"
+      "bytes": 13380,
+      "hash": "sha256:bc0ecae285380b7de9cef06d0dc09f4b3d52ed6510abc7e644d4aaba6df0a05e"
     },
     {
       "path": "analysis/common.py",
@@ -4583,7 +4583,7 @@
     {
       "path": "analysis/inputs/manuscript_claims.csv",
       "bytes": 21382,
-      "hash": "sha256:7c363d2f90be6a0ae91f1be9b8ee6910a9879b7562cfabef6aab8c453940c337"
+      "hash": "sha256:880d82829d9fb8e8fdf5907b7ee85af82a030e28c269927826c33a95653da08d"
     },
     {
       "path": "analysis/inputs/reference_adapter_examples.json",
@@ -4607,8 +4607,8 @@
     },
     {
       "path": "analysis/inputs/source_review_notes.json",
-      "bytes": 347,
-      "hash": "sha256:5c566006eaa86d34a502aa2f4abe7eebcf062449fd73897e1b6251a3b9f6c955"
+      "bytes": 572,
+      "hash": "sha256:63913497a57729e080c13d71c9adc249d3aa4ea3de05ddea7bf8508d91d76d2b"
     },
     {
       "path": "analysis/logistic_fit.py",
@@ -4617,8 +4617,8 @@
     },
     {
       "path": "analysis/reproduce.py",
-      "bytes": 2227,
-      "hash": "sha256:e88cad789c75799bd95c6af782358e931e5fb4bfd7f3385c1c7d968f054a33c0"
+      "bytes": 2207,
+      "hash": "sha256:dff7e3bb80b7b7a89288beb1237eb2276d8bcb87fcd559993bed9f1254df54e1"
     },
     {
       "path": "analysis/requirements-lock.txt",
@@ -4697,13 +4697,13 @@
     },
     {
       "path": "results/article/claim_check.json",
-      "bytes": 447,
-      "hash": "sha256:3337f043fe0176dd9ca891af83e4527c73153fc81b029611c9a1785ba0d42106"
+      "bytes": 483,
+      "hash": "sha256:aa16bae11bec864dec7bcb602fb7f57d7b0f069daf89864007a0b099a0feb489"
     },
     {
       "path": "results/article/claim_coverage.csv",
-      "bytes": 7926,
-      "hash": "sha256:7992e17becf41571db653fe77b0d67e828db506bd0d38b099056a86aa22702c1"
+      "bytes": 7945,
+      "hash": "sha256:ab001b532dcc9989d1d6e951344fd95d74153205aa66e57ba435461655acaaa7"
     },
     {
       "path": "results/article/close_reading_sources.csv",
@@ -4803,7 +4803,7 @@
     {
       "path": "results/article/input_manifest.json",
       "bytes": 104569,
-      "hash": "sha256:84d1b11f46e6737967a6e39cae9d47722a2ea693c61d433fbea8197d49bd0893"
+      "hash": "sha256:f9ddd98f8a9dae9a8b7f10711a3824c6d1a669ad343e5b89d26fdb573f7a9d7b"
     },
     {
       "path": "results/article/jesuit_positive_items.csv",

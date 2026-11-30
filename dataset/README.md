@@ -45,7 +45,7 @@ Categories overlap. Missing scope, unavailable sources, uncertain readings and n
 
 Historical lexical/heuristic classifications retain their original definitions and provenance. They are separate from source-reviewed semantic readings. Historical novelty is a keyword marker, not a reviewed innovation census, and its original exploratory correction family is published separately from the seven reviewed Elements tests. Dated historical populations are not current corpus denominators.
 
-Numerical article results reproduce against the frozen references. Illustrative facsimiles and externally cited historical claims are source-indexed separately. One close-reading number remains for author review: the manuscript's 139 Pacioli figures versus retained wording for 129. No source text or classification was changed to reconcile it.
+Numerical article results reproduce against the frozen references. Illustrative facsimiles and externally cited historical claims are source-indexed separately. The author confirmed Pacioli's 129 figures and the manuscript was corrected accordingly. The retained wording and classifications are unchanged; this source-number issue is resolved.
 
 ## Provenance, rights and citation
 

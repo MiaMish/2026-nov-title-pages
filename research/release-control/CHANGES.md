@@ -1,5 +1,11 @@
 # Release change record
 
+## 30 November 2026 — author confirms Pacioli’s 129 figures
+
+- Explicit author confirmation: 129, not 139. Corrected the single number in the separate manuscript and recorded the author-confirmed decision in the publication analysis input/checklist. Current README, analysis methods/check messages and claim reports now treat this as resolved; the manuscript review list no longer presents it as pending.
+- Evidence: retained `Venice_1509` transcription “Figuras centum et vndetriginta” and the existing preserved question already say 129. No source witness, transcription, classification, bibliographical record, corpus membership, table count or statistical model changed. Historical audit and change records preserve the former discrepancy. The old release baseline remains unchanged.
+- Follow-up checks: article reproduction, isolated reconstruction, complete checksums and protected input hashes; details in `publication-boundary-audit-2026-11-30/pacioli-129-verification.json`.
+
 ## 30 November 2026 — author-approved publication analysis and documentation
 
 - Authorization: the author explicitly approved implementing the publication-boundary audit, preserving all substantive data, the 805 stored records, 762 active membership (272 Elements / 490 other mathematics), both optional recovered JSON files, frozen schemes/readings/corrections and all source texts/assets. No new semantic coding, metadata correction, manuscript edit, repository creation or publication was authorised or performed.
