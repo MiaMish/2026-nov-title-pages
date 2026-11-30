@@ -1,4 +1,4 @@
-Current active corpus tables and figure — 23 November 2026
+Current active corpus tables and figure — updated 30 November 2026
 
 Purpose: replacement of the three manuscript corpus tables and the supplied
 stacked quarter-century figure for Framing Communities of Learning: Title Pages
@@ -9,13 +9,12 @@ Rebuild from the repository root:
 Requires Python 3 and matplotlib. These outputs deliberately read the current
 release CSVs; they do not replace or rebuild any frozen historical research input.
 
-Inputs and their SHA-256 hashes, all 775 included item IDs, place/language
+Inputs and their SHA-256 hashes, all 762 included item IDs, place/language
 inventories, missing values and calculation rules are recorded in provenance.json.
-Membership: annotations.csv, in_comparison_1482_1705=yes. Denominators: 278
-Elements, 497 other mathematical books, 775 total. Active reprints count
-separately. The fixed 30 temporary holds are excluded; stored records total 805.
-No transcription-verification filter is applied. Missing title texts do not remove
-otherwise active items from these bibliographic tables.
+Membership: annotations.csv, in_comparison_1482_1705=yes. Denominators: 272
+Elements, 490 other mathematical books, 762 total. Active reprints count
+separately. The fixed 30 temporary holds and 13 separately authorised full-transcription exclusions are omitted; stored records total 805.
+Active membership now requires an accepted full own-item title-page transcription.
 
 Intervals use year_start and inclusive bounds; 1482–1499 and 1700–1705 are partial
 intervals. Percentages use the relevant column total, rounded independently to
@@ -23,11 +22,11 @@ one decimal place, and may not sum to exactly 100.0. Figure bars show counts,
 with stacked group counts and pooled totals above the bars.
 
 Cities are distinct normalized printing-place IDs, not the sum of group totals.
-Three active items have no place: s.l_1650 (Elements), 1496 and bib-252 (other).
+Two active items have no place: 1496 and bib-252 (other mathematics).
 These items remain in item denominators and do not contribute a city.
 Languages are distinct comma-separated labels, counted individually for
 multilingual items; no active item lacks language metadata. Formats use released
-labels; four missing Elements formats are Unknown. No new normalization,
+labels; three missing Elements formats are Unknown. No new normalization,
 bibliographic correction, source investigation or classification is performed.
 
 corpus_tables_and_figure.tex contains the three replacement table environments

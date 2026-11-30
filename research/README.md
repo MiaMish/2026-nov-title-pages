@@ -1,5 +1,7 @@
 # Euclid Title-Page Research
 
+Current active release membership (30 November 2026): **762 items, 272 Elements / 490 other mathematics**. The fixed 30 temporary holds plus 13 separately authorised exclusions remain stored outside active membership. Earlier 278/775-item analysis summaries below describe their dated original populations; use the revised membership for new statistics. Manuscript statistics are being updated separately.
+
 Research workspace for the Zenodo dataset, extracted from `elements-dh` on 14 November 2026 and separated into this tree on 23 November 2026. Paths in this README and the research guides are relative to `research/`.
 
 ## Layout and release boundary
@@ -59,7 +61,7 @@ This independent repository uses branch `main` and is hosted at [MiaMish/2026-no
 
 ## Current corpus manuscript tables
 
-The [regenerated corpus tables and figure](results/current-corpus/METHODS.txt) use the current active release membership (775 items: 278 Elements / 497 other mathematics), independently of the historical report populations. Rebuild with `python3 research/scripts/build_current_corpus_tables.py` from the repository root.
+The [regenerated corpus tables and figure](results/current-corpus/METHODS.txt) use the current active release membership (762 items: 272 Elements / 490 other mathematics), independently of the historical report populations. Rebuild with `python3 research/scripts/build_current_corpus_tables.py` from the repository root.
 
 ## Functions of Euclid in other mathematical works
 

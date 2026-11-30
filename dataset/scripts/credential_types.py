@@ -23,7 +23,7 @@ def check(root, data, scheme, review):
     held = set(json.loads((root / 'scripts/inputs/temporary_corpus_hold_2026-11-23.json').read_text())['item_ids'])
     prior = json.loads((root / 'scripts/inputs/semantic_review.json').read_text())['items']
     types = [t['id'] for t in scheme['types']]
-    if len(active) != 775 or active & held or len(positives) != 312 or set(review['items']) != positives or set(types) != set(COUNTS):
+    if len(active) != 762 or active & held or len(positives) != 312 or set(review['items']) != positives or set(types) != set(COUNTS):
         raise ValueError('Credential-type population or scheme differs')
     elements = {k for k in positives if items[k]['bibliographic_category'] == 'Elements'}
     if len(elements) != 137:

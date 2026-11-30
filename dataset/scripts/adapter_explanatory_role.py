@@ -1,6 +1,7 @@
 """Export authored full-transcription readings; never classify from wording."""
 import hashlib
 import json
+from corpus_membership import project_review
 
 CID = 'tp_adapter_explanatory_role'
 SCHEME = 'scripts/inputs/adapter_explanatory_role_scheme_2026-11-29.json'
@@ -8,8 +9,13 @@ REVIEW = 'scripts/inputs/adapter_explanatory_role_review_2026-11-29.json'
 METHOD = 'agent_full_transcription_adapter_explanatory_role_1'
 
 
-def load(root):
+def load_original(root):
     return json.loads((root / SCHEME).read_text()), json.loads((root / REVIEW).read_text())
+
+
+def load(root):
+    scheme, review = load_original(root)
+    return scheme, project_review(root, review)
 
 
 def validate_readings(root, data, scheme, review):
@@ -20,8 +26,8 @@ def validate_readings(root, data, scheme, review):
     active = {a['item_id'] for a in data['annotations']
               if a['category_id'] == 'in_comparison_1482_1705' and a['value'] == 'yes'}
     expected = {i for i in active if items[i]['bibliographic_category'] == 'Elements'}
-    if len(expected) != 278 or set(review['items']) != expected or set(review['scope_item_ids']) != expected or len(review['scope_item_ids']) != 278:
-        raise ValueError('Explanatory-role scope differs from 278 active Elements items')
+    if len(expected) != 272 or set(review['items']) != expected or set(review['scope_item_ids']) != expected or len(review['scope_item_ids']) != 272:
+        raise ValueError('Explanatory-role scope differs from 272 active Elements items')
     prior = json.loads((root / 'scripts/inputs/semantic_review.json').read_text())['items']
     for name, digest in review['input_sha256'].items():
         if not name.startswith('dataset/') or hashlib.sha256((root / name.removeprefix('dataset/')).read_bytes()).hexdigest() != digest:

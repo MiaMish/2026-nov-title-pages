@@ -36,7 +36,7 @@ def calculate(root, data):
         presence.append(row)
     scheme = json.loads((root / SCHEME).read_text())
     positives = [{k for k in s if decisions.get((k,'tp_institutional_credential')) == 'yes'} for s in scopes]
-    if list(map(len,scopes)) != [278,497,775] or list(map(len,positives)) != [137,175,312]:
+    if list(map(len,scopes)) != [272,490,762] or list(map(len,positives)) != [137,175,312]:
         raise ValueError('Credential-table denominators changed')
     types = []
     for t in scheme['types']:

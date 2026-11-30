@@ -59,8 +59,8 @@ def main():
     assert active <= items.keys()
     groups = [[items[k] for k in sorted(active) if items[k]['bibliographic_category'] == category]
               for category in ['Elements', 'other mathematical book']]
-    assert [len(g) for g in groups] == [278, 497]
-    assert sum(map(len, groups)) == len(active) == 775
+    assert [len(g) for g in groups] == [272, 490]
+    assert sum(map(len, groups)) == len(active) == 762
     assert all(1482 <= int(items[k]['year_start']) <= 1705 for k in active)
     groups.append([items[k] for k in sorted(active)])
     denominators = list(map(len, groups))
@@ -103,7 +103,7 @@ def main():
                  'Normalised printing-place and language coverage in the active corpus, 1482--1705. Languages in multilingual items are counted individually.',
                  'Corpus coverage, 1482--1705.', 'tab:corpus-comparison-coverage', total=coverage[2]),
            table('rrrrrrr', FORMATS, [[percent(formats[f], denominators[0]) for f in FORMATS]],
-                 r'Recorded book formats among the 278 \emph{Elements} items in the active corpus.',
+                 r'Recorded book formats among the 272 \emph{Elements} items in the active corpus.',
                  r'Book formats in the \emph{Elements} corpus, 1482--1705.', 'tab:corpus-comparison-formats', small=True),
            '\n'.join([r'\begin{figure}[htbp]', r'\centering',
                       r'\includegraphics[width=\linewidth,height=0.62\textheight,keepaspectratio]{corpus_dist_by_quarter_century.png}',
@@ -146,7 +146,7 @@ def main():
                               'cities': 'Distinct normalized printing place_id values, from item_places.',
                               'languages': 'Distinct comma-separated language labels, individually counted.',
                               'formats': 'Elements only; empty format becomes Unknown.',
-                              'population': 'All active items including reprints; fixed 30 temporary holds excluded. No transcription-coverage filter.'}}
+                              'population': 'All active items including reprints; fixed 30 temporary holds and 13 full-transcription exclusions omitted. Active membership requires accepted full own-item transcriptions.'}}
     (OUT / 'provenance.json').write_text(json.dumps(provenance, indent=2, ensure_ascii=False) + '\n')
     assert hashes == {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in INPUTS}
     print(json.dumps({'denominators': denominators, 'coverage': coverage, 'formats': dict(formats)}, indent=2))

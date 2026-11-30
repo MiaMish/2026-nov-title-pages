@@ -1,6 +1,7 @@
 """Author-requested ancient/Byzantine scholarly authority extension."""
 import hashlib
 import json
+from corpus_membership import project_review
 
 CID = 'tp_ancient_scholar_authority'
 SCHEME = 'scripts/inputs/ancient_authority_scheme_2026-11-27.json'
@@ -9,14 +10,19 @@ METHOD = 'agent_contextual_ancient_authority_1'
 SUFFIX = ' Agent interpretation; author item-level review pending; no fresh image inspection.'
 
 
-def load(root):
+def load_original(root):
     return tuple(json.loads((root/p).read_text()) for p in (SCHEME,REVIEW))
+
+
+def load(root):
+    scheme, review = load_original(root)
+    return scheme, project_review(root, review)
 
 
 def check(root,data,scheme,review):
     active={r['item_id'] for r in data['annotations'] if r['category_id']=='in_comparison_1482_1705' and r['value']=='yes'}
     held=set(json.loads((root/'scripts/inputs/temporary_corpus_hold_2026-11-23.json').read_text())['item_ids'])
-    if len(active)!=775 or active&held or set(review['items'])!=active or set(review['scope_item_ids'])!=active:
+    if len(active)!=762 or active&held or set(review['items'])!=active or set(review['scope_item_ids'])!=active:
         raise ValueError('Ancient-authority active population differs')
     if scheme['category_id']!=CID or review['scheme_version']!=scheme['version']:
         raise ValueError('Ancient-authority scheme differs')
@@ -86,7 +92,7 @@ def add_readings(root,tables,annotation,ident,evidence_links):
 def validate(root,data):
     scheme,review=load(root);expected=check(root,data,scheme,review)
     rows=[a for a in data['annotations'] if a['category_id']==CID]
-    if len(rows)!=775 or {a['item_id'] for a in rows}!=expected:
+    if len(rows)!=762 or {a['item_id'] for a in rows}!=expected:
         raise ValueError('Ancient-authority export incomplete/out of scope')
     segments={s['segment_id']:s for s in data['segments']};links={}
     for link in data['annotation_evidence']:
@@ -101,6 +107,6 @@ def validate(root,data):
             raise ValueError('Ancient-authority exported evidence differs: '+k)
     cats=[c for c in data['classification_scheme'] if c['category_id']==CID]
     assessed=sum(r['value']!='unassessed' for r in review['items'].values())
-    if len(cats)!=1 or (cats[0]['coverage_items'],cats[0]['coverage_total'],cats[0]['coverage_status'])!=(str(assessed),'775','partial'):
+    if len(cats)!=1 or (cats[0]['coverage_items'],cats[0]['coverage_total'],cats[0]['coverage_status'])!=(str(assessed),'762','full'):
         raise ValueError('Ancient-authority schema coverage differs')
     return len(rows),assessed

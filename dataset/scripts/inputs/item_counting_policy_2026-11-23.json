@@ -2,7 +2,7 @@
   "date": "2026-11-23",
   "status": "explicit_author_instruction",
   "author_instruction": "Reprints are fully included as separate items, with no reprint-based analysis exclusion unless explicitly requested. Remove duplicate records rather than retaining an analysis-only exclusion. Duplicate criteria are the same year, publisher, adapter and printing place; a different printing place is another item. Explicitly delete 1QQS64.",
-  "comparison_unit": "retained_items_except_explicit_temporary_holds",
+  "comparison_unit": "retained_items_except_explicit_author_exclusions",
   "duplicate_criteria": [
     "year",
     "publisher",
@@ -48,8 +48,8 @@
     "Wittenberg_1634"
   ],
   "legacy_category_ids": {
-    "in_comparison_1482_1705": "All active mathematical corpus items, including reprints; explicit author temporary holds excluded.",
-    "in_elements_representatives_1482_1705": "All active Elements corpus items, including reprints; explicit author temporary holds excluded."
+    "in_comparison_1482_1705": "All active mathematical corpus items, including reprints; explicit author temporary holds and fixed full-transcription exclusions omitted.",
+    "in_elements_representatives_1482_1705": "All active Elements corpus items, including reprints; explicit author temporary holds and fixed full-transcription exclusions omitted."
   },
   "previous_population_freeze": {
     "version": "v1.0.0",
@@ -2781,5 +2781,6 @@
     "Elements": 278,
     "other_mathematics": 497,
     "Elements_geography": 278
-  }
+  },
+  "full_transcription_corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
 }

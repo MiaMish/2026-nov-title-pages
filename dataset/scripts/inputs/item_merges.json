@@ -264,10 +264,10 @@
   ],
   "expected_populations": {
     "items": 805,
-    "in_comparison_1482_1705": 775,
-    "in_geography_1482_1705": 278,
-    "in_elements_representatives_1482_1705": 278
+    "in_comparison_1482_1705": 762,
+    "in_geography_1482_1705": 272,
+    "in_elements_representatives_1482_1705": 272
   },
-  "population_revision_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
+  "population_revision_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json",
   "duplicate_policy_reference": "scripts/inputs/item_counting_policy_2026-11-23.json"
 }

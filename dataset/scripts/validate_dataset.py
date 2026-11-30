@@ -4,6 +4,7 @@ import csv
 import datetime
 import hashlib
 import json
+from corpus_membership import excluded_ids
 import sys
 from pathlib import Path
 
@@ -438,7 +439,7 @@ def main():
     illustration = json.loads((ROOT / "scripts/inputs/illustration_review_2026-11-23.json").read_text())
     held_visual = set(json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())["item_ids"])
     expected_visual = {key for key, row in items.items() if row["bibliographic_category"] == "Elements" and key not in held_visual}
-    require(set(illustration["items"]) == expected_visual, "Illustration audit population differs from active Elements")
+    require(set(illustration["items"]) == expected_visual, "Illustration audit differs from its preserved 23 November Elements population")
     for key, visual in illustration["items"].items():
         require(title_pages[key]["has_illustration"] == visual["has_illustration"], "Illustration reading not exported: " + key)
         require(bool(visual["rationale"]), "Illustration rationale missing: " + key)
@@ -454,7 +455,10 @@ def main():
     holds = json.loads((ROOT / "scripts/inputs/temporary_corpus_hold_2026-11-23.json").read_text())
     held_ids = set(holds["item_ids"])
     require(len(held_ids) == 30 and held_ids <= set(items), "Temporary-hold inventory changed")
-    require(all((memberships[(key, "in_comparison_1482_1705")] == "yes") == (key not in held_ids) for key in items), "Active item or temporary-hold count differs from author decision")
+    require(all((memberships[(key, "in_comparison_1482_1705")] == "yes") == (key not in held_ids | excluded_ids(ROOT)) for key in items), "Active item or temporary-hold count differs from author decision")
+    require(len(excluded_ids(ROOT)) == 13 and not held_ids & excluded_ids(ROOT), 'Full-transcription exclusion inventory changed')
+    require({key for key in items if memberships[(key, 'in_comparison_1482_1705')] == 'yes'} == set(semantic), 'Active corpus must exactly match accepted full-transcription reviews')
+    require(not excluded_ids(ROOT) & set(semantic), 'Excluded item has an accepted semantic review')
     require(not held_ids & set(semantic), "Verified semantic review unexpectedly belongs to temporarily held item")
     policy = json.loads((ROOT / "scripts/inputs/item_counting_policy_2026-11-23.json").read_text())
     require(set(policy["promoted_reprint_item_ids"]) <= set(items), "A retained reprint was removed")

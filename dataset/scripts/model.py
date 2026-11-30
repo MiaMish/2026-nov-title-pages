@@ -108,7 +108,7 @@ FIELD_NOTES = {
     'annotation_provenance_reference': 'Bundled provenance group recording attribution evidence, source references and recovery limitations.',
     'coverage_status': 'full = every item in coverage_scope has a recorded decision/span; partial = some scoped items lack records; unpopulated = no performed assessment/span recorded under this category. No claim about analytical usage or complete segment review.',
     'coverage_items': 'Distinct scoped items with recorded decisions (including uncertainty, excluding unassessed) or exported segments, according to coverage_basis. Held items are not counted.',
-    'coverage_total': 'Explicit number of eligible items in coverage_scope. General categories use the 775 active corpus items; scoped exceptions are documented.',
+    'coverage_total': 'Explicit number of eligible items in coverage_scope. General categories use the 762 active corpus items; scoped exceptions are documented.',
     'coverage_scope': 'Population used for coverage: active corpus by default, 52-item Euclid-use scope, active Elements for catalogue inclusion basis, or active retained historical eight-way input items. Not a prevalence denominator.',
     'coverage_basis': 'For item categories: recorded assessed decisions. For segmentation: exported-span presence only; no negative decisions or whole-leaf completeness inferred.',
     "category_group": "segmentation, social_institutional, intellectual_positioning, mediating_acts, named_references, historical_categorization, source_reviewed, bibliographic_geography, or analysis_membership.",

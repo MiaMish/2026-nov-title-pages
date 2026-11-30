@@ -1,6 +1,7 @@
 """Export and validate authored, evidence-backed broad Commandino reference readings."""
 import hashlib
 import json
+from corpus_membership import project_review
 
 CID = 'has_commandino_reference'
 SCHEME = 'scripts/inputs/commandino_reference_scheme_2026-11-25.json'
@@ -8,8 +9,13 @@ REVIEW = 'scripts/inputs/commandino_reference_review_2026-11-25.json'
 METHOD = 'agent_reading_commandino_reference_1'
 
 
-def load(root):
+def load_original(root):
     return tuple(json.loads((root / name).read_text()) for name in [SCHEME, REVIEW])
+
+
+def load(root):
+    scheme, review = load_original(root)
+    return scheme, project_review(root, review)
 
 
 def validate_readings(root, data, scheme, review):
@@ -22,8 +28,8 @@ def validate_readings(root, data, scheme, review):
     active = {r['item_id'] for r in data['annotations']
               if r['category_id'] == 'in_comparison_1482_1705' and r['value'] == 'yes'}
     expected = {i for i in active if items[i]['bibliographic_category'] == 'Elements'}
-    if len(expected) != 278 or set(review['items']) != expected or set(review['scope_item_ids']) != expected:
-        raise ValueError('Commandino scope differs from 278 active Elements items')
+    if len(expected) != 272 or set(review['items']) != expected or set(review['scope_item_ids']) != expected:
+        raise ValueError('Commandino scope differs from 272 active Elements items')
     prior = json.loads((root / 'scripts/inputs/semantic_review.json').read_text())['items']
     for i, e in review['items'].items():
         ev = e['evidence']

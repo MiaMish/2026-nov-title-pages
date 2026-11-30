@@ -1,15 +1,21 @@
 """Author-requested active-Elements feature: export authored readings, never infer them."""
 import hashlib
 import json
+from corpus_membership import project_review
 
 CID = 'tp_book_coverage_explicit'
 SCHEME = 'scripts/inputs/book_coverage_scheme_2026-11-24.json'
 REVIEW = 'scripts/inputs/book_coverage_review_2026-11-24.json'
 
 
-def load(root):
+def load_original(root):
     return (json.loads((root / SCHEME).read_text()),
             json.loads((root / REVIEW).read_text()))
+
+
+def load(root):
+    scheme, review = load_original(root)
+    return scheme, project_review(root, review)
 
 
 def validate_readings(root, data, scheme, review):
@@ -23,8 +29,8 @@ def validate_readings(root, data, scheme, review):
     active = {r['item_id'] for r in data['annotations']
               if r['category_id'] == 'in_comparison_1482_1705' and r['value'] == 'yes'}
     expected = {i for i in active if items[i]['bibliographic_category'] == 'Elements'}
-    if len(expected) != 278 or set(review['items']) != expected or set(review['scope_item_ids']) != expected:
-        raise ValueError('Book-coverage readings differ from the 278 active Elements items')
+    if len(expected) != 272 or set(review['items']) != expected or set(review['scope_item_ids']) != expected:
+        raise ValueError('Book-coverage readings differ from the 272 active Elements items')
     prior = json.loads((root / 'scripts/inputs/semantic_review.json').read_text())['items']
     for i, entry in review['items'].items():
         value, ev = entry['value'], entry['evidence']

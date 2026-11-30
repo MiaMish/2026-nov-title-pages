@@ -437,6 +437,58 @@
       "exclude_from_analyses": true,
       "temporary_corpus_hold_reference": "scripts/inputs/temporary_corpus_hold_2026-11-23.json",
       "note": "Temporarily outside the active corpus and all corpus counts/analyses by explicit author instruction, 23 November 2026. Existing text remains unverified; record retained for possible reinstatement. scripts/inputs/temporary_corpus_hold_2026-11-23.json"
+    },
+    "66HH5T": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "70Q8M8": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "77RUJE": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "8DP4C1": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "E7J0Y4": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "OT231L": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "V3JZK3": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "Venice_1482": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "Vicenza_1491": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "ZNLALU": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "bib-1": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "bib-174": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
+    },
+    "s.l_1650": {
+      "exclude_from_analyses": true,
+      "corpus_exclusion_reference": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json"
     }
   },
   "decision_source": "Author instructions in the dataset-preparation research chat, 21 November 2026.",

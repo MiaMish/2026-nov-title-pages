@@ -1,6 +1,7 @@
 """Separate recorded-adapter geography, pooling joint profiles without identity merges."""
 import hashlib
 import json
+from corpus_membership import EXCLUSIONS
 from collections import defaultdict
 from adapter_geography import calculate as profile_calculation
 
@@ -18,10 +19,10 @@ def load(root):
     return scheme, review, json.loads(regional_path.read_text())
 
 
-def calculate(data, scheme, regional):
+def calculate(data, scheme, regional, scope_item_ids=None):
     if scheme['category_id'] != CID:
         raise ValueError('Unexpected per-adapter geography category')
-    expected = set(profile_calculation(data, regional)['scope_item_ids'])
+    expected = set(profile_calculation(data, regional, scope_item_ids)['scope_item_ids'])
     people = {r['person_id']: r for r in data['persons']}
     mapping = {r['place_id']: r['region_id'] for r in regional['place_regions']}
     places = defaultdict(set)
@@ -36,7 +37,7 @@ def calculate(data, scheme, regional):
             groups[r['person_id']].add(r['item_id'])
             profile_ids[r['person_id']].add(r['adapter_profile_id'])
     if set().union(*groups.values()) != expected:
-        raise ValueError('Per-adapter analysis expects adapter coverage of all 278 active items')
+        raise ValueError('Per-adapter analysis expects adapter coverage of all scoped items')
     results = {}
     assignments = {i: {} for i in sorted(expected)}
     for p, ids in sorted(groups.items()):
@@ -56,25 +57,25 @@ def calculate(data, scheme, regional):
 def check_review(data, scheme, review, regional):
     if scheme['version'] != review['scheme_version']:
         raise ValueError('Per-adapter scheme/review versions differ')
-    result = calculate(data, scheme, regional)
+    historical = calculate(data, scheme, regional, review['scope_item_ids'])
     for key in ['scope_item_ids', 'adapters', 'items']:
-        if result[key] != review[key]:
+        if historical[key] != review[key]:
             raise ValueError('Per-adapter authored inventory differs: ' + key)
-    return result
+    return calculate(data, scheme, regional)
 
 
 def add_scheme(root, category):
     s, _, _ = load(root)
     category(CID, 'bibliographic_geography', s['label'], s['definition'], 'text', [],
              s['scope'] + ' Canonical JSON person_id-to-extent object per item. Pool only adapter links across joint profiles. ' +
-             'Unknown full extents are encoded as unassessed within the mapping; overlapping item links are intentional. Rules in ' + SCHEME + '; inventory in ' + REVIEW)
+             'Unknown full extents are encoded as unassessed within the mapping; overlapping item links are intentional. Rules in ' + SCHEME + '; historical inventory in ' + REVIEW + '; current membership recalculation under ' + EXCLUSIONS)
 
 
 def add_readings(root, tables, annotation):
     s,r,regional = load(root)
     result = check_review(tables,s,r,regional)
     for i, mapping in result['items'].items():
-        annotation(i, CID, json.dumps(mapping,ensure_ascii=False,sort_keys=True), METHOD, REVIEW + '#/items/' + i, 'reviewed')
+        annotation(i, CID, json.dumps(mapping,ensure_ascii=False,sort_keys=True), METHOD, EXCLUSIONS + '#/extension_policy', 'reviewed')
         tables['annotations'][-1]['notes'] = 'Per-adapter full-extent mapping, pooling all joint profiles. One item may contribute to several adapters and extent rows. A mapping value unassessed means missing place coverage, not an unknown location for every associated item.'
 
 
@@ -86,10 +87,10 @@ def validate(root, data):
         raise ValueError('Per-adapter annotation scope differs')
     for a in annotations:
         i = a['item_id']
-        if a['value'] != json.dumps(result['items'][i],ensure_ascii=False,sort_keys=True) or (a['method'],a['source_reference'],a['review_status']) != (METHOD,REVIEW + '#/items/' + i,'reviewed'):
+        if a['value'] != json.dumps(result['items'][i],ensure_ascii=False,sort_keys=True) or (a['method'],a['source_reference'],a['review_status']) != (METHOD,EXCLUSIONS + '#/extension_policy','reviewed'):
             raise ValueError('Per-adapter export differs: ' + i)
     c = next(c for c in data['classification_scheme'] if c['category_id'] == CID)
-    if c['label'] != s['label'] or (c['coverage_items'],c['coverage_total']) != ('278','278'):
+    if c['label'] != s['label'] or (c['coverage_items'],c['coverage_total']) != ('272','272'):
         raise ValueError('Per-adapter mapping coverage differs')
     ids = {a['annotation_id'] for a in annotations}
     if any(e['annotation_id'] in ids for e in data['annotation_evidence']):

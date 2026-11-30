@@ -1,16 +1,16 @@
 {
   "inputs_sha256": {
-    "dataset/data/items.csv": "63444ddbfe73595582e6a8ab08431059c29b76481076fb0baedfbfb457e7972d",
-    "dataset/data/annotations.csv": "56dd251c52fa1bc5fd3647e5f5c7a71af564ee9da2319697317b7d28d6b651e6",
+    "dataset/data/items.csv": "c2ed7f9c5cce354b1ce6bcb149d2068d636ac591787020f740b4e350bd1e8dc5",
+    "dataset/data/annotations.csv": "618cd88ad07715d4a6ba7b21305475e416e276c07e0bcc9e6564ad73190e7e5b",
     "dataset/data/item_places.csv": "4d9dd362d90774b41444227b206c85106ffaea389b4bf35db2d90f7d2535dd89",
     "dataset/data/places.csv": "b88a7c69f38deecf19a2c39f2d143cb54f14a714891daaed96fc58eff1471276",
     "dataset/scripts/inputs/temporary_corpus_hold_2026-11-23.json": "3ea9dbd1e478408b3e0ff744dd530f98fe85a0720ffd754ec162ebaa5326821b"
   },
   "membership": "in_comparison_1482_1705=yes",
   "denominators": {
-    "Elements": 278,
-    "Other mathematics": 497,
-    "Total": 775
+    "Elements": 272,
+    "Other mathematics": 490,
+    "Total": 762
   },
   "active_ids": [
     "0CKY65",
@@ -33,14 +33,10 @@
     "5YK5ZF",
     "5ZF83O",
     "612FNN",
-    "66HH5T",
     "6AMYTJ",
     "6MOFBH",
     "6PMNRZ",
     "6X6R6Y",
-    "70Q8M8",
-    "77RUJE",
-    "8DP4C1",
     "93LJS8",
     "93PZQ5",
     "99CARP",
@@ -130,7 +126,6 @@
     "Douai_1625",
     "Douai_1633",
     "E4JQEB",
-    "E7J0Y4",
     "E8K2CK",
     "EFXRG3",
     "EJGRZN",
@@ -305,7 +300,6 @@
     "OGXS5A",
     "OQBIL8",
     "OQE4ZD",
-    "OT231L",
     "Osnabrück_1676",
     "Oxford_1685",
     "Oxford_1701",
@@ -450,14 +444,12 @@
     "Uppsala_1642",
     "Urbino_1575",
     "Utrecht_1647",
-    "V3JZK3",
     "VQDBOK",
     "VRHOHN",
     "VT5JVX",
     "VWMZ7L",
     "Valencia_1569",
     "Valencia_1673",
-    "Venice_1482",
     "Venice_1491",
     "Venice_1498a",
     "Venice_1505",
@@ -472,7 +464,6 @@
     "Venice_1603",
     "Venice_1641",
     "Venice_1647",
-    "Vicenza_1491",
     "Vienna_1694",
     "WHEESV",
     "WNYVAP",
@@ -500,11 +491,9 @@
     "Z26G13",
     "ZGOHUR",
     "ZN24V0",
-    "ZNLALU",
     "ZQA6JR",
     "ZQIHYL",
     "ZYVGSH",
-    "bib-1",
     "bib-10",
     "bib-100",
     "bib-101",
@@ -575,7 +564,6 @@
     "bib-169",
     "bib-17",
     "bib-171",
-    "bib-174",
     "bib-176",
     "bib-179",
     "bib-18",
@@ -737,7 +725,6 @@
     "bib-97",
     "bib-98",
     "bib-99",
-    "s.l_1650",
     "ustc-10",
     "ustc-11",
     "ustc-12",
@@ -804,7 +791,6 @@
         "place_21c66f1c684fc2da",
         "place_251e36de143906c0",
         "place_280264e0b0e25bce",
-        "place_29f3c927ed57ab61",
         "place_2c8d33366efcc63c",
         "place_2fd95429758cb7f6",
         "place_3205a9fac41f067f",
@@ -860,9 +846,7 @@
         "Latin",
         "Spanish"
       ],
-      "missing_place_ids": [
-        "s.l_1650"
-      ],
+      "missing_place_ids": [],
       "missing_language_ids": []
     },
     "Other mathematics": {
@@ -979,7 +963,6 @@
         "place_25eab3ab0a388b8b",
         "place_262c6eb1b95c799e",
         "place_280264e0b0e25bce",
-        "place_29f3c927ed57ab61",
         "place_2c8d33366efcc63c",
         "place_2fd95429758cb7f6",
         "place_3205a9fac41f067f",
@@ -1063,8 +1046,7 @@
       ],
       "missing_place_ids": [
         "1496",
-        "bib-252",
-        "s.l_1650"
+        "bib-252"
       ],
       "missing_language_ids": []
     }
@@ -1075,6 +1057,6 @@
     "cities": "Distinct normalized printing place_id values, from item_places.",
     "languages": "Distinct comma-separated language labels, individually counted.",
     "formats": "Elements only; empty format becomes Unknown.",
-    "population": "All active items including reprints; fixed 30 temporary holds excluded. No transcription-coverage filter."
+    "population": "All active items including reprints; fixed 30 temporary holds and 13 full-transcription exclusions omitted. Active membership requires accepted full own-item transcriptions."
   }
 }

@@ -4242,8 +4242,8 @@
     },
     {
       "path": "scripts/inputs/curation.json",
-      "bytes": 38526,
-      "hash": "sha256:96ef6e2653de2ab687c8425b288211e6f85f79bad776400c3838ddd5ba7fd78e"
+      "bytes": 40697,
+      "hash": "sha256:50303c9f62d0e698f8c18b91c58b75f26093ac02ec49ca7f68af9141ddf622d0"
     },
     {
       "path": "scripts/inputs/duplicate_review.json",
@@ -4286,6 +4286,11 @@
       "hash": "sha256:60fcfab30ef553e43ed296bf9482611dbd1aa55b5a58960cfe8cd986f6a438f2"
     },
     {
+      "path": "scripts/inputs/full_transcription_corpus_exclusions_2026-11-30.json",
+      "bytes": 52288,
+      "hash": "sha256:3c7abb4f8e2a83f3d9a59802ede55a2b6668c836fc063f89bd26e0644cf84278"
+    },
+    {
       "path": "scripts/inputs/globes_merge_2026-11-22.json",
       "bytes": 7634,
       "hash": "sha256:88da161b9a47ffb2db17d88737d7c7eb4cec6bf869c059f869eb0f4438c248b7"
@@ -4302,13 +4307,13 @@
     },
     {
       "path": "scripts/inputs/item_counting_policy_2026-11-23.json",
-      "bytes": 77058,
-      "hash": "sha256:268cf81623e2b5d73c2686f517c8b306e8c750810f0637ab76ea6c5816c6f82c"
+      "bytes": 77260,
+      "hash": "sha256:2d744f2193f55af66c3dd9f4a5290be41522f60d5806c7fbe2b32a140416e8b5"
     },
     {
       "path": "scripts/inputs/item_merges.json",
-      "bytes": 13741,
-      "hash": "sha256:588045d2a2b5242b8a973eaf239af4819de1d2598dc59adf24ac00a94b0198bf"
+      "bytes": 13756,
+      "hash": "sha256:0d2eb88bdba7b001c47d3b347423748e9f9a86d3af2a859755741b1e8d86e6df"
     },
     {
       "path": "scripts/inputs/item_reviews.json",
@@ -4407,13 +4412,13 @@
     },
     {
       "path": "scripts/inputs/release_freeze.json",
-      "bytes": 2980,
-      "hash": "sha256:4edeeecaca2a4d60bf154afae52d9abc85e835433691ecd194b1330318b14fbd"
+      "bytes": 3230,
+      "hash": "sha256:2b45d00003da20043d20d0362fc248b117c4c6f8a5f075880d02378c79bd93ca"
     },
     {
       "path": "scripts/inputs/release_population_freeze.json",
-      "bytes": 41744,
-      "hash": "sha256:860edfd0e34684aca597bbcee48d1b361ba9964fdf3b50edbf2b8bec46d5fde8"
+      "bytes": 41267,
+      "hash": "sha256:24e497c5ae09b5db51145ce96d5078ae9ce34659e9a6f728fec7060267391ec1"
     },
     {
       "path": "scripts/inputs/reprint_relationship_policy_2026-11-22.json",
@@ -4522,8 +4527,8 @@
     },
     {
       "path": "results/credentials/METHODS.txt",
-      "bytes": 3763,
-      "hash": "sha256:9c9bcc5d8e4f06747c44be2be77d25f5d9f968abe9d96b6cfcd2c16588a96ef1"
+      "bytes": 4044,
+      "hash": "sha256:1df124ef8518bbf436900deceab0f22be6dea67563be3f1645aed1f9415ea180"
     },
     {
       "path": "results/credentials/table_1_credential_presence_by_language.csv",
@@ -5051,9 +5056,9 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Historical interpretations, explicitly source-reviewed tp_ decisions, documented inclusion rationales, bibliographic geography, and analysis memberships; method and review_status distinguish their evidence.",
-      "bytes": 13503779,
-      "hash": "sha256:4645c42d3475aac446777fe3606bf1e7fd61b9073e5bf42ea9378f37168e3c49",
-      "x-row-count": 55583,
+      "bytes": 13484694,
+      "hash": "sha256:618cd88ad07715d4a6ba7b21305475e416e276c07e0bcc9e6564ad73190e7e5b",
+      "x-row-count": 55528,
       "x-status": "frozen_for_author_review",
       "schema": {
         "fields": [
@@ -5210,8 +5215,8 @@
       "format": "csv",
       "encoding": "utf-8",
       "description": "Segmentation, semantic, historical, bibliographic-geography and analysis-membership definitions.",
-      "bytes": 150520,
-      "hash": "sha256:7183024443d2b4a10c6f9e69b9a7f4e2787bf6071f61139fc30d0d02d7025ff3",
+      "bytes": 155350,
+      "hash": "sha256:2b10c6d0b0c52ad46f0f587dbeae9a26e4aea3ec9828deea089c6c5e5ba327cf",
       "x-row-count": 129,
       "x-status": "frozen_for_author_review",
       "schema": {
@@ -5303,7 +5308,7 @@
           {
             "name": "coverage_total",
             "type": "integer",
-            "description": "Explicit number of eligible items in coverage_scope. General categories use the 775 active corpus items; scoped exceptions are documented."
+            "description": "Explicit number of eligible items in coverage_scope. General categories use the 762 active corpus items; scoped exceptions are documented."
           },
           {
             "name": "coverage_scope",

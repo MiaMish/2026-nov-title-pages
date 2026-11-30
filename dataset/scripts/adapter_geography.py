@@ -1,5 +1,6 @@
 """Reproduce the authored, fixed-region adapter-profile metadata classification."""
 import json
+from corpus_membership import EXCLUSIONS
 from collections import defaultdict
 
 CID = 'adapter_profile_print_extent'
@@ -12,14 +13,15 @@ def load(root):
     return tuple(json.loads((root / p).read_text()) for p in [SCHEME, REVIEW])
 
 
-def calculate(data, scheme):
+def calculate(data, scheme, scope_item_ids=None):
     if scheme['category_id'] != CID or set(scheme['allowed_values']) != {'single_city', 'single_region', 'two_regions', 'three_plus_regions', 'unassessed'}:
         raise ValueError('Adapter geography scheme differs')
     items = {r['item_id']: r for r in data['items']}
     active = {r['item_id'] for r in data['annotations'] if r['category_id'] == 'in_comparison_1482_1705' and r['value'] == 'yes'}
-    expected = {i for i in active if items[i]['bibliographic_category'] == 'Elements'}
-    if len(expected) != 278:
-        raise ValueError('Adapter geography expects 278 active Elements items')
+    expected = (set(scope_item_ids) if scope_item_ids is not None else
+                {i for i in active if items[i]['bibliographic_category'] == 'Elements'})
+    if len(expected) != (278 if scope_item_ids is not None else 272):
+        raise ValueError('Adapter geography population differs from recorded scope')
     names = {r['place_id']: r['preferred_name'] for r in data['places']}
     places = defaultdict(set)
     for r in data['item_places']:
@@ -37,8 +39,8 @@ def calculate(data, scheme):
             raise ValueError('Invalid/ambiguous place-region mapping: ' + pid)
         mapping[pid] = r['region_id']
     active_places = set().union(*(places[i] for i in expected))
-    if set(mapping) != active_places:
-        raise ValueError('Place-region map must exactly cover active Elements places')
+    if not active_places <= set(mapping):
+        raise ValueError('Place-region map must cover active Elements places')
     profile_items, item_profiles = defaultdict(set), defaultdict(set)
     labels = {}
     for r in data['item_persons']:
@@ -74,25 +76,25 @@ def calculate(data, scheme):
 def check_review(data, scheme, review):
     if scheme['version'] != review['scheme_version']:
         raise ValueError('Adapter geography scheme/review versions differ')
-    result = calculate(data, scheme)
+    historical = calculate(data, scheme, review['scope_item_ids'])
     for key in ['scope_item_ids', 'profiles', 'items']:
-        if review[key] != result[key]:
+        if review[key] != historical[key]:
             raise ValueError('Authored adapter geography ' + key + ' differ from metadata/rules')
-    return result
+    return calculate(data, scheme)
 
 
 def add_scheme(root, category):
     scheme, _ = load(root)
     category(CID, 'bibliographic_geography', scheme['label'], scheme['definition'], 'enum', scheme['allowed_values'],
              scheme['scope'] + ' Rules and fixed place-region mappings in ' + SCHEME +
-             '; computed profile/item inventory in ' + REVIEW + '. Missing adapter/place metadata is unassessed. No title-page or dated-sovereignty inference.')
+             '; historical inventory in ' + REVIEW + '; current membership recalculation under ' + EXCLUSIONS + '. Missing adapter/place metadata is unassessed. No title-page or dated-sovereignty inference.')
 
 
 def add_readings(root, tables, annotation):
     scheme, review = load(root)
     result = check_review(tables, scheme, review)
     for i, e in result['items'].items():
-        ref = REVIEW + '#/items/' + i
+        ref = EXCLUSIONS + '#/extension_policy'
         annotation(i, CID, e['value'], METHOD, ref, 'unreviewed' if e['value'] == 'unassessed' else 'reviewed')
         tables['annotations'][-1]['notes'] = e['rationale']
 
@@ -131,7 +133,7 @@ def validate(root, data):
     for a in annotations:
         e = result['items'][a['item_id']]
         if (a['value'], a['notes'], a['method'], a['source_reference'], a['review_status']) != (
-                e['value'], e['rationale'], METHOD, REVIEW + '#/items/' + a['item_id'],
+                e['value'], e['rationale'], METHOD, EXCLUSIONS + '#/extension_policy',
                 'unreviewed' if e['value'] == 'unassessed' else 'reviewed'):
             raise ValueError('Adapter geography export differs: ' + a['item_id'])
     category = next(c for c in data['classification_scheme'] if c['category_id'] == CID)
