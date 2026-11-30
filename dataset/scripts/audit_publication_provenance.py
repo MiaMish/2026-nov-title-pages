@@ -31,6 +31,8 @@ def leaves(value, pointer=''):
 def main():
     pages = read('title_pages'); active = {r['item_id'] for r in read('annotations') if r['category_id'] == 'in_comparison_1482_1705' and r['value'] == 'yes'}
     inputs = ROOT / 'scripts/inputs'
+    source_review = json.loads((ROOT / 'provenance/SOURCE_RIGHTS.json').read_text())
+    validated_copies = {r['source_id']:r for r in csv.DictReader((ROOT / 'provenance/VALIDATED_FACSIMILE_RIGHTS.csv').open())}
     memberships = json.loads((inputs / 'research_inputs.json').read_text())['corpus_memberships']
     rights = []
     for r in pages:
@@ -41,15 +43,20 @@ def main():
         rights.append(dict(item_id=k, active=k in active, origin_group=group, eip_metadata_membership=eip,
             transcription_path=r['transcription_path'], transcription_source=r['transcription_source'],
             transcription_method=r['transcription_method'], transcription_rights_statement=r['transcription_rights_statement'],
-            author_review_required=not own and bool(r['transcription_path']),
+            author_review_required=False,
+            current_source_group_basis='author_confirmed_independent_study_transcription' if own or not eip else 'EiP_version_2_catalogue_source_group',
+            current_licence='CC-BY-4.0 (research contribution)' if own or not eip else 'CC-BY-NC-4.0 (catalogue-derived material)',
+            current_rights_reference='provenance/SOURCE_RIGHTS.json#/independent_transcriptions' if own or not eip else 'provenance/SOURCE_RIGHTS.json#/euclid_in_print',
             source_url=r['source_url'], facsimile_url=r['facsimile_url'],
-            note='Verification is not permission. EiP membership alone does not establish that the exact selected text was copied from the catalogue. Unknown is preserved.'))
+            note='Historical field values retained. Author confirms non-EiP texts independently transcribed; catalogue imports use EiP version 2. Source-group treatment does not assert every EiP-associated row is copied. Catalogue-derived layers retain NC conditions; image permissions are separate.'))
     write('TRANSCRIPTION_RIGHTS.csv', rights)
     copies = read('title_page_sources')
     bundled = {r['item_id']:r['image_path'] for r in pages if r['image_path']}
     write('FACSIMILE_RIGHTS.csv', [dict(source_id=r['source_id'], item_id=r['item_id'], source_url=r['source_url'], facsimile_url=r['facsimile_url'],
           image_rights_statement=r['image_rights_statement'], image_redistribution_status=r['image_redistribution_status'],
           rights_basis=r['rights_basis'], bundled_selected_image=bundled.get(r['item_id'], ''),
+          validated_metadata_rights=validated_copies.get(r['source_id'],{}).get('validated_rights_statement',''),
+          validated_metadata_match='exact_source_copy' if r['source_id'] in validated_copies else 'no_additional_exact_copy_record',
           note='Permission is copy-specific; bundled image association does not transfer permission to this source-copy row.') for r in copies])
     refs = []
     for path in sorted(inputs.rglob('*.json')):
@@ -75,7 +82,12 @@ def main():
         active_unknown_selected_text_rights=sum(r['transcription_rights_statement'] == 'unknown' and r['item_id'] in active for r in pages),
         source_copy_rights=dict(Counter(r['image_redistribution_status'] for r in copies)),
         bundled_image_files=len(list((ROOT / 'sources/images').iterdir())),
-        rights_inference='None. This indexes existing metadata; it neither grants permissions nor changes data.')
+        validated_exact_copy_rights=len(validated_copies),
+        source_level_review='provenance/SOURCE_RIGHTS.json',
+        author_confirmed_import_version=source_review['author_confirmations']['euclid_in_print_version'],
+        author_confirmed_other_transcriptions=source_review['author_confirmations']['other_transcriptions'],
+        unresolved_source_level_questions=['USTC metadata reuse basis'],
+        rights_inference='Source-level licences and author provenance confirmations are explicit. Historical unknown fields are retained, not 798 separate unresolved permissions. No new image rights or blanket third-party licence inferred.')
     (ROOT / 'provenance/rights_summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=2))
 

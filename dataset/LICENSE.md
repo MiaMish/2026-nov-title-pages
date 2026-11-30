@@ -13,3 +13,12 @@ Where the recorded licence is CC BY 4.0 (NOSCEMUS), attribution to NOSCEMUS and 
 The [No Copyright – Non-Commercial Use Only statement](https://rightsstatements.org/vocab/NoC-NC/1.0/) describes a restricted digital representation; such a statement is not treated as unrestricted permission for this package. Google-qualified and other restricted or unclear statements also require source-specific assessment.
 
 Transcription rights and methods are recorded as unknown where they were not supplied in the imported metadata. The package does not claim that every transcription is a diplomatic transcription or that it was made from the image distributed alongside it.
+
+## Established third-party source groups
+
+- **Euclid in Print**, Wardhaugh, Beeley and Nasifoglu, release 2 (May 2025): catalogue-derived material retains **CC BY-NC 4.0**, with author/source/version credit and noncommercial conditions. The author confirms this exact import version. See [the source PDF](https://bibsoc.org.uk/wp-content/uploads/2025/10/Euclid_v2.pdf), [the licence text](LICENSES/CC-BY-NC-4.0.txt) and `provenance/SOURCE_RIGHTS.json`. The original historical title text is distinct from modern catalogue contributions; the study's CC BY grant does not override the latter's licence.
+- **Bibliothèque nationale de France** descriptive bibliographical metadata: **Etalab Open Licence**; retain BnF attribution, ARK/source URLs and source/date provenance. See [BnF terms](https://www.bnf.fr/fr/conditions-de-reutilisations-des-donnees-de-la-bnf). This is not a licence for Gallica image bytes or other institutions' records.
+- **USTC**: no explicit metadata redistribution licence was established by the focused review. Preserve the source attribution and keep the repository private pending a source-level reuse disposition. See `provenance/RIGHTS_REVIEW.md`.
+- Non-EiP title-page texts were independently transcribed during the study, as confirmed by the author. Original study contributions remain CC BY 4.0; that statement does not transfer facsimile permissions.
+
+Historical unknown fields remain intact. The current source-group bases and validated exact-copy facsimile matches supplement them in `provenance/`; no primary data, transcription or classification has been changed.

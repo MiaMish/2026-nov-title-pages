@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from publication_files import release_files, ignore_names
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,9 +19,8 @@ def run(root, script):
 
 def snapshot(root):
     return {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in sorted(root.rglob('*')) if p.is_file()
-            and '__pycache__' not in p.parts
-            and 'validation' not in p.relative_to(root).parts
+            for p in release_files(root)
+            if 'validation' not in p.relative_to(root).parts
             and p.name != 'SHA256SUMS'}
 
 
@@ -30,7 +30,9 @@ def main():
     run(ROOT, 'audit_metadata.py')
     with tempfile.TemporaryDirectory(prefix='euclid-dataset-rebuild-') as temporary:
         isolated = Path(temporary) / 'dataset'
-        shutil.copytree(ROOT, isolated, ignore=shutil.ignore_patterns('__pycache__', 'validation', 'SHA256SUMS'))
+        def ignored(directory, names):
+            return list(ignore_names(directory, names)) + [n for n in names if Path(directory) == ROOT and n in {'validation', 'SHA256SUMS'}]
+        shutil.copytree(ROOT, isolated, ignore=ignored)
         before = snapshot(isolated)
         run(isolated, 'build_dataset.py')
         isolated_validation = run(isolated, 'validate_dataset.py')
@@ -45,7 +47,7 @@ def main():
               'coverage': coverage}
     destination = ROOT / 'validation/standalone_rebuild.json'
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
-    paths = [p for p in sorted(ROOT.rglob('*')) if p.is_file() and '__pycache__' not in p.parts and p.name != 'SHA256SUMS']
+    paths = [p for p in release_files(ROOT) if p.name != 'SHA256SUMS']
     (ROOT / 'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest() + '  ' + p.relative_to(ROOT).as_posix() + '\n' for p in paths))
     print(json.dumps({'standalone_byte_identical': True, 'compared_files': len(before),
                       'validation': 'validation/standalone_rebuild.json', 'manifest_files':len(paths)}, indent=2))

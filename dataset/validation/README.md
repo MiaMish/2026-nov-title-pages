@@ -1,5 +1,7 @@
 # Dataset validation records
 
+Publication fixity and isolated-copy checks exclude Git internals, caches, virtual environments and OS metadata through `scripts/publication_files.py`. Running checks from the standalone Git repository does not add `.git/` objects or hooks to the dataset manifest.
+
 These are current checks of the dataset, intended for the author and data reusers. They are not agent scratch files or manuscript analysis.
 
 - `standalone_rebuild.json`: schema, key, value, evidence, rights, frozen-membership and isolated rebuild checks.

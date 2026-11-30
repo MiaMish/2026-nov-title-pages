@@ -1,6 +1,6 @@
 # Title-page companion dataset
 
-This package accompanies **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**, by Mia Joskowicz. Version **v1.0.0** is prepared for author review; no DOI or publication date is claimed.
+This package accompanies **Framing Communities of Learning: Title Pages of Euclid’s Elements and Early Modern Mathematical Education**, by Mia Joskowicz. Version **v1.0.0** is prepared for publication in the private [publication repository](https://github.com/MiaMish/early-modern-mathematical-title-pages); no DOI or publication date is claimed.
 
 ## Corpus and contents
 
@@ -51,6 +51,8 @@ Numerical article results reproduce against the frozen references. Illustrative 
 
 Necessary historical schemes, readings, recovered prompts, author corrections and methodological decisions remain bundled. Detailed history is in `CHANGELOG.md` and dated provenance. Original historical attachment paths do not imply their bytes are distributed; [provenance methods](provenance/METHODS.md) and `provenance/REFERENCES.csv` identify that boundary.
 
-Original research data, classifications and documentation are CC BY 4.0; code is MIT. Third-party material retains its recorded rights. Only 25 matching-copy permitted images are bundled. Text, catalogue-data and image rights are separate. Unknown imported-text rights remain explicit; [the author-review checklist](provenance/RIGHTS_REVIEW.md) identifies source groups requiring a documented disposition before public redistribution. No blanket licence clears third-party imports. See `LICENSE.md` and copy-specific source records.
+Original research contributions and independently produced study transcriptions are CC BY 4.0; code is MIT. Imported **Euclid in Print, release 2 (May 2025)** material retains **CC BY-NC 4.0** conditions. BnF descriptive metadata uses the **Etalab Open Licence** with source attribution. Only 25 matching-copy permitted images are bundled; image rights remain separate. The focused [rights review](provenance/RIGHTS_REVIEW.md) records the source-level bases and the remaining **USTC metadata reuse** question. Historical unknown fields remain as provenance, not hundreds of individual permissions questions. No blanket licence clears third-party imports.
 
 Use `CITATION.cff` for citation details and `SHA256SUMS` for fixity. `zenodo-metadata.json` prepares deposit metadata; `.zenodo.json` provides matching GitHub-release metadata. Neither constitutes a published deposit. Add an assigned DOI and actual date only when publication occurs.
+
+See [RELEASING.md](RELEASING.md) for private-repository checks and the explicit steps to publish version 1.0.0 later. No public release or Zenodo deposit has been created.

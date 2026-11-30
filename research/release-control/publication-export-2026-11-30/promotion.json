@@ -1,0 +1,144 @@
+{
+  "authorization": "Author approves publication preparation and requests final private export plus focused source-level rights review.",
+  "changes": [
+    {
+      "path": ".gitignore",
+      "before_sha256": null,
+      "after_sha256": "9123907b9ce164464a46172e5bc3a53aba1e5dc61c74ac3562175f3bfadd9f8a"
+    },
+    {
+      "path": ".zenodo.json",
+      "before_sha256": "32c39c284014e35d6ff7e3bcfc18673255a558ddb8c11875e038a8699dd37fc5",
+      "after_sha256": "819d967afaf61f99e67048993c03ad3def5bb50b98df09e4ed8e0632c1ae1eb1"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "before_sha256": "1b4c8433d64779cdfcc84996e69d39865ec3412f6643e0c0f3ad28cc693bc8aa",
+      "after_sha256": "4172a20c0c6058c9c879e991dc527141058ab06c8e32e70805db3e2bbe0b550a"
+    },
+    {
+      "path": "CITATION.cff",
+      "before_sha256": "f44974dc4979710bc4c12d69f18633c8d246ce35ef1bd51fd655a52d17877a8e",
+      "after_sha256": "dd28ccda68654e87f99e8b27ea4f0f28ff683b862f25e1cdf30bae1e42157c6c"
+    },
+    {
+      "path": "CODEBOOK.md",
+      "before_sha256": "a0149aad5429b3e6e47617a871c7d38ecac8365fa3bb704cf90b3124e826dab2",
+      "after_sha256": "6a0d50cef7bee3eeb9fde60da035f42ac52394d697fd577a2c9993de6ef0682e"
+    },
+    {
+      "path": "LICENSE.md",
+      "before_sha256": "c687ae5c24916f690e3e2620cfc4b64aea019e1c6584cdabbc6bcbbee523ff36",
+      "after_sha256": "cbd1ea04a41f68db01034b543f338e0743047a84cec3a5feb5a976b1bec9a7f2"
+    },
+    {
+      "path": "LICENSES/CC-BY-NC-4.0.txt",
+      "before_sha256": null,
+      "after_sha256": "cc97a2c4ff7723a1f25179dc7c18f676fa84191bbb36ea7d0061acaf3c102559"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "b93f0b0b3aa8c5ce421a0a4cf304edce27281ff0b6f0760bc8dffd4d4c320dcc",
+      "after_sha256": "8a852cb6cae0ef2f353427c67748bc80b180f610e9f8d63bfb8069c6c2196d96"
+    },
+    {
+      "path": "RELEASING.md",
+      "before_sha256": null,
+      "after_sha256": "cb2083c434f609e0672b8978c8d2a2f4180db90c770f4d699092c9ac356663ee"
+    },
+    {
+      "path": "SHA256SUMS",
+      "before_sha256": "9e4677bdcb733060eb995fc0e750d08d0a9b2435b228a3a45d5a0a841100be40",
+      "after_sha256": "e15bce01385e81b3183e93489decd4187a2019a74afc2cd3184991770689ef7c"
+    },
+    {
+      "path": "datapackage.json",
+      "before_sha256": "30bb79a026b097e9c949056a3e0c5b610dea5b4bfaccd4ac293e0d9eefe9f06b",
+      "after_sha256": "01f13f99206b5672b3b46d2b3807f0f25c7f1ee6cb57ffeb9eb03633faac50c2"
+    },
+    {
+      "path": "provenance/FACSIMILE_RIGHTS.csv",
+      "before_sha256": "7061f9d4ae8ef5a956b0dd7236d77487f43989de01adfd47f6f18dacf8999155",
+      "after_sha256": "f8af19a1549da19c905714f331e0ff1f7d962dc8378864c92e6623ef45f0fd76"
+    },
+    {
+      "path": "provenance/METHODS.md",
+      "before_sha256": "7450d44768bb3943e97ece05c6e3bd83c9f48dfc9eac006016ff26dd8f9dcbf1",
+      "after_sha256": "b3174539ffe1c80ed9b05a9bbe02336e5364325fc3a2e242754593b8db85c3de"
+    },
+    {
+      "path": "provenance/PUBLICATION_METADATA.md",
+      "before_sha256": "330dc00a95767eb08ead6b12982775fcad6daa7612810d02f89628cccbff354a",
+      "after_sha256": "440f3f81c8330260c94ba285431fab86aaee9fcef61626554196179e807ed881"
+    },
+    {
+      "path": "provenance/RIGHTS_REVIEW.md",
+      "before_sha256": "eb3b92faf93c8a8256015511281d1f7405a7de4c3338854b910966e62dfb3f91",
+      "after_sha256": "b870d69370121af2f7c4268a6d7ca896fc4ed4339946f89172bba60d12fdff34"
+    },
+    {
+      "path": "provenance/SOURCE_RIGHTS.json",
+      "before_sha256": null,
+      "after_sha256": "be2244f77f5bee873431eb83e08842e96165d6783d41495e1073ff35d59ae4fc"
+    },
+    {
+      "path": "provenance/TRANSCRIPTION_RIGHTS.csv",
+      "before_sha256": "4c7c26618a9eeb0bcf9d430cbf73719dacf51a0cf416905ce0ace0900134aa30",
+      "after_sha256": "4a6d3770a6b7e57eeecfde99452f83a0794af0f2742adb5a5ead8efb0e042191"
+    },
+    {
+      "path": "provenance/VALIDATED_FACSIMILE_RIGHTS.csv",
+      "before_sha256": null,
+      "after_sha256": "bd751aa240ad4967f741194a0cb9ef708ece82e3424e18bf46debd110d17dcfc"
+    },
+    {
+      "path": "provenance/rights_summary.json",
+      "before_sha256": "b0db8a4498df3cd8c1b34d3d0135dffd35ba9e173d78f700caba26f249a24271",
+      "after_sha256": "b0ed10cd1c9515fe65cb5ab3ee4bb926bce6aa54a679c304530d7751d5a9c951"
+    },
+    {
+      "path": "results/article/input_manifest.json",
+      "before_sha256": "f9ddd98f8a9dae9a8b7f10711a3824c6d1a669ad343e5b89d26fdb573f7a9d7b",
+      "after_sha256": "ecf0f030d1841077e8ce80c044ead6ac6a3e6583a3e17632f629a576dedc32ee"
+    },
+    {
+      "path": "scripts/audit_publication_provenance.py",
+      "before_sha256": "3a6edab886eee1594d45609cf1aecfa90328e58f5f3feafb16098aff4792b5e6",
+      "after_sha256": "ab793df092257c5a5003567b3a95cea28d3cf1dc239390110f615e137b5e8066"
+    },
+    {
+      "path": "scripts/build_dataset.py",
+      "before_sha256": "fc3409017c6e6720a23597e57a8befbc25dc2e53824c468610547eeedc5789be",
+      "after_sha256": "3a4735f4feb2611fe4fa67be98ca38e4f5a052d47d0dd481fefe09504e01b6fc"
+    },
+    {
+      "path": "scripts/check_standalone.py",
+      "before_sha256": "c9e10e65b3c6a17a9f94f7618a38121e8e564bc6d392188f66ac8a372e819a82",
+      "after_sha256": "556eae26438a13b0c5048bc9c0f1c6a41426cea62f7c5934ae8e680f68523ac8"
+    },
+    {
+      "path": "scripts/publication_files.py",
+      "before_sha256": null,
+      "after_sha256": "b8ef69ea786f890405dca45cd388c3bfc0e4eb089f0dd3d15d61608c4461507c"
+    },
+    {
+      "path": "validation/README.md",
+      "before_sha256": "0e5612ec537e64f97f37424a95656bc709e35a46aaeefb9a889ea13ffeb021c1",
+      "after_sha256": "dd5b0350f38f167032b23d4bb76bb2e9fa3be93dd96828547c16335826f79a53"
+    },
+    {
+      "path": "validation/standalone_rebuild.json",
+      "before_sha256": "7fb3a7c46515a2fc2cad9938eed37fe6158643ef5256e71b46469d3d6f3ca428",
+      "after_sha256": "9466567862e613062bc391d7ab9738a98cf56e5a19aa86a34004488af3a39e90"
+    },
+    {
+      "path": "zenodo-metadata.json",
+      "before_sha256": "472faa0b514d021b7ac63e3069ed5a0d3e0e87c435634653a233cf8ac251ba6c",
+      "after_sha256": "55e429dac15dce7bab49b516d5c697af616eefc99f1dd239d6ee33efe497daf4"
+    }
+  ],
+  "no_original_file_removed": true,
+  "all_scientific_tables_texts_images_frozen_inputs_unchanged": true,
+  "exclusion_fixture_passed": true,
+  "package_files": 1029
+}

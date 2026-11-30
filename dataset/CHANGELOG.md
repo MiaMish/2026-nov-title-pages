@@ -1,5 +1,11 @@
 # Changelog
 
+## 30 November 2026 — private publication export and focused rights review
+
+- Exported this curated package as the root of a private publication repository with fresh history; no working-repository history, caches, virtual environments, OS metadata or internal research tree is part of the export. Added a public release workflow and a shared export/fixity file policy that excludes Git metadata.
+- Author confirms imported EiP catalogue texts came from release 2 (May 2025) and other title-page texts were independently transcribed during the study. Verified the exact version-2 CC BY-NC 4.0 statement; documented BnF Etalab metadata attribution and 200 exact-copy matches against author-validated facsimile rights metadata. Original raw rights fields remain unchanged. USTC metadata reuse is the remaining source-level question; the repository stays private.
+- All 805 stored records, 762 active membership (272/490), classifications, texts, source images and analytical definitions/results are preserved. No public visibility change, GitHub release or Zenodo publication is authorised by this export record.
+
 ## 30 November 2026 — author confirms Pacioli figure count
 
 - Author confirms 129 rather than 139 figures for Venice_1509; the separate manuscript is corrected accordingly. The source-review decision, analysis checklist/checker and current documentation/results now record the issue as resolved.

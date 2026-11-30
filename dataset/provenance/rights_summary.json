@@ -18,5 +18,12 @@
     "permitted": 111
   },
   "bundled_image_files": 25,
-  "rights_inference": "None. This indexes existing metadata; it neither grants permissions nor changes data."
+  "validated_exact_copy_rights": 200,
+  "source_level_review": "provenance/SOURCE_RIGHTS.json",
+  "author_confirmed_import_version": "May 2025, version 2",
+  "author_confirmed_other_transcriptions": "Non-EiP title-page texts independently transcribed from historical facsimiles during the study",
+  "unresolved_source_level_questions": [
+    "USTC metadata reuse basis"
+  ],
+  "rights_inference": "Source-level licences and author provenance confirmations are explicit. Historical unknown fields are retained, not 798 separate unresolved permissions. No new image rights or blanket third-party licence inferred."
 }

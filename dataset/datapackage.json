@@ -4521,6 +4521,11 @@
       "hash": "sha256:9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
     },
     {
+      "path": "LICENSES/CC-BY-NC-4.0.txt",
+      "bytes": 17649,
+      "hash": "sha256:cc97a2c4ff7723a1f25179dc7c18f676fa84191bbb36ea7d0061acaf3c102559"
+    },
+    {
       "path": "LICENSES/MIT.txt",
       "bytes": 1070,
       "hash": "sha256:ebdfb4e399cb09b16edaee81fc31565d6f4116a4d36851b958ffcb566c34840f"
@@ -4637,18 +4642,18 @@
     },
     {
       "path": "provenance/FACSIMILE_RIGHTS.csv",
-      "bytes": 453072,
-      "hash": "sha256:7061f9d4ae8ef5a956b0dd7236d77487f43989de01adfd47f6f18dacf8999155"
+      "bytes": 495113,
+      "hash": "sha256:f8af19a1549da19c905714f331e0ff1f7d962dc8378864c92e6623ef45f0fd76"
     },
     {
       "path": "provenance/METHODS.md",
-      "bytes": 3586,
-      "hash": "sha256:7450d44768bb3943e97ece05c6e3bd83c9f48dfc9eac006016ff26dd8f9dcbf1"
+      "bytes": 4131,
+      "hash": "sha256:b3174539ffe1c80ed9b05a9bbe02336e5364325fc3a2e242754593b8db85c3de"
     },
     {
       "path": "provenance/PUBLICATION_METADATA.md",
-      "bytes": 1176,
-      "hash": "sha256:330dc00a95767eb08ead6b12982775fcad6daa7612810d02f89628cccbff354a"
+      "bytes": 1544,
+      "hash": "sha256:440f3f81c8330260c94ba285431fab86aaee9fcef61626554196179e807ed881"
     },
     {
       "path": "provenance/REFERENCES.csv",
@@ -4657,13 +4662,23 @@
     },
     {
       "path": "provenance/RIGHTS_REVIEW.md",
-      "bytes": 4129,
-      "hash": "sha256:eb3b92faf93c8a8256015511281d1f7405a7de4c3338854b910966e62dfb3f91"
+      "bytes": 5213,
+      "hash": "sha256:b870d69370121af2f7c4268a6d7ca896fc4ed4339946f89172bba60d12fdff34"
+    },
+    {
+      "path": "provenance/SOURCE_RIGHTS.json",
+      "bytes": 3996,
+      "hash": "sha256:be2244f77f5bee873431eb83e08842e96165d6783d41495e1073ff35d59ae4fc"
     },
     {
       "path": "provenance/TRANSCRIPTION_RIGHTS.csv",
-      "bytes": 396409,
-      "hash": "sha256:4c7c26618a9eeb0bcf9d430cbf73719dacf51a0cf416905ce0ace0900134aa30"
+      "bytes": 610537,
+      "hash": "sha256:4a6d3770a6b7e57eeecfde99452f83a0794af0f2742adb5a5ead8efb0e042191"
+    },
+    {
+      "path": "provenance/VALIDATED_FACSIMILE_RIGHTS.csv",
+      "bytes": 61305,
+      "hash": "sha256:bd751aa240ad4967f741194a0cb9ef708ece82e3424e18bf46debd110d17dcfc"
     },
     {
       "path": "provenance/author_resolution_index.json",
@@ -4672,8 +4687,8 @@
     },
     {
       "path": "provenance/rights_summary.json",
-      "bytes": 752,
-      "hash": "sha256:b0db8a4498df3cd8c1b34d3d0135dffd35ba9e173d78f700caba26f249a24271"
+      "bytes": 1255,
+      "hash": "sha256:b0ed10cd1c9515fe65cb5ab3ee4bb926bce6aa54a679c304530d7751d5a9c951"
     },
     {
       "path": "results/article/adapter_profile_items.csv",
@@ -4802,8 +4817,8 @@
     },
     {
       "path": "results/article/input_manifest.json",
-      "bytes": 104569,
-      "hash": "sha256:f9ddd98f8a9dae9a8b7f10711a3824c6d1a669ad343e5b89d26fdb573f7a9d7b"
+      "bytes": 104673,
+      "hash": "sha256:ecf0f030d1841077e8ce80c044ead6ac6a3e6583a3e17632f629a576dedc32ee"
     },
     {
       "path": "results/article/jesuit_positive_items.csv",
