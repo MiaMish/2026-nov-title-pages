@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "author_decision": "Retain selected USTC metadata with acknowledgement; no licence or copyright status assigned.",
+  "scientific_data_sources_and_frozen_inputs_unchanged": true,
+  "standalone_reconstruction_byte_identical": true,
+  "inventory_entries_accounted_for": 53,
+  "numerical_entries_verified": 50,
+  "unchanged_numerical_and_reference_outputs": 43,
+  "seven_main_models_matched": 7,
+  "supplementary_models_matched": 16,
+  "historical_baseline_preserved": true,
+  "no_publication_or_visibility_change": true
+}

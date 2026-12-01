@@ -1,5 +1,11 @@
 # Release change record
 
+## 1 December 2026 — author-directed USTC acknowledgement
+
+- Author directs that integration of selected USTC metadata be treated as acceptable, retaining it with source acknowledgement and without assigning a licence or copyright status. This closes the author decision identified on 30 November; it does not claim newly obtained source permission.
+- Updated public documentation, prepared metadata and generated provenance at generator level. All scientific records, texts, classifications, frozen inputs and 762 active memberships remain unchanged. No manuscript effect. Historical export reports/baseline are preserved as dated evidence; their previously pending USTC decision is superseded by this entry. No visibility change, GitHub release or Zenodo publication is authorised by this instruction.
+
+
 ## 30 November 2026 — approved private publication export
 
 - The author approves the completed publication preparation and explicitly requests a fresh-history private repository, `MiaMish/early-modern-mathematical-title-pages`, containing exactly the curated `dataset/` as its root. The approved starting package is recorded in `publication-export-2026-11-30/before.json`. The original historical release-boundary baseline is preserved; no silent reset or new scientific acknowledgement is inferred from validation.
