@@ -1,0 +1,15 @@
+{
+  "cff_schema": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json",
+  "zenodo_current_schema": "https://raw.githubusercontent.com/zenodo/zenodo-rdm/master/site/zenodo_rdm/legacy/deserializers/metadata.py",
+  "zenodo_legacy_json_schema": "https://raw.githubusercontent.com/zenodo/zenodo/master/zenodo/modules/deposit/jsonschemas/deposits/records/legacyrecord.json",
+  "result": "Passed current MetadataSchema.load() on full .zenodo.json, legacy JSON Schema on its legacy fields, CFF 1.2.0 schema, title/creator/version consistency and absent invented identifiers/dates.",
+  "compatibility_note": "The linked legacy JSON schema predates version; the current official Marshmallow MetadataSchema validates that supported field. Its in-memory defaults are not written to the package.",
+  "schema_sha256": {
+    "zenodo-metadata.py": "8d31bb2c9422fbda37f3dc05f1cb26f43cffccbfa3c1fa6f8cca31b73d38ac7a",
+    "cff.json": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+    "zenodo-current.py": "4a5b8ba21a95870096428e482076dbd7237f8c20558342b0b649c7ab1884631e",
+    "rdm-tree.txt": "a9ea2c2fa23a2deac63c61c606645502a0fbff63b532f12b44301861f275c3ab",
+    "legacy-pyproject.toml": "878e6dc4882bc8ba1763bd2964285493b986f472144d9b8ce390f9a9d954e945",
+    "zenodo.json": "e275ddb915367510c4809db54b672fdd1fd31d133b55d9509eb2460022073562"
+  }
+}

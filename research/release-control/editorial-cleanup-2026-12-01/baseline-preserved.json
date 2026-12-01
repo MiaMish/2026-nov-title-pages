@@ -1,0 +1,5 @@
+{
+  "historical_baseline_sha256": "607eb6fec8873b3075f830f4dd0f1378006c9f0ae39410c72b66c1bbe69fc3a3",
+  "unchanged": true,
+  "historical_drift": "Expected and documented; baseline not reset."
+}

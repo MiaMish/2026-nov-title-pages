@@ -1,5 +1,14 @@
 # Release change record
 
+## 1 December 2026 — final publication editorial and packaging pass
+
+- Author requests external-researcher documentation and final packaging only. Standardised current identity to **Title Pages of Early Modern Mathematical Books (1482–1705): Transcriptions, Metadata and Semantic Classifications**, Mia Joskowicz, version **1.0.0**. Article title is descriptive context. No DOI/date/author identifier invented; no manuscript edits or scientific changes.
+- Reviewed every Markdown document and the complete 1,030-file tree. Rewrote README, generated codebook and current supporting documentation; removed obsolete private/pending-publication language while retaining methodological uncertainty, agent/author attribution and third-party conditions. Current category scopes are distinct from historical review populations. Fixed the misplaced Clavius section under book coverage; generated field tables include primary/foreign keys and permitted values.
+- Preserved the original detailed changelog verbatim and the superseded codebook narrative in `dataset/provenance/DEVELOPMENT_HISTORY.md`; created a concise version 1.0.0 CHANGELOG. Moved original RELEASING instructions to `PUBLICATION_RELEASING_HISTORY.md` outside the deposit and replaced them with short distributed MAINTAINING notes.
+- Removed `dataset/zenodo-metadata.json` after confirming no reconstruction, validation or analysis reader requires the duplicate wrapper. `.zenodo.json` is authoritative, is now the generator's identity source, and supplies a manual API wrapper on demand. Frozen historical metadata remains unchanged; version validation accepts the equivalent historical v-prefix. Updated the exporter allowlist to prevent reintroduction of obsolete root files.
+- USTC acknowledgement and actual author-directed inclusion basis remain intact, without a new licence or permission claim. Source-level rights review was not reopened. Original baseline unchanged; scientific files and results preserved. Verification and exact file changes are recorded in `editorial-cleanup-2026-12-01/`. No release or Zenodo publication is part of this work.
+
+
 ## 1 December 2026 — author-directed USTC acknowledgement
 
 - Author directs that integration of selected USTC metadata be treated as acceptable, retaining it with source acknowledgement and without assigning a licence or copyright status. This closes the author decision identified on 30 November; it does not claim newly obtained source permission.

@@ -1,0 +1,75 @@
+{
+  "reviewed_files_before": 1030,
+  "reviewed_files_after": 1030,
+  "reviewed_markdown_files": [
+    "CHANGELOG.md",
+    "CODEBOOK.md",
+    "LICENSE.md",
+    "MAINTAINING.md",
+    "README.md",
+    "analysis/METHODS.md",
+    "analysis/README.md",
+    "provenance/DEVELOPMENT_HISTORY.md",
+    "provenance/METHODS.md",
+    "provenance/PUBLICATION_METADATA.md",
+    "provenance/RIGHTS_REVIEW.md",
+    "validation/README.md"
+  ],
+  "all_original_data_sources_frozen_inputs_unchanged": 910,
+  "unchanged_analytical_results_including_images": 48,
+  "changed_result_manifest_only": "results/article/input_manifest.json (code/documentation fingerprints refreshed)",
+  "markdown_links_reviewed": 58,
+  "relative_links_and_anchors_checked": 46,
+  "broken_links": [],
+  "json_files_parsed": 96,
+  "remaining_status_wording": [
+    {
+      "path": "CODEBOOK.md",
+      "line": 103,
+      "wording": "| `source_comparison_status` | matched/corrected: visual title identity and available-imprint comparison, not a full diplomatic proofread or proof of original physical-copy provenance; conflicting: unresolved work/printing/page/text discrepancy, withheld from title-page analysis; author_verified_text: EiP text verified by the author without a local image inspection; no_local_image: imported text remains unverified; missing_transcription: no usable text; absent: established no separate title page. Details and inspected image hashes are in scripts/inputs/source_comparison.json. | `matched`, `corrected`, `author_verified_text`, `conflicting`, `no_local_image`, `missing_transcription`, `absent` |",
+      "disposition": "Retained definition of actual unresolved source-comparison/illustration states; not a publication task."
+    },
+    {
+      "path": "CODEBOOK.md",
+      "line": 113,
+      "wording": "| `has_illustration` | yes/no for assessed illustration presence on the selected title leaf, including relevant scenes, portraits, instruments, solids and mathematical diagrams; excludes printer/publisher devices, generic frames, ornament, arms alone and bleed-through. image unavailable = no image in the audited gallery; blank = not assessed; unknown = assessed but unresolved. Gallery witness filenames, hashes, reasons and scope are in scripts/inputs/illustration_review_2026-11-23.json; image absence from the deposit does not imply image unavailability. | `yes`, `no`, `image unavailable`, `unknown` |",
+      "disposition": "Retained definition of actual unresolved source-comparison/illustration states; not a publication task."
+    }
+  ],
+  "removed": [
+    "RELEASING.md",
+    "zenodo-metadata.json"
+  ],
+  "added": [
+    "MAINTAINING.md",
+    "provenance/DEVELOPMENT_HISTORY.md"
+  ],
+  "modified": [
+    ".zenodo.json",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CODEBOOK.md",
+    "LICENSE.md",
+    "README.md",
+    "SHA256SUMS",
+    "analysis/METHODS.md",
+    "analysis/README.md",
+    "datapackage.json",
+    "provenance/METHODS.md",
+    "provenance/PUBLICATION_METADATA.md",
+    "provenance/RIGHTS_REVIEW.md",
+    "results/article/input_manifest.json",
+    "scripts/build_dataset.py",
+    "scripts/validate_dataset.py",
+    "validation/README.md",
+    "validation/standalone_rebuild.json"
+  ],
+  "tree_review": {
+    "retained": "All data, source inventories, frozen inputs, historical classifications, reference outputs, annotation prompts, correction provenance and checksums. No additional removal justified.",
+    "removed_RELEASING": "Maintainer-only operational history moved to research/release-control/PUBLICATION_RELEASING_HISTORY.md, replaced with concise MAINTAINING.md. No reconstruction/validation/analysis reader references it.",
+    "removed_zenodo_metadata": "Duplicate API wrapper; no runtime reader. .zenodo.json is authoritative and its wrapper is generated on demand outside the package.",
+    "moved_history": "Original CHANGELOG.md retained verbatim inside provenance/DEVELOPMENT_HISTORY.md; former codebook narrative also retained as explicitly historical context.",
+    "generator_dependencies": "build_dataset.py now reads dataset identity from .zenodo.json, not dated release_freeze title; frozen annotation/reconstruction inputs unchanged. Validator accepts equivalent v-prefixed historical version without relaxing scientific checks.",
+    "exporter": "Allowed top-level names updated for MAINTAINING.md and removed duplicate metadata. Explicit --update removes only previously manifested files."
+  }
+}

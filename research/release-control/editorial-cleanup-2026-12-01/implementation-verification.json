@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "exported_git_repository": true,
+    "network_denied": true,
+    "working_repository_denied": true,
+    "manuscript_repository_denied": true,
+    "credential_environment_variables_absent": true,
+    "stdlib_reconstruction_passed": true,
+    "article_reproduction_passed": true,
+    "protected_files_unchanged": 910,
+    "numeric_and_tex_files_identical": 44,
+    "inventory": {
+      "inventory_entries": 53,
+      "numerical_entries_verified": 50,
+      "source_indexed_entries": 2,
+      "source_discrepancies_for_author": 0,
+      "resolved_source_corrections": 1,
+      "external_scholarly_entries": 1,
+      "credential_count_cells": 80,
+      "seven_models_matched": 7,
+      "supplementary_models_matched": 16,
+      "rtol": 1e-07,
+      "atol": 1e-09,
+      "note": "Source-indexed entries are not represented as statistically reproduced findings. No manuscript edit or rights clearance implied."
+    },
+    "environment": {
+      "python": "3.12.6",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4"
+    },
+    "note": "Installed dependencies and system fonts/standard libraries remain available. No research or manuscript files or network calls are permitted by inherited Python audit guards. Pacioli 129 author correction resolved. Git internals excluded from package checksums."
+  },
+  "steps": [
+    {
+      "command": [
+        "guard_control_probe"
+      ],
+      "exit_code": 0,
+      "stdout": "Repository and network denial controls active\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scripts/check_standalone.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"standalone_byte_identical\": true,\n  \"compared_files\": 1024,\n  \"validation\": \"validation/standalone_rebuild.json\",\n  \"manifest_files\": 1029\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "analysis/reproduce.py",
+        "--output",
+        "/var/folders/41/w2d5q5w563s7zkmlm_2698180000gn/T/euclid-clean-publication-1p6cisr6/article-results"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"denominators\": [\n    272,\n    490,\n    762\n  ],\n  \"coverage\": [\n    [\n      \"Elements\",\n      55,\n      9,\n      272\n    ],\n    [\n      \"Other mathematics\",\n      72,\n      7,\n      490\n    ],\n    [\n      \"Total\",\n      91,\n      9,\n      762\n    ]\n  ],\n  \"formats\": {\n    \"Quarto\": 67,\n    \"Octavo\": 113,\n    \"Duodecimo\": 31,\n    \"Folio\": 53,\n    \"Sexto\": 4,\n    \"Unknown\": 3,\n    \"Octodecimo\": 1\n  }\n}\nReproduced 50 quantitative inventory entries; all 53 entries accounted for: /private/var/folders/41/w2d5q5w563s7zkmlm_2698180000gn/T/euclid-clean-publication-1p6cisr6/article-results\nPacioli figure count is author-confirmed as 129; the source-number correction is resolved.\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -13,8 +13,8 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'dataset'
 TOP_DIRS = {'analysis', 'data', 'sources', 'scripts', 'results', 'provenance', 'validation', 'LICENSES'}
-TOP_FILES = {'README.md', 'RELEASING.md', 'CODEBOOK.md', 'CHANGELOG.md', 'CITATION.cff',
-             'LICENSE.md', 'SHA256SUMS', 'datapackage.json', 'zenodo-metadata.json', '.zenodo.json', '.gitignore', '.gitattributes'}
+TOP_FILES = {'README.md', 'MAINTAINING.md', 'CODEBOOK.md', 'CHANGELOG.md', 'CITATION.cff',
+             'LICENSE.md', 'SHA256SUMS', 'datapackage.json', '.zenodo.json', '.gitignore', '.gitattributes'}
 
 
 def digest(path):
